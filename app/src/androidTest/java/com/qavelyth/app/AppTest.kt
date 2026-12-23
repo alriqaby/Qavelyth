@@ -42,7 +42,7 @@ class AppTest {
     }
 
     @Test fun lessonPositionSurvivesRestart() {
-        context.deleteDatabase("progress.db")
+        clearProgress()
         openLesson()
         app.onNodeWithTag("next").performClick()
         app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
@@ -57,7 +57,7 @@ class AppTest {
 
     /** Saves pictures of the main screens so the design can be reviewed. */
     @Test fun screenshots() {
-        context.deleteDatabase("progress.db")
+        clearProgress()
         shot("1_home")
         app.onNodeWithTag("level_A1").performClick()
         shot("2_units")
@@ -76,6 +76,13 @@ class AppTest {
         val full = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return
         val small = Bitmap.createScaledBitmap(full, 540, full.height * 540 / full.width, true)
         File(dir, "shot_$name.jpg").outputStream().use { small.compress(Bitmap.CompressFormat.JPEG, 80, it) }
+    }
+
+    // The home screen already holds the database open, so empty the table instead of deleting the file.
+    private fun clearProgress() {
+        val store = ProgressStore(context)
+        store.writableDatabase.delete("lesson_progress", null, null)
+        store.close()
     }
 
     private fun openLesson() {
