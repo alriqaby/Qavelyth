@@ -1,0 +1,327 @@
+{
+ "level": "A1",
+ "units": [
+  {
+   "id": 1,
+   "title": "التعارف",
+   "lessons": [
+    {
+     "id": "a1u1l1",
+     "title": "مرحباً! أنا…",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "ar": "في هذا الدرس تلقي التحية، وتقول اسمك، وتسأل شخصاً عن اسمه."
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "w_hello",
+         "en": "hello",
+         "ar": "مرحباً",
+         "voice": "female",
+         "pos": "تحية",
+         "example": {
+          "audio": "x_hello",
+          "en": "Hello, Sara!",
+          "ar": "مرحباً يا سارة!",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_name",
+         "en": "name",
+         "ar": "اسم",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "x_name",
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_i",
+         "en": "I",
+         "ar": "أنا",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "x_i",
+          "en": "I am Sara.",
+          "ar": "أنا سارة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_you",
+         "en": "you",
+         "ar": "أنتَ / أنتِ",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "x_you",
+          "en": "You are Omar.",
+          "ar": "أنتَ عمر.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_nice",
+         "en": "nice",
+         "ar": "لطيف",
+         "voice": "female",
+         "pos": "صفة",
+         "example": {
+          "audio": "x_nice",
+          "en": "Nice to meet you.",
+          "ar": "تشرفت بمعرفتك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_goodbye",
+         "en": "goodbye",
+         "ar": "مع السلامة",
+         "voice": "female",
+         "pos": "تحية",
+         "example": {
+          "audio": "x_goodbye",
+          "en": "Goodbye, Omar!",
+          "ar": "مع السلامة يا عمر!",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "I am و You are",
+       "ar": "نستخدم am مع I، ونستخدم are مع you. العربية تقول «أنا سارة» بلا فعل، لكن الإنجليزية تحتاج am.\n\nالاختصار في الكلام: I am ← I'm، و You are ← You're.\n\nخطأ شائع: I Sara ✗ والصحيح I am Sara ✓",
+       "examples": [
+        {
+         "audio": "g_1",
+         "en": "I am Sara.",
+         "ar": "أنا سارة.",
+         "voice": "female"
+        },
+        {
+         "audio": "g_2",
+         "en": "I'm from Jeddah.",
+         "ar": "أنا من جدة.",
+         "voice": "female"
+        },
+        {
+         "audio": "g_3",
+         "en": "You are my friend.",
+         "ar": "أنتَ صديقي.",
+         "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: أول لقاء",
+       "lines": [
+        {
+         "audio": "d_1",
+         "en": "Hello! My name is Sara.",
+         "ar": "مرحباً! اسمي سارة.",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "d_2",
+         "en": "Hi, Sara. I'm Omar.",
+         "ar": "أهلاً يا سارة. أنا عمر.",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "d_3",
+         "en": "Nice to meet you, Omar.",
+         "ar": "تشرفت بمعرفتك يا عمر.",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "d_4",
+         "en": "Nice to meet you too.",
+         "ar": "وأنا تشرفت بمعرفتك.",
+         "voice": "male",
+         "speaker": "Omar"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل: I ___ Omar.",
+         "options": [
+          "am",
+          "are"
+         ],
+         "answer": 0,
+         "why": "مع I نستخدم am."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل: You ___ Sara.",
+         "options": [
+          "am",
+          "are"
+         ],
+         "answer": 1,
+         "why": "مع you نستخدم are."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "Goodbye!",
+          "Hello!",
+          "My name."
+         ],
+         "answer": 1,
+         "why": "Hello تعني مرحباً.",
+         "audio": "q_1",
+         "en": "Hello!",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: اسمي سارة.",
+         "answer": "My name is Sara"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى goodbye؟",
+         "options": [
+          "مرحباً",
+          "مع السلامة",
+          "اسم"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «أنا عمر»؟",
+         "options": [
+          "I Omar.",
+          "I are Omar.",
+          "I am Omar."
+         ],
+         "answer": 2,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "تشرفت بمعرفتك.",
+          "مع السلامة.",
+          "ما اسمك؟"
+         ],
+         "answer": 0,
+         "why": "",
+         "audio": "q_2",
+         "en": "Nice to meet you.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "أي جملة صحيحة؟",
+         "options": [
+          "You am my friend.",
+          "You are my friend."
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا من جدة.",
+         "answer": "I am from Jeddah"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "ar": "تعلمت ست كلمات، وتعلمت I am و You are، وصرت تقدر تقدم نفسك: Hello, my name is …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "العائلة",
+   "lessons": []
+  },
+  {
+   "id": 3,
+   "title": "المنزل",
+   "lessons": []
+  },
+  {
+   "id": 4,
+   "title": "الروتين اليومي",
+   "lessons": []
+  },
+  {
+   "id": 5,
+   "title": "الطعام",
+   "lessons": []
+  },
+  {
+   "id": 6,
+   "title": "الوقت",
+   "lessons": []
+  },
+  {
+   "id": 7,
+   "title": "الملابس",
+   "lessons": []
+  },
+  {
+   "id": 8,
+   "title": "الطقس",
+   "lessons": []
+  },
+  {
+   "id": 9,
+   "title": "التسوق",
+   "lessons": []
+  },
+  {
+   "id": 10,
+   "title": "الأماكن",
+   "lessons": []
+  },
+  {
+   "id": 11,
+   "title": "الهوايات",
+   "lessons": []
+  },
+  {
+   "id": 12,
+   "title": "الأمس",
+   "lessons": []
+  }
+ ]
+}

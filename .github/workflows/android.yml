@@ -13,11 +13,48 @@ concurrency:
 
 # Only standard GitHub-hosted runners (ubuntu-24.04). Never use larger runners: they are billed.
 jobs:
-  build:
+  audio:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
+      - name: Validate lesson content
+        run: python3 tools/content.py
+      - uses: actions/cache@v5
+        id: cache
+        with:
+          path: audio
+          key: audio-${{ hashFiles('app/src/main/assets/content/*.json', 'tools/*.py') }}
+      - uses: actions/setup-python@v6
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - name: Generate American English recordings
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro==0.9.4 soundfile pip-licenses
+          python tools/generate_audio.py audio
+          pip-licenses --format=markdown --order=license
+      - uses: actions/upload-artifact@v7
+        with:
+          name: audio
+          path: audio
+          if-no-files-found: error
+          retention-days: 7
+
+  build:
+    needs: audio
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: audio
+          path: app/src/main/assets/audio
 
       - uses: actions/setup-java@v5
         with:
@@ -91,6 +128,18 @@ jobs:
         with:
           name: qavelyth-debug-apk
           path: apk
+      - uses: actions/download-artifact@v8
+        with:
+          name: audio
+          path: app/src/main/assets/audio
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '9.5.0'
+          cache-disabled: true
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -102,7 +151,9 @@ jobs:
           api-level: ${{ matrix.api }}
           arch: x86_64
           target: google_apis
-          script: bash ci/smoke.sh ${{ matrix.api }}
+          script: |
+            gradle :app:connectedDebugAndroidTest --stacktrace
+            bash ci/smoke.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:

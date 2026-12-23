@@ -1,5 +1,7 @@
 .gradle/
 build/
 local.properties
+app/src/main/assets/audio/
+__pycache__/
 *.jks
 *.keystore

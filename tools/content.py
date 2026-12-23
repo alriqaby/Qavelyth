@@ -1,0 +1,34 @@
+"""Reads the lesson files, validates them and lists every sentence that needs audio."""
+import json, pathlib, sys
+
+CONTENT = pathlib.Path("app/src/main/assets/content")
+VOICES = {"female": "af_heart", "male": "am_michael"}  # American English only
+
+
+def walk(node):
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from walk(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from walk(v)
+
+
+def load():
+    clips = {}
+    for path in sorted(CONTENT.glob("*.json")):
+        for node in walk(json.loads(path.read_text(encoding="utf-8"))):
+            if "audio" in node:
+                clip = (node["en"], VOICES[node["voice"]])
+                assert clips.setdefault(node["audio"], clip) == clip, f"duplicate id {node['audio']}"
+            if node.get("type") == "choice":
+                assert 0 <= node["answer"] < len(node["options"]), node["prompt"]
+            if node.get("type") == "order":
+                assert len(node["answer"].split()) > 1, node["prompt"]
+    assert clips, "no audio clips found"
+    return clips
+
+
+if __name__ == "__main__":
+    print(len(load()), "clips, content OK")
