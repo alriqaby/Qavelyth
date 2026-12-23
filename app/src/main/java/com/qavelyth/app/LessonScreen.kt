@@ -1,5 +1,6 @@
 package com.qavelyth.app
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -81,7 +82,11 @@ fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finis
             bottom = {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     if (index > 0) {
-                        OutlinedButton(onClick = { go(index - 1) }, Modifier.height(52.dp)) { Text("السابق") }
+                        OutlinedButton(
+                            onClick = { go(index - 1) },
+                            Modifier.height(52.dp),
+                            border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary),
+                        ) { Text("السابق") }
                     }
                     val main = Modifier.weight(1f).height(52.dp)
                     if (index < lesson.steps.lastIndex) {
