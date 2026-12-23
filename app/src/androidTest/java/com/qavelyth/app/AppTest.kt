@@ -47,7 +47,10 @@ class AppTest {
         app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
         app.activityRule.scenario.recreate()
         app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
-        val saved = ProgressStore(context).use { it.get("a1u1l1") }
+        // SQLiteOpenHelper is not AutoCloseable before Android 10, so close it by hand.
+        val store = ProgressStore(context)
+        val saved = store.get("a1u1l1")
+        store.close()
         assertTrue("position not saved", saved.step == 1)
     }
 
