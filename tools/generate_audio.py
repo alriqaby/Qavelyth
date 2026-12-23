@@ -11,7 +11,8 @@ pipeline = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
 pipeline.g2p.fallback = None  # do not use the GPL espeak fallback
 
 # Names that the pronunciation dictionary does not know (misaki inline phoneme syntax).
-NAMES = {"Sara": "sˈɛɹə", "Omar": "ˈOmˌɑɹ", "Jeddah": "ʤˈɛdə"}
+NAMES = {"Sara": "sˈɛɹə", "Omar": "ˈOmˌɑɹ", "Jeddah": "ʤˈɛdə", "Riyadh": "ɹijˈɑd",
+         "Lina": "lˈinə", "Ali": "ˈɑli"}
 
 problems = []
 for clip_id, (text, voice) in load().items():

@@ -109,7 +109,7 @@ fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, open: (Int) -> Unit) 
         val ready = unit.lessons.isNotEmpty()
         Entry(
             unit.title,
-            if (ready) "درس تجريبي واحد" else "قريباً",
+            if (ready) "${unit.lessons.size} دروس" else "قريباً",
             Modifier.testTag("unit_${unit.id}"),
             if (ready) ({ open(unit.id) }) else null,
         ) { LabelBadge("${unit.id}", ready) }

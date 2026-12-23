@@ -121,6 +121,8 @@ fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finis
                 step.optJSONArray(field)?.map { it }?.forEach { SentenceCard(it, translate, audio, mark) }
             }
             step.optJSONArray("lines")?.map { it }?.forEach { DialogueBubble(it, translate, audio) }
+            if (type == "story") Story(step, translate, audio)
+            if (type == "writing") WritingTask(lesson.id, step)
             val questions = step.optJSONArray("questions")?.map { it }.orEmpty()
             questions.forEach { q ->
                 Question(q, audio) { ok ->

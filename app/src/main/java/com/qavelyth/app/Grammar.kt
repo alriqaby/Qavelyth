@@ -49,7 +49,7 @@ private fun Verdict(mark: String, sentence: String, background: Color, color: Co
     }
 }
 
-/** The rule as separate blocks: idea, table, short forms, common mistake. */
+/** The rule as separate blocks: idea, explanation, table, short forms, common mistakes. */
 @Composable
 fun GrammarRule(step: JSONObject, translate: Boolean) {
     val colors = MaterialTheme.colorScheme
@@ -57,14 +57,24 @@ fun GrammarRule(step: JSONObject, translate: Boolean) {
         Text(step.getString("intro"), color = colors.onPrimaryContainer, style = MaterialTheme.typography.bodyLarge)
     }
 
-    Heading("القاعدة")
+    Heading("الشرح")
+    Panel {
+        step.getJSONArray("explain").map { it }.forEachIndexed { i, part ->
+            if (i > 0) HorizontalDivider(color = colors.outlineVariant)
+            Text(part.getString("title"), fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleSmall)
+            Text(part.getString("text"), style = MaterialTheme.typography.bodyLarge)
+        }
+    }
+
+    Heading(step.optString("rulesTitle", "القاعدة"))
+    val joiner = step.optString("joiner", "+")
     English {
         Panel {
             step.getJSONArray("rules").map { it }.forEachIndexed { i, rule ->
                 if (i > 0) HorizontalDivider(color = colors.outlineVariant)
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     Word(rule.getString("subject"), colors.secondaryContainer, colors.onSecondaryContainer)
-                    Text("+", color = colors.onSurfaceVariant, style = MaterialTheme.typography.titleLarge)
+                    Text(joiner, color = colors.onSurfaceVariant, style = MaterialTheme.typography.titleLarge)
                     Word(rule.getString("verb"), colors.primary, colors.onPrimary)
                     Column(Modifier.weight(1f)) {
                         Text(rule.getString("example"), style = MaterialTheme.typography.bodyMedium)
@@ -75,28 +85,31 @@ fun GrammarRule(step: JSONObject, translate: Boolean) {
         }
     }
 
-    Heading("الاختصار في الكلام")
-    English {
-        Panel {
-            val pairs = step.getJSONArray("short")
-            repeat(pairs.length()) { i ->
-                val pair = pairs.getJSONArray(i).strings()
-                Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                    Text(pair[0], Modifier.width(110.dp), style = MaterialTheme.typography.titleMedium)
-                    Text("→", color = colors.onSurfaceVariant)
-                    Text(pair[1], color = colors.primary, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
+    step.optJSONArray("shortForms")?.let { pairs ->
+        Heading(step.optString("shortTitle", "الاختصار في الكلام"))
+        English {
+            Panel {
+                repeat(pairs.length()) { i ->
+                    val pair = pairs.getJSONArray(i).strings()
+                    Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                        Text(pair[0], Modifier.width(110.dp), style = MaterialTheme.typography.titleMedium)
+                        Text("→", color = colors.onSurfaceVariant)
+                        Text(pair[1], color = colors.primary, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
+                    }
                 }
             }
         }
+        step.optString("shortNote").takeIf { it.isNotEmpty() }?.let { Text(it, color = colors.onSurfaceVariant) }
     }
 
-    Heading("خطأ شائع")
-    val mistake = step.getJSONObject("mistake")
-    English {
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Verdict("✗", mistake.getString("wrong"), BadBg, Bad)
-            Verdict("✓", mistake.getString("right"), GoodBg, Good)
+    Heading("أخطاء شائعة")
+    step.getJSONArray("mistakes").map { it }.forEach { mistake ->
+        English {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Verdict("✗", mistake.getString("wrong"), BadBg, Bad)
+                Verdict("✓", mistake.getString("right"), GoodBg, Good)
+            }
         }
+        Text(mistake.getString("note"), color = colors.onSurfaceVariant)
     }
-    Text(mistake.getString("note"), color = colors.onSurfaceVariant)
 }

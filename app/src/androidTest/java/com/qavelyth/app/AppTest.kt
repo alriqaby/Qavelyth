@@ -2,10 +2,13 @@ package com.qavelyth.app
 
 import android.graphics.Bitmap
 import android.media.MediaPlayer
+import android.os.Build
+import android.os.ParcelFileDescriptor
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.json.JSONArray
 import org.json.JSONObject
@@ -67,6 +70,37 @@ class AppTest {
             if (i > 0) app.onNodeWithTag("next").performClick()
             shot(name)
         }
+    }
+
+    /** The same screens in night mode, plus the story and writing pages. */
+    @Test fun screenshotsAtNight() {
+        if (Build.VERSION.SDK_INT < 29) return // no shell command for night mode on old Android
+        clearProgress()
+        shell("cmd uimode night yes")
+        try {
+            Thread.sleep(2000)
+            app.waitForIdle()
+            shot("night_1_home")
+            app.onNodeWithTag("level_A1").performClick()
+            app.onNodeWithTag("unit_1").performClick()
+            shot("night_2_lessons")
+            app.onNodeWithTag("lesson_a1u1l1").performClick()
+            app.onNodeWithTag("next").performClick()
+            app.onNodeWithTag("next").performClick()
+            shot("night_3_grammar")
+            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
+            shot("night_4_story")
+            app.onNodeWithTag("next").performClick()
+            shot("night_5_writing")
+        } finally {
+            shell("cmd uimode night no")
+        }
+    }
+
+    private fun shell(command: String) {
+        val output = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(command)
+        ParcelFileDescriptor.AutoCloseInputStream(output).use { it.readBytes() }
     }
 
     private fun shot(name: String) {

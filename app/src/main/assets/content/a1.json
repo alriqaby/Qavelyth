@@ -140,7 +140,27 @@
          "example": "You are Omar."
         }
        ],
-       "short": [
+       "highlight": [
+        "am",
+        "are",
+        "'m",
+        "'re"
+       ],
+       "explain": [
+        {
+         "title": "ما معنى am و are؟",
+         "text": "هما صورتان من فعل اسمه be، ومعناه «يكون». لا نترجمه في العربية، لكن لا تصح الجملة الإنجليزية بدونه."
+        },
+        {
+         "title": "متى نستخدمهما؟",
+         "text": "للتعريف بالنفس وبغيرك: الاسم، والمكان، والصفة. مثل: أنا عمر، أنا من جدة، أنت لطيف."
+        },
+        {
+         "title": "كيف نكوّن الجملة؟",
+         "text": "الضمير أولاً، ثم am أو are، ثم المعلومة. الكلمة I تُكتب دائماً بحرف كبير."
+        }
+       ],
+       "shortForms": [
         [
          "I am",
          "I'm"
@@ -150,16 +170,18 @@
          "You're"
         ]
        ],
-       "mistake": {
-        "wrong": "I Sara.",
-        "right": "I am Sara.",
-        "note": "لا تنسَ am."
-       },
-       "highlight": [
-        "am",
-        "are",
-        "'m",
-        "'re"
+       "shortNote": "في الكلام اليومي ندمج الكلمتين، وتُكتب الفاصلة العليا مكان الحرف المحذوف.",
+       "mistakes": [
+        {
+         "wrong": "I Sara.",
+         "right": "I am Sara.",
+         "note": "لا تنسَ am."
+        },
+        {
+         "wrong": "You am nice.",
+         "right": "You are nice.",
+         "note": "مع You نستخدم are دائماً."
+        }
        ]
       },
       {
@@ -307,6 +329,1326 @@
         "ست كلمات: hello, name, I, you, nice, goodbye",
         "القاعدة: I am و You are",
         "تقدّم نفسك: Hello, my name is …"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l2",
+     "title": "من أين أنت؟",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تسأل شخصاً من أين هو",
+        "تقول من أي مدينة أنت",
+        "تتكلم عن شخص آخر بـ he و she"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l2w1",
+         "en": "from",
+         "ar": "من (للمكان)",
+         "voice": "female",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "l2x1",
+          "en": "I am from Riyadh.",
+          "ar": "أنا من الرياض.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w2",
+         "en": "city",
+         "ar": "مدينة",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x2",
+          "en": "Jeddah is a city.",
+          "ar": "جدة مدينة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w3",
+         "en": "country",
+         "ar": "دولة",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x3",
+          "en": "Japan is a country.",
+          "ar": "اليابان دولة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w4",
+         "en": "he",
+         "ar": "هو",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "l2x4",
+          "en": "He is from Jeddah.",
+          "ar": "هو من جدة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w5",
+         "en": "she",
+         "ar": "هي",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "l2x5",
+          "en": "She is from Boston.",
+          "ar": "هي من بوسطن.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w6",
+         "en": "friend",
+         "ar": "صديق",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x6",
+          "en": "Ali is my friend.",
+          "ar": "علي صديقي.",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "he / she / it + is",
+       "intro": "عندما تتكلم عن شخص أو شيء غيرك وغير من تخاطبه، استخدم is.",
+       "explain": [
+        {
+         "title": "متى نستخدم is؟",
+         "text": "مع he للمذكر، و she للمؤنث، و it للشيء أو الحيوان أو المكان. ومع اسم مفرد مثل Ali."
+        },
+        {
+         "title": "السؤال عن المكان",
+         "text": "كلمة Where معناها «أين»، وتأتي أول السؤال، ثم is أو are، ثم الشخص، ثم from في الآخر."
+        },
+        {
+         "title": "فرق عن العربية",
+         "text": "لا يوجد في الإنجليزية مذكر ومؤنث للأشياء. الكتاب والسيارة كلاهما it."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "he",
+         "verb": "is",
+         "example": "He is Ali.",
+         "ar": "هو علي."
+        },
+        {
+         "subject": "she",
+         "verb": "is",
+         "example": "She is Lina.",
+         "ar": "هي لينا."
+        },
+        {
+         "subject": "it",
+         "verb": "is",
+         "example": "It is a city.",
+         "ar": "إنها مدينة."
+        }
+       ],
+       "shortForms": [
+        [
+         "He is",
+         "He's"
+        ],
+        [
+         "She is",
+         "She's"
+        ],
+        [
+         "It is",
+         "It's"
+        ],
+        [
+         "Where is",
+         "Where's"
+        ]
+       ],
+       "shortNote": "الاختصار شائع جداً في الكلام.",
+       "mistakes": [
+        {
+         "wrong": "He from Jeddah.",
+         "right": "He is from Jeddah.",
+         "note": "لا تنسَ is."
+        },
+        {
+         "wrong": "Where you are from?",
+         "right": "Where are you from?",
+         "note": "في السؤال يأتي الفعل قبل الضمير."
+        }
+       ],
+       "highlight": [
+        "is",
+        "are",
+        "'s"
+       ],
+       "examples": [
+        {
+         "audio": "l2g1",
+         "en": "Where are you from?",
+         "ar": "من أين أنت؟",
+         "voice": "female"
+        },
+        {
+         "audio": "l2g2",
+         "en": "Where is she from?",
+         "ar": "من أين هي؟",
+         "voice": "female"
+        },
+        {
+         "audio": "l2g3",
+         "en": "He's from Riyadh.",
+         "ar": "هو من الرياض.",
+         "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: في المعهد",
+       "lines": [
+        {
+         "audio": "l2d1",
+         "en": "Hi! Where are you from?",
+         "ar": "أهلاً! من أين أنت؟",
+         "voice": "female",
+         "speaker": "Lina"
+        },
+        {
+         "audio": "l2d2",
+         "en": "I'm from Riyadh. And you?",
+         "ar": "أنا من الرياض. وأنتِ؟",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "l2d3",
+         "en": "I'm from Jeddah.",
+         "ar": "أنا من جدة.",
+         "voice": "female",
+         "speaker": "Lina"
+        },
+        {
+         "audio": "l2d4",
+         "en": "Is your friend from Jeddah too?",
+         "ar": "هل صديقتك من جدة أيضاً؟",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "l2d5",
+         "en": "No. She is from Boston.",
+         "ar": "لا. هي من بوسطن.",
+         "voice": "female",
+         "speaker": "Lina"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "is",
+          "are"
+         ],
+         "answer": 1,
+         "why": "مع he نستخدم is.",
+         "show": "He ___ from Jeddah."
+        },
+        {
+         "type": "choice",
+         "prompt": "أي ضمير نستخدم للمدينة؟",
+         "options": [
+          "he",
+          "she",
+          "it"
+         ],
+         "answer": 2,
+         "why": "الأشياء والأماكن it."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "Where are you from?",
+          "Where is he from?",
+          "Who are you?"
+         ],
+         "answer": 0,
+         "why": "",
+         "audio": "l2q1",
+         "en": "Where are you from?",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: من أين هي؟",
+         "answer": "Where is she from"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى city؟",
+         "options": [
+          "دولة",
+          "مدينة",
+          "صديق"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "is",
+          "am",
+          "are"
+         ],
+         "answer": 0,
+         "why": "",
+         "show": "Lina ___ my friend."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "هي من جدة.",
+          "هو من جدة.",
+          "أنا من جدة."
+         ],
+         "answer": 1,
+         "why": "",
+         "audio": "l2q2",
+         "en": "He is from Jeddah.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "أي سؤال صحيح؟",
+         "options": [
+          "Where you are from?",
+          "Where are you from?",
+          "Where from are you?"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هو صديقي",
+         "answer": "He is my friend"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "ست كلمات: from, city, country, he, she, friend",
+        "القاعدة: he / she / it + is",
+        "السؤال: Where are you from?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l3",
+     "title": "هل أنت طالب؟",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تسأل سؤالاً جوابه نعم أو لا",
+        "تجيب إجابة قصيرة",
+        "تنفي الجملة بـ not"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l3w1",
+         "en": "yes",
+         "ar": "نعم",
+         "voice": "female",
+         "pos": "رد",
+         "example": {
+          "audio": "l3x1",
+          "en": "Yes, I am.",
+          "ar": "نعم، أنا كذلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w2",
+         "en": "no",
+         "ar": "لا",
+         "voice": "female",
+         "pos": "رد",
+         "example": {
+          "audio": "l3x2",
+          "en": "No, he is not.",
+          "ar": "لا، ليس هو.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w3",
+         "en": "not",
+         "ar": "ليس",
+         "voice": "female",
+         "pos": "أداة نفي",
+         "example": {
+          "audio": "l3x3",
+          "en": "I am not from Boston.",
+          "ar": "أنا لست من بوسطن.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w4",
+         "en": "student",
+         "ar": "طالب",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l3x4",
+          "en": "She is a student.",
+          "ar": "هي طالبة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w5",
+         "en": "teacher",
+         "ar": "معلّم",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l3x5",
+          "en": "He is a teacher.",
+          "ar": "هو معلّم.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w6",
+         "en": "new",
+         "ar": "جديد",
+         "voice": "female",
+         "pos": "صفة",
+         "example": {
+          "audio": "l3x6",
+          "en": "I am new here.",
+          "ar": "أنا جديد هنا.",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "السؤال والنفي",
+       "intro": "فعل be سهل: للسؤال قدّمه على الضمير، وللنفي ضع not بعده.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "الجملة You are a student تصير سؤالاً بتقديم are، فتصبح Are you a student."
+        },
+        {
+         "title": "النفي",
+         "text": "أضف not بعد am أو is أو are. لا تحتاج أي كلمة أخرى."
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "لا تكرر السؤال كله. قل Yes أو No ثم الضمير والفعل. ولا نختصر في الإجابة بنعم: نقول Yes, I am."
+        },
+        {
+         "title": "أداة a",
+         "text": "قبل المهنة المفردة نضع a، مثل a student و a teacher. العربية لا تحتاجها."
+        }
+       ],
+       "rulesTitle": "تقديم الفعل في السؤال",
+       "rules": [
+        {
+         "subject": "Am",
+         "verb": "I",
+         "example": "Am I late?",
+         "ar": "هل أنا متأخر؟"
+        },
+        {
+         "subject": "Are",
+         "verb": "you",
+         "example": "Are you new?",
+         "ar": "هل أنت جديد؟"
+        },
+        {
+         "subject": "Is",
+         "verb": "she",
+         "example": "Is she a teacher?",
+         "ar": "هل هي معلّمة؟"
+        }
+       ],
+       "shortTitle": "اختصار النفي",
+       "shortForms": [
+        [
+         "I am not",
+         "I'm not"
+        ],
+        [
+         "is not",
+         "isn't"
+        ],
+        [
+         "are not",
+         "aren't"
+        ]
+       ],
+       "shortNote": "انتبه: لا يوجد اختصار amn't.",
+       "mistakes": [
+        {
+         "wrong": "You are student?",
+         "right": "Are you a student?",
+         "note": "قدّم are، وأضف a."
+        },
+        {
+         "wrong": "Yes, I'm.",
+         "right": "Yes, I am.",
+         "note": "لا نختصر في آخر الإجابة."
+        }
+       ],
+       "highlight": [
+        "Am",
+        "Are",
+        "Is",
+        "am",
+        "are",
+        "is",
+        "not"
+       ],
+       "examples": [
+        {
+         "audio": "l3g1",
+         "en": "Are you a student?",
+         "ar": "هل أنت طالب؟",
+         "voice": "female"
+        },
+        {
+         "audio": "l3g2",
+         "en": "Yes, I am.",
+         "ar": "نعم.",
+         "voice": "female"
+        },
+        {
+         "audio": "l3g3",
+         "en": "No, I'm not. I am a teacher.",
+         "ar": "لا. أنا معلّم.",
+         "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: اليوم الأول",
+       "lines": [
+        {
+         "audio": "l3d1",
+         "en": "Are you a new student?",
+         "ar": "هل أنت طالب جديد؟",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "l3d2",
+         "en": "Yes, I am. Are you a student too?",
+         "ar": "نعم. هل أنتِ طالبة أيضاً؟",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "l3d3",
+         "en": "No, I'm not. I'm a teacher.",
+         "ar": "لا. أنا معلّمة.",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "l3d4",
+         "en": "Oh! Nice to meet you.",
+         "ar": "أوه! تشرفت بمعرفتك.",
+         "voice": "male",
+         "speaker": "Omar"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل السؤال",
+         "options": [
+          "Am",
+          "Is",
+          "Are"
+         ],
+         "answer": 2,
+         "why": "مع you نستخدم Are.",
+         "show": "___ you a student?"
+        },
+        {
+         "type": "choice",
+         "prompt": "أجب بنعم",
+         "options": [
+          "Yes, he is.",
+          "Yes, he's.",
+          "Yes, he are."
+         ],
+         "answer": 0,
+         "why": "لا نختصر في الإجابة بنعم.",
+         "show": "Is he a teacher?"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "I am new.",
+          "I am not new.",
+          "Are you new?"
+         ],
+         "answer": 1,
+         "why": "",
+         "audio": "l3q1",
+         "en": "I am not new.",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هل هي معلّمة؟",
+         "answer": "Is she a teacher"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى teacher؟",
+         "options": [
+          "طالب",
+          "معلّم",
+          "جديد"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "انفِ الجملة",
+         "options": [
+          "I not am from Boston.",
+          "I am not from Boston.",
+          "I no from Boston."
+         ],
+         "answer": 1,
+         "why": "",
+         "show": "I am from Boston."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "هل أنت طالب؟",
+          "أنت طالب.",
+          "أنت لست طالباً."
+         ],
+         "answer": 0,
+         "why": "",
+         "audio": "l3q2",
+         "en": "Are you a student?",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "a",
+          "an",
+          "the"
+         ],
+         "answer": 0,
+         "why": "",
+         "show": "He is ___ teacher."
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا لست طالباً",
+         "answer": "I am not a student"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "ست كلمات: yes, no, not, student, teacher, new",
+        "السؤال: قدّم am / is / are",
+        "النفي: ضع not بعد الفعل"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l4",
+     "title": "هذا صديقي",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تعرّف شخصاً على صديقك",
+        "تقول «لي ولك وله ولها» بالإنجليزية",
+        "تسأل عن اسم شخص"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l4w1",
+         "en": "this",
+         "ar": "هذا / هذه",
+         "voice": "female",
+         "pos": "اسم إشارة",
+         "example": {
+          "audio": "l4x1",
+          "en": "This is Ali.",
+          "ar": "هذا علي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w2",
+         "en": "my",
+         "ar": "ـي (لي)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x2",
+          "en": "This is my friend.",
+          "ar": "هذا صديقي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w3",
+         "en": "your",
+         "ar": "ـكَ / ـكِ",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x3",
+          "en": "What is your name?",
+          "ar": "ما اسمك؟",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w4",
+         "en": "his",
+         "ar": "ـه (له)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x4",
+          "en": "His name is Omar.",
+          "ar": "اسمه عمر.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w5",
+         "en": "her",
+         "ar": "ـها (لها)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x5",
+          "en": "Her name is Lina.",
+          "ar": "اسمها لينا.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w6",
+         "en": "classmate",
+         "ar": "زميل الصف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l4x6",
+          "en": "She is my classmate.",
+          "ar": "هي زميلتي في الصف.",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "my · your · his · her",
+       "intro": "العربية تلصق الملكية في آخر الكلمة (اسمي، اسمك)، والإنجليزية تضعها كلمة مستقلة قبل الاسم.",
+       "explain": [
+        {
+         "title": "أين نضعها؟",
+         "text": "قبل الشيء المملوك مباشرة: my name، ثم يأتي باقي الجملة."
+        },
+        {
+         "title": "his أو her؟",
+         "text": "تتبع المالك لا الشيء. نقول his name للرجل و her name للمرأة."
+        },
+        {
+         "title": "لتقديم شخص",
+         "text": "استخدم This is ثم اسمه أو صلته بك."
+        }
+       ],
+       "rulesTitle": "لكل ضمير ملكية",
+       "joiner": "→",
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "my",
+         "example": "My name is Sara.",
+         "ar": "اسمي سارة."
+        },
+        {
+         "subject": "you",
+         "verb": "your",
+         "example": "Your city is nice.",
+         "ar": "مدينتك جميلة."
+        },
+        {
+         "subject": "he",
+         "verb": "his",
+         "example": "His name is Ali.",
+         "ar": "اسمه علي."
+        },
+        {
+         "subject": "she",
+         "verb": "her",
+         "example": "Her name is Lina.",
+         "ar": "اسمها لينا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "Name my is Sara.",
+         "right": "My name is Sara.",
+         "note": "كلمة الملكية قبل الاسم."
+        },
+        {
+         "wrong": "Lina is here. His bag is new.",
+         "right": "Lina is here. Her bag is new.",
+         "note": "المالك امرأة، فنقول her."
+        }
+       ],
+       "highlight": [
+        "my",
+        "your",
+        "his",
+        "her",
+        "My",
+        "Your",
+        "His",
+        "Her"
+       ],
+       "examples": [
+        {
+         "audio": "l4g1",
+         "en": "What's his name?",
+         "ar": "ما اسمه؟",
+         "voice": "female"
+        },
+        {
+         "audio": "l4g2",
+         "en": "This is my classmate. Her name is Lina.",
+         "ar": "هذه زميلتي. اسمها لينا.",
+         "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: هذا صديقي",
+       "lines": [
+        {
+         "audio": "l4d1",
+         "en": "Omar, this is my friend.",
+         "ar": "يا عمر، هذه صديقتي.",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "l4d2",
+         "en": "Hi! What's your name?",
+         "ar": "أهلاً! ما اسمك؟",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "l4d3",
+         "en": "My name is Lina.",
+         "ar": "اسمي لينا.",
+         "voice": "female",
+         "speaker": "Lina"
+        },
+        {
+         "audio": "l4d4",
+         "en": "Nice to meet you, Lina. Are you Sara's classmate?",
+         "ar": "تشرفت يا لينا. هل أنتِ زميلة سارة؟",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "l4d5",
+         "en": "Yes, she is. Her class is my class.",
+         "ar": "نعم. صفها هو صفي.",
+         "voice": "female",
+         "speaker": "Sara"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "His",
+          "Her",
+          "Your"
+         ],
+         "answer": 1,
+         "why": "المالك امرأة.",
+         "show": "This is Lina. ___ city is Jeddah."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "I",
+          "my",
+          "me"
+         ],
+         "answer": 1,
+         "why": "قبل الاسم نقول my.",
+         "show": "He is ___ friend."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "His name is Ali.",
+          "Her name is Lina.",
+          "My name is Ali."
+         ],
+         "answer": 0,
+         "why": "",
+         "audio": "l4q1",
+         "en": "His name is Ali.",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: ما اسمك؟",
+         "answer": "What is your name"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى classmate؟",
+         "options": [
+          "معلّم",
+          "زميل الصف",
+          "صديق"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "«اسمها» بالإنجليزية",
+         "options": [
+          "his name",
+          "her name",
+          "she name"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "هذا معلّمي.",
+          "هذا صديقي.",
+          "هو صديقك."
+         ],
+         "answer": 1,
+         "why": "",
+         "audio": "l4q2",
+         "en": "This is my friend.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "Your",
+          "You",
+          "You are"
+         ],
+         "answer": 0,
+         "why": "",
+         "show": "___ name is nice."
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هذه زميلتي",
+         "answer": "This is my classmate"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "ست كلمات: this, my, your, his, her, classmate",
+        "الملكية كلمة قبل الاسم",
+        "التقديم: This is my friend."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l5",
+     "title": "قصة ومراجعة الوحدة",
+     "steps": [
+      {
+       "type": "story",
+       "title": "قصة: اليوم الأول",
+       "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
+       "glossary": {
+        "omar": "عمر (اسم)",
+        "is": "يكون",
+        "new": "جديد",
+        "in": "في",
+        "boston": "بوسطن (مدينة أمريكية)",
+        "he": "هو",
+        "a": "أداة للمفرد",
+        "student": "طالب",
+        "today": "اليوم",
+        "his": "ـه (له)",
+        "first": "أول",
+        "day": "يوم",
+        "woman": "امرأة",
+        "says": "يقول",
+        "hello": "مرحباً",
+        "her": "ـها (لها)",
+        "name": "اسم",
+        "emma": "إيما (اسم)",
+        "she": "هي",
+        "teacher": "معلّم",
+        "where": "أين",
+        "are": "تكون",
+        "you": "أنت",
+        "from": "من",
+        "i": "أنا",
+        "am": "أكون",
+        "jeddah": "جدة",
+        "welcome": "أهلاً بك",
+        "to": "إلى / في",
+        "your": "ـك (لك)",
+        "class": "صف"
+       },
+       "sentences": [
+        {
+         "audio": "s1",
+         "en": "Omar is new in Boston.",
+         "ar": "عمر جديد في بوسطن.",
+         "voice": "female"
+        },
+        {
+         "audio": "s2",
+         "en": "He is a student.",
+         "ar": "هو طالب.",
+         "voice": "female"
+        },
+        {
+         "audio": "s3",
+         "en": "Today is his first day.",
+         "ar": "اليوم هو يومه الأول.",
+         "voice": "female"
+        },
+        {
+         "audio": "s4",
+         "en": "A woman says hello.",
+         "ar": "امرأة تلقي التحية.",
+         "voice": "female"
+        },
+        {
+         "audio": "s5",
+         "en": "Her name is Emma.",
+         "ar": "اسمها إيما.",
+         "voice": "female"
+        },
+        {
+         "audio": "s6",
+         "en": "She is his teacher.",
+         "ar": "هي معلّمته.",
+         "voice": "female"
+        },
+        {
+         "audio": "s7",
+         "en": "“Where are you from, Omar?”",
+         "ar": "«من أين أنت يا عمر؟»",
+         "voice": "female"
+        },
+        {
+         "audio": "s8",
+         "en": "“I am from Jeddah,” he says.",
+         "ar": "يقول: «أنا من جدة».",
+         "voice": "male"
+        },
+        {
+         "audio": "s9",
+         "en": "“Welcome to your new class!”",
+         "ar": "«أهلاً بك في صفك الجديد!»",
+         "voice": "female"
+        }
+       ],
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أين عمر؟",
+         "options": [
+          "في جدة",
+          "في بوسطن",
+          "في الرياض"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "من هي Emma؟",
+         "options": [
+          "صديقته",
+          "معلّمته",
+          "طالبة"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "من أين عمر؟",
+         "options": [
+          "من بوسطن",
+          "من الرياض",
+          "من جدة"
+         ],
+         "answer": 2,
+         "why": ""
+        }
+       ]
+      },
+      {
+       "type": "writing",
+       "title": "اكتب: عرّف بنفسك",
+       "ar": "اكتب ثلاث جمل قصيرة على الأقل عن نفسك بالإنجليزية: اسمك، ومن أين أنت، وهل أنت طالب.",
+       "starters": [
+        "My name is …",
+        "I am from …",
+        "I am a …"
+       ],
+       "minSentences": 3,
+       "model": "Hello! My name is Omar. I am from Jeddah. I am a student.",
+       "checks": [
+        "ذكرت اسمي ومدينتي",
+        "استخدمت am بعد I",
+        "بدأت كل جملة بحرف كبير",
+        "أنهيت كل جملة بنقطة"
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار الوحدة",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "is",
+          "are"
+         ],
+         "answer": 0,
+         "why": "",
+         "show": "I ___ from Riyadh."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "is",
+          "are"
+         ],
+         "answer": 2,
+         "why": "",
+         "show": "You ___ my friend."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "is",
+          "are"
+         ],
+         "answer": 1,
+         "why": "",
+         "show": "She ___ a teacher."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "His",
+          "Her",
+          "My"
+         ],
+         "answer": 0,
+         "why": "",
+         "show": "This is Ali. ___ city is Riyadh."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى country؟",
+         "options": [
+          "مدينة",
+          "دولة",
+          "صف"
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر الرد المناسب.",
+         "options": [
+          "Yes, I am.",
+          "I'm from Jeddah.",
+          "My name is Sara."
+         ],
+         "answer": 1,
+         "why": "",
+         "audio": "u1q1",
+         "en": "Where are you from?",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر الرد المناسب.",
+         "options": [
+          "My name is Omar.",
+          "No, I'm not.",
+          "Goodbye!"
+         ],
+         "answer": 0,
+         "why": "",
+         "audio": "u1q2",
+         "en": "What is your name?",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "أي جملة صحيحة؟",
+         "options": [
+          "He not is a student.",
+          "He is not a student.",
+          "He is student not."
+         ],
+         "answer": 1,
+         "why": ""
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هل أنت جديد؟",
+         "answer": "Are you new"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: اسمها لينا",
+         "answer": "Her name is Lina"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "تلقي التحية وتعرّف بنفسك",
+        "am و is و are مع السؤال والنفي",
+        "my و your و his و her",
+        "قرأت أول جزء من قصة عمر"
        ]
       }
      ]

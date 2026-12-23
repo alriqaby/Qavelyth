@@ -1,5 +1,5 @@
 """Reads the lesson files, validates them and lists every sentence that needs audio."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 CONTENT = pathlib.Path("app/src/main/assets/content")
 VOICES = {"female": "af_heart", "male": "am_michael"}  # American English only
@@ -25,7 +25,13 @@ def load():
             if node.get("type") == "choice":
                 assert 0 <= node["answer"] < len(node["options"]), node["prompt"]
             if node.get("type") == "order":
-                assert len(node["answer"].split()) > 1, node["prompt"]
+                words = node["answer"].split()
+                # the app shows the words alphabetically, which must not give the answer away
+                assert sorted(words, key=str.lower) != words, node["answer"]
+            if node.get("type") == "story":
+                for sentence in node["sentences"]:
+                    for word in re.findall(r"[A-Za-z']+", sentence["en"]):
+                        assert word.lower() in node["glossary"], f"no meaning for {word}"
     assert clips, "no audio clips found"
     return clips
 
