@@ -3,7 +3,7 @@
 set -euo pipefail
 PKG=com.qavelyth.app.debug
 adb install apk/app-debug.apk
-adb logcat -c
+adb logcat -c || echo "note: could not clear the emulator log, continuing"
 adb shell am start -W -n "$PKG/com.qavelyth.app.MainActivity"
 sleep 15
 adb exec-out screencap -p > "screen-api$1.png"
