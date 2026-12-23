@@ -156,6 +156,13 @@ jobs:
             gradle :app:connectedDebugAndroidTest --stacktrace
             bash ci/smoke.sh ${{ matrix.api }}
             bash ci/shots.sh ${{ matrix.api }}
+      # A separate step: output printed from inside the emulator step gets cut off.
+      - name: Print screen pictures into the log
+        if: matrix.api == 35
+        run: |
+          for f in shots/*.jpg; do
+            echo "SHOT $(basename "$f") $(base64 -w0 "$f")"
+          done
       - uses: actions/upload-artifact@v7
         if: always()
         with:
