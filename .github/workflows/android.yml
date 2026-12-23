@@ -33,7 +33,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q kokoro==0.9.4 soundfile pip-licenses
           python tools/generate_audio.py audio
           pip-licenses --format=markdown --order=license
