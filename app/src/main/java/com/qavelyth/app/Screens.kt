@@ -1,76 +1,137 @@
 package com.qavelyth.app
 
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ColumnScope
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Card
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun Page(title: String, content: @Composable ColumnScope.() -> Unit) {
-    Column(
-        Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        Text(title, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-        content()
-    }
-}
-
-@Composable
-private fun Item(title: String, note: String, tag: String, onClick: (() -> Unit)?) {
-    val body: @Composable ColumnScope.() -> Unit = {
-        Column(Modifier.padding(16.dp)) {
-            Text(title, style = MaterialTheme.typography.titleMedium)
-            Text(note, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary)
+private fun Entry(
+    title: String,
+    note: String,
+    modifier: Modifier = Modifier,
+    onClick: (() -> Unit)?,
+    badge: @Composable () -> Unit,
+) {
+    Panel(modifier.alpha(if (onClick == null) 0.6f else 1f), onClick = onClick) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            badge()
+            Column(Modifier.weight(1f)) {
+                Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(note, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
     }
-    val modifier = Modifier.fillMaxWidth().testTag(tag)
-    if (onClick == null) Card(modifier, content = body) else Card(onClick, modifier, content = body)
 }
 
 @Composable
-fun HomeScreen(openA1: () -> Unit) = Page("Qavelyth") {
-    Item("A1 — مبتدئ", "مفتوح", "level_A1", openA1)
-    listOf("A2" to "أساسي", "B1" to "متوسط", "B2" to "فوق المتوسط").forEach { (level, name) ->
-        Item("$level — $name", "🔒 يُفتح بعد النجاح في الاختبار الشامل للمستوى السابق", "level_$level", null)
+private fun LabelBadge(label: String, active: Boolean) {
+    val colors = MaterialTheme.colorScheme
+    Badge(if (active) colors.primary else colors.primaryContainer) {
+        Text(label, color = if (active) colors.onPrimary else colors.onPrimaryContainer, fontWeight = FontWeight.Bold)
     }
 }
 
 @Composable
-fun UnitsScreen(units: List<CourseUnit>, open: (Int) -> Unit) = Page("وحدات A1") {
-    units.forEach { unit ->
-        val ready = unit.lessons.isNotEmpty()
-        Item(
-            "${unit.id}. ${unit.title}",
-            if (ready) "درس تجريبي واحد متاح" else "قريباً",
-            "unit_${unit.id}",
-            if (ready) ({ open(unit.id) }) else null,
+private fun LockBadge() = Badge(MaterialTheme.colorScheme.outlineVariant) {
+    Icon(painterResource(R.drawable.ic_lock), "مقفل", Modifier.size(20.dp), MaterialTheme.colorScheme.onSurfaceVariant)
+}
+
+@Composable
+fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit) = Page {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(24.dp))
+            .background(Brush.linearGradient(listOf(Navy, Violet)))
+            .padding(20.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(16.dp),
+    ) {
+        Image(painterResource(R.drawable.ic_launcher_art), null, Modifier.size(84.dp).clip(RoundedCornerShape(20.dp)))
+        Column {
+            Text("Qavelyth", color = Color.White, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
+            Text("الإنجليزية الأمريكية خطوة بخطوة", color = Color(0xFFD9CFFF))
+        }
+    }
+    Text("المستويات", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+
+    val lessons = units.flatMap { it.lessons }
+    val done = lessons.count { store.get(it.id).completed }
+    Panel(Modifier.testTag("level_A1"), border = MaterialTheme.colorScheme.primary, onClick = openA1) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            LabelBadge("A1", true)
+            Column {
+                Text("مبتدئ", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(
+                    "أكملت $done من ${lessons.size} من الدروس المتاحة",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        LinearProgressIndicator(
+            progress = { if (lessons.isEmpty()) 0f else done.toFloat() / lessons.size },
+            modifier = Modifier.fillMaxWidth(),
+            color = MaterialTheme.colorScheme.secondary,
+            trackColor = MaterialTheme.colorScheme.outlineVariant,
+            drawStopIndicator = {},
         )
     }
+    listOf("A2" to "أساسي", "B1" to "متوسط", "B2" to "فوق المتوسط").forEach { (level, name) ->
+        Entry("$level · $name", "يُفتح بعد اختبار المستوى السابق", Modifier.testTag("level_$level"), null) { LockBadge() }
+    }
 }
 
 @Composable
-fun LessonsScreen(unit: CourseUnit, store: ProgressStore, open: (String) -> Unit) = Page(unit.title) {
-    unit.lessons.forEach { lesson ->
-        val p = store.get(lesson.id)
-        val note = when {
-            p.completed -> "✓ مكتمل" + (p.bestScore?.let { " — أفضل نتيجة $it%" } ?: "")
-            p.step > 0 -> "تابع من الخطوة ${p.step + 1}"
-            else -> "لم يبدأ"
-        }
-        Item(lesson.title, note, "lesson_${lesson.id}") { open(lesson.id) }
+fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, open: (Int) -> Unit) = Page("وحدات A1", back) {
+    units.forEach { unit ->
+        val ready = unit.lessons.isNotEmpty()
+        Entry(
+            unit.title,
+            if (ready) "درس تجريبي واحد" else "قريباً",
+            Modifier.testTag("unit_${unit.id}"),
+            if (ready) ({ open(unit.id) }) else null,
+        ) { LabelBadge("${unit.id}", ready) }
     }
 }
+
+@Composable
+fun LessonsScreen(unit: CourseUnit, store: ProgressStore, back: () -> Unit, open: (String) -> Unit) =
+    Page(unit.title, back) {
+        unit.lessons.forEachIndexed { i, lesson ->
+            val p = store.get(lesson.id)
+            val note = when {
+                p.completed -> "مكتمل" + (p.bestScore?.let { " · أفضل نتيجة $it%" } ?: "")
+                p.step > 0 -> "تابع من الخطوة ${p.step + 1}"
+                else -> "${lesson.steps.size} خطوات"
+            }
+            Entry(lesson.title, note, Modifier.testTag("lesson_${lesson.id}"), { open(lesson.id) }) {
+                if (p.completed) {
+                    Badge(GoodBg) { Icon(painterResource(R.drawable.ic_check), "مكتمل", tint = Good) }
+                } else {
+                    LabelBadge("${i + 1}", true)
+                }
+            }
+        }
+    }

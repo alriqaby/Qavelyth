@@ -151,13 +151,17 @@ jobs:
           api-level: ${{ matrix.api }}
           arch: x86_64
           target: google_apis
+          profile: pixel_5
           script: |
             gradle :app:connectedDebugAndroidTest --stacktrace
             bash ci/smoke.sh ${{ matrix.api }}
+            bash ci/shots.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: screenshot-api${{ matrix.api }}
-          path: screen-api${{ matrix.api }}.png
+          path: |
+            screen-api${{ matrix.api }}.png
+            shots/
           if-no-files-found: ignore
           retention-days: 7

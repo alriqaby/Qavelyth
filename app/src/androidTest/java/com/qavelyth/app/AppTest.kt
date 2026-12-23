@@ -1,17 +1,18 @@
 package com.qavelyth.app
 
+import android.graphics.Bitmap
 import android.media.MediaPlayer
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
+import java.io.File
 
 class AppTest {
     @get:Rule val app = createAndroidComposeRule<MainActivity>()
@@ -43,7 +44,7 @@ class AppTest {
     @Test fun lessonPositionSurvivesRestart() {
         context.deleteDatabase("progress.db")
         openLesson()
-        app.onNodeWithTag("next").performScrollTo().performClick()
+        app.onNodeWithTag("next").performClick()
         app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
         app.activityRule.scenario.recreate()
         app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
@@ -52,6 +53,29 @@ class AppTest {
         val saved = store.get("a1u1l1")
         store.close()
         assertTrue("position not saved", saved.step == 1)
+    }
+
+    /** Saves pictures of the main screens so the design can be reviewed. */
+    @Test fun screenshots() {
+        context.deleteDatabase("progress.db")
+        shot("1_home")
+        app.onNodeWithTag("level_A1").performClick()
+        shot("2_units")
+        app.onNodeWithTag("unit_1").performClick()
+        app.onNodeWithTag("lesson_a1u1l1").performClick()
+        listOf("3_intro", "4_words", "5_grammar", "6_dialogue", "7_practice").forEachIndexed { i, name ->
+            if (i > 0) app.onNodeWithTag("next").performClick()
+            shot(name)
+        }
+    }
+
+    private fun shot(name: String) {
+        val dir = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir") ?: return
+        app.waitForIdle()
+        Thread.sleep(700)
+        val full = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return
+        val small = Bitmap.createScaledBitmap(full, 540, full.height * 540 / full.width, true)
+        File(dir, "shot_$name.jpg").outputStream().use { small.compress(Bitmap.CompressFormat.JPEG, 80, it) }
     }
 
     private fun openLesson() {

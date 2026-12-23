@@ -12,7 +12,11 @@
       {
        "type": "text",
        "title": "ماذا ستتعلم؟",
-       "ar": "في هذا الدرس تلقي التحية، وتقول اسمك، وتسأل شخصاً عن اسمه."
+       "points": [
+        "تلقي التحية وتودّع",
+        "تقول اسمك وتعرّف بنفسك",
+        "تستخدم am و are"
+       ]
       },
       {
        "type": "vocab",
@@ -100,8 +104,7 @@
       },
       {
        "type": "grammar",
-       "title": "I am و You are",
-       "ar": "نستخدم am مع I، ونستخدم are مع you. العربية تقول «أنا سارة» بلا فعل، لكن الإنجليزية تحتاج am.\n\nالاختصار في الكلام: I am ← I'm، و You are ← You're.\n\nخطأ شائع: I Sara ✗ والصحيح I am Sara ✓",
+       "title": "am و are",
        "examples": [
         {
          "audio": "g_1",
@@ -121,6 +124,42 @@
          "ar": "أنتَ صديقي.",
          "voice": "female"
         }
+       ],
+       "intro": "العربية تقول «أنا سارة» بلا فعل، لكن الإنجليزية تحتاج فعلاً بين الضمير والاسم.",
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "am",
+         "ar": "أنا",
+         "example": "I am Sara."
+        },
+        {
+         "subject": "You",
+         "verb": "are",
+         "ar": "أنتَ / أنتِ",
+         "example": "You are Omar."
+        }
+       ],
+       "short": [
+        [
+         "I am",
+         "I'm"
+        ],
+        [
+         "You are",
+         "You're"
+        ]
+       ],
+       "mistake": {
+        "wrong": "I Sara.",
+        "right": "I am Sara.",
+        "note": "لا تنسَ am."
+       },
+       "highlight": [
+        "am",
+        "are",
+        "'m",
+        "'re"
        ]
       },
       {
@@ -163,23 +202,25 @@
        "questions": [
         {
          "type": "choice",
-         "prompt": "أكمل: I ___ Omar.",
+         "prompt": "أكمل الجملة",
          "options": [
           "am",
           "are"
          ],
          "answer": 0,
-         "why": "مع I نستخدم am."
+         "why": "مع I نستخدم am.",
+         "show": "I ___ Omar."
         },
         {
          "type": "choice",
-         "prompt": "أكمل: You ___ Sara.",
+         "prompt": "أكمل الجملة",
          "options": [
           "am",
           "are"
          ],
          "answer": 1,
-         "why": "مع you نستخدم are."
+         "why": "مع you نستخدم are.",
+         "show": "You ___ Sara."
         },
         {
          "type": "choice",
@@ -262,7 +303,11 @@
       {
        "type": "summary",
        "title": "ملخص الدرس",
-       "ar": "تعلمت ست كلمات، وتعلمت I am و You are، وصرت تقدر تقدم نفسك: Hello, my name is …"
+       "points": [
+        "ست كلمات: hello, name, I, you, nice, goodbye",
+        "القاعدة: I am و You are",
+        "تقدّم نفسك: Hello, my name is …"
+       ]
       }
      ]
     }
