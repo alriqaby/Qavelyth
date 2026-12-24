@@ -72,8 +72,10 @@ def rows(block, key):
 
 def lesson(rng, unit, number, block):
     prefix = f"u{unit}l{number}"
-    words = [clip(f"{prefix}w{i}", w, ar, pos=pos, example=clip(f"{prefix}x{i}", ex, exar))
-             for i, (w, ar, pos, ex, exar) in enumerate(rows(block, "w"), 1)]
+    # A word card uses one voice for the word and its example. "two" is only right in the male voice.
+    words = [clip(f"{prefix}w{i}", w, ar, who, pos=pos, example=clip(f"{prefix}x{i}", ex, exar, who))
+             for i, (w, ar, pos, ex, exar) in enumerate(rows(block, "w"), 1)
+             for who in ["male" if w == "two" else "female"]]
     (g_title, g_intro), = rows(block, "g")
     grammar = {
         "type": "grammar", "title": g_title, "intro": g_intro,

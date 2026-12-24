@@ -65,13 +65,13 @@
          "audio": "w_you",
          "en": "you",
          "ar": "أنتَ / أنتِ",
-         "voice": "female",
+         "voice": "male",
          "pos": "ضمير",
          "example": {
           "audio": "x_you",
           "en": "You are Omar.",
           "ar": "أنتَ عمر.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -2395,13 +2395,13 @@
          "audio": "u2l3w2",
          "en": "two",
          "ar": "اثنان",
-         "voice": "female",
+         "voice": "male",
          "pos": "عدد",
          "example": {
           "audio": "u2l3x2",
           "en": "He has two daughters.",
           "ar": "عنده ابنتان.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
