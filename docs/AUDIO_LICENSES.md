@@ -1,6 +1,6 @@
 # تراخيص توليد الصوت
 
-التسجيلات الأمريكية تُولَّد على GitHub Actions بنموذج [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0)، صوتا `af_heart` و`am_michael`.
+التسجيلات الأمريكية تُولَّد على GitHub Actions بنموذج [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0)، صوت `am_michael` وحده.
 التطبيق يحمل ملفات الصوت الناتجة فقط؛ لا يحمل النموذج ولا أي مكتبة من الجدول.
 
 ملاحظات:

@@ -2,7 +2,9 @@
 import json, pathlib, re, sys
 
 CONTENT = pathlib.Path("app/src/main/assets/content")
-VOICES = {"female": "af_heart", "male": "am_michael"}  # American English only
+# American English only. The learner asked for the male voice everywhere; "female" and "male"
+# in the lesson files now only decide which side a chat bubble sits on.
+VOICES = {"female": "am_michael", "male": "am_michael"}
 
 
 def walk(node):
