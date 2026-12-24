@@ -1,0 +1,106 @@
+# الطعام
+= على المائدة
+goals: تسمّي أطعمة ومشروبات; تستخدم a و an و some; تطلب شيئاً بأدب
+w apple|تفاحة|اسم|I eat an apple every day.|آكل تفاحة كل يوم.
+w egg|بيضة|اسم|Do you want an egg?|هل تريد بيضة؟
+w bread|خبز|اسم|There is some bread.|يوجد بعض الخبز.
+w rice|أرز|اسم|We eat rice for lunch.|نأكل الأرز على الغداء.
+w chicken|دجاج|اسم|The chicken is hot.|الدجاج ساخن.
+w water|ماء|اسم|Can I have some water?|ممكن بعض الماء؟
+w milk|حليب|اسم|There is no milk.|لا يوجد حليب.
+w banana|موزة|اسم|He has a banana.|معه موزة.
+g a · an · some|نختار الأداة حسب نوع الاسم.
+e a و an|للمفرد المعدود: an قبل صوت متحرك، و a قبل غيره.
+e some|للجمع ولما لا يُعدّ مثل الماء والأرز والخبز.
+r a|banana|I want a banana.|أريد موزة.
+r an|apple|I want an apple.|أريد تفاحة.
+r some|water|I want some water.|أريد بعض الماء.
+x I want a water.|I want some water.|الماء لا يُعدّ.
+x She eats a egg.|She eats an egg.|قبل صوت متحرك نقول an.
+s There is an egg on the plate.|توجد بيضة في الطبق.
+s We have some rice and chicken.|عندنا أرز ودجاج.
+s I would like some bread, please.|أريد بعض الخبز من فضلك.
+hl an some
+d Jack|m|Are you hungry?|هل أنت جائع؟
+d Omar|m|Yes, I am. What do we have?|نعم. ماذا عندنا؟
+d Jack|m|We have some chicken and rice.|عندنا دجاج وأرز.
+d Omar|m|Great. Can I have some water too?|رائع. ممكن ماء أيضاً؟
+c I eat ___ apple.|a;an;some|1|apple تبدأ بصوت متحرك.
+c There is ___ milk.|a;an;some|2|الحليب لا يُعدّ.
+o أريد بعض الماء|I want some water
+o هو يأكل تفاحة|He eats an apple
+rp Are you hungry?|Yes, I am.|Yes, I do.|It is an apple.
+= أحب ولا أحب
+goals: تقول ما تحب وما لا تحب; تسأل عن ذوق غيرك; تسمّي خضاراً وفواكه
+w like|يحب|فعل|I like fish.|أحب السمك.
+w love|يحب كثيراً|فعل|She loves chocolate.|هي تعشق الشوكولاتة.
+w fish|سمك|اسم|He doesn't like fish.|لا يحب السمك.
+w meat|لحم|اسم|We don't eat much meat.|لا نأكل لحماً كثيراً.
+w salad|سلطة|اسم|This salad is fresh.|هذه السلطة طازجة.
+w orange|برتقالة|اسم|Oranges are sweet.|البرتقال حلو.
+w sweet|حلو|صفة|The tea is too sweet.|الشاي حلو جداً.
+w delicious|لذيذ|صفة|This food is delicious.|هذا الأكل لذيذ.
+g I like و I don't like|للتعبير عن الذوق نستخدم like ومعه الاسم.
+e الكلام عن النوع عموماً|نضع المعدود جمعاً: I like apples. وما لا يُعدّ كما هو: I like milk.
+e مع he و she|نقول likes، وفي النفي doesn't like.
+r I|like|I like oranges.|أحب البرتقال.
+r she|likes|She likes salad.|تحب السلطة.
+r he|doesn't like|He doesn't like meat.|لا يحب اللحم.
+x I like apple.|I like apples.|للكلام عموماً نجمع المعدود.
+x Do she like fish?|Does she like fish?|مع she نقول Does.
+s Do you like rice?|هل تحب الأرز؟
+s My sister loves bananas.|أختي تعشق الموز.
+s I don't like sweet coffee.|لا أحب القهوة الحلوة.
+hl like likes love loves
+d Mia|f|Do you like fish?|هل تحب السمك؟
+d Adam|m|No, I don't. I like chicken.|لا. أحب الدجاج.
+d Mia|f|Try this salad. It is delicious.|جرّب هذه السلطة. إنها لذيذة.
+d Adam|m|Thank you. I love salad.|شكراً. أنا أحب السلطة.
+c She ___ oranges.|like;likes;liking|1|مع she نقول likes.
+c ___ he like fish?|Do;Does;Is|1|مع he نقول Does.
+o أنا لا أحب السمك|I don't like fish
+o هل تحب السلطة|Do you like salad
+rp Do you like meat?|Yes, I do.|Yes, I am.|Yes, she does.
+= في المطعم
+goals: تطلب وجبة; تفهم سؤال النادل; تشكر وتطلب الحساب
+w menu|قائمة الطعام|اسم|Can I see the menu?|ممكن أرى القائمة؟
+w soup|شوربة|اسم|The soup is very hot.|الشوربة حارة جداً.
+w sandwich|شطيرة|اسم|I would like a sandwich.|أريد شطيرة.
+w juice|عصير|اسم|She wants orange juice.|تريد عصير برتقال.
+w tea|شاي|اسم|Would you like some tea?|هل تريد شاياً؟
+w please|من فضلك|تعبير|Water, please.|ماء من فضلك.
+w thanks|شكراً|تعبير|No, thanks.|لا، شكراً.
+w bill|الفاتورة|اسم|Can we have the bill?|ممكن الحساب؟
+g I would like|أسلوب مهذب للطلب، أرقّ من I want.
+e الطلب|I would like ثم الشيء، واختصارها I'd like.
+e العرض|للعرض على غيرك قل Would you like.
+r I|would like|I would like some soup.|أريد بعض الشوربة.
+r you|Would like|Would you like some juice?|هل تريد عصيراً؟
+x I would like drink tea.|I would like to drink tea.|قبل الفعل نضع to.
+x Give me menu.|Can I see the menu, please?|الأدب مهم في الطلب.
+s I'd like a chicken sandwich.|أريد شطيرة دجاج.
+s Would you like anything else?|هل تريد شيئاً آخر؟
+s Can I have the bill, please?|ممكن الفاتورة من فضلك؟
+hl would Would I'd
+d Waiter|m|What would you like?|ماذا تحب أن تطلب؟
+d Lina|f|I'd like the soup, please.|أريد الشوربة من فضلك.
+d Waiter|m|And to drink?|ومشروبك؟
+d Lina|f|Orange juice, please.|عصير برتقال من فضلك.
+c I would ___ a sandwich.|like;likes;liking|0|بعد would الفعل كما هو.
+c Can I have the ___, please?|menu;bill;soup|1|نطلب الفاتورة.
+o أريد بعض الشاي|I would like some tea
+o ممكن أرى القائمة|Can I see the menu
+rp What would you like to drink?|Tea, please.|I like my job.|At eight.
+= story مقهى جاك
+gl today=اليوم; omar=عمر; is=يكون; at=في; the=الـ; cafe=مقهى; a=أداة; woman=امرأة; says=تقول; i=أنا; would=(أسلوب طلب); like=أريد; tea=شاي; and=و; sandwich=شطيرة; please=من فضلك; gives=يعطي; her=ـها; coffee=قهوة; no=لا; this=هذا; not=ليس; my=ـي; order=طلب; sorry=آسف; he=هو; brings=يُحضر; smiles=تبتسم; it=هو; delicious=لذيذ
+t Today Omar is at the cafe.|اليوم عمر في المقهى.
+t A woman says, “I would like tea and a sandwich, please.”|امرأة تقول: «أريد شاياً وشطيرة من فضلك».
+t Omar gives her coffee.|عمر يعطيها قهوة.
+t “This is not my order,” she says.|تقول: «هذا ليس طلبي».
+t! “Sorry!” Omar says.|يقول عمر: «آسف!».
+t He brings the tea and the sandwich.|يُحضر الشاي والشطيرة.
+t She smiles. “It is delicious.”|تبتسم: «إنه لذيذ».
+q ماذا طلبت المرأة؟|قهوة;شاي وشطيرة;شوربة|1
+q ماذا أعطاها عمر أولاً؟|قهوة;عصير;ماء|0
+q ماذا قال عمر؟|شكراً;آسف;مع السلامة|1
+write اكتب ثلاث جمل عن الطعام الذي تحبه والذي لا تحبه.|I like …;I don't like …;I would like …|I like rice and chicken. I don't like fish. I would like some juice.|استخدمت like;ذكرت شيئاً لا أحبه;أنهيت كل جملة بنقطة

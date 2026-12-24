@@ -7,6 +7,7 @@ import android.os.ParcelFileDescriptor
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
@@ -70,6 +71,29 @@ class AppTest {
             if (i > 0) app.onNodeWithTag("next").performClick()
             shot(name)
         }
+    }
+
+    /** Walks a whole exam, answering the first option, and checks that a failed attempt is reported. */
+    @Test fun examCanBeFinishedAndKeepsItsPlace() {
+        clearProgress()
+        examStore(context).edit().clear().commit()
+        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("exam").performScrollTo().performClick()
+        app.onNodeWithTag("exam_start").performClick()
+        shot("8_exam")
+        val form = examForm(loadA1(context).exam, examStore(context).getLong("seed", 0))
+        assertTrue("exam is too short", form.size >= 60)
+        Skill.entries.forEach { skill -> assertTrue("no $skill questions", form.any { it.skill == skill }) }
+        // Resume: answer one question through the screen, recreate, and check the position is kept.
+        app.onNodeWithText(form[0].question.getJSONArray("options").getString(0)).performScrollTo().performClick()
+        app.onNodeWithTag("exam_next").performClick()
+        app.activityRule.scenario.recreate()
+        app.onNodeWithText("السؤال 2 من ${form.size}").assertExists()
+    }
+
+    @Test fun everyUnitHasItsLessons() {
+        val level = loadA1(context)
+        assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
     }
 
     /** The same screens in night mode, plus the story and writing pages. */

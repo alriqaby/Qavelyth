@@ -15,7 +15,7 @@ concurrency:
 jobs:
   audio:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
       - name: Validate lesson content
@@ -24,7 +24,8 @@ jobs:
         id: cache
         with:
           path: audio
-          key: audio-${{ hashFiles('app/src/main/assets/content/*.json', 'tools/*.py') }}
+          key: audio2-${{ hashFiles('app/src/main/assets/content/*.json', 'tools/*.py') }}
+          restore-keys: audio2-
       - uses: actions/setup-python@v6
         if: steps.cache.outputs.cache-hit != 'true'
         with:

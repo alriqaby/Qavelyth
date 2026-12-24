@@ -1,0 +1,107 @@
+# الوقت
+= كم الساعة؟
+goals: تسأل عن الوقت; تقرأ الساعة; تحدد موعداً
+w time|الوقت|اسم|What time is it?|كم الساعة؟
+w clock|ساعة حائط|اسم|The clock is on the wall.|الساعة على الجدار.
+w hour|ساعة (مدة)|اسم|One hour is sixty minutes.|الساعة ستون دقيقة.
+w minute|دقيقة|اسم|Wait a minute, please.|انتظر دقيقة من فضلك.
+w half|نصف|اسم|It is half past two.|الساعة الثانية والنصف.
+w quarter|ربع|اسم|It is a quarter past five.|الساعة الخامسة والربع.
+w noon|الظهر|اسم|We eat at noon.|نأكل وقت الظهر.
+w now|الآن|ظرف|It is eight now.|الساعة الثامنة الآن.
+g It is و at|لقول الوقت نبدأ بـ It is، وللموعد نستخدم at.
+e قول الساعة|It is seven أو It is seven o'clock. والدقائق بعدها: seven thirty.
+e موعد الحدث|at قبل الساعة: at nine.
+r It|is|It is ten o'clock.|الساعة العاشرة.
+r class|at|The class is at nine.|الدرس الساعة التاسعة.
+x It is in five o'clock.|It is five o'clock.|لا حرف جر عند قول الوقت.
+x I sleep in eleven.|I sleep at eleven.|قبل الساعة نقول at.
+s It is half past six.|الساعة السادسة والنصف.
+s The film starts at eight.|يبدأ الفيلم الساعة الثامنة.
+s What time is the class?|متى الدرس؟
+hl at
+d Sara|f|Excuse me, what time is it?|عفواً، كم الساعة؟
+d Jack|m|It is a quarter past three.|الثالثة والربع.
+d Sara|f|What time is the bus?|متى الحافلة؟
+d Jack|m|It is at half past three.|الساعة الثالثة والنصف.
+c The lesson is ___ ten.|in;at;on|1|قبل الساعة at.
+c ___ time is it?|What;Where;Who|0|السؤال عن الوقت What time.
+o كم الساعة الآن|What time is it now
+o الدرس الساعة التاسعة|The class is at nine
+rp What time is it?|It is seven o'clock.|It is Monday.|At home.
+= أيام الأسبوع
+goals: تقول أيام الأسبوع; تستخدم on مع الأيام; تتكلم عن العطلة
+w Sunday|الأحد|اسم يوم|Sunday is the first day here.|الأحد أول يوم هنا.
+w Monday|الاثنين|اسم يوم|I have a class on Monday.|عندي درس يوم الاثنين.
+w Friday|الجمعة|اسم يوم|We visit my grandmother on Friday.|نزور جدتي يوم الجمعة.
+w Saturday|السبت|اسم يوم|He sleeps late on Saturday.|ينام متأخراً يوم السبت.
+w week|أسبوع|اسم|There are seven days in a week.|في الأسبوع سبعة أيام.
+w weekend|عطلة نهاية الأسبوع|اسم|What do you do on the weekend?|ماذا تفعل في العطلة؟
+w today|اليوم|ظرف|Today is Tuesday.|اليوم الثلاثاء.
+w tomorrow|غداً|ظرف|See you tomorrow.|أراك غداً.
+g on · in · at|ثلاثة حروف للزمن، لكل منها موضع.
+e on|مع اليوم: on Monday.
+e in|مع الشهر والسنة وأجزاء اليوم: in May و in the morning.
+e at|مع الساعة و night: at six و at night.
+r day|on|I work on Sunday.|أعمل يوم الأحد.
+r month|in|My test is in May.|اختباري في مايو.
+r clock|at|I leave at six.|أغادر السادسة.
+x I study in Monday.|I study on Monday.|مع اليوم on.
+x See you on the morning.|See you in the morning.|مع أجزاء اليوم in.
+s The shop is closed on Friday.|المتجر مغلق يوم الجمعة.
+s I read in the evening.|أقرأ في المساء.
+s Are you free on Saturday?|هل أنت متفرغ يوم السبت؟
+hl on in at
+d Ali|m|Are you free on Friday?|هل أنت متفرغ يوم الجمعة؟
+d Emma|f|No, I work on Friday.|لا، أعمل يوم الجمعة.
+d Ali|m|What about Saturday?|وماذا عن السبت؟
+d Emma|f|Saturday is good. See you then.|السبت مناسب. أراك حينها.
+c I play football ___ Monday.|in;on;at|1|مع اليوم on.
+c We eat ___ noon.|on;in;at|2|مع noon نقول at.
+o أراك غداً في الصباح|See you tomorrow in the morning
+o أعمل يوم الأحد|I work on Sunday
+rp Are you free tomorrow?|Yes, I am.|It is noon.|Yes, I do.
+= دائماً وأحياناً
+goals: تقول كم مرة تفعل الشيء; تستخدم always و sometimes و never; ترتب الجملة
+w always|دائماً|ظرف تكرار|I always drink water.|أشرب الماء دائماً.
+w usually|عادةً|ظرف تكرار|He usually walks to work.|عادة يمشي إلى العمل.
+w sometimes|أحياناً|ظرف تكرار|We sometimes eat out.|نأكل خارج البيت أحياناً.
+w never|أبداً|ظرف تكرار|She never drinks coffee.|لا تشرب القهوة أبداً.
+w often|كثيراً ما|ظرف تكرار|I often call my mother.|كثيراً ما أتصل بأمي.
+w busy|مشغول|صفة|I am busy today.|أنا مشغول اليوم.
+w free|متفرغ|صفة|Are you free now?|هل أنت متفرغ الآن؟
+w again|مرة أخرى|ظرف|Say that again, please.|أعد ما قلت من فضلك.
+g مكان ظرف التكرار|هذه الكلمات لها مكان ثابت في الجملة.
+e قبل الفعل الأساسي|I always walk.
+e بعد فعل be|He is always busy.
+r I|always|I always study.|أذاكر دائماً.
+r is|never|He is never late.|لا يتأخر أبداً.
+x I walk always to school.|I always walk to school.|الظرف قبل الفعل.
+x He never doesn't eat.|He never eats.|never وحدها تنفي.
+s She is usually free on Saturday.|عادة تكون متفرغة السبت.
+s I sometimes wake up late.|أستيقظ متأخراً أحياناً.
+s They never watch TV.|لا يشاهدون التلفاز أبداً.
+hl always usually sometimes never often
+d Mia|f|Are you always busy?|هل أنت مشغول دائماً؟
+d Omar|m|I am usually busy in the afternoon.|عادة أنشغل بعد الظهر.
+d Mia|f|Do you ever play football?|هل تلعب كرة القدم أبداً؟
+d Omar|m|Sometimes, on the weekend.|أحياناً في العطلة.
+c She ___ late.|is never;never is;never|0|بعد be يأتي الظرف.
+c I ___ tea in the morning.|drink always;always drink;am always drink|1|قبل الفعل.
+o هو دائماً مشغول|He is always busy
+o أنا أحياناً أطبخ|I sometimes cook
+rp Do you often cook?|No, I never cook.|I am at noon.|It is Friday.
+= story موعد يوم الجمعة
+gl on=يوم; friday=الجمعة; omar=عمر; is=يكون; free=متفرغ; emma=إيما; has=عندها; a=أداة; class=صف; at=عند; ten=العاشرة; it=هي; nine=التاسعة; now=الآن; he=هو; sleeps=ينام; then=ثم; looks=ينظر; the=الـ; clock=الساعة; oh=أوه; no=لا; i=أنا; am=أكون; late=متأخر; runs=يركض; to=إلى; bus=الحافلة; says=تقول; never=أبداً; today=اليوم; saturday=السبت
+t On Friday Omar is free.|يوم الجمعة عمر متفرغ.
+t Emma has a class at ten.|عند إيما صف الساعة العاشرة.
+t It is nine now.|الساعة التاسعة الآن.
+t Omar sleeps.|عمر نائم.
+t Then he looks at the clock.|ثم ينظر إلى الساعة.
+t! “Oh no, I am late!”|«أوه لا، تأخرت!»
+t He runs to the bus.|يركض إلى الحافلة.
+t Emma says, “Today is Friday. The class is on Saturday.”|تقول إيما: «اليوم الجمعة. الصف يوم السبت».
+q متى صف إيما الساعة؟|التاسعة;العاشرة;الثانية عشرة|1
+q في أي يوم الصف حقيقة؟|الجمعة;السبت;الأحد|1
+q ماذا فعل عمر حين رأى الساعة؟|نام;ركض;أكل|1
+write اكتب ثلاث جمل عن أسبوعك: أيام ومواعيد.|On Sunday I …;I usually …;At … I …|On Sunday I work. I usually wake up at six. I never sleep late.|استخدمت on أو at;استخدمت ظرف تكرار;بدأت كل جملة بحرف كبير

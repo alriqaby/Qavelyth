@@ -1,0 +1,228 @@
+"""Builds units 2-12 and the A1 exam bank into a1.json from the text files in content_src/a1.
+
+Unit 1 is edited directly in a1.json and is left as it is. Run: python3 tools/build_content.py
+"""
+import json, pathlib, random, re
+
+JSON = pathlib.Path("app/src/main/assets/content/a1.json")
+SRC = pathlib.Path("content_src/a1")
+
+UNIT1_REPLIES = [("What is your name?", "My name is Omar.", "I am from Jeddah.", "Yes, I am."),
+                 ("Where are you from?", "I am from Riyadh.", "My name is Ali.", "Nice to meet you."),
+                 ("Nice to meet you.", "Nice to meet you too.", "I am a student.", "No, I am not.")]
+
+
+def voice(flag):
+    return "male" if flag == "m" else "female"
+
+
+def clip(audio, en, ar, who="female", **extra):
+    return dict(audio=audio, en=en, ar=ar, voice=who, **extra)
+
+
+def choice(rng, prompt, right, wrong, why="", show="", heard=None):
+    options = [right] + wrong
+    assert len(set(options)) == len(options), f"repeated option: {options}"
+    rng.shuffle(options)
+    q = {"type": "choice", "prompt": prompt, "options": options, "answer": options.index(right), "why": why}
+    if show:
+        q["show"] = show
+    if heard:
+        q.update(audio=heard["audio"], en=heard["en"], voice=heard["voice"])
+    return q
+
+
+def cloze(rng, parts):
+    sentence, options, index = parts[0], parts[1].split(";"), int(parts[2])
+    right = options[index]
+    return choice(rng, "أكمل الجملة", right, [o for o in options if o != right],
+                  parts[3] if len(parts) > 3 else "", sentence)
+
+
+def order(parts):
+    return {"type": "order", "prompt": "رتّب: " + parts[0], "answer": parts[1]}
+
+
+def reply(rng, parts):
+    return choice(rng, "اختر الرد المناسب", parts[1], list(parts[2:4]), show=parts[0])
+
+
+def parse(path):
+    title, blocks = None, []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith("# "):
+            title = line[2:]
+        elif line.startswith("= "):
+            blocks.append({"title": line[2:], "rows": []})
+        else:
+            key, _, rest = line.partition(" ")
+            if key.endswith(":"):
+                blocks[-1]["rows"].append((key[:-1], rest))
+            else:
+                blocks[-1]["rows"].append((key, rest))
+    return title, blocks
+
+
+def rows(block, key):
+    return [rest.split("|") for k, rest in block["rows"] if k == key]
+
+
+def lesson(rng, unit, number, block):
+    prefix = f"u{unit}l{number}"
+    words = [clip(f"{prefix}w{i}", w, ar, pos=pos, example=clip(f"{prefix}x{i}", ex, exar))
+             for i, (w, ar, pos, ex, exar) in enumerate(rows(block, "w"), 1)]
+    (g_title, g_intro), = rows(block, "g")
+    grammar = {
+        "type": "grammar", "title": g_title, "intro": g_intro,
+        "explain": [{"title": t, "text": x} for t, x in rows(block, "e")],
+        "rules": [{"subject": s, "verb": v, "example": e, "ar": a} for s, v, e, a in rows(block, "r")],
+        "mistakes": [{"wrong": w, "right": r, "note": n} for w, r, n in rows(block, "x")],
+        "examples": [clip(f"{prefix}g{i}", en, ar) for i, (en, ar) in enumerate(rows(block, "s"), 1)],
+        "highlight": next(rest for k, rest in block["rows"] if k == "hl").split(),
+    }
+    lines = [clip(f"{prefix}d{i}", en, ar, voice(v), speaker=who)
+             for i, (who, v, en, ar) in enumerate(rows(block, "d"), 1)]
+    clozes = [cloze(rng, p) for p in rows(block, "c")]
+    orders = [order(p) for p in rows(block, "o")]
+    replies = [reply(rng, p) for p in rows(block, "rp")]
+
+    def meaning(word):
+        others = [w["ar"] for w in words if w["ar"] != word["ar"]]
+        return choice(rng, f"ما معنى {word['en']}؟", word["ar"], rng.sample(others, 2))
+
+    def heard(line, field, prompt):
+        others = [x[field] for x in lines if x[field] != line[field]]
+        return choice(rng, prompt, line[field], rng.sample(others, 2), heard=line)
+
+    a, b, c, d = rng.sample(words, 4)
+    spoken, understood = rng.sample(lines, 2)
+    practice = [clozes[0], meaning(a), heard(spoken, "en", "استمع، ماذا سمعت؟"), orders[0]] + replies
+    quiz = [meaning(b), meaning(c), clozes[1], heard(understood, "ar", "استمع واختر المعنى."), orders[1]]
+    goals = next(rest for k, rest in block["rows"] if k == "goals").split("; ")
+    scene = block["title"].rstrip("؟?")
+    result = {"id": f"a1u{unit}l{number}", "title": block["title"], "steps": [
+        {"type": "text", "title": "ماذا ستتعلم؟", "points": goals},
+        {"type": "vocab", "title": "كلمات الدرس", "items": words},
+        grammar,
+        {"type": "dialogue", "title": f"محادثة: {scene}", "lines": lines},
+        {"type": "practice", "title": "تدرّب", "questions": practice},
+        {"type": "quiz", "title": "اختبار قصير", "questions": quiz},
+        {"type": "summary", "title": "ملخص الدرس", "points": [
+            "الكلمات: " + "، ".join(w["en"] for w in words), "القاعدة: " + g_title]},
+    ]}
+    d_meaning = meaning(d)
+    return result, {"vocabulary": [meaning(w) for w in words], "grammar": clozes, "writing": orders,
+                    "communication": replies, "listening": [heard(x, "ar", "استمع واختر المعنى.") for x in lines],
+                    "extra": d_meaning}
+
+
+def review(rng, unit, block, banks, glossary):
+    for item in next(rest for k, rest in block["rows"] if k == "gl").split("; "):
+        word, _, meaning = item.partition("=")
+        glossary[word.strip().lower()] = meaning.strip()
+    sentences = [clip(f"u{unit}s{i}", rest.split("|")[0], rest.split("|")[1], "male" if key == "t!" else "female")
+                 for i, (key, rest) in enumerate([r for r in block["rows"] if r[0] in ("t", "t!")], 1)]
+    questions = [choice(rng, p, p_options[int(i)], [o for n, o in enumerate(p_options) if n != int(i)])
+                 for p, options, i in rows(block, "q") for p_options in [options.split(";")]]
+    (w_prompt, starters, model, checks), = rows(block, "write")
+    writing = {"type": "writing", "title": "اكتب", "ar": w_prompt, "starters": starters.split(";"),
+               "minSentences": 3, "model": model, "checks": checks.split(";")}
+    test = []
+    for bank in banks:  # two questions from each lesson of the unit, not the ones just asked
+        test += [bank["extra"], rng.choice(bank["grammar"])]
+    test += [rng.choice(banks[0]["listening"]), rng.choice(banks[1]["communication"]),
+             rng.choice(banks[2]["writing"])]
+    result = {"id": f"a1u{unit}l4", "title": "قصة ومراجعة الوحدة", "steps": [
+        {"type": "story", "title": f"قصة: {block['title']}",
+         "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
+         "sentences": sentences, "questions": questions},
+        writing,
+        {"type": "quiz", "title": "اختبار الوحدة", "questions": test},
+        {"type": "summary", "title": "ملخص الوحدة", "points": [
+            "أنهيت دروس الوحدة الثلاثة", "قرأت جزءاً من قصة عمر", "تدربت على الكتابة"]},
+    ]}
+    return result, {"passage": [s["en"] for s in sentences], "questions": questions}
+
+
+def unit_one_bank(rng, unit):
+    """Exam questions for the hand-written first unit."""
+    bank = {k: [] for k in ("vocabulary", "grammar", "listening", "communication", "writing")}
+    words, lines, story = [], [], None
+    for les in unit["lessons"]:
+        for step in les["steps"]:
+            words += step.get("items", []) if step["type"] == "vocab" else []
+            lines += step.get("lines", [])
+            if step["type"] == "story":
+                story = step
+            for q in step.get("questions", []):
+                if q["type"] == "order":
+                    bank["writing"].append(q)
+                elif "___" in q.get("show", ""):
+                    bank["grammar"].append(q)
+    for w in words:
+        others = [x["ar"] for x in words if x["ar"] != w["ar"]]
+        bank["vocabulary"].append(choice(rng, f"ما معنى {w['en']}؟", w["ar"], rng.sample(others, 2)))
+    for line in lines:
+        others = [x["ar"] for x in lines if x["ar"] != line["ar"]]
+        bank["listening"].append(choice(rng, "استمع واختر المعنى.", line["ar"], rng.sample(others, 2), heard=line))
+    bank["communication"] = [reply(rng, p) for p in UNIT1_REPLIES]
+    return bank, {"passage": [s["en"] for s in story["sentences"]], "questions": story["questions"]}
+
+
+def main():
+    data = json.loads(JSON.read_text(encoding="utf-8"))
+    first = data["units"][0]
+    rng = random.Random(1)
+    bank1, reading1 = unit_one_bank(rng, first)
+    exam = {k: [{"unit": 1, **q} for q in v] for k, v in bank1.items()}
+    exam["reading"] = [{"unit": 1, **reading1}]
+
+    glossary = {"sara": "سارة (اسم)"}
+    for les in first["lessons"]:
+        for step in les["steps"]:
+            glossary.update(step.get("glossary", {}))
+    stories, units = [], [first]
+    for path in sorted(SRC.glob("u*.txt")):
+        number = int(path.stem[1:])
+        rng = random.Random(number)
+        title, blocks = parse(path)
+        lessons, banks = [], []
+        for i, block in enumerate(blocks[:-1], 1):
+            les, bank = lesson(rng, number, i, block)
+            lessons.append(les)
+            banks.append(bank)
+        last, reading = review(rng, number, blocks[-1], banks, glossary)
+        stories.append(last["steps"][0])
+        lessons.append(last)
+        units.append({"id": number, "title": title, "lessons": lessons})
+        for key in bank1:
+            exam[key] += [{"unit": number, **q} for bank in banks for q in bank[key]]
+        exam["reading"].append({"unit": number, **reading})
+
+    missing = set()
+    for story in stories:
+        words = {w.lower() for s in story["sentences"] for w in re.findall(r"[A-Za-z']+", s["en"])}
+        missing |= words - glossary.keys()
+        story["glossary"] = {w: glossary[w] for w in sorted(words & glossary.keys())}
+    assert not missing, f"add meanings for: {sorted(missing)}"
+
+    exam["writingTask"] = {
+        "type": "writing", "title": "الكتابة الحرة",
+        "ar": "اكتب خمس جمل على الأقل: عرّف بنفسك، وعائلتك، ويومك، وما تحب.",
+        "starters": ["My name is …", "I have …", "Every day I …", "I like …"], "minSentences": 5,
+        "model": "My name is Omar. I am from Jeddah. I have one sister. Every day I study English. I like football.",
+        "checks": ["عرّفت بنفسي", "ذكرت عائلتي أو يومي", "استخدمت أفعالاً مناسبة", "راجعت الحروف الكبيرة والنقاط"]}
+    speaking = ["Hello! My name is Omar. Nice to meet you.", "I usually wake up at six.",
+                "Excuse me, how much is this jacket?"]
+    exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
+    data["units"], data["exam"] = units, exam
+    JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(units), "units,", sum(len(u["lessons"]) for u in units), "lessons,",
+          sum(len(exam[k]) for k in bank1), "exam questions")
+
+
+if __name__ == "__main__":
+    main()

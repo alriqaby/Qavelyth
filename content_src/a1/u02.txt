@@ -1,0 +1,105 @@
+# العائلة
+= عائلتي
+goals: تسمّي أفراد عائلتك; تقول ما عندك; تسأل عن الإخوة
+w mother|أم|اسم|My mother is a teacher.|أمي معلّمة.
+w father|أب|اسم|His father is from Jeddah.|أبوه من جدة.
+w brother|أخ|اسم|I have one brother.|عندي أخ واحد.
+w sister|أخت|اسم|She has two sisters.|عندها أختان.
+w parents|الوالدان|اسم جمع|My parents are at home.|والداي في البيت.
+w family|عائلة|اسم|We have a big family.|عندنا عائلة كبيرة.
+w big|كبير|صفة|Our house is big.|بيتنا كبير.
+w small|صغير|صفة|Her room is small.|غرفتها صغيرة.
+g have و has|للتعبير عن الملكية نقول have أو has، ومعناها «عندي».
+e متى نستخدم has؟|مع he و she و it ومع الاسم المفرد. ومع البقية نستخدم have.
+e ترتيب الجملة|صاحب الشيء أولاً، ثم have أو has، ثم الشيء. لا نقول «عند» قبل الاسم.
+r I|have|I have a brother.|عندي أخ.
+r she|has|She has a sister.|عندها أخت.
+r they|have|They have a son.|عندهم ابن.
+x She have a brother.|She has a brother.|مع she نقول has.
+x I has a sister.|I have a sister.|مع I نقول have.
+s We have a small family.|عندنا عائلة صغيرة.
+s He has a big family.|عنده عائلة كبيرة.
+s Do you have a brother?|هل عندك أخ؟
+hl have has
+d Emma|f|Do you have a big family?|هل عندك عائلة كبيرة؟
+d Omar|m|Yes. I have two brothers and one sister.|نعم. عندي أخوان وأخت.
+d Emma|f|Are your parents in Boston?|هل والداك في بوسطن؟
+d Omar|m|No, they are in Jeddah.|لا، هما في جدة.
+c She ___ two sisters.|have;has;is|1|مع she نقول has.
+c We ___ a big family.|have;has;are|0|مع we نقول have.
+o عندي أخ واحد|I have one brother
+o أمه معلّمة|His mother is a teacher
+rp Do you have a sister?|Yes, I have one.|Yes, I am.|She is from Jeddah.
+= صورة العائلة
+goals: تصف أقارب شخص; تستخدم 's للملكية; تتعرف على الأجداد
+w grandfather|جدّ|اسم|My grandfather is old.|جدي كبير في السن.
+w grandmother|جدّة|اسم|Sara's grandmother is kind.|جدة سارة طيبة.
+w son|ابن|اسم|Their son is five.|ابنهم عمره خمس سنوات.
+w daughter|ابنة|اسم|Her daughter is a student.|ابنتها طالبة.
+w husband|زوج|اسم|Her husband is a doctor.|زوجها طبيب.
+w wife|زوجة|اسم|His wife is from Riyadh.|زوجته من الرياض.
+w old|كبير في السن|صفة|The man is old.|الرجل كبير في السن.
+w young|صغير في السن|صفة|My sister is young.|أختي صغيرة.
+g الملكية بـ 's|لنقول «أخو سارة» نضع 's بعد اسم المالك.
+e الترتيب عكس العربية|نقول المالك أولاً ثم الشيء: Ali's father أي أبو علي.
+e الجمع|للمالك الجمع المنتهي بـ s نضع الفاصلة العليا فقط: my parents' house.
+r Ali|'s|Ali's father is here.|أبو علي هنا.
+r Sara|'s|Sara's mother is a doctor.|أم سارة طبيبة.
+x The father of Ali.|Ali's father.|مع الأشخاص نستخدم 's.
+s This is Lina's daughter.|هذه ابنة لينا.
+s My brother's name is Adam.|اسم أخي آدم.
+s Omar's parents are in Jeddah.|والدا عمر في جدة.
+hl 's
+d Lina|f|Who is this in the photo?|من هذا في الصورة؟
+d Ali|m|This is my grandfather.|هذا جدي.
+d Lina|f|And who is the young woman?|ومن المرأة الشابة؟
+d Ali|m|She is my uncle's daughter.|هي ابنة عمي.
+c This is ___ car.|Ali's;Ali;Alis|0|نضيف 's بعد المالك.
+c My grandmother is ___.|young;old;son|1|الجدة كبيرة في السن.
+o هذه ابنة عمر|This is Omar's daughter
+o زوجها طبيب|Her husband is a doctor
+rp Who is this?|This is my grandmother.|I am twenty.|Yes, she does.
+= كم عمرك؟
+goals: تقول عمرك; تعدّ حتى عشرين; تسأل كم عمر شخص
+w one|واحد|عدد|I have one son.|عندي ابن واحد.
+w two|اثنان|عدد|He has two daughters.|عنده ابنتان.
+w three|ثلاثة|عدد|We are three brothers.|نحن ثلاثة إخوة.
+w five|خمسة|عدد|My brother is five.|أخي عمره خمس سنوات.
+w ten|عشرة|عدد|The girl is ten.|البنت عمرها عشر سنوات.
+w twelve|اثنا عشر|عدد|Adam is twelve.|آدم عمره اثنتا عشرة سنة.
+w twenty|عشرون|عدد|I am twenty years old.|عمري عشرون سنة.
+w age|العمر|اسم|What is her age?|ما عمرها؟
+g How old are you?|العمر في الإنجليزية يُقال بفعل be لا بـ have.
+e السؤال|نقول How old ثم am أو is أو are ثم الشخص.
+e الجواب|نقول العدد وحده، أو العدد ثم years old.
+r I|am|I am twenty.|عمري عشرون.
+r he|is|He is ten years old.|عمره عشر سنوات.
+r they|are|They are five.|أعمارهم خمس سنوات.
+x I have twenty years.|I am twenty years old.|العمر مع be.
+x How old you are?|How old are you?|الفعل قبل الضمير في السؤال.
+s How old is your sister?|كم عمر أختك؟
+s She is three years old.|عمرها ثلاث سنوات.
+s How old are your parents?|كم عمر والديك؟
+hl am is are old
+d Mia|f|How old is your brother?|كم عمر أخيك؟
+d Adam|m|He is twelve.|عمره اثنتا عشرة سنة.
+d Mia|f|And how old are you?|وأنت كم عمرك؟
+d Adam|m|I am twenty years old.|عمري عشرون سنة.
+c How old ___ your father?|am;is;are|1|أبوك مفرد فنقول is.
+c I ___ ten years old.|have;am;has|1|العمر مع be.
+o كم عمر أختك|How old is your sister
+o عمري عشرون سنة|I am twenty years old
+rp How old are you?|I am twenty.|I have twenty.|I am fine.
+= story صورة من البيت
+gl photo=صورة; this=هذه; family=عائلة; has=عنده; his=ـه; on=على; phone=هاتف; looks=ينظر; at=إلى; mother=أم; father=أب; sister=أخت; ten=عشرة; years=سنوات; old=كبير / عمر; misses=يشتاق إلى; them=هم; tonight=الليلة; calls=يتصل بـ; happy=سعيد; very=جداً
+t Omar has a photo on his phone.|عند عمر صورة في هاتفه.
+t It is a photo of his family.|إنها صورة عائلته.
+t His mother and father are in Jeddah.|أمه وأبوه في جدة.
+t His sister Sara is ten years old.|أخته سارة عمرها عشر سنوات.
+t Omar misses them.|عمر يشتاق إليهم.
+t Tonight he calls his mother.|الليلة يتصل بأمه.
+t She is very happy.|هي سعيدة جداً.
+q أين والدا عمر؟|في بوسطن;في جدة;في الرياض|1
+q كم عمر أخته؟|خمس;عشر;عشرون|1
+q بمن يتصل الليلة؟|أمه;أخته;معلمته|0
+write اكتب ثلاث جمل على الأقل عن عائلتك: من فيها، وكم أعمارهم.|I have …;My mother is …;My brother is … years old.|I have a small family. I have one sister. She is ten years old.|ذكرت فرداً من عائلتي;استخدمت have أو has;بدأت كل جملة بحرف كبير

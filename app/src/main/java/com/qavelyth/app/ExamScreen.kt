@@ -1,0 +1,209 @@
+package com.qavelyth.app
+
+import android.content.Context
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import org.json.JSONObject
+import kotlin.random.Random
+
+fun examStore(context: Context) = context.getSharedPreferences("exam", Context.MODE_PRIVATE)
+
+data class ExamItem(val skill: Skill, val unit: Int, val question: JSONObject, val passage: List<String> = emptyList())
+
+private val skillNames = mapOf(
+    Skill.VOCABULARY to "المفردات", Skill.GRAMMAR to "القواعد", Skill.READING to "القراءة",
+    Skill.LISTENING to "الاستماع", Skill.COMMUNICATION to "التواصل اليومي", Skill.CONTROLLED_WRITING to "ترتيب الجمل",
+)
+
+/** One exam form. The same seed always gives the same questions, so an attempt can be resumed. */
+fun examForm(bank: JSONObject, seed: Long): List<ExamItem> {
+    val random = Random(seed)
+    fun perUnit(key: String, skill: Skill) = bank.getJSONArray(key).map { it }
+        .groupBy { it.getInt("unit") }.toSortedMap()
+        .map { (unit, questions) -> ExamItem(skill, unit, questions.random(random)) }
+
+    val reading = bank.getJSONArray("reading").map { it }.shuffled(random).take(2).flatMap { story ->
+        val passage = story.getJSONArray("passage").strings()
+        story.getJSONArray("questions").map { ExamItem(Skill.READING, story.getInt("unit"), it, passage) }
+    }
+    return perUnit("vocabulary", Skill.VOCABULARY) +
+        perUnit("grammar", Skill.GRAMMAR) +
+        reading +
+        perUnit("listening", Skill.LISTENING) +
+        perUnit("communication", Skill.COMMUNICATION) +
+        perUnit("writing", Skill.CONTROLLED_WRITING).shuffled(random).take(6)
+}
+
+@Composable
+fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
+    val context = LocalContext.current
+    val store = remember { examStore(context) }
+    var seed by remember { mutableStateOf(store.getLong("seed", 0L)) }
+    var answers by remember { mutableStateOf(store.getString("answers", "").orEmpty()) }
+    var finished by remember { mutableStateOf(store.getBoolean("finished", false)) }
+    val items = remember(seed) { if (seed == 0L) emptyList() else examForm(level.exam, seed) }
+
+    fun start() {
+        seed = System.currentTimeMillis()
+        answers = ""
+        finished = false
+        store.edit().putLong("seed", seed).putString("answers", "").putBoolean("finished", false).apply()
+        context.getSharedPreferences("writing", Context.MODE_PRIVATE).edit().remove("a1_exam").apply()
+    }
+
+    when {
+        seed == 0L -> Intro(level, back) { start() }
+        answers.length < items.size -> {
+            val index = answers.length
+            var answer by rememberSaveable(seed, index) { mutableStateOf<Boolean?>(null) }
+            key(seed, index) {
+                val item = items[index]
+                Page(
+                    title = skillNames.getValue(item.skill),
+                    back = back,
+                    below = {
+                        LinearProgressIndicator(
+                            progress = { index.toFloat() / items.size },
+                            modifier = Modifier.fillMaxWidth(),
+                            drawStopIndicator = {},
+                        )
+                    },
+                    bottom = {
+                        Button(
+                            onClick = {
+                                audio.release()
+                                answers += if (answer == true) "1" else "0"
+                                store.edit().putString("answers", answers).apply()
+                            },
+                            Modifier.fillMaxWidth().height(52.dp).testTag("exam_next"),
+                            enabled = answer != null,
+                        ) { Text("التالي") }
+                    },
+                ) {
+                    Text(
+                        "السؤال ${index + 1} من ${items.size}",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    if (item.passage.isNotEmpty()) {
+                        English { Panel { Text(item.passage.joinToString(" "), style = MaterialTheme.typography.titleMedium) } }
+                    }
+                    Question(item.question, audio, exam = true) { answer = it }
+                }
+            }
+        }
+        !finished -> Production(level, audio, back) {
+            finished = true
+            store.edit().putBoolean("finished", true).apply()
+        }
+        else -> Results(level, items, answers, back) { start() }
+    }
+}
+
+@Composable
+private fun Intro(level: Level, back: () -> Unit, start: () -> Unit) = Page(
+    title = "اختبار مستوى A1",
+    back = back,
+    bottom = { Button(start, Modifier.fillMaxWidth().height(52.dp).testTag("exam_start")) { Text("ابدأ الاختبار") } },
+) {
+    Panel {
+        Text("يشمل كل وحدات A1: المفردات، والقواعد، والقراءة، والاستماع، والتواصل، وترتيب الجمل.")
+        Text("النجاح: ${ExamRules.OVERALL_MIN}% في المجموع، و${ExamRules.SKILL_MIN}% على الأقل في كل مهارة.")
+        Text("بعدها كتابة حرة وتحدث، تقيّمهما بنفسك ولا يدخلان في الدرجة.")
+        Text("إجابتك محفوظة، وتقدر تخرج وتكمل لاحقاً. ولا تخسر أي تقدم إذا لم تنجح.")
+    }
+}
+
+/** Free writing and speaking. Both are required but self-assessed. */
+@Composable
+private fun Production(level: Level, audio: AudioPlayer, back: () -> Unit, done: () -> Unit) {
+    val context = LocalContext.current
+    val writing = remember { context.getSharedPreferences("writing", Context.MODE_PRIVATE) }
+    var spoke by rememberSaveable { mutableStateOf(false) }
+    var missing by rememberSaveable { mutableStateOf(false) }
+    Page(
+        title = "الكتابة والتحدث",
+        back = back,
+        bottom = {
+            Button(
+                onClick = {
+                    if (spoke && !writing.getString("a1_exam", "").isNullOrBlank()) done() else missing = true
+                },
+                Modifier.fillMaxWidth().height(52.dp),
+            ) { Text("اعرض النتيجة") }
+        },
+    ) {
+        if (missing) Text("اكتب جملك وأكمل مهمة التحدث أولاً.", color = Bad)
+        WritingTask("a1_exam", level.exam.getJSONObject("writingTask"))
+        Heading("التحدث")
+        Text("استمع لكل جملة ثم قلها بصوت عالٍ وقارن.")
+        level.exam.getJSONArray("speaking").map { it }.forEach { SentenceCard(it, false, audio) }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Checkbox(spoke, { spoke = it })
+            Text("قلت الجمل بصوت عالٍ وقارنتها")
+        }
+    }
+}
+
+@Composable
+private fun Results(level: Level, items: List<ExamItem>, answers: String, back: () -> Unit, again: () -> Unit) {
+    val context = LocalContext.current
+    val scores = Skill.entries.associateWith { skill ->
+        val mine = items.indices.filter { items[it].skill == skill }
+        if (mine.isEmpty()) 0 else mine.count { answers[it] == '1' } * 100 / mine.size
+    }
+    val result = ExamRules.evaluate(scores)
+    // A pass is remembered for good; a later failed attempt never takes it away.
+    if (result.passed) examStore(context).edit().putBoolean("passed", true).apply()
+    val weakUnits = items.indices.filter { answers[it] == '0' }.map { items[it].unit }
+        .groupingBy { it }.eachCount().entries.sortedByDescending { it.value }.take(3)
+
+    Page(
+        title = "النتيجة",
+        back = back,
+        bottom = { Button(again, Modifier.fillMaxWidth().height(52.dp)) { Text("محاولة جديدة بأسئلة مختلفة") } },
+    ) {
+        Panel(color = if (result.passed) GoodBg else BadBg) {
+            Text(
+                if (result.passed) "نجحت 🎉" else "لم تنجح هذه المرة",
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold,
+                color = if (result.passed) Good else Bad,
+            )
+            Text("المجموع: ${result.overall}%")
+        }
+        Panel {
+            scores.forEach { (skill, score) ->
+                Text(
+                    "${skillNames.getValue(skill)}: $score%",
+                    color = if (score < ExamRules.SKILL_MIN) Bad else MaterialTheme.colorScheme.onSurface,
+                )
+            }
+        }
+        if (weakUnits.isNotEmpty()) {
+            Heading("راجع هذه الوحدات")
+            weakUnits.forEach { (unit, mistakes) ->
+                val title = level.units.first { it.id == unit }.title
+                Text("الوحدة $unit: $title (أخطاء: $mistakes)")
+            }
+        }
+    }
+}

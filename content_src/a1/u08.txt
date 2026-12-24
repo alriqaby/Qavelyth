@@ -1,0 +1,104 @@
+# الطقس
+= كيف الجو؟
+goals: تصف الطقس; تسأل عنه; تستخدم It is
+w weather|الطقس|اسم|The weather is nice today.|الطقس جميل اليوم.
+w sunny|مشمس|صفة|It is sunny in Jeddah.|الجو مشمس في جدة.
+w rainy|ممطر|صفة|Monday is rainy.|الاثنين ممطر.
+w windy|عاصف بالرياح|صفة|It is very windy.|الجو عاصف جداً.
+w cloudy|غائم|صفة|The sky is cloudy.|السماء غائمة.
+w hot|حار|صفة|It is hot in summer.|الجو حار في الصيف.
+w cold|بارد|صفة|I feel cold.|أشعر بالبرد.
+w warm|دافئ|صفة|My room is warm.|غرفتي دافئة.
+g It is مع الطقس|لا نقول «الجو» دائماً، يكفي It is ثم الصفة.
+e السؤال|How is the weather? أو What is the weather like?
+e كلمة It|كلمة شكلية لا تُترجم، لكن لا يجوز حذفها.
+r It|is|It is sunny.|الجو مشمس.
+r It|is not|It is not cold.|الجو ليس بارداً.
+x Is hot today.|It is hot today.|لا تحذف It.
+x The weather is rain.|The weather is rainy.|نحتاج صفة.
+s How is the weather in Boston?|كيف الطقس في بوسطن؟
+s It is cold and windy.|الجو بارد وعاصف.
+s It isn't warm today.|الجو ليس دافئاً اليوم.
+hl It it is isn't
+d Ali|m|How is the weather there?|كيف الطقس عندكم؟
+d Lina|f|It is cold and cloudy.|بارد وغائم.
+d Ali|m|It is very hot here.|هنا حار جداً.
+d Lina|f|Lucky you!|يا حظك!
+c ___ is sunny today.|He;It;There|1|الطقس يبدأ بـ It.
+c How ___ the weather?|is;are;does|0|weather مفرد.
+o الجو حار اليوم|It is hot today
+o كيف الطقس اليوم|How is the weather today
+rp How is the weather?|It is rainy.|I am fine.|It is three o'clock.
+= أستطيع
+goals: تقول ما تستطيع وما لا تستطيع; تسأل بـ Can; تقترح نشاطاً حسب الطقس
+w can|يستطيع|فعل مساعد|I can swim.|أستطيع السباحة.
+w swim|يسبح|فعل|We swim in summer.|نسبح في الصيف.
+w walk|يمشي|فعل|Let us walk in the park.|لنمشِ في الحديقة.
+w drive|يقود|فعل|He can drive a car.|يستطيع قيادة السيارة.
+w play|يلعب|فعل|The children play outside.|الأطفال يلعبون في الخارج.
+w park|حديقة عامة|اسم|The park is near here.|الحديقة قريبة من هنا.
+w beach|شاطئ|اسم|The beach is beautiful.|الشاطئ جميل.
+w outside|في الخارج|ظرف|It is cold outside.|الجو بارد في الخارج.
+g can و can't|للقدرة والإمكان، ولا يتغير مع أي ضمير.
+e الفعل بعده|يأتي كما هو: دون s ودون to.
+e السؤال|نقدّم Can: Can you swim?
+r I|can|I can swim.|أستطيع السباحة.
+r she|can't|She can't drive.|لا تستطيع القيادة.
+x He cans swim.|He can swim.|can لا تأخذ s.
+x I can to drive.|I can drive.|لا to بعد can.
+s Can we walk to the beach?|هل نستطيع المشي إلى الشاطئ؟
+s We can't play outside today.|لا نستطيع اللعب في الخارج اليوم.
+s My brother can cook.|أخي يعرف يطبخ.
+hl can can't Can
+d Emma|f|It is sunny. Can you come to the park?|الجو مشمس. تقدر تجي الحديقة؟
+d Omar|m|Yes, I can. Can we play football?|نعم. نقدر نلعب كرة القدم؟
+d Emma|f|Sure, but I can't run fast.|أكيد، لكني لا أركض بسرعة.
+d Omar|m|No problem. We can walk.|لا مشكلة. نقدر نمشي.
+c She can ___.|swims;swim;to swim|1|الفعل كما هو.
+c ___ you drive?|Are;Can;Have|1|السؤال عن القدرة.
+o أنا لا أستطيع السباحة|I can't swim
+o هل تستطيع قيادة السيارة|Can you drive a car
+rp Can you swim?|Yes, I can.|Yes, I am.|Yes, I swim can.
+= الفصول
+goals: تسمّي الفصول; تقول الطقس في كل فصل; تعطي رأيك
+w spring|الربيع|اسم|Flowers grow in spring.|تنبت الأزهار في الربيع.
+w summer|الصيف|اسم|Summer is very hot.|الصيف حار جداً.
+w fall|الخريف|اسم|The trees are yellow in fall.|الأشجار صفراء في الخريف.
+w winter|الشتاء|اسم|It snows in winter.|تثلج في الشتاء.
+w snow|ثلج|اسم|I love the snow.|أحب الثلج.
+w rain|مطر|اسم|The rain is heavy.|المطر غزير.
+w umbrella|مظلة|اسم|Take an umbrella.|خذ مظلة.
+w favorite|المفضّل|صفة|Spring is my favorite season.|الربيع فصلي المفضل.
+g in مع الفصول|نقول in summer و in winter.
+e الأمطار والثلج فعلان|It rains و It snows، وتأخذ s لأنها مع It.
+e التفضيل|my favorite ثم الاسم.
+r It|rains|It rains in fall.|تمطر في الخريف.
+r It|snows|It snows in winter.|تثلج في الشتاء.
+x It rain a lot.|It rains a lot.|مع It نضيف s.
+x in the summer season is hot|It is hot in summer.|نبدأ بـ It.
+s What is your favorite season?|ما فصلك المفضل؟
+s It doesn't snow in Jeddah.|لا تثلج في جدة.
+s I don't like the rain.|لا أحب المطر.
+hl rains snows snow in
+d Mia|f|What is your favorite season?|ما فصلك المفضل؟
+d Ali|m|I like winter. It isn't too hot.|أحب الشتاء. ليس حاراً.
+d Mia|f|In Boston it snows a lot.|في بوسطن تثلج كثيراً.
+d Ali|m|Really? I want to see snow!|حقاً؟ أريد أن أرى الثلج!
+c It ___ in winter.|snow;snows;snowing|1|مع It نضيف s.
+c Take an ___. It is rainy.|apple;umbrella;hour|1|للمطر نأخذ مظلة.
+o الشتاء فصلي المفضل|Winter is my favorite season
+o لا تثلج في الرياض|It doesn't snow in Riyadh
+rp What is your favorite season?|I like spring.|It is rainy now.|Yes, it is.
+= story أول ثلج
+gl it=هو; is=يكون; winter=الشتاء; in=في; boston=بوسطن; omar=عمر; looks=ينظر; out=إلى خارج; the=الـ; window=النافذة; everything=كل شيء; white=أبيض; snowing=تثلج; he=هو; never=أبداً; sees=يرى; snow=ثلج; jeddah=جدة; calls=يتصل بـ; adam=آدم; can=تستطيع; you=أنت; come=تأتي; outside=الخارج; yes=نعم; i=أنا; but=لكن; wear=البس; a=أداة; warm=دافئ; jacket=سترة; they=هم; play=يلعبون; like=مثل; children=أطفال
+t It is winter in Boston.|الوقت شتاء في بوسطن.
+t Omar looks out the window.|ينظر عمر من النافذة.
+t Everything is white. It is snowing!|كل شيء أبيض. إنها تثلج!
+t He never sees snow in Jeddah.|لا يرى الثلج أبداً في جدة.
+t He calls Adam. “Can you come outside?”|يتصل بآدم: «تقدر تطلع؟»
+t! “Yes, but wear a warm jacket!”|«نعم، لكن البس سترة دافئة!»
+t They play in the snow like children.|يلعبان في الثلج مثل الأطفال.
+q ما الفصل؟|الصيف;الشتاء;الربيع|1
+q بمن يتصل عمر؟|آدم;إيما;أمه|0
+q ماذا طلب آدم منه؟|أن يأخذ مظلة;أن يلبس سترة دافئة;أن ينام|1
+write اكتب عن الطقس في مدينتك وما تستطيع فعله.|It is … in …;In summer …;I can …|It is very hot in Riyadh in summer. I can swim. I can't play outside at noon.|استخدمت It is;استخدمت can أو can't;بدأت كل جملة بحرف كبير

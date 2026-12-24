@@ -1,0 +1,105 @@
+# الأماكن
+= في المدينة
+goals: تسمّي أماكن المدينة; تقول أين المكان; تسأل هل يوجد
+w bank|بنك|اسم|The bank is on this street.|البنك في هذا الشارع.
+w hospital|مستشفى|اسم|My aunt works at the hospital.|خالتي تعمل في المستشفى.
+w mosque|مسجد|اسم|The mosque is near our house.|المسجد قريب من بيتنا.
+w restaurant|مطعم|اسم|This restaurant is good.|هذا المطعم جيد.
+w library|مكتبة|اسم|I study at the library.|أذاكر في المكتبة.
+w street|شارع|اسم|The street is very long.|الشارع طويل جداً.
+w next to|بجانب|حرف جر|The bank is next to the cafe.|البنك بجانب المقهى.
+w between|بين|حرف جر|It is between the bank and the shop.|هو بين البنك والمتجر.
+g تحديد موقع المكان|كلمات تقول أين المكان بالنسبة لغيره.
+e next to و near|next to ملاصق، و near قريب فقط.
+e between و across from|between بين شيئين، و across from مقابل.
+r bank|next to|The bank is next to the school.|البنك بجانب المدرسة.
+r park|between|The park is between two streets.|الحديقة بين شارعين.
+x The shop is next the bank.|The shop is next to the bank.|لا تنسَ to.
+x between the bank with the shop|between the bank and the shop|بعد between نقول and.
+s Is there a hospital near here?|هل يوجد مستشفى قريب؟
+s The library is across from the park.|المكتبة مقابل الحديقة.
+s The mosque is on King Street.|المسجد في شارع الملك.
+hl next to between near across
+d Ali|m|Excuse me, is there a bank near here?|عفواً، هل يوجد بنك قريب؟
+d Emma|f|Yes, there is one on Main Street.|نعم، يوجد واحد في الشارع الرئيسي.
+d Ali|m|Where on Main Street?|أين في الشارع؟
+d Emma|f|It is next to the library.|بجانب المكتبة.
+c The cafe is next ___ the bank.|of;to;from|1|نقول next to.
+c It is between the park ___ the school.|with;to;and|2|بعد between نقول and.
+o هل يوجد مطعم قريب|Is there a restaurant near here
+o البنك بجانب المسجد|The bank is next to the mosque
+rp Where is the library?|It is across from the park.|Yes, it is a library.|I read books.
+= كيف أصل؟
+goals: تعطي اتجاهات; تفهم اليمين واليسار; تستخدم فعل الأمر
+w left|يسار|اسم|Turn left here.|انعطف يساراً هنا.
+w right|يمين|اسم|The shop is on your right.|المتجر على يمينك.
+w straight|على طول|ظرف|Go straight ahead.|امشِ على طول.
+w turn|ينعطف|فعل|Turn right at the bank.|انعطف يميناً عند البنك.
+w corner|زاوية|اسم|Wait at the corner.|انتظر عند الزاوية.
+w far|بعيد|صفة|Is it far from here?|هل هو بعيد من هنا؟
+w near|قريب|صفة|The station is near.|المحطة قريبة.
+w station|محطة|اسم|The bus station is over there.|محطة الحافلات هناك.
+g فعل الأمر|للتوجيه نبدأ بالفعل مباشرة دون ضمير.
+e الإثبات|Go و Turn و Stop.
+e النفي|Don't ثم الفعل.
+r you|Go|Go straight.|امشِ على طول.
+r you|Turn|Turn left.|انعطف يساراً.
+r you|Don't turn|Don't turn here.|لا تنعطف هنا.
+x You turn to the left you.|Turn left.|الأمر دون ضمير.
+x No go straight.|Don't go straight.|النفي بـ Don't.
+s Go straight and turn right.|امشِ على طول ثم انعطف يميناً.
+s It is not far. You can walk.|ليس بعيداً. تقدر تمشي.
+s Stop at the corner.|قف عند الزاوية.
+hl Go Turn turn Stop Don't
+d Mia|f|How do I get to the station?|كيف أصل إلى المحطة؟
+d Jack|m|Go straight and turn left at the corner.|امشي على طول وانعطفي يساراً عند الزاوية.
+d Mia|f|Is it far?|هل هي بعيدة؟
+d Jack|m|No, it is five minutes on foot.|لا، خمس دقائق مشياً.
+c ___ right at the school.|Turning;Turn;Turns|1|الأمر بالفعل المجرد.
+c ___ go left. Go right.|No;Not;Don't|2|النفي بـ Don't.
+o امشِ على طول|Go straight ahead
+o هل المحطة بعيدة من هنا|Is the station far from here
+rp How do I get to the park?|Turn left at the corner.|Yes, I get it.|It is a big park.
+= المواصلات
+goals: تقول كيف تتنقل; تستخدم by; تسأل عن الرحلة
+w train|قطار|اسم|The train is fast.|القطار سريع.
+w taxi|سيارة أجرة|اسم|Let's take a taxi.|لنأخذ سيارة أجرة.
+w airport|مطار|اسم|The airport is far.|المطار بعيد.
+w ticket|تذكرة|اسم|I need a ticket.|أحتاج تذكرة.
+w map|خريطة|اسم|Look at the map.|انظر إلى الخريطة.
+w fast|سريع|صفة|This bus is not fast.|هذه الحافلة ليست سريعة.
+w slow|بطيء|صفة|The old car is slow.|السيارة القديمة بطيئة.
+w foot|قدم|اسم|I go to work on foot.|أذهب إلى العمل مشياً.
+g by و on foot|للوسيلة نقول by دون أداة.
+e الوسائل|by bus و by car و by train.
+e المشي|on foot.
+r go|by|I go by train.|أذهب بالقطار.
+r go|on|I go on foot.|أذهب مشياً.
+x I go by the bus.|I go by bus.|لا the بعد by.
+x I go by foot.|I go on foot.|المشي on foot.
+s How do you go to work?|كيف تذهب إلى العمل؟
+s We go to the airport by taxi.|نذهب إلى المطار بالأجرة.
+s Where can I buy a ticket?|أين أشتري تذكرة؟
+hl by on
+d Omar|m|How can I go to the airport?|كيف أروح المطار؟
+d Lina|f|You can go by train or by taxi.|تقدر تروح بالقطار أو الأجرة.
+d Omar|m|Which is cheap?|أيهما أرخص؟
+d Lina|f|The train. The ticket is three dollars.|القطار. التذكرة بثلاثة دولارات.
+c She goes to school ___ bus.|with;by;on|1|الوسيلة بـ by.
+c I go to the mosque ___ foot.|by;on;in|1|نقول on foot.
+o أذهب إلى العمل بالقطار|I go to work by train
+o أحتاج تذكرة للمطار|I need a ticket to the airport
+rp How do you go to school?|By bus.|At seven.|To school.
+= story الضياع
+gl omar=عمر; is=يكون; in=في; a=أداة; new=جديد; part=جزء; of=من; the=الـ; city=المدينة; he=هو; can't=لا يستطيع; find=يجد; library=المكتبة; his=ـه; phone=هاتف; off=مطفأ; asks=يسأل; an=أداة; old=كبير السن; man=رجل; go=اذهب; straight=على طول; and=ثم; turn=انعطف; left=يساراً; says=يقول; it=هي; next=بجانب; to=إلى; mosque=المسجد; thank=يشكر; you=أنت; emma=إيما; waiting=تنتظر; there=هناك
+t Omar is in a new part of the city.|عمر في حي جديد من المدينة.
+t He can't find the library.|لا يجد المكتبة.
+t His phone is off.|هاتفه مطفأ.
+t He asks an old man.|يسأل رجلاً كبير السن.
+t! “Go straight and turn left,” the man says.|يقول الرجل: «امشِ على طول ثم انعطف يساراً».
+t “It is next to the mosque.”|«إنها بجانب المسجد».
+t Emma is waiting there.|إيما تنتظر هناك.
+q عمّ يبحث عمر؟|البنك;المكتبة;المحطة|1
+q لماذا لم يستخدم هاتفه؟|نسيه;كان مطفأ;ضاع|1
+q أين المكتبة؟|بجانب المسجد;مقابل الحديقة;عند المطار|0
+write صف الطريق من بيتك إلى مكان قريب بثلاث جمل.|Go …;Turn …;The … is next to …|Go straight from my house. Turn right at the corner. The mosque is next to the park.|استخدمت فعل أمر;استخدمت كلمة مكان مثل next to;بدأت كل جملة بحرف كبير

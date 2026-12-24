@@ -1,0 +1,105 @@
+# الهوايات
+= أحب أن
+goals: تتكلم عن هواياتك; تستخدم like مع ing; تسأل عن وقت الفراغ
+w hobby|هواية|اسم|My hobby is reading.|هوايتي القراءة.
+w reading|القراءة|اسم|She likes reading.|تحب القراءة.
+w swimming|السباحة|اسم|Swimming is good for you.|السباحة مفيدة لك.
+w cooking|الطبخ|اسم|He enjoys cooking.|يستمتع بالطبخ.
+w drawing|الرسم|اسم|I love drawing.|أحب الرسم.
+w football|كرة القدم|اسم|We play football on Friday.|نلعب كرة القدم الجمعة.
+w enjoy|يستمتع|فعل|I enjoy walking.|أستمتع بالمشي.
+w free time|وقت الفراغ|اسم|What do you do in your free time?|ماذا تفعل في فراغك؟
+g like + ing|بعد like و love و enjoy نضيف ing للفعل.
+e المعنى|I like reading أي أحب القراءة.
+e الإملاء|swim تصير swimming، و drive تصير driving بحذف e.
+r like|reading|I like reading.|أحب القراءة.
+r love|cooking|She loves cooking.|تعشق الطبخ.
+r enjoy|swimming|They enjoy swimming.|يستمتعون بالسباحة.
+x I like read.|I like reading.|أضف ing.
+x He enjoys to cook.|He enjoys cooking.|بعد enjoy نقول ing.
+s Do you like drawing?|هل تحب الرسم؟
+s My father doesn't like driving.|أبي لا يحب القيادة.
+s I enjoy playing football.|أستمتع بلعب كرة القدم.
+hl reading cooking swimming drawing driving playing
+d Emma|f|What do you like doing in your free time?|ماذا تحب أن تفعل في فراغك؟
+d Omar|m|I like playing football.|أحب لعب كرة القدم.
+d Emma|f|Do you like reading?|هل تحب القراءة؟
+d Omar|m|Not really. I enjoy cooking.|ليس كثيراً. أستمتع بالطبخ.
+c She likes ___.|swim;swimming;swims|1|بعد like نضيف ing.
+c He enjoys ___ food.|cooking;to cook;cook|0|بعد enjoy نضيف ing.
+o أنا أحب الرسم|I love drawing
+o هل تحب القراءة|Do you like reading
+rp What is your hobby?|I like drawing.|I am a student.|Yes, I do.
+= الرياضة والموسيقى
+goals: تستخدم play و go و do; تتكلم عن مهاراتك; تدعو صديقاً
+w tennis|التنس|اسم|She plays tennis.|هي تلعب التنس.
+w guitar|القيتار|اسم|He can play the guitar.|يعرف يعزف القيتار.
+w sing|يغني|فعل|The birds sing in the morning.|العصافير تغرد صباحاً.
+w run|يركض|فعل|I run in the park.|أركض في الحديقة.
+w team|فريق|اسم|Our team is good.|فريقنا جيد.
+w game|مباراة / لعبة|اسم|The game is on Saturday.|المباراة السبت.
+w join|ينضم|فعل|Do you want to join us?|تبغى تنضم لنا؟
+w together|معاً|ظرف|Let's play together.|لنلعب معاً.
+g Let's و Do you want to|طريقتان للدعوة.
+e الاقتراح|Let's ثم الفعل، أي هيا بنا.
+e السؤال|Do you want to ثم الفعل.
+r Let's|play|Let's play tennis.|هيا نلعب التنس.
+r want|to join|Do you want to join?|تبغى تنضم؟
+x Let's to play.|Let's play.|لا to بعد Let's.
+x Do you want join us?|Do you want to join us?|بعد want نضع to.
+s Let's run in the park.|هيا نركض في الحديقة.
+s I want to sing.|أريد أن أغني.
+s Do you want to watch the game?|تبغى تشوف المباراة؟
+hl Let's want to
+d Adam|m|We have a game on Saturday.|عندنا مباراة السبت.
+d Ali|m|Great. Who is in your team?|رائع. من في فريقكم؟
+d Adam|m|Jack and Omar. Do you want to join?|جاك وعمر. تبغى تنضم؟
+d Ali|m|Yes! Let's play together.|نعم! هيا نلعب معاً.
+c Let's ___ tennis.|to play;play;playing|1|بعد Let's الفعل مجرداً.
+c I want ___ us.|join;to join;joining|1|بعد want نقول to.
+o هيا نلعب معاً اليوم|Let's play together today
+o أريد أن أركض|I want to run
+rp Do you want to join us?|Yes, I'd love to.|Yes, I am want.|It is a team.
+= أستطيع جيداً
+goals: تصف مستوى مهارتك; تستخدم well و very; تمدح غيرك
+w well|جيداً|ظرف|She sings very well.|تغني بشكل ممتاز.
+w good at|ماهر في|تعبير|He is good at tennis.|هو ماهر في التنس.
+w learn|يتعلم|فعل|I want to learn English.|أريد تعلم الإنجليزية.
+w practice|يتمرن|فعل|We practice every day.|نتمرن كل يوم.
+w paint|يرسم بالألوان|فعل|My sister can paint.|أختي تعرف ترسم.
+w camera|كاميرا|اسم|This camera is new.|هذه الكاميرا جديدة.
+w movie|فيلم|اسم|Let's watch a movie.|هيا نشاهد فيلماً.
+w music|موسيقى|اسم|He listens to music.|يستمع إلى الموسيقى.
+g well و good at|للتعبير عن الإتقان.
+e well|تأتي بعد الفعل: You cook well.
+e good at|بعدها اسم أو فعل مع ing: good at drawing.
+r cook|well|You cook well.|طبخك جيد.
+r good at|drawing|I am good at drawing.|أنا ماهر في الرسم.
+x She sings good.|She sings well.|بعد الفعل نقول well.
+x He is good in run.|He is good at running.|good at ثم ing.
+s Can you play tennis well?|هل تجيد التنس؟
+s I am not good at singing.|لست ماهراً في الغناء.
+s You are very good!|أنت ممتاز!
+hl well good at
+d Mia|f|You paint very well!|رسمك ممتاز!
+d Sara|f|Thank you. I practice every week.|شكراً. أتمرن كل أسبوع.
+d Mia|f|I am not good at painting.|لست ماهرة في الرسم.
+d Sara|f|You can learn. Let's practice together.|تقدرين تتعلمين. هيا نتمرن معاً.
+c He plays football ___.|good;well;very|1|بعد الفعل well.
+c She is good ___ cooking.|in;at;on|1|نقول good at.
+o أنا ماهر في الطبخ|I am good at cooking
+o هي تستطيع الغناء جيداً|She can sing well
+rp You cook very well!|Thank you.|You're welcome to cook.|No, I am not cook.
+= story المباراة
+gl on=يوم; saturday=السبت; omar=عمر; plays=يلعب; football=كرة القدم; with=مع; adam=آدم; and=و; jack=جاك; the=الـ; other=الآخر; team=الفريق; is=يكون; very=جداً; good=جيد; emma=إيما; lina=لينا; are=تكون; watching=تشاهدان; at=عند; end=النهاية; score=النتيجة; one=واحد; to=إلى; then=ثم; runs=يركض; fast=بسرعة; kicks=يركل; ball=الكرة; goal=هدف; everyone=الجميع; shouts=يصيح; his=ـه; name=اسم
+t On Saturday Omar plays football with Adam and Jack.|يوم السبت يلعب عمر مع آدم وجاك.
+t The other team is very good.|الفريق الآخر جيد جداً.
+t Emma and Lina are watching.|إيما ولينا تشاهدان.
+t At the end, the score is one to one.|في النهاية النتيجة واحد لواحد.
+t Then Omar runs fast and kicks the ball.|ثم يركض عمر بسرعة ويركل الكرة.
+t! “Goal!”|«هدف!»
+t Everyone shouts his name.|يهتف الجميع باسمه.
+q في أي يوم المباراة؟|الجمعة;السبت;الأحد|1
+q من يشاهد؟|إيما ولينا;جاك وآدم;سارة|0
+q ماذا حدث في النهاية؟|خسر الفريق;سجل عمر هدفاً;توقفت المباراة|1
+write اكتب عن هواياتك بثلاث جمل على الأقل.|I like …ing;I am good at …;I want to learn …|I like reading and swimming. I am good at cooking. I want to learn tennis.|استخدمت like مع ing;استخدمت good at أو want to;أنهيت كل جملة بنقطة

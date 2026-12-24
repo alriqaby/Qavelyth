@@ -1,0 +1,107 @@
+# الأمس
+= أين كنت؟
+goals: تتكلم عن الماضي بـ was و were; تسأل أين كان شخص; تستخدم yesterday
+w yesterday|أمس|ظرف|I was busy yesterday.|كنت مشغولاً أمس.
+w was|كان|فعل ماضٍ|He was at home.|كان في البيت.
+w were|كانوا / كنت|فعل ماضٍ|They were happy.|كانوا سعداء.
+w last|الماضي|صفة|Last week was long.|الأسبوع الماضي كان طويلاً.
+w ago|قبل (مدة)|ظرف|I was there two days ago.|كنت هناك قبل يومين.
+w tired|متعب|صفة|She was very tired.|كانت متعبة جداً.
+w happy|سعيد|صفة|We were happy to see you.|سعدنا برؤيتك.
+w sick|مريض|صفة|My son was sick.|ابني كان مريضاً.
+g was و were|ماضي am و is و are.
+e was|مع I و he و she و it.
+e were|مع you و we و they.
+r I|was|I was at work.|كنت في العمل.
+r you|were|You were late.|تأخرت.
+r she|was|She was here.|كانت هنا.
+x They was at home.|They were at home.|الجمع يأخذ were.
+x I am tired yesterday.|I was tired yesterday.|أمس ماضٍ.
+s Where were you last night?|أين كنت البارحة ليلاً؟
+s The test was easy.|كان الاختبار سهلاً.
+s We were at the park two hours ago.|كنا في الحديقة قبل ساعتين.
+hl was were
+d Jack|m|Where were you yesterday?|أين كنت أمس؟
+d Omar|m|I was at home. I was sick.|كنت في البيت. كنت مريضاً.
+d Jack|m|Are you OK now?|هل أنت بخير الآن؟
+d Omar|m|Yes, thanks. I was just tired.|نعم، شكراً. كنت متعباً فقط.
+c We ___ at the library.|was;were;are yesterday|1|مع we نقول were.
+c He ___ sick last week.|was;were;is|0|مع he في الماضي was.
+o أين كنت أمس|Where were you yesterday
+o كنت في العمل|I was at work
+rp Where were you last night?|I was at home.|I am at home.|Yes, I was.
+= لم يكن
+goals: تنفي في الماضي; تسأل بـ Was و Were; تصف حدثاً
+w party|حفلة|اسم|The party was fun.|كانت الحفلة ممتعة.
+w fun|ممتع|صفة|Was it fun?|هل كانت ممتعة؟
+w boring|ممل|صفة|The movie wasn't boring.|لم يكن الفيلم مملاً.
+w easy|سهل|صفة|The lesson was easy.|كان الدرس سهلاً.
+w difficult|صعب|صفة|The test wasn't difficult.|لم يكن الاختبار صعباً.
+w trip|رحلة|اسم|How was your trip?|كيف كانت رحلتك؟
+w born|مولود|صفة|I was born in Jeddah.|وُلدت في جدة.
+w there|هناك|ظرف|Were you there?|هل كنت هناك؟
+g wasn't · weren't · Was?|النفي بإضافة not، والسؤال بتقديم الفعل.
+e النفي|was not تختصر wasn't، و were not تختصر weren't.
+e السؤال|Was he there? و Were you there?
+r he|wasn't|He wasn't there.|لم يكن هناك.
+r they|weren't|They weren't busy.|لم يكونوا مشغولين.
+x He didn't was there.|He wasn't there.|لا نستخدم did مع be.
+x You were at the party?|Were you at the party?|السؤال يبدأ بالفعل.
+s How was the party?|كيف كانت الحفلة؟
+s I wasn't born in Riyadh.|لم أولد في الرياض.
+s Were your friends there?|هل كان أصدقاؤك هناك؟
+hl was wasn't were weren't Was Were
+d Lina|f|How was your trip?|كيف كانت رحلتك؟
+d Ali|m|It was great. It wasn't expensive.|رائعة. ولم تكن مكلفة.
+d Lina|f|Was the weather good?|هل كان الجو جيداً؟
+d Ali|m|Yes, it was sunny every day.|نعم، مشمس كل يوم.
+c ___ you at the party?|Was;Were;Did|1|مع you نقول Were.
+c The movie ___ boring. I liked it.|wasn't;weren't;didn't|0|مفرد منفي.
+o هل كان الاختبار صعباً|Was the test difficult
+o لم نكن هناك|We weren't there
+rp How was the party?|It was fun.|It is Friday.|Yes, it was party.
+= ماذا فعلت؟
+goals: تستخدم أفعالاً في الماضي; تحكي عن عطلتك; تسأل بـ Did
+w went|ذهب|فعل ماضٍ|I went to the beach.|ذهبت إلى الشاطئ.
+w saw|رأى|فعل ماضٍ|We saw a good movie.|شاهدنا فيلماً جيداً.
+w ate|أكل|فعل ماضٍ|He ate two sandwiches.|أكل شطيرتين.
+w had|كان عنده / تناول|فعل ماضٍ|I had a great day.|قضيت يوماً رائعاً.
+w visited|زار|فعل ماضٍ|She visited her family.|زارت عائلتها.
+w played|لعب|فعل ماضٍ|They played in the park.|لعبوا في الحديقة.
+w called|اتصل|فعل ماضٍ|My mother called me.|اتصلت بي أمي.
+w did|فعل|فعل ماضٍ|What did you do?|ماذا فعلت؟
+g مدخل إلى الماضي البسيط|للأفعال العادية نضيف ed، وبعضها يتغير شكله.
+e منتظمة|play تصير played، و visit تصير visited.
+e غير منتظمة|go تصير went، و see تصير saw، و eat تصير ate.
+e السؤال|Did ثم الفاعل ثم الفعل بصيغته الأصلية.
+r go|went|I went home.|ذهبت إلى البيت.
+r play|played|We played football.|لعبنا كرة القدم.
+r Did|go|Did you go?|هل ذهبت؟
+x I goed to work.|I went to work.|go فعل غير منتظم.
+x Did you saw it?|Did you see it?|بعد Did الفعل الأصلي.
+s What did you eat yesterday?|ماذا أكلت أمس؟
+s I visited my grandmother last week.|زرت جدتي الأسبوع الماضي.
+s She didn't call me.|لم تتصل بي.
+hl went saw ate had visited played called Did did didn't
+d Emma|f|What did you do on the weekend?|ماذا فعلت في العطلة؟
+d Omar|m|I went to the park with Adam.|ذهبت إلى الحديقة مع آدم.
+d Emma|f|Did you play football?|هل لعبتم كرة القدم؟
+d Omar|m|Yes, and then we ate pizza.|نعم، ثم أكلنا البيتزا.
+c Yesterday I ___ to the beach.|go;went;goed|1|ماضي go هو went.
+c Did you ___ the movie?|saw;see;seeing|1|بعد Did الفعل الأصلي.
+o ذهبت إلى البيت أمس|I went home yesterday
+o ماذا فعلت أمس|What did you do yesterday
+rp Did you have a good day?|Yes, I did.|Yes, I was.|Yes, I have.
+= story سنة جديدة من الحكاية
+gl yesterday=أمس; was=كان; omar's=لعمر; last=الأخير; day=يوم; of=من; class=الصف; emma=إيما; gave=أعطت; him=ـه; a=أداة; book=كتاب; he=هو; remembered=تذكر; his=ـه; first=أول; week=أسبوع; in=في; boston=بوسطن; then=آنذاك; everything=كل شيء; new=جديد; and=و; difficult=صعب; now=الآن; has=عنده; friends=أصدقاء; job=وظيفة; home=بيت; you=أنت; were=كنت; very=جداً; quiet=هادئ; says=تقول; i=أنا; am=أكون; not=لست; quiet.=هادئ; ready=جاهز; for=لـ; next=التالي; level=المستوى; the=الـ
+t Yesterday was Omar's last day of class.|أمس كان آخر يوم في صف عمر.
+t Emma gave him a book.|أعطته إيما كتاباً.
+t He remembered his first week in Boston.|تذكر أسبوعه الأول في بوسطن.
+t Then everything was new and difficult.|آنذاك كان كل شيء جديداً وصعباً.
+t Now he has friends, a job and a home.|الآن عنده أصدقاء ووظيفة وبيت.
+t “You were very quiet,” Emma says.|تقول إيما: «كنت هادئاً جداً».
+t! “Now I am ready for the next level.”|«الآن أنا جاهز للمستوى التالي».
+q ماذا أعطته إيما؟|هاتفاً;كتاباً;سترة|1
+q كيف كان أسبوعه الأول؟|سهلاً;صعباً;مملاً|1
+q ماذا عنده الآن؟|أصدقاء ووظيفة وبيت;سيارة;لا شيء|0
+write احكِ عن يومك أمس بثلاث جمل على الأقل.|Yesterday I was …;I went …;I didn't …|Yesterday I was busy. I went to work. I didn't watch TV.|استخدمت was أو were;استخدمت فعلاً في الماضي;بدأت كل جملة بحرف كبير

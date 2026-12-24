@@ -1,0 +1,105 @@
+# الملابس
+= ماذا ألبس؟
+goals: تسمّي الملابس; تصف اللون; ترتب الصفة قبل الاسم
+w shirt|قميص|اسم|This is a white shirt.|هذا قميص أبيض.
+w shoes|حذاء|اسم جمع|My shoes are black.|حذائي أسود.
+w dress|فستان|اسم|She has a red dress.|عندها فستان أحمر.
+w jacket|سترة|اسم|Take your jacket.|خذ سترتك.
+w hat|قبعة|اسم|His hat is blue.|قبعته زرقاء.
+w white|أبيض|لون|The wall is white.|الجدار أبيض.
+w black|أسود|لون|I like black coffee.|أحب القهوة السوداء.
+w blue|أزرق|لون|The sky is blue.|السماء زرقاء.
+g الصفة قبل الاسم|في الإنجليزية تأتي الصفة قبل الموصوف، عكس العربية.
+e الترتيب|a ثم الصفة ثم الاسم: a blue shirt.
+e لا تُجمع الصفة|نقول blue shoes، والصفة كما هي مع المفرد والجمع.
+r blue|shirt|I want a blue shirt.|أريد قميصاً أزرق.
+r black|shoes|I want black shoes.|أريد حذاء أسود.
+x a shirt blue|a blue shirt|الصفة قبل الاسم.
+x whites shoes|white shoes|الصفة لا تُجمع.
+s She has a black jacket.|عندها سترة سوداء.
+s These are new shoes.|هذا حذاء جديد.
+s What color is your dress?|ما لون فستانك؟
+hl blue black white red new
+d Lina|f|What color is your new jacket?|ما لون سترتك الجديدة؟
+d Adam|m|It is dark blue.|أزرق غامق.
+d Lina|f|And your shoes?|وحذاؤك؟
+d Adam|m|They are white.|أبيض.
+c He has a ___.|shirt white;white shirt;whites shirt|1|الصفة قبل الاسم.
+c My shoes ___ black.|is;are;am|1|shoes جمع.
+o عندها فستان أزرق|She has a blue dress
+o قبعتي سوداء|My hat is black
+rp What color is your car?|It is white.|It is a car.|Yes, it is.
+= ماذا تلبس الآن؟
+goals: تصف ما يحدث الآن; تستخدم am و is و are مع ing; تفرق بين العادة والآن
+w wear|يلبس|فعل|He is wearing a hat.|هو لابس قبعة.
+w wait|ينتظر|فعل|I am waiting for the bus.|أنا أنتظر الحافلة.
+w sit|يجلس|فعل|She is sitting on a chair.|هي جالسة على كرسي.
+w stand|يقف|فعل|The man is standing.|الرجل واقف.
+w talk|يتحدث|فعل|They are talking now.|هم يتحدثون الآن.
+w carry|يحمل|فعل|She is carrying a bag.|هي تحمل حقيبة.
+w bag|حقيبة|اسم|My bag is heavy.|حقيبتي ثقيلة.
+w glasses|نظارة|اسم جمع|He wears glasses.|هو يلبس نظارة.
+g المضارع المستمر|لما يحدث الآن: فعل be ثم الفعل مع ing.
+e التكوين|I am waiting. She is sitting. They are talking.
+e تغييرات الإملاء|sit تصير sitting بتكرار الحرف الأخير.
+r I|am wearing|I am wearing a jacket.|أنا لابس سترة.
+r she|is carrying|She is carrying a box.|هي تحمل صندوقاً.
+r they|are sitting|They are sitting here.|هم جالسون هنا.
+x He wearing a hat.|He is wearing a hat.|لا تنسَ is.
+x She is wear a dress.|She is wearing a dress.|أضف ing.
+s I am talking to my mother.|أنا أتحدث مع أمي.
+s Who is standing at the door?|من الواقف عند الباب؟
+s We are waiting for you.|نحن ننتظرك.
+hl am is are wearing waiting sitting standing talking carrying
+d Jack|m|Where is Sara?|أين سارة؟
+d Mia|f|She is sitting near the window.|هي جالسة قرب النافذة.
+d Jack|m|What is she wearing?|ماذا تلبس؟
+d Mia|f|She is wearing a red jacket.|تلبس سترة حمراء.
+c They are ___ now.|talk;talking;talks|1|بعد are نضيف ing.
+c She ___ wearing glasses.|is;are;does|0|مع she نقول is.
+o هو يلبس قميصاً أبيض|He is wearing a white shirt
+o نحن ننتظر الحافلة|We are waiting for the bus
+rp What are you doing?|I am waiting for Ali.|I wait every day.|Yes, I am.
+= هل هو مناسب؟
+goals: تسأل ماذا يفعل شخص; تقول إن المقاس مناسب أو لا; تنفي ما يحدث الآن
+w size|مقاس|اسم|What size are you?|ما مقاسك؟
+w long|طويل|صفة|This dress is too long.|هذا الفستان طويل جداً.
+w short|قصير|صفة|The pants are short.|البنطال قصير.
+w pants|بنطال|اسم جمع|I need new pants.|أحتاج بنطالاً جديداً.
+w socks|جوارب|اسم جمع|Where are my socks?|أين جواربي؟
+w try|يجرّب|فعل|Can I try it on?|ممكن أجرّبه؟
+w need|يحتاج|فعل|I need a jacket.|أحتاج سترة.
+w too|أكثر من اللازم|ظرف|It is too big.|إنه كبير زيادة.
+g السؤال والنفي في المستمر|نقدّم am أو is أو are للسؤال، ونضع not بعدها للنفي.
+e السؤال|Are you working? وللسؤال عن الفعل: What are you doing?
+e النفي|I am not sleeping.
+r Are|you|Are you waiting?|هل تنتظر؟
+r is|not|He is not sleeping.|هو ليس نائماً.
+x What you are doing?|What are you doing?|الفعل قبل الضمير.
+x I don't waiting.|I am not waiting.|النفي بـ be.
+s Is she buying a dress?|هل تشتري فستاناً؟
+s I am not wearing socks.|لست لابساً جوارب.
+s What is he doing?|ماذا يفعل؟
+hl Is Are not doing buying wearing
+d Sara|f|Can I try this dress on?|ممكن أجرّب هذا الفستان؟
+d Clerk|m|Of course. What size are you?|بالتأكيد. ما مقاسك؟
+d Sara|f|Medium. Oh, it is too long.|متوسط. أوه، إنه طويل.
+d Clerk|m|Try this one. It is shorter.|جرّبي هذا. إنه أقصر.
+c What ___ you doing?|is;are;do|1|مع you نقول are.
+c He is ___ sleeping.|no;not;don't|1|النفي بـ not.
+o ماذا تفعل الآن|What are you doing now
+o البنطال قصير جداً|The pants are too short
+rp Is the shirt OK?|No, it is too big.|Yes, I am trying.|It is Monday.
+= story المطر والسترة
+gl it=هو; is=يكون; monday=الاثنين; and=و; cold=بارد; omar=عمر; wearing=لابس; a=أداة; white=أبيض; shirt=قميص; he=هو; not=ليس; jacket=سترة; emma=إيما; waiting=تنتظر; at=عند; the=الـ; bus=حافلة; stop=موقف; are=تكون; you=أنت; yes=نعم; i=أنا; am=أكون; gives=تعطي; him=ـه; her=ـها; brother's=أخيها; old=قديم; too=زيادة; big=كبير; but=لكن; warm=دافئ; says=يقول; thank=يشكر
+t It is Monday and it is cold.|اليوم الاثنين والجو بارد.
+t Omar is wearing a white shirt.|عمر لابس قميصاً أبيض.
+t He is not wearing a jacket.|ليس لابساً سترة.
+t Emma is waiting at the bus stop.|إيما تنتظر في موقف الحافلة.
+t “Are you cold?” “Yes, I am!”|«هل تشعر بالبرد؟» «نعم!»
+t Emma gives him her brother's old jacket.|تعطيه إيما سترة أخيها القديمة.
+t! “It is too big, but it is warm,” Omar says. “Thank you.”|يقول عمر: «كبيرة علي لكنها دافئة. شكراً».
+q ماذا كان عمر يلبس؟|سترة;قميصاً أبيض;قبعة|1
+q من أعطاه السترة؟|جاك;إيما;آدم|1
+q كيف كانت السترة؟|كبيرة ودافئة;صغيرة;جديدة|0
+write صف ما تلبسه الآن بثلاث جمل على الأقل.|I am wearing …;My … is …;I am not wearing …|I am wearing a blue shirt. My pants are black. I am not wearing a hat.|استخدمت am wearing;ذكرت لوناً قبل الاسم;أنهيت كل جملة بنقطة

@@ -54,7 +54,7 @@ private fun Choice(
 /** One question. [onAnswer] is called once, with whether the first answer was right. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun Question(q: JSONObject, audio: AudioPlayer, onAnswer: (Boolean) -> Unit) {
+fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer: (Boolean) -> Unit) {
     var result by rememberSaveable { mutableStateOf<Boolean?>(null) }
     var chosen by rememberSaveable { mutableStateOf(-1) }
     var picked by rememberSaveable { mutableStateOf(listOf<Int>()) }
@@ -74,11 +74,14 @@ fun Question(q: JSONObject, audio: AudioPlayer, onAnswer: (Boolean) -> Unit) {
             q.getJSONArray("options").strings().forEachIndexed { i, option ->
                 val answered = result != null
                 val background = when {
+                    exam && answered && i == chosen -> colors.primaryContainer
+                    exam -> colors.surface
                     answered && i == correct -> GoodBg
                     answered && i == chosen -> BadBg
                     else -> colors.surface
                 }
                 val color = when {
+                    exam -> colors.onSurface
                     answered && i == correct -> Good
                     answered && i == chosen -> Bad
                     else -> colors.onSurface
@@ -123,7 +126,7 @@ fun Question(q: JSONObject, audio: AudioPlayer, onAnswer: (Boolean) -> Unit) {
                 }
             }
         }
-        result?.let { ok ->
+        result?.takeUnless { exam }?.let { ok ->
             val right = if (q.getString("type") == "choice") {
                 q.getJSONArray("options").getString(q.getInt("answer"))
             } else {

@@ -27,7 +27,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         store = ProgressStore(applicationContext)
         audio = AudioPlayer(applicationContext)
-        val units = loadA1(this)
+        val level = loadA1(this)
+        val units = level.units
         setContent {
             AppTheme {
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
@@ -45,7 +46,8 @@ class MainActivity : ComponentActivity() {
                         BackHandler(route != "home") { goBack() }
                         val unit = parts.getOrNull(1)?.toInt()?.let { id -> units.first { it.id == id } }
                         when (parts[0]) {
-                            "units" -> UnitsScreen(units, ::goBack) { route = "unit/$it" }
+                            "units" -> UnitsScreen(units, ::goBack, { route = "exam" }) { route = "unit/$it" }
+                            "exam" -> ExamScreen(level, audio, ::goBack)
                             "unit" -> LessonsScreen(unit!!, store, ::goBack) { route = "lesson/${unit.id}/$it" }
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }

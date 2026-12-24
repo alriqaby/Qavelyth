@@ -1,0 +1,105 @@
+# التسوق
+= بكم هذا؟
+goals: تسأل عن السعر; تفهم الأرقام الكبيرة; تدفع
+w price|سعر|اسم|The price is on the bag.|السعر على الحقيبة.
+w money|مال|اسم|I don't have much money.|ليس معي مال كثير.
+w dollar|دولار|اسم|It is ten dollars.|سعره عشرة دولارات.
+w cheap|رخيص|صفة|This shirt is cheap.|هذا القميص رخيص.
+w expensive|غالٍ|صفة|That watch is expensive.|تلك الساعة غالية.
+w pay|يدفع|فعل|Can I pay by card?|ممكن أدفع بالبطاقة؟
+w cash|نقداً|اسم|I pay in cash.|أدفع نقداً.
+w fifty|خمسون|عدد|It costs fifty dollars.|يكلف خمسين دولاراً.
+g How much|للسؤال عن السعر نقول How much.
+e المفرد|How much is this?
+e الجمع|How much are these?
+r this|is|How much is this bag?|بكم هذه الحقيبة؟
+r these|are|How much are these shoes?|بكم هذا الحذاء؟
+x How much is these?|How much are these?|الجمع يأخذ are.
+x How many is this?|How much is this?|للسعر How much.
+s It is twenty dollars.|سعره عشرون دولاراً.
+s They are very expensive.|إنها غالية جداً.
+s Do you have a cheap one?|هل عندك واحد رخيص؟
+hl much is are
+d Omar|m|Excuse me, how much is this jacket?|عفواً، بكم هذه السترة؟
+d Clerk|f|It is fifty dollars.|بخمسين دولاراً.
+d Omar|m|That is expensive. Do you have a cheaper one?|غالية. عندكم أرخص؟
+d Clerk|f|This one is thirty dollars.|هذه بثلاثين دولاراً.
+c How much ___ these socks?|is;are;am|1|socks جمع.
+c It is very ___. I can't pay.|cheap;expensive;free|1|لا أستطيع الدفع لأنه غالٍ.
+o بكم هذا القميص|How much is this shirt
+o أريد الدفع نقداً|I want to pay in cash
+rp How much is it?|It is ten dollars.|It is ten o'clock.|I have ten.
+= في السوق
+goals: تسأل عن الكمية; تفرق بين much و many; تشتري خضاراً
+w many|كثير (للمعدود)|محدد|I have many books.|عندي كتب كثيرة.
+w much|كثير (لغير المعدود)|محدد|There isn't much water.|لا يوجد ماء كثير.
+w tomato|طماطم|اسم|I need three tomatoes.|أحتاج ثلاث حبات طماطم.
+w potato|بطاطس|اسم|Potatoes are cheap.|البطاطس رخيصة.
+w sugar|سكر|اسم|We don't have any sugar.|ليس عندنا سكر.
+w bottle|قارورة|اسم|A bottle of water, please.|قارورة ماء من فضلك.
+w kilo|كيلو|اسم|A kilo of rice, please.|كيلو أرز من فضلك.
+w any|أي (للنفي والسؤال)|محدد|Do you have any milk?|هل عندك حليب؟
+g how many و how much · any|نختار حسب إمكان العد.
+e how many|للمعدود الجمع: How many eggs?
+e how much|لغير المعدود: How much milk?
+e any|في النفي والسؤال بدل some.
+r many|eggs|How many eggs do you want?|كم بيضة تريد؟
+r much|sugar|How much sugar do you want?|كم من السكر تريد؟
+x How much apples?|How many apples?|التفاح يُعدّ.
+x I don't have some money.|I don't have any money.|في النفي any.
+s Are there any tomatoes?|هل توجد طماطم؟
+s We need two bottles of water.|نحتاج قارورتي ماء.
+s There isn't any bread.|لا يوجد خبز.
+hl many much any
+d Clerk|m|Can I help you?|أقدر أساعدك؟
+d Lina|f|Yes, I need some potatoes.|نعم، أحتاج بطاطس.
+d Clerk|m|How many kilos?|كم كيلو؟
+d Lina|f|Two kilos, please. Do you have any sugar?|كيلوين من فضلك. عندكم سكر؟
+c How ___ bottles do you want?|much;many;any|1|القوارير تُعدّ.
+c We don't have ___ rice.|some;any;many|1|في النفي any.
+o كم بيضة تحتاج|How many eggs do you need
+o ليس عندنا حليب|We don't have any milk
+rp Can I help you?|Yes, I need some rice.|Yes, you can't.|I am twenty.
+= أريد هذا
+goals: تطلب شيئاً في متجر; تستخدم Can I; تقبل أو ترفض بأدب
+w shop|متجر|اسم|The shop opens at nine.|يفتح المتجر التاسعة.
+w buy|يشتري|فعل|I want to buy a phone.|أريد شراء هاتف.
+w sell|يبيع|فعل|They sell fresh bread.|يبيعون خبزاً طازجاً.
+w open|مفتوح / يفتح|صفة|Is the shop open?|هل المتجر مفتوح؟
+w closed|مغلق|صفة|The bank is closed today.|البنك مغلق اليوم.
+w card|بطاقة|اسم|Here is my card.|تفضل بطاقتي.
+w change|الباقي (من المال)|اسم|Here is your change.|تفضل الباقي.
+w gift|هدية|اسم|This is a gift for my mother.|هذه هدية لأمي.
+g Can I و I'll take|عبارات جاهزة للشراء.
+e طلب الإذن|Can I ثم الفعل.
+e قرار الشراء|I'll take it أي سآخذه.
+r Can|I|Can I see that phone?|ممكن أرى ذلك الهاتف؟
+r I'll|take|I'll take this one.|سآخذ هذا.
+x Can I to pay here?|Can I pay here?|لا to بعد Can.
+x I take it now please.|I'll take it, please.|للقرار نقول I'll.
+s Can I try these?|ممكن أجرب هذه؟
+s I'm just looking, thanks.|أتفرج فقط، شكراً.
+s I'll take two, please.|سآخذ اثنين من فضلك.
+hl Can can I'll
+d Sara|f|Hello. I want to buy a gift.|مرحباً. أريد شراء هدية.
+d Clerk|m|Who is it for?|لمن هي؟
+d Sara|f|For my father. Can I see that watch?|لأبي. ممكن أرى تلك الساعة؟
+d Clerk|m|Of course. Here you are.|بالتأكيد. تفضلي.
+c Can I ___ by card?|paying;pay;to pay|1|بعد Can الفعل كما هو.
+c The shop is ___. We can't buy now.|open;closed;cheap|1|لا نستطيع الشراء لأنه مغلق.
+o سآخذ هذه الهدية|I'll take this gift
+o هل المتجر مفتوح|Is the shop open
+rp Would you like a bag?|No, thanks.|Yes, I can bag.|It is closed.
+= story هدية لأمي
+gl omar=عمر; wants=يريد; to=أن / إلى; buy=يشتري; a=أداة; gift=هدية; for=لـ; his=ـه; mother=أم; he=هو; goes=يذهب; shop=متجر; with=مع; lina=لينا; sees=يرى; beautiful=جميل; watch=ساعة يد; how=كم; much=سعر; is=يكون; it=هو; hundred=مئة; dollars=دولارات; has=معه; only=فقط; forty=أربعون; then=ثم; blue=أزرق; scarf=وشاح; thirty=ثلاثون; i'll=سوف; take=آخذ; says=يقول; her=ـها; favorite=المفضل; color=لون
+t Omar wants to buy a gift for his mother.|يريد عمر شراء هدية لأمه.
+t He goes to a shop with Lina.|يذهب إلى متجر مع لينا.
+t He sees a beautiful watch. “How much is it?”|يرى ساعة جميلة: «بكم هي؟»
+t It is a hundred dollars.|سعرها مئة دولار.
+t He has only forty dollars.|معه أربعون دولاراً فقط.
+t Then he sees a blue scarf for thirty dollars.|ثم يرى وشاحاً أزرق بثلاثين دولاراً.
+t! “I'll take it,” he says. “Blue is her favorite color.”|يقول: «سآخذه. الأزرق لونها المفضل».
+q بكم الساعة؟|ثلاثون;أربعون;مئة|2
+q ماذا اشترى؟|ساعة;وشاحاً أزرق;حقيبة|1
+q لمن الهدية؟|لأمه;للينا;لأخته|0
+write اكتب حواراً قصيراً أو ثلاث جمل عن شيء تريد شراءه.|I want to buy …;How much …?;I'll take …|I want to buy a new phone. It is not cheap. I don't have much money.|استخدمت How much أو I want to buy;ذكرت سعراً أو وصفاً;أنهيت كل جملة بعلامة ترقيم

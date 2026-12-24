@@ -1,0 +1,105 @@
+# الروتين اليومي
+= صباحي
+goals: تتكلم عما تفعله كل يوم; تستخدم المضارع البسيط; تصف صباحك
+w wake up|يستيقظ|فعل|I wake up early.|أستيقظ مبكراً.
+w get up|ينهض من السرير|فعل|I get up at six.|أنهض الساعة السادسة.
+w wash|يغسل|فعل|I wash my face.|أغسل وجهي.
+w eat|يأكل|فعل|We eat breakfast together.|نفطر معاً.
+w drink|يشرب|فعل|I drink coffee in the morning.|أشرب القهوة في الصباح.
+w breakfast|الفطور|اسم|Breakfast is ready.|الفطور جاهز.
+w morning|الصباح|اسم|Good morning, Mom.|صباح الخير يا أمي.
+w early|مبكراً|ظرف|My father gets up early.|أبي ينهض مبكراً.
+g المضارع البسيط|نستخدمه للعادات والأشياء التي تتكرر.
+e مع I و you و we و they|نستخدم الفعل كما هو دون أي إضافة.
+e لا حاجة إلى am|لا نضع am أو are قبل فعل آخر في هذا الزمن.
+r I|wake up|I wake up early.|أستيقظ مبكراً.
+r we|eat|We eat at home.|نأكل في البيت.
+r they|drink|They drink tea.|يشربون الشاي.
+x I am drink coffee every day.|I drink coffee every day.|لا تضع am قبل الفعل.
+s I wake up at six every day.|أستيقظ السادسة كل يوم.
+s We drink water in the morning.|نشرب الماء في الصباح.
+s They eat breakfast at seven.|يفطرون الساعة السابعة.
+hl wake eat drink get wash
+d Mia|f|When do you wake up?|متى تستيقظ؟
+d Omar|m|I wake up at six.|أستيقظ الساعة السادسة.
+d Mia|f|Do you eat breakfast?|هل تفطر؟
+d Omar|m|Yes. I eat eggs and drink coffee.|نعم. آكل البيض وأشرب القهوة.
+c I ___ coffee in the morning.|drinks;drink;am drink|1|مع I الفعل كما هو.
+c They ___ up early.|get;gets;getting|0|مع they دون s.
+o أنا أستيقظ مبكراً|I wake up early
+o نحن نفطر معاً|We eat breakfast together
+rp When do you get up?|I get up at seven.|I am seven.|Yes, I get.
+= يومه ويومها
+goals: تصف يوم شخص آخر; تضيف s للفعل; تتكلم عن العمل والدراسة
+w work|يعمل|فعل|He works in a hospital.|هو يعمل في مستشفى.
+w study|يدرس|فعل|She studies English.|هي تدرس الإنجليزية.
+w go|يذهب|فعل|He goes to work by car.|يذهب إلى العمل بالسيارة.
+w school|مدرسة|اسم|The school is near my house.|المدرسة قريبة من بيتي.
+w job|وظيفة|اسم|I like my job.|أحب وظيفتي.
+w bus|حافلة|اسم|She takes the bus.|هي تركب الحافلة.
+w lunch|الغداء|اسم|We have lunch at one.|نتغدى الساعة الواحدة.
+w finish|ينهي|فعل|He finishes work at four.|ينهي عمله الساعة الرابعة.
+g الفعل مع he و she|مع he و she و it نضيف s إلى آخر الفعل.
+e القاعدة العامة|work تصير works.
+e أفعال تأخذ es|go تصير goes، و finish تصير finishes، و study تصير studies.
+r he|works|He works here.|يعمل هنا.
+r she|studies|She studies at night.|تدرس ليلاً.
+r he|goes|He goes by bus.|يذهب بالحافلة.
+x She work in a school.|She works in a school.|لا تنسَ s.
+x He gos to work.|He goes to work.|go تأخذ es.
+s My sister studies at this school.|أختي تدرس في هذه المدرسة.
+s My father works every day.|أبي يعمل كل يوم.
+s She finishes at three.|تنتهي الساعة الثالثة.
+hl works studies goes finishes takes
+d Emma|f|What does your brother do?|ماذا يعمل أخوك؟
+d Ali|m|He works in a bank.|يعمل في بنك.
+d Emma|f|Does he go by car?|هل يذهب بالسيارة؟
+d Ali|m|No, he takes the bus.|لا، يركب الحافلة.
+c She ___ to school by bus.|go;goes;going|1|مع she نقول goes.
+c My brother ___ English.|study;studys;studies|2|y تتحول إلى ies.
+o هو يعمل في بنك|He works in a bank
+o هي تدرس الإنجليزية|She studies English
+rp What does your father do?|He works in a hospital.|He is fine.|Yes, he does.
+= لا أفعل
+goals: تنفي عاداتك; تسأل بـ Do و Does; تتكلم عن المساء
+w sleep|ينام|فعل|I sleep at eleven.|أنام الساعة الحادية عشرة.
+w watch|يشاهد|فعل|He watches TV at night.|يشاهد التلفاز ليلاً.
+w read|يقرأ|فعل|I read before bed.|أقرأ قبل النوم.
+w cook|يطبخ|فعل|My mother cooks dinner.|أمي تطبخ العشاء.
+w dinner|العشاء|اسم|Dinner is at eight.|العشاء الساعة الثامنة.
+w evening|المساء|اسم|I study in the evening.|أذاكر في المساء.
+w night|الليل|اسم|He works at night.|يعمل ليلاً.
+w late|متأخراً|ظرف|She goes to bed late.|تنام متأخرة.
+g don't و doesn't و Do|للنفي والسؤال في المضارع البسيط نستعين بـ do أو does.
+e النفي|don't مع I و you و we و they، و doesn't مع he و she، ثم الفعل دون s.
+e السؤال|نبدأ بـ Do أو Does ثم الفاعل ثم الفعل دون s.
+r I|don't|I don't watch TV.|لا أشاهد التلفاز.
+r he|doesn't|He doesn't cook.|لا يطبخ.
+x She doesn't cooks.|She doesn't cook.|بعد doesn't الفعل دون s.
+x You like read?|Do you like to read?|السؤال يبدأ بـ Do.
+s I don't sleep late.|لا أنام متأخراً.
+s She doesn't drink coffee.|هي لا تشرب القهوة.
+s Do you cook dinner?|هل تطبخ العشاء؟
+hl don't doesn't Do Does
+d Lina|f|Do you watch TV in the evening?|هل تشاهدين التلفاز في المساء؟
+d Sara|f|No, I don't. I read.|لا. أقرأ.
+d Lina|f|Does your brother read too?|هل يقرأ أخوك أيضاً؟
+d Sara|f|No, he doesn't. He sleeps early.|لا. ينام مبكراً.
+c He ___ like coffee.|don't;doesn't;isn't|1|مع he نقول doesn't.
+c ___ you cook?|Do;Does;Are|0|مع you نقول Do.
+o أنا لا أنام متأخراً|I don't sleep late
+o هل تطبخ العشاء|Do you cook dinner
+rp Do you watch TV?|No, I don't.|No, I'm not.|No, he doesn't.
+= story أول أسبوع
+gl every=كل; day=يوم; omar=عمر; wakes=يستيقظ; up=(مع wakes) ينهض; at=عند; six=السادسة; he=هو; drinks=يشرب; coffee=قهوة; and=و; takes=يركب; the=الـ; bus=حافلة; to=إلى; school=مدرسة; studies=يدرس; english=الإنجليزية; in=في; morning=صباح; afternoon=بعد الظهر; works=يعمل; a=أداة; small=صغير; café=مقهى; cafe=مقهى; his=ـه; boss=مدير; is=يكون; jack=جاك (اسم); night=الليل; tired=متعب; but=لكن; happy=سعيد; doesn't=لا; sleep=ينام; late=متأخراً
+t Omar wakes up at six every day.|يستيقظ عمر السادسة كل يوم.
+t He drinks coffee and takes the bus to school.|يشرب القهوة ويركب الحافلة إلى المدرسة.
+t He studies English in the morning.|يدرس الإنجليزية في الصباح.
+t In the afternoon he works in a small cafe.|بعد الظهر يعمل في مقهى صغير.
+t His boss is Jack.|مديره جاك.
+t At night he is tired but happy.|في الليل يكون متعباً لكنه سعيد.
+t He doesn't sleep late.|لا ينام متأخراً.
+q متى يستيقظ عمر؟|الخامسة;السادسة;السابعة|1
+q أين يعمل؟|في مقهى;في بنك;في مدرسة|0
+q كيف يذهب إلى المدرسة؟|بالسيارة;بالحافلة;مشياً|1
+write اكتب عن يومك بثلاث جمل على الأقل.|I wake up …;I eat …;I don't …|I wake up at seven. I drink tea and go to work. I don't sleep late.|استخدمت أفعال المضارع البسيط;لم أضع am قبل الفعل;بدأت كل جملة بحرف كبير

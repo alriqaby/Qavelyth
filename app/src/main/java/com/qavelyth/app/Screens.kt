@@ -14,12 +14,14 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -59,6 +61,8 @@ private fun LockBadge() = Badge(MaterialTheme.colorScheme.outlineVariant) {
 
 @Composable
 fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit) = Page {
+    val context = LocalContext.current
+    val passed = remember { examStore(context).getBoolean("passed", false) }
     Row(
         Modifier
             .fillMaxWidth()
@@ -99,12 +103,13 @@ fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit
         )
     }
     listOf("A2" to "أساسي", "B1" to "متوسط", "B2" to "فوق المتوسط").forEach { (level, name) ->
-        Entry("$level · $name", "يُفتح بعد اختبار المستوى السابق", Modifier.testTag("level_$level"), null) { LockBadge() }
+        val note = if (level == "A2" && passed) "نجحت في اختبار A1 · محتوى A2 قيد الإعداد" else "يُفتح بعد اختبار المستوى السابق"
+        Entry("$level · $name", note, Modifier.testTag("level_$level"), null) { LockBadge() }
     }
 }
 
 @Composable
-fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, open: (Int) -> Unit) = Page("وحدات A1", back) {
+fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, exam: () -> Unit, open: (Int) -> Unit) = Page("وحدات A1", back) {
     units.forEach { unit ->
         val ready = unit.lessons.isNotEmpty()
         Entry(
@@ -114,6 +119,7 @@ fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, open: (Int) -> Unit) 
             if (ready) ({ open(unit.id) }) else null,
         ) { LabelBadge("${unit.id}", ready) }
     }
+    Entry("اختبار مستوى A1", "النجاح فيه يفتح المستوى التالي", Modifier.testTag("exam"), exam) { LabelBadge("✓", true) }
 }
 
 @Composable

@@ -1,0 +1,107 @@
+# المنزل
+= غرف البيت
+goals: تسمّي غرف البيت; تقول ماذا يوجد فيه; تصف بيتك
+w house|بيت|اسم|Our house is new.|بيتنا جديد.
+w room|غرفة|اسم|My room is small.|غرفتي صغيرة.
+w kitchen|مطبخ|اسم|The kitchen is clean.|المطبخ نظيف.
+w bedroom|غرفة النوم|اسم|There are three bedrooms.|توجد ثلاث غرف نوم.
+w bathroom|دورة المياه|اسم|Where is the bathroom?|أين دورة المياه؟
+w door|باب|اسم|The door is open.|الباب مفتوح.
+w window|نافذة|اسم|There is a big window.|توجد نافذة كبيرة.
+w clean|نظيف|صفة|Her room is clean.|غرفتها نظيفة.
+g there is و there are|لنقول «يوجد» نستخدم there is للمفرد و there are للجمع.
+e المفرد|مع شيء واحد: There is ثم a ثم الاسم.
+e الجمع|مع أكثر من شيء: There are ثم العدد أو some ثم الاسم مع s.
+r there|is|There is a window.|توجد نافذة.
+r there|are|There are two doors.|يوجد بابان.
+x There is two rooms.|There are two rooms.|الجمع يأخذ are.
+x Have a kitchen in the house.|There is a kitchen in the house.|كلمة «يوجد» لا تترجم بـ have.
+s There is a bathroom here.|توجد دورة مياه هنا.
+s There are five rooms.|توجد خمس غرف.
+s Is there a window?|هل توجد نافذة؟
+hl is are There there
+d Sara|f|Is your new house big?|هل بيتكم الجديد كبير؟
+d Ali|m|Yes. There are three bedrooms.|نعم. فيه ثلاث غرف نوم.
+d Sara|f|Is there a garden?|هل توجد حديقة؟
+d Ali|m|No, but there is a big kitchen.|لا، لكن يوجد مطبخ كبير.
+c There ___ a bed in my room.|is;are;have|0|شيء واحد فنقول is.
+c There ___ two windows.|is;are;has|1|جمع فنقول are.
+o يوجد مطبخ كبير|There is a big kitchen
+o توجد ثلاث غرف|There are three rooms
+rp Is there a bathroom here?|Yes, there is.|Yes, it has.|No, I am not.
+= أين الأشياء؟
+goals: تسمّي أثاث البيت; تقول أين الشيء; تسأل Where is
+w bed|سرير|اسم|The cat is on the bed.|القطة على السرير.
+w table|طاولة|اسم|The keys are on the table.|المفاتيح على الطاولة.
+w chair|كرسي|اسم|The bag is under the chair.|الحقيبة تحت الكرسي.
+w sofa|أريكة|اسم|He is on the sofa.|هو على الأريكة.
+w key|مفتاح|اسم|Where is my key?|أين مفتاحي؟
+w box|صندوق|اسم|The book is in the box.|الكتاب في الصندوق.
+w under|تحت|حرف جر|The shoes are under the bed.|الحذاء تحت السرير.
+w behind|خلف|حرف جر|The box is behind the door.|الصندوق خلف الباب.
+g in · on · under · behind|هذه كلمات تحدد مكان الشيء.
+e in و on|in تعني «داخل»، و on تعني «فوق» سطح يلامسه.
+e السؤال|نقول Where is للمفرد و Where are للجمع.
+r key|in|The key is in the box.|المفتاح في الصندوق.
+r key|on|The key is on the table.|المفتاح على الطاولة.
+r key|under|The key is under the chair.|المفتاح تحت الكرسي.
+x The book is in the table.|The book is on the table.|فوق السطح نقول on.
+x Where is my keys?|Where are my keys?|الجمع يأخذ are.
+s Where are the chairs?|أين الكراسي؟
+s Your bag is behind the sofa.|حقيبتك خلف الأريكة.
+s My phone is in my room.|هاتفي في غرفتي.
+hl in on under behind
+d Omar|m|Where is my key?|أين مفتاحي؟
+d Lina|f|Is it on the table?|هل هو على الطاولة؟
+d Omar|m|No, it is not.|لا.
+d Lina|f|Look! It is under the sofa.|انظر! إنه تحت الأريكة.
+c The book is ___ the box.|on;in;at|1|داخل الصندوق: in.
+c Where ___ the keys?|is;are;am|1|المفاتيح جمع.
+o المفتاح تحت السرير|The key is under the bed
+o أين هاتفي|Where is my phone
+rp Where is the chair?|It is behind the door.|Yes, it is a chair.|I am at home.
+= هذا وذلك
+goals: تشير إلى القريب والبعيد; تستخدم الجمع these و those; تسمّي أشياء البيت
+w that|ذلك|اسم إشارة|That is my house.|ذلك بيتي.
+w these|هؤلاء / هذه|اسم إشارة|These are my books.|هذه كتبي.
+w those|أولئك / تلك|اسم إشارة|Those are your shoes.|تلك أحذيتك.
+w lamp|مصباح|اسم|This lamp is new.|هذا المصباح جديد.
+w garden|حديقة|اسم|The garden is beautiful.|الحديقة جميلة.
+w car|سيارة|اسم|That car is old.|تلك السيارة قديمة.
+w beautiful|جميل|صفة|What a beautiful room!|يا لها من غرفة جميلة!
+w here|هنا|ظرف|Come here, please.|تعال هنا من فضلك.
+g this · that · these · those|نختار الكلمة حسب القرب والعدد.
+e القريب|this للمفرد، و these للجمع.
+e البعيد|that للمفرد، و those للجمع.
+r one|this|This is a lamp.|هذا مصباح.
+r two|these|These are lamps.|هذه مصابيح.
+r one|that|That is a car.|تلك سيارة.
+r two|those|Those are cars.|تلك سيارات.
+x This are my keys.|These are my keys.|الجمع القريب these.
+x Those is a garden.|That is a garden.|المفرد البعيد that.
+s Is that your car?|هل تلك سيارتك؟
+s These chairs are new.|هذه الكراسي جديدة.
+s Those windows are clean.|تلك النوافذ نظيفة.
+hl this that these those This That These Those
+d Emma|f|Is this your room?|هل هذه غرفتك؟
+d Adam|m|No, that is my room over there.|لا، تلك غرفتي هناك.
+d Emma|f|And are these your books?|وهل هذه كتبك؟
+d Adam|m|Yes, they are.|نعم.
+c ___ are my shoes.|This;These;That|1|shoes جمع.
+c ___ is my car over there.|That;Those;These|0|مفرد بعيد.
+o هذه مفاتيحي|These are my keys
+o تلك حديقة جميلة|That is a beautiful garden
+rp Are those your books?|Yes, they are.|Yes, it is.|I like books.
+= story الشقة الجديدة
+gl adam=آدم (اسم); shows=يُري; omar=عمر; a=أداة; small=صغير; apartment=شقة; there=يوجد; is=يكون; one=واحد; bedroom=غرفة نوم; and=و; kitchen=مطبخ; window=نافذة; big=كبير; you=أنت; can=تستطيع; see=ترى; the=الـ; river=النهر; from=من; here=هنا; likes=يحب; it=هو; very=جداً; much=كثيراً; where=أين; key=مفتاح; on=على; table=طاولة; says=يقول; now=الآن; has=عنده; home=بيت
+t Adam shows Omar a small apartment.|آدم يُري عمر شقة صغيرة.
+t There is one bedroom and a kitchen.|فيها غرفة نوم واحدة ومطبخ.
+t The window is big.|النافذة كبيرة.
+t You can see the river from here.|تستطيع أن ترى النهر من هنا.
+t Omar likes it very much.|عمر يحبها كثيراً.
+t! “The key is on the table,” Adam says.|يقول آدم: «المفتاح على الطاولة».
+t Now Omar has a home.|الآن صار لعمر بيت.
+q كم غرفة نوم في الشقة؟|واحدة;اثنتان;ثلاث|0
+q ماذا يرى من النافذة؟|البحر;النهر;الحديقة|1
+q أين المفتاح؟|تحت السرير;على الطاولة;في الصندوق|1
+write صف غرفتك بثلاث جمل على الأقل: ماذا يوجد فيها وأين.|There is …;There are …;My … is on …|There is a bed in my room. There are two windows. My lamp is on the table.|استخدمت there is أو there are;استخدمت in أو on أو under;أنهيت كل جملة بنقطة
