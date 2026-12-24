@@ -2,7 +2,7 @@
 
 Only new or changed sentences are generated: manifest.json remembers what each file was made from.
 """
-import json, pathlib, re, subprocess, sys, tempfile
+import base64, json, pathlib, re, subprocess, sys, tempfile
 import numpy as np
 import soundfile as sf
 from kokoro import KPipeline
@@ -12,6 +12,9 @@ from content import load
 NAMES = {"Sara": "sˈɛɹə", "Omar": "ˈOmˌɑɹ", "Jeddah": "ʤˈɛdə", "Riyadh": "ɹijˈɑd",
          "Lina": "lˈinə", "Ali": "ˈɑli"}
 SPEED = 0.95
+# Single words whose vowel came out wrong with the usual voice. With af_heart "you" ended in an open
+# "a" sound; these versions were chosen by measuring the formants of many candidates.
+OVERRIDES = {"you": ("am_michael", "you!"), "two": ("am_michael", "two!")}
 
 out = pathlib.Path(sys.argv[1])
 out.mkdir(parents=True, exist_ok=True)
@@ -43,7 +46,7 @@ def save(audio, path):
 
 clips, problems, made = load(), [], 0
 for clip_id, (text, voice) in clips.items():
-    text = spoken(text)
+    voice, text = OVERRIDES.get(text.lower(), (voice, spoken(text)))
     signature = f"{voice}|{SPEED}|{text}"
     target = out / f"{clip_id}.ogg"
     if target.exists() and manifest.get(clip_id) == signature:
@@ -63,26 +66,10 @@ for stale in out.glob("*.ogg"):
         stale.unlink()
 manifest_path.write_text(json.dumps({k: v for k, v in manifest.items() if k in clips}))
 print(f"generated {made}, kept {len(clips) - made - len(problems)}")
+# Print the overridden words so the shipped files can be measured again.
+for clip_id, (text, _) in clips.items():
+    if text.lower() in OVERRIDES:
+        data = base64.b64encode((out / f"{clip_id}.ogg").read_bytes()).decode()
+        print(f"SAMPLE {text.lower()}-{clip_id} {data}")
 assert not problems, f"no pronunciation for: {problems}"
 
-
-def cut_from_carrier(word, voice):
-    """The word cut out of a short sentence, using the model's own word timings."""
-    for result in pipeline(f"Now say {word}.", voice=voice, speed=SPEED):
-        for token in result.tokens:
-            if token.text == word and token.start_ts is not None:
-                audio = result.audio.numpy()
-                return audio[int(token.start_ts * 24000): int(token.end_ts * 24000) + 2400]
-    raise AssertionError(f"word not found: {word}")
-
-
-# Alternatives for one word the learner reported, printed so that they can be listened to and compared.
-samples = {"a": synthesize("you.", "af_heart"),
-           "b": synthesize("[you](/ju/).", "af_heart"),
-           "c": cut_from_carrier("you", "af_heart")}
-with tempfile.TemporaryDirectory() as folder:
-    for name, audio in samples.items():
-        path = pathlib.Path(folder) / f"{name}.ogg"
-        save(audio, path)
-        import base64
-        print(f"SAMPLE you_{name} {base64.b64encode(path.read_bytes()).decode()}")
