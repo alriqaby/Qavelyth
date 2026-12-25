@@ -81,7 +81,7 @@ s I don't sleep late.|لا أنام متأخراً.
 s She doesn't drink coffee.|هي لا تشرب القهوة.
 s Do you cook dinner?|هل تطبخ العشاء؟
 hl don't doesn't Do Does
-d Ben|m|Do you watch TV in the evening?|هل تشاهد التلفاز في المساء؟
+d Ben|m|Do you watch TV in the evening?|هل تشاهدين التلفاز في المساء؟
 d Sara|f|No, I don't. I read.|لا. أقرأ.
 d Ben|m|Does your brother read too?|هل يقرأ أخوك أيضاً؟
 d Sara|f|No, he doesn't. He sleeps early.|لا. ينام مبكراً.
