@@ -78,26 +78,26 @@
          "audio": "w_nice",
          "en": "nice",
          "ar": "لطيف",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "x_nice",
           "en": "Nice to meet you.",
           "ar": "تشرفت بمعرفتك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "w_goodbye",
          "en": "goodbye",
          "ar": "مع السلامة",
-         "voice": "female",
+         "voice": "male",
          "pos": "تحية",
          "example": {
           "audio": "x_goodbye",
           "en": "Goodbye, Omar!",
           "ar": "مع السلامة يا عمر!",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -116,13 +116,13 @@
          "audio": "g_2",
          "en": "I'm from Jeddah.",
          "ar": "أنا من جدة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "g_3",
          "en": "You are my friend.",
          "ar": "أنتَ صديقي.",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "intro": "العربية تقول «أنا سارة» بلا فعل، لكن الإنجليزية تحتاج فعلاً بين الضمير والاسم.",
@@ -190,15 +190,15 @@
        "lines": [
         {
          "audio": "d_1",
-         "en": "Hello! My name is Sara.",
-         "ar": "مرحباً! اسمي سارة.",
-         "voice": "female",
-         "speaker": "Sara"
+         "en": "Hello! My name is Sam.",
+         "ar": "مرحباً! اسمي سام.",
+         "voice": "male",
+         "speaker": "Sam"
         },
         {
          "audio": "d_2",
-         "en": "Hi, Sara. I'm Omar.",
-         "ar": "أهلاً يا سارة. أنا عمر.",
+         "en": "Hi, Sam. I'm Omar.",
+         "ar": "أهلاً يا سام. أنا عمر.",
          "voice": "male",
          "speaker": "Omar"
         },
@@ -206,8 +206,8 @@
          "audio": "d_3",
          "en": "Nice to meet you, Omar.",
          "ar": "تشرفت بمعرفتك يا عمر.",
-         "voice": "female",
-         "speaker": "Sara"
+         "voice": "male",
+         "speaker": "Sam"
         },
         {
          "audio": "d_4",
@@ -303,7 +303,7 @@
          "why": "",
          "audio": "q_2",
          "en": "Nice to meet you.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "choice",
@@ -380,13 +380,13 @@
          "audio": "l2w3",
          "en": "country",
          "ar": "دولة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "l2x3",
           "en": "Japan is a country.",
           "ar": "اليابان دولة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -419,13 +419,13 @@
          "audio": "l2w6",
          "en": "friend",
          "ar": "صديق",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "l2x6",
           "en": "Ali is my friend.",
           "ar": "علي صديقي.",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -509,13 +509,13 @@
          "audio": "l2g1",
          "en": "Where are you from?",
          "ar": "من أين أنت؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "l2g2",
          "en": "Where is she from?",
          "ar": "من أين هي؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "l2g3",
@@ -533,8 +533,8 @@
          "audio": "l2d1",
          "en": "Hi! Where are you from?",
          "ar": "أهلاً! من أين أنت؟",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "l2d2",
@@ -547,8 +547,8 @@
          "audio": "l2d3",
          "en": "I'm from Jeddah.",
          "ar": "أنا من جدة.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "l2d4",
@@ -561,8 +561,8 @@
          "audio": "l2d5",
          "en": "No. She is from Boston.",
          "ar": "لا. هي من بوسطن.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         }
        ]
       },
@@ -605,7 +605,7 @@
          "why": "",
          "audio": "l2q1",
          "en": "Where are you from?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -731,13 +731,13 @@
          "audio": "l3w3",
          "en": "not",
          "ar": "ليس",
-         "voice": "female",
+         "voice": "male",
          "pos": "أداة نفي",
          "example": {
           "audio": "l3x3",
           "en": "I am not from Boston.",
           "ar": "أنا لست من بوسطن.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -770,13 +770,13 @@
          "audio": "l3w6",
          "en": "new",
          "ar": "جديد",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "l3x6",
           "en": "I am new here.",
           "ar": "أنا جديد هنا.",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -866,13 +866,13 @@
          "audio": "l3g1",
          "en": "Are you a student?",
          "ar": "هل أنت طالب؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "l3g2",
          "en": "Yes, I am.",
          "ar": "نعم.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "l3g3",
@@ -890,8 +890,8 @@
          "audio": "l3d1",
          "en": "Are you a new student?",
          "ar": "هل أنت طالب جديد؟",
-         "voice": "female",
-         "speaker": "Sara"
+         "voice": "male",
+         "speaker": "Sam"
         },
         {
          "audio": "l3d2",
@@ -903,9 +903,9 @@
         {
          "audio": "l3d3",
          "en": "No, I'm not. I'm a teacher.",
-         "ar": "لا. أنا معلّمة.",
-         "voice": "female",
-         "speaker": "Sara"
+         "ar": "لا. أنا معلّم.",
+         "voice": "male",
+         "speaker": "Sam"
         },
         {
          "audio": "l3d4",
@@ -1004,7 +1004,7 @@
          "why": "",
          "audio": "l3q2",
          "en": "Are you a student?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "choice",
@@ -1083,13 +1083,13 @@
          "audio": "l4w3",
          "en": "your",
          "ar": "ـكَ / ـكِ",
-         "voice": "female",
+         "voice": "male",
          "pos": "ملكية",
          "example": {
           "audio": "l4x3",
           "en": "What is your name?",
           "ar": "ما اسمك؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -1122,13 +1122,13 @@
          "audio": "l4w6",
          "en": "classmate",
          "ar": "زميل الصف",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "l4x6",
           "en": "She is my classmate.",
           "ar": "هي زميلتي في الصف.",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -1458,7 +1458,7 @@
          "audio": "s7",
          "en": "“Where are you from, Omar?”",
          "ar": "«من أين أنت يا عمر؟»",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "s8",
@@ -1602,7 +1602,7 @@
          "why": "",
          "audio": "u1q1",
          "en": "Where are you from?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "choice",
@@ -1706,26 +1706,26 @@
          "audio": "u2l1w3",
          "en": "brother",
          "ar": "أخ",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u2l1x3",
           "en": "I have one brother.",
           "ar": "عندي أخ واحد.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u2l1w4",
          "en": "sister",
          "ar": "أخت",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u2l1x4",
           "en": "She has two sisters.",
           "ar": "عندها أختان.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -1745,13 +1745,13 @@
          "audio": "u2l1w6",
          "en": "family",
          "ar": "عائلة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u2l1x6",
           "en": "We have a big family.",
           "ar": "عندنا عائلة كبيرة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -1839,13 +1839,13 @@
          "audio": "u2l1g2",
          "en": "He has a big family.",
          "ar": "عنده عائلة كبيرة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u2l1g3",
          "en": "Do you have a brother?",
          "ar": "هل عندك أخ؟",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -1861,8 +1861,8 @@
          "audio": "u2l1d1",
          "en": "Do you have a big family?",
          "ar": "هل عندك عائلة كبيرة؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u2l1d2",
@@ -1875,8 +1875,8 @@
          "audio": "u2l1d3",
          "en": "Are your parents in Boston?",
          "ar": "هل والداك في بوسطن؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u2l1d4",
@@ -1926,7 +1926,7 @@
          "why": "",
          "audio": "u2l1d1",
          "en": "Do you have a big family?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -1997,7 +1997,7 @@
          "why": "",
          "audio": "u2l1d3",
          "en": "Are your parents in Boston?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -2063,13 +2063,13 @@
          "audio": "u2l2w3",
          "en": "son",
          "ar": "ابن",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u2l2x3",
           "en": "Their son is five.",
           "ar": "ابنهم عمره خمس سنوات.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -2102,13 +2102,13 @@
          "audio": "u2l2w6",
          "en": "wife",
          "ar": "زوجة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u2l2x6",
           "en": "His wife is from Riyadh.",
           "ar": "زوجته من الرياض.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -2185,7 +2185,7 @@
          "audio": "u2l2g2",
          "en": "My brother's name is Adam.",
          "ar": "اسم أخي آدم.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u2l2g3",
@@ -2408,13 +2408,13 @@
          "audio": "u2l3w3",
          "en": "three",
          "ar": "ثلاثة",
-         "voice": "female",
+         "voice": "male",
          "pos": "عدد",
          "example": {
           "audio": "u2l3x3",
           "en": "We are three brothers.",
           "ar": "نحن ثلاثة إخوة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -2447,13 +2447,13 @@
          "audio": "u2l3w6",
          "en": "twelve",
          "ar": "اثنا عشر",
-         "voice": "female",
+         "voice": "male",
          "pos": "عدد",
          "example": {
           "audio": "u2l3x6",
           "en": "Adam is twelve.",
           "ar": "آدم عمره اثنتا عشرة سنة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -2541,7 +2541,7 @@
          "audio": "u2l3g2",
          "en": "She is three years old.",
          "ar": "عمرها ثلاث سنوات.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u2l3g3",
@@ -2565,8 +2565,8 @@
          "audio": "u2l3d1",
          "en": "How old is your brother?",
          "ar": "كم عمر أخيك؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u2l3d2",
@@ -2579,8 +2579,8 @@
          "audio": "u2l3d3",
          "en": "And how old are you?",
          "ar": "وأنت كم عمرك؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u2l3d4",
@@ -2701,7 +2701,7 @@
          "why": "",
          "audio": "u2l3d1",
          "en": "How old is your brother?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -3027,13 +3027,13 @@
          "audio": "u3l1w3",
          "en": "kitchen",
          "ar": "مطبخ",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u3l1x3",
           "en": "The kitchen is clean.",
           "ar": "المطبخ نظيف.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3066,13 +3066,13 @@
          "audio": "u3l1w6",
          "en": "door",
          "ar": "باب",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u3l1x6",
           "en": "The door is open.",
           "ar": "الباب مفتوح.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3154,7 +3154,7 @@
          "audio": "u3l1g2",
          "en": "There are five rooms.",
          "ar": "توجد خمس غرف.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u3l1g3",
@@ -3380,13 +3380,13 @@
          "audio": "u3l2w3",
          "en": "chair",
          "ar": "كرسي",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u3l2x3",
           "en": "The bag is under the chair.",
           "ar": "الحقيبة تحت الكرسي.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3419,13 +3419,13 @@
          "audio": "u3l2w6",
          "en": "box",
          "ar": "صندوق",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u3l2x6",
           "en": "The book is in the box.",
           "ar": "الكتاب في الصندوق.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3513,7 +3513,7 @@
          "audio": "u3l2g2",
          "en": "Your bag is behind the sofa.",
          "ar": "حقيبتك خلف الأريكة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u3l2g3",
@@ -3739,13 +3739,13 @@
          "audio": "u3l3w3",
          "en": "those",
          "ar": "أولئك / تلك",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم إشارة",
          "example": {
           "audio": "u3l3x3",
           "en": "Those are your shoes.",
           "ar": "تلك أحذيتك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3778,13 +3778,13 @@
          "audio": "u3l3w6",
          "en": "car",
          "ar": "سيارة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u3l3x6",
           "en": "That car is old.",
           "ar": "تلك السيارة قديمة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -3878,7 +3878,7 @@
          "audio": "u3l3g2",
          "en": "These chairs are new.",
          "ar": "هذه الكراسي جديدة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u3l3g3",
@@ -4092,7 +4092,7 @@
          "audio": "u3s4",
          "en": "You can see the river from here.",
          "ar": "تستطيع أن ترى النهر من هنا.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u3s5",
@@ -4370,13 +4370,13 @@
          "audio": "u4l1w3",
          "en": "wash",
          "ar": "يغسل",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u4l1x3",
           "en": "I wash my face.",
           "ar": "أغسل وجهي.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -4409,13 +4409,13 @@
          "audio": "u4l1w6",
          "en": "breakfast",
          "ar": "الفطور",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u4l1x6",
           "en": "Breakfast is ready.",
           "ar": "الفطور جاهز.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -4498,7 +4498,7 @@
          "audio": "u4l1g2",
          "en": "We drink water in the morning.",
          "ar": "نشرب الماء في الصباح.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u4l1g3",
@@ -4523,8 +4523,8 @@
          "audio": "u4l1d1",
          "en": "When do you wake up?",
          "ar": "متى تستيقظ؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u4l1d2",
@@ -4537,8 +4537,8 @@
          "audio": "u4l1d3",
          "en": "Do you eat breakfast?",
          "ar": "هل تفطر؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u4l1d4",
@@ -4588,7 +4588,7 @@
          "why": "",
          "audio": "u4l1d3",
          "en": "Do you eat breakfast?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -4659,7 +4659,7 @@
          "why": "",
          "audio": "u4l1d1",
          "en": "When do you wake up?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -4725,13 +4725,13 @@
          "audio": "u4l2w3",
          "en": "go",
          "ar": "يذهب",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u4l2x3",
           "en": "He goes to work by car.",
           "ar": "يذهب إلى العمل بالسيارة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -4764,13 +4764,13 @@
          "audio": "u4l2w6",
          "en": "bus",
          "ar": "حافلة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u4l2x6",
           "en": "She takes the bus.",
           "ar": "هي تركب الحافلة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -4858,7 +4858,7 @@
          "audio": "u4l2g2",
          "en": "My father works every day.",
          "ar": "أبي يعمل كل يوم.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u4l2g3",
@@ -5085,13 +5085,13 @@
          "audio": "u4l3w3",
          "en": "read",
          "ar": "يقرأ",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u4l3x3",
           "en": "I read before bed.",
           "ar": "أقرأ قبل النوم.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -5124,13 +5124,13 @@
          "audio": "u4l3w6",
          "en": "evening",
          "ar": "المساء",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u4l3x6",
           "en": "I study in the evening.",
           "ar": "أذاكر في المساء.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -5212,13 +5212,13 @@
          "audio": "u4l3g2",
          "en": "She doesn't drink coffee.",
          "ar": "هي لا تشرب القهوة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u4l3g3",
          "en": "Do you cook dinner?",
          "ar": "هل تطبخ العشاء؟",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -5235,9 +5235,9 @@
         {
          "audio": "u4l3d1",
          "en": "Do you watch TV in the evening?",
-         "ar": "هل تشاهدين التلفاز في المساء؟",
-         "voice": "female",
-         "speaker": "Lina"
+         "ar": "هل تشاهد التلفاز في المساء؟",
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "u4l3d2",
@@ -5250,8 +5250,8 @@
          "audio": "u4l3d3",
          "en": "Does your brother read too?",
          "ar": "هل يقرأ أخوك أيضاً؟",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "u4l3d4",
@@ -5366,7 +5366,7 @@
          "options": [
           "لا. ينام مبكراً.",
           "هل يقرأ أخوك أيضاً؟",
-          "هل تشاهدين التلفاز في المساء؟"
+          "هل تشاهد التلفاز في المساء؟"
          ],
          "answer": 0,
          "why": "",
@@ -5619,7 +5619,7 @@
          "why": "",
          "audio": "u4l1d1",
          "en": "When do you wake up?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "choice",
@@ -5691,26 +5691,26 @@
          "audio": "u5l1w2",
          "en": "egg",
          "ar": "بيضة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l1x2",
           "en": "Do you want an egg?",
           "ar": "هل تريد بيضة؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u5l1w3",
          "en": "bread",
          "ar": "خبز",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l1x3",
           "en": "There is some bread.",
           "ar": "يوجد بعض الخبز.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -5743,13 +5743,13 @@
          "audio": "u5l1w6",
          "en": "water",
          "ar": "ماء",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l1x6",
           "en": "Can I have some water?",
           "ar": "ممكن بعض الماء؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -5837,7 +5837,7 @@
          "audio": "u5l1g2",
          "en": "We have some rice and chicken.",
          "ar": "عندنا أرز ودجاج.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u5l1g3",
@@ -6061,13 +6061,13 @@
          "audio": "u5l2w3",
          "en": "fish",
          "ar": "سمك",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l2x3",
           "en": "He doesn't like fish.",
           "ar": "لا يحب السمك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -6100,13 +6100,13 @@
          "audio": "u5l2w6",
          "en": "orange",
          "ar": "برتقالة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l2x6",
           "en": "Oranges are sweet.",
           "ar": "البرتقال حلو.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -6188,13 +6188,13 @@
          "audio": "u5l2g1",
          "en": "Do you like rice?",
          "ar": "هل تحب الأرز؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u5l2g2",
          "en": "My sister loves bananas.",
          "ar": "أختي تعشق الموز.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u5l2g3",
@@ -6218,8 +6218,8 @@
          "audio": "u5l2d1",
          "en": "Do you like fish?",
          "ar": "هل تحب السمك؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u5l2d2",
@@ -6232,8 +6232,8 @@
          "audio": "u5l2d3",
          "en": "Try this salad. It is delicious.",
          "ar": "جرّب هذه السلطة. إنها لذيذة.",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u5l2d4",
@@ -6283,7 +6283,7 @@
          "why": "",
          "audio": "u5l2d3",
          "en": "Try this salad. It is delicious.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -6420,13 +6420,13 @@
          "audio": "u5l3w3",
          "en": "sandwich",
          "ar": "شطيرة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l3x3",
           "en": "I would like a sandwich.",
           "ar": "أريد شطيرة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -6446,26 +6446,26 @@
          "audio": "u5l3w5",
          "en": "tea",
          "ar": "شاي",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u5l3x5",
           "en": "Would you like some tea?",
           "ar": "هل تريد شاياً؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u5l3w6",
          "en": "please",
          "ar": "من فضلك",
-         "voice": "female",
+         "voice": "male",
          "pos": "تعبير",
          "example": {
           "audio": "u5l3x6",
           "en": "Water, please.",
           "ar": "ماء من فضلك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -6547,7 +6547,7 @@
          "audio": "u5l3g2",
          "en": "Would you like anything else?",
          "ar": "هل تريد شيئاً آخر؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u5l3g3",
@@ -7032,13 +7032,13 @@
          "audio": "u6l1w3",
          "en": "hour",
          "ar": "ساعة (مدة)",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u6l1x3",
           "en": "One hour is sixty minutes.",
           "ar": "الساعة ستون دقيقة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7058,26 +7058,26 @@
          "audio": "u6l1w5",
          "en": "half",
          "ar": "نصف",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u6l1x5",
           "en": "It is half past two.",
           "ar": "الساعة الثانية والنصف.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u6l1w6",
          "en": "quarter",
          "ar": "ربع",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u6l1x6",
           "en": "It is a quarter past five.",
           "ar": "الساعة الخامسة والربع.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7159,7 +7159,7 @@
          "audio": "u6l1g2",
          "en": "The film starts at eight.",
          "ar": "يبدأ الفيلم الساعة الثامنة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u6l1g3",
@@ -7382,13 +7382,13 @@
          "audio": "u6l2w3",
          "en": "Friday",
          "ar": "الجمعة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم يوم",
          "example": {
           "audio": "u6l2x3",
           "en": "We visit my grandmother on Friday.",
           "ar": "نزور جدتي يوم الجمعة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7421,13 +7421,13 @@
          "audio": "u6l2w6",
          "en": "weekend",
          "ar": "عطلة نهاية الأسبوع",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u6l2x6",
           "en": "What do you do on the weekend?",
           "ar": "ماذا تفعل في العطلة؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7447,13 +7447,13 @@
          "audio": "u6l2w8",
          "en": "tomorrow",
          "ar": "غداً",
-         "voice": "female",
+         "voice": "male",
          "pos": "ظرف",
          "example": {
           "audio": "u6l2x8",
           "en": "See you tomorrow.",
           "ar": "أراك غداً.",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -7519,13 +7519,13 @@
          "audio": "u6l2g2",
          "en": "I read in the evening.",
          "ar": "أقرأ في المساء.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u6l2g3",
          "en": "Are you free on Saturday?",
          "ar": "هل أنت متفرغ يوم السبت؟",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -7549,8 +7549,8 @@
          "audio": "u6l2d2",
          "en": "No, I work on Friday.",
          "ar": "لا، أعمل يوم الجمعة.",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u6l2d3",
@@ -7563,8 +7563,8 @@
          "audio": "u6l2d4",
          "en": "Saturday is good. See you then.",
          "ar": "السبت مناسب. أراك حينها.",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         }
        ]
       },
@@ -7607,7 +7607,7 @@
          "why": "",
          "audio": "u6l2d4",
          "en": "Saturday is good. See you then.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -7744,13 +7744,13 @@
          "audio": "u6l3w3",
          "en": "sometimes",
          "ar": "أحياناً",
-         "voice": "female",
+         "voice": "male",
          "pos": "ظرف تكرار",
          "example": {
           "audio": "u6l3x3",
           "en": "We sometimes eat out.",
           "ar": "نأكل خارج البيت أحياناً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7783,26 +7783,26 @@
          "audio": "u6l3w6",
          "en": "busy",
          "ar": "مشغول",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u6l3x6",
           "en": "I am busy today.",
           "ar": "أنا مشغول اليوم.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u6l3w7",
          "en": "free",
          "ar": "متفرغ",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u6l3x7",
           "en": "Are you free now?",
           "ar": "هل أنت متفرغ الآن؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -7871,7 +7871,7 @@
          "audio": "u6l3g2",
          "en": "I sometimes wake up late.",
          "ar": "أستيقظ متأخراً أحياناً.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u6l3g3",
@@ -7896,8 +7896,8 @@
          "audio": "u6l3d1",
          "en": "Are you always busy?",
          "ar": "هل أنت مشغول دائماً؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u6l3d2",
@@ -7910,8 +7910,8 @@
          "audio": "u6l3d3",
          "en": "Do you ever play football?",
          "ar": "هل تلعب كرة القدم أبداً؟",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u6l3d4",
@@ -8032,7 +8032,7 @@
          "why": "",
          "audio": "u6l3d1",
          "en": "Are you always busy?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -8365,13 +8365,13 @@
          "audio": "u7l1w3",
          "en": "dress",
          "ar": "فستان",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u7l1x3",
           "en": "She has a red dress.",
           "ar": "عندها فستان أحمر.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -8404,13 +8404,13 @@
          "audio": "u7l1w6",
          "en": "white",
          "ar": "أبيض",
-         "voice": "female",
+         "voice": "male",
          "pos": "لون",
          "example": {
           "audio": "u7l1x6",
           "en": "The wall is white.",
           "ar": "الجدار أبيض.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -8492,7 +8492,7 @@
          "audio": "u7l1g2",
          "en": "These are new shoes.",
          "ar": "هذا حذاء جديد.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u7l1g3",
@@ -8719,13 +8719,13 @@
          "audio": "u7l2w3",
          "en": "sit",
          "ar": "يجلس",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u7l2x3",
           "en": "She is sitting on a chair.",
           "ar": "هي جالسة على كرسي.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -8758,13 +8758,13 @@
          "audio": "u7l2w6",
          "en": "carry",
          "ar": "يحمل",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u7l2x6",
           "en": "She is carrying a bag.",
           "ar": "هي تحمل حقيبة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -8852,13 +8852,13 @@
          "audio": "u7l2g2",
          "en": "Who is standing at the door?",
          "ar": "من الواقف عند الباب؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u7l2g3",
          "en": "We are waiting for you.",
          "ar": "نحن ننتظرك.",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -9057,13 +9057,13 @@
          "audio": "u7l3w1",
          "en": "size",
          "ar": "مقاس",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u7l3x1",
           "en": "What size are you?",
           "ar": "ما مقاسك؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -9083,13 +9083,13 @@
          "audio": "u7l3w3",
          "en": "short",
          "ar": "قصير",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u7l3x3",
           "en": "The pants are short.",
           "ar": "البنطال قصير.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -9122,13 +9122,13 @@
          "audio": "u7l3w6",
          "en": "try",
          "ar": "يجرّب",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u7l3x6",
           "en": "Can I try it on?",
           "ar": "ممكن أجرّبه؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -9210,7 +9210,7 @@
          "audio": "u7l3g2",
          "en": "I am not wearing socks.",
          "ar": "لست لابساً جوارب.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u7l3g3",
@@ -9428,7 +9428,7 @@
          "audio": "u7s5",
          "en": "“Are you cold?” “Yes, I am!”",
          "ar": "«هل تشعر بالبرد؟» «نعم!»",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u7s6",
@@ -9703,13 +9703,13 @@
          "audio": "u8l1w3",
          "en": "rainy",
          "ar": "ممطر",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u8l1x3",
           "en": "Monday is rainy.",
           "ar": "الاثنين ممطر.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -9742,13 +9742,13 @@
          "audio": "u8l1w6",
          "en": "hot",
          "ar": "حار",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u8l1x6",
           "en": "It is hot in summer.",
           "ar": "الجو حار في الصيف.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -9830,7 +9830,7 @@
          "audio": "u8l1g2",
          "en": "It is cold and windy.",
          "ar": "الجو بارد وعاصف.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u8l1g3",
@@ -9861,8 +9861,8 @@
          "audio": "u8l1d2",
          "en": "It is cold and cloudy.",
          "ar": "بارد وغائم.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "u8l1d3",
@@ -9875,8 +9875,8 @@
          "audio": "u8l1d4",
          "en": "Lucky you!",
          "ar": "يا حظك!",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         }
        ]
       },
@@ -9919,7 +9919,7 @@
          "why": "",
          "audio": "u8l1d2",
          "en": "It is cold and cloudy.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -9990,7 +9990,7 @@
          "why": "",
          "audio": "u8l1d4",
          "en": "Lucky you!",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -10056,13 +10056,13 @@
          "audio": "u8l2w3",
          "en": "walk",
          "ar": "يمشي",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u8l2x3",
           "en": "Let us walk in the park.",
           "ar": "لنمشِ في الحديقة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -10095,13 +10095,13 @@
          "audio": "u8l2w6",
          "en": "park",
          "ar": "حديقة عامة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u8l2x6",
           "en": "The park is near here.",
           "ar": "الحديقة قريبة من هنا.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -10183,7 +10183,7 @@
          "audio": "u8l2g2",
          "en": "We can't play outside today.",
          "ar": "لا نستطيع اللعب في الخارج اليوم.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u8l2g3",
@@ -10206,8 +10206,8 @@
          "audio": "u8l2d1",
          "en": "It is sunny. Can you come to the park?",
          "ar": "الجو مشمس. تقدر تجي الحديقة؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u8l2d2",
@@ -10220,8 +10220,8 @@
          "audio": "u8l2d3",
          "en": "Sure, but I can't run fast.",
          "ar": "أكيد، لكني لا أركض بسرعة.",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u8l2d4",
@@ -10271,7 +10271,7 @@
          "why": "",
          "audio": "u8l2d3",
          "en": "Sure, but I can't run fast.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -10342,7 +10342,7 @@
          "why": "",
          "audio": "u8l2d1",
          "en": "It is sunny. Can you come to the park?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -10408,13 +10408,13 @@
          "audio": "u8l3w3",
          "en": "fall",
          "ar": "الخريف",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u8l3x3",
           "en": "The trees are yellow in fall.",
           "ar": "الأشجار صفراء في الخريف.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -10447,13 +10447,13 @@
          "audio": "u8l3w6",
          "en": "rain",
          "ar": "مطر",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u8l3x6",
           "en": "The rain is heavy.",
           "ar": "المطر غزير.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -10535,7 +10535,7 @@
          "audio": "u8l3g2",
          "en": "It doesn't snow in Jeddah.",
          "ar": "لا تثلج في جدة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u8l3g3",
@@ -10751,7 +10751,7 @@
          "audio": "u8s5",
          "en": "He calls Adam. “Can you come outside?”",
          "ar": "يتصل بآدم: «تقدر تطلع؟»",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u8s6",
@@ -11025,13 +11025,13 @@
          "audio": "u9l1w3",
          "en": "dollar",
          "ar": "دولار",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u9l1x3",
           "en": "It is ten dollars.",
           "ar": "سعره عشرة دولارات.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11064,13 +11064,13 @@
          "audio": "u9l1w6",
          "en": "pay",
          "ar": "يدفع",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u9l1x6",
           "en": "Can I pay by card?",
           "ar": "ممكن أدفع بالبطاقة؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11152,13 +11152,13 @@
          "audio": "u9l1g2",
          "en": "They are very expensive.",
          "ar": "إنها غالية جداً.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u9l1g3",
          "en": "Do you have a cheap one?",
          "ar": "هل عندك واحد رخيص؟",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -11377,13 +11377,13 @@
          "audio": "u9l2w3",
          "en": "tomato",
          "ar": "طماطم",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u9l2x3",
           "en": "I need three tomatoes.",
           "ar": "أحتاج ثلاث حبات طماطم.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11416,13 +11416,13 @@
          "audio": "u9l2w6",
          "en": "bottle",
          "ar": "قارورة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u9l2x6",
           "en": "A bottle of water, please.",
           "ar": "قارورة ماء من فضلك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11442,13 +11442,13 @@
          "audio": "u9l2w8",
          "en": "any",
          "ar": "أي (للنفي والسؤال)",
-         "voice": "female",
+         "voice": "male",
          "pos": "محدد",
          "example": {
           "audio": "u9l2x8",
           "en": "Do you have any milk?",
           "ar": "هل عندك حليب؟",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -11508,7 +11508,7 @@
          "audio": "u9l2g2",
          "en": "We need two bottles of water.",
          "ar": "نحتاج قارورتي ماء.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u9l2g3",
@@ -11538,8 +11538,8 @@
          "audio": "u9l2d2",
          "en": "Yes, I need some potatoes.",
          "ar": "نعم، أحتاج بطاطس.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "u9l2d3",
@@ -11552,8 +11552,8 @@
          "audio": "u9l2d4",
          "en": "Two kilos, please. Do you have any sugar?",
          "ar": "كيلوين من فضلك. عندكم سكر؟",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         }
        ]
       },
@@ -11667,7 +11667,7 @@
          "why": "",
          "audio": "u9l2d4",
          "en": "Two kilos, please. Do you have any sugar?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -11733,13 +11733,13 @@
          "audio": "u9l3w3",
          "en": "sell",
          "ar": "يبيع",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u9l3x3",
           "en": "They sell fresh bread.",
           "ar": "يبيعون خبزاً طازجاً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11772,13 +11772,13 @@
          "audio": "u9l3w6",
          "en": "card",
          "ar": "بطاقة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u9l3x6",
           "en": "Here is my card.",
           "ar": "تفضل بطاقتي.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -11860,13 +11860,13 @@
          "audio": "u9l3g2",
          "en": "I'm just looking, thanks.",
          "ar": "أتفرج فقط، شكراً.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u9l3g3",
          "en": "I'll take two, please.",
          "ar": "سآخذ اثنين من فضلك.",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -12351,13 +12351,13 @@
          "audio": "u10l1w3",
          "en": "mosque",
          "ar": "مسجد",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u10l1x3",
           "en": "The mosque is near our house.",
           "ar": "المسجد قريب من بيتنا.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -12390,13 +12390,13 @@
          "audio": "u10l1w6",
          "en": "street",
          "ar": "شارع",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u10l1x6",
           "en": "The street is very long.",
           "ar": "الشارع طويل جداً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -12478,7 +12478,7 @@
          "audio": "u10l1g2",
          "en": "The library is across from the park.",
          "ar": "المكتبة مقابل الحديقة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u10l1g3",
@@ -12705,13 +12705,13 @@
          "audio": "u10l2w3",
          "en": "straight",
          "ar": "على طول",
-         "voice": "female",
+         "voice": "male",
          "pos": "ظرف",
          "example": {
           "audio": "u10l2x3",
           "en": "Go straight ahead.",
           "ar": "امشِ على طول.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -12744,13 +12744,13 @@
          "audio": "u10l2w6",
          "en": "far",
          "ar": "بعيد",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u10l2x6",
           "en": "Is it far from here?",
           "ar": "هل هو بعيد من هنا؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -12838,7 +12838,7 @@
          "audio": "u10l2g2",
          "en": "It is not far. You can walk.",
          "ar": "ليس بعيداً. تقدر تمشي.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u10l2g3",
@@ -13065,13 +13065,13 @@
          "audio": "u10l3w3",
          "en": "airport",
          "ar": "مطار",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u10l3x3",
           "en": "The airport is far.",
           "ar": "المطار بعيد.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -13104,13 +13104,13 @@
          "audio": "u10l3w6",
          "en": "fast",
          "ar": "سريع",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u10l3x6",
           "en": "This bus is not fast.",
           "ar": "هذه الحافلة ليست سريعة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -13186,13 +13186,13 @@
          "audio": "u10l3g1",
          "en": "How do you go to work?",
          "ar": "كيف تذهب إلى العمل؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u10l3g2",
          "en": "We go to the airport by taxi.",
          "ar": "نذهب إلى المطار بالأجرة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u10l3g3",
@@ -13221,8 +13221,8 @@
          "audio": "u10l3d2",
          "en": "You can go by train or by taxi.",
          "ar": "تقدر تروح بالقطار أو الأجرة.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         },
         {
          "audio": "u10l3d3",
@@ -13235,8 +13235,8 @@
          "audio": "u10l3d4",
          "en": "The train. The ticket is three dollars.",
          "ar": "القطار. التذكرة بثلاثة دولارات.",
-         "voice": "female",
-         "speaker": "Lina"
+         "voice": "male",
+         "speaker": "Ben"
         }
        ]
       },
@@ -13279,7 +13279,7 @@
          "why": "",
          "audio": "u10l3d4",
          "en": "The train. The ticket is three dollars.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -13679,13 +13679,13 @@
          "audio": "u11l1w3",
          "en": "swimming",
          "ar": "السباحة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l1x3",
           "en": "Swimming is good for you.",
           "ar": "السباحة مفيدة لك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -13718,13 +13718,13 @@
          "audio": "u11l1w6",
          "en": "football",
          "ar": "كرة القدم",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l1x6",
           "en": "We play football on Friday.",
           "ar": "نلعب كرة القدم الجمعة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -13744,13 +13744,13 @@
          "audio": "u11l1w8",
          "en": "free time",
          "ar": "وقت الفراغ",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l1x8",
           "en": "What do you do in your free time?",
           "ar": "ماذا تفعل في فراغك؟",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -13806,13 +13806,13 @@
          "audio": "u11l1g1",
          "en": "Do you like drawing?",
          "ar": "هل تحب الرسم؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u11l1g2",
          "en": "My father doesn't like driving.",
          "ar": "أبي لا يحب القيادة.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u11l1g3",
@@ -13838,8 +13838,8 @@
          "audio": "u11l1d1",
          "en": "What do you like doing in your free time?",
          "ar": "ماذا تحب أن تفعل في فراغك؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u11l1d2",
@@ -13852,8 +13852,8 @@
          "audio": "u11l1d3",
          "en": "Do you like reading?",
          "ar": "هل تحب القراءة؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u11l1d4",
@@ -13974,7 +13974,7 @@
          "why": "",
          "audio": "u11l1d1",
          "en": "What do you like doing in your free time?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -14040,13 +14040,13 @@
          "audio": "u11l2w3",
          "en": "sing",
          "ar": "يغني",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u11l2x3",
           "en": "The birds sing in the morning.",
           "ar": "العصافير تغرد صباحاً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -14079,26 +14079,26 @@
          "audio": "u11l2w6",
          "en": "game",
          "ar": "مباراة / لعبة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l2x6",
           "en": "The game is on Saturday.",
           "ar": "المباراة السبت.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u11l2w7",
          "en": "join",
          "ar": "ينضم",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u11l2x7",
           "en": "Do you want to join us?",
           "ar": "تبغى تنضم لنا؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -14167,13 +14167,13 @@
          "audio": "u11l2g2",
          "en": "I want to sing.",
          "ar": "أريد أن أغني.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u11l2g3",
          "en": "Do you want to watch the game?",
          "ar": "تبغى تشوف المباراة؟",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -14392,13 +14392,13 @@
          "audio": "u11l3w3",
          "en": "learn",
          "ar": "يتعلم",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u11l3x3",
           "en": "I want to learn English.",
           "ar": "أريد تعلم الإنجليزية.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -14431,13 +14431,13 @@
          "audio": "u11l3w6",
          "en": "camera",
          "ar": "كاميرا",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l3x6",
           "en": "This camera is new.",
           "ar": "هذه الكاميرا جديدة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -14513,19 +14513,19 @@
          "audio": "u11l3g1",
          "en": "Can you play tennis well?",
          "ar": "هل تجيد التنس؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u11l3g2",
          "en": "I am not good at singing.",
          "ar": "لست ماهراً في الغناء.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u11l3g3",
          "en": "You are very good!",
          "ar": "أنت ممتاز!",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -14542,29 +14542,29 @@
          "audio": "u11l3d1",
          "en": "You paint very well!",
          "ar": "رسمك ممتاز!",
-         "voice": "female",
-         "speaker": "Mia"
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u11l3d2",
          "en": "Thank you. I practice every week.",
          "ar": "شكراً. أتمرن كل أسبوع.",
-         "voice": "female",
-         "speaker": "Sara"
+         "voice": "male",
+         "speaker": "Sam"
         },
         {
          "audio": "u11l3d3",
          "en": "I am not good at painting.",
-         "ar": "لست ماهرة في الرسم.",
-         "voice": "female",
-         "speaker": "Mia"
+         "ar": "لست ماهراً في الرسم.",
+         "voice": "male",
+         "speaker": "Tom"
         },
         {
          "audio": "u11l3d4",
          "en": "You can learn. Let's practice together.",
-         "ar": "تقدرين تتعلمين. هيا نتمرن معاً.",
-         "voice": "female",
-         "speaker": "Sara"
+         "ar": "تقدر تتعلم. هيا نتمرن معاً.",
+         "voice": "male",
+         "speaker": "Sam"
         }
        ]
       },
@@ -14607,7 +14607,7 @@
          "why": "",
          "audio": "u11l3d1",
          "en": "You paint very well!",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -14670,7 +14670,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لست ماهرة في الرسم.",
+          "لست ماهراً في الرسم.",
           "رسمك ممتاز!",
           "شكراً. أتمرن كل أسبوع."
          ],
@@ -14678,7 +14678,7 @@
          "why": "",
          "audio": "u11l3d2",
          "en": "Thank you. I practice every week.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -15008,13 +15008,13 @@
          "audio": "u12l1w3",
          "en": "were",
          "ar": "كانوا / كنت",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل ماضٍ",
          "example": {
           "audio": "u12l1x3",
           "en": "They were happy.",
           "ar": "كانوا سعداء.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15034,39 +15034,39 @@
          "audio": "u12l1w5",
          "en": "ago",
          "ar": "قبل (مدة)",
-         "voice": "female",
+         "voice": "male",
          "pos": "ظرف",
          "example": {
           "audio": "u12l1x5",
           "en": "I was there two days ago.",
           "ar": "كنت هناك قبل يومين.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u12l1w6",
          "en": "tired",
          "ar": "متعب",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u12l1x6",
           "en": "She was very tired.",
           "ar": "كانت متعبة جداً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
          "audio": "u12l1w7",
          "en": "happy",
          "ar": "سعيد",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u12l1x7",
           "en": "We were happy to see you.",
           "ar": "سعدنا برؤيتك.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15135,19 +15135,19 @@
          "audio": "u12l1g1",
          "en": "Where were you last night?",
          "ar": "أين كنت البارحة ليلاً؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12l1g2",
          "en": "The test was easy.",
          "ar": "كان الاختبار سهلاً.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12l1g3",
          "en": "We were at the park two hours ago.",
          "ar": "كنا في الحديقة قبل ساعتين.",
-         "voice": "female"
+         "voice": "male"
         }
        ],
        "highlight": [
@@ -15365,13 +15365,13 @@
          "audio": "u12l2w3",
          "en": "boring",
          "ar": "ممل",
-         "voice": "female",
+         "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u12l2x3",
           "en": "The movie wasn't boring.",
           "ar": "لم يكن الفيلم مملاً.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15404,13 +15404,13 @@
          "audio": "u12l2w6",
          "en": "trip",
          "ar": "رحلة",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u12l2x6",
           "en": "How was your trip?",
           "ar": "كيف كانت رحلتك؟",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15430,13 +15430,13 @@
          "audio": "u12l2w8",
          "en": "there",
          "ar": "هناك",
-         "voice": "female",
+         "voice": "male",
          "pos": "ظرف",
          "example": {
           "audio": "u12l2x8",
           "en": "Were you there?",
           "ar": "هل كنت هناك؟",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -15492,7 +15492,7 @@
          "audio": "u12l2g2",
          "en": "I wasn't born in Riyadh.",
          "ar": "لم أولد في الرياض.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12l2g3",
@@ -15720,13 +15720,13 @@
          "audio": "u12l3w3",
          "en": "ate",
          "ar": "أكل",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل ماضٍ",
          "example": {
           "audio": "u12l3x3",
           "en": "He ate two sandwiches.",
           "ar": "أكل شطيرتين.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15759,13 +15759,13 @@
          "audio": "u12l3w6",
          "en": "played",
          "ar": "لعب",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل ماضٍ",
          "example": {
           "audio": "u12l3x6",
           "en": "They played in the park.",
           "ar": "لعبوا في الحديقة.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -15785,13 +15785,13 @@
          "audio": "u12l3w8",
          "en": "did",
          "ar": "فعل",
-         "voice": "female",
+         "voice": "male",
          "pos": "فعل ماضٍ",
          "example": {
           "audio": "u12l3x8",
           "en": "What did you do?",
           "ar": "ماذا فعلت؟",
-          "voice": "female"
+          "voice": "male"
          }
         }
        ]
@@ -15851,13 +15851,13 @@
          "audio": "u12l3g1",
          "en": "What did you eat yesterday?",
          "ar": "ماذا أكلت أمس؟",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12l3g2",
          "en": "I visited my grandmother last week.",
          "ar": "زرت جدتي الأسبوع الماضي.",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12l3g3",
@@ -15887,8 +15887,8 @@
          "audio": "u12l3d1",
          "en": "What did you do on the weekend?",
          "ar": "ماذا فعلت في العطلة؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u12l3d2",
@@ -15901,8 +15901,8 @@
          "audio": "u12l3d3",
          "en": "Did you play football?",
          "ar": "هل لعبتم كرة القدم؟",
-         "voice": "female",
-         "speaker": "Emma"
+         "voice": "male",
+         "speaker": "Jack"
         },
         {
          "audio": "u12l3d4",
@@ -16023,7 +16023,7 @@
          "why": "",
          "audio": "u12l3d1",
          "en": "What did you do on the weekend?",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "type": "order",
@@ -16085,7 +16085,7 @@
          "audio": "u12s6",
          "en": "“You were very quiet,” Emma says.",
          "ar": "تقول إيما: «كنت هادئاً جداً».",
-         "voice": "female"
+         "voice": "male"
         },
         {
          "audio": "u12s7",
@@ -20803,28 +20803,28 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "أنا من جدة.",
-     "مرحباً! اسمي سارة.",
+     "مرحباً! اسمي سام.",
      "نعم. صفها هو صفي."
     ],
     "answer": 1,
     "why": "",
     "audio": "d_1",
-    "en": "Hello! My name is Sara.",
-    "voice": "female"
+    "en": "Hello! My name is Sam.",
+    "voice": "male"
    },
    {
     "unit": 1,
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "مرحباً! اسمي سارة.",
-     "أهلاً يا سارة. أنا عمر.",
+     "مرحباً! اسمي سام.",
+     "أهلاً يا سام. أنا عمر.",
      "هل صديقتك من جدة أيضاً؟"
     ],
     "answer": 1,
     "why": "",
     "audio": "d_2",
-    "en": "Hi, Sara. I'm Omar.",
+    "en": "Hi, Sam. I'm Omar.",
     "voice": "male"
    },
    {
@@ -20840,7 +20840,7 @@
     "why": "",
     "audio": "d_3",
     "en": "Nice to meet you, Omar.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
@@ -20870,7 +20870,7 @@
     "why": "",
     "audio": "l2d1",
     "en": "Hi! Where are you from?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
@@ -20878,7 +20878,7 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "أنا من الرياض. وأنتِ؟",
-     "أهلاً يا سارة. أنا عمر.",
+     "أهلاً يا سام. أنا عمر.",
      "أهلاً! ما اسمك؟"
     ],
     "answer": 0,
@@ -20900,7 +20900,7 @@
     "why": "",
     "audio": "l2d3",
     "en": "I'm from Jeddah.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
@@ -20923,14 +20923,14 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "اسمي لينا.",
-     "مرحباً! اسمي سارة.",
+     "مرحباً! اسمي سام.",
      "لا. هي من بوسطن."
     ],
     "answer": 2,
     "why": "",
     "audio": "l2d5",
     "en": "No. She is from Boston.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
@@ -20945,14 +20945,14 @@
     "why": "",
     "audio": "l3d1",
     "en": "Are you a new student?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "أهلاً يا سارة. أنا عمر.",
+     "أهلاً يا سام. أنا عمر.",
      "تشرفت بمعرفتك يا عمر.",
      "نعم. هل أنتِ طالبة أيضاً؟"
     ],
@@ -20967,15 +20967,15 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "مرحباً! اسمي سارة.",
-     "لا. أنا معلّمة.",
+     "مرحباً! اسمي سام.",
+     "لا. أنا معلّم.",
      "اسمي لينا."
     ],
     "answer": 1,
     "why": "",
     "audio": "l3d3",
     "en": "No, I'm not. I'm a teacher.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 1,
@@ -20997,7 +20997,7 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "لا. أنا معلّمة.",
+     "لا. أنا معلّم.",
      "هل أنت طالب جديد؟",
      "يا عمر، هذه صديقتي."
     ],
@@ -21080,7 +21080,7 @@
     "why": "",
     "audio": "u2l1d1",
     "en": "Do you have a big family?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 2,
@@ -21110,7 +21110,7 @@
     "why": "",
     "audio": "u2l1d3",
     "en": "Are your parents in Boston?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 2,
@@ -21200,7 +21200,7 @@
     "why": "",
     "audio": "u2l3d1",
     "en": "How old is your brother?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 2,
@@ -21230,7 +21230,7 @@
     "why": "",
     "audio": "u2l3d3",
     "en": "And how old are you?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 2,
@@ -21440,7 +21440,7 @@
     "why": "",
     "audio": "u4l1d1",
     "en": "When do you wake up?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 4,
@@ -21470,7 +21470,7 @@
     "why": "",
     "audio": "u4l1d3",
     "en": "Do you eat breakfast?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 4,
@@ -21552,7 +21552,7 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "هل تشاهدين التلفاز في المساء؟",
+     "هل تشاهد التلفاز في المساء؟",
      "لا. أقرأ.",
      "لا. ينام مبكراً."
     ],
@@ -21560,7 +21560,7 @@
     "why": "",
     "audio": "u4l3d1",
     "en": "Do you watch TV in the evening?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 4,
@@ -21569,7 +21569,7 @@
     "options": [
      "هل يقرأ أخوك أيضاً؟",
      "لا. أقرأ.",
-     "هل تشاهدين التلفاز في المساء؟"
+     "هل تشاهد التلفاز في المساء؟"
     ],
     "answer": 1,
     "why": "",
@@ -21583,14 +21583,14 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "لا. ينام مبكراً.",
-     "هل تشاهدين التلفاز في المساء؟",
+     "هل تشاهد التلفاز في المساء؟",
      "هل يقرأ أخوك أيضاً؟"
     ],
     "answer": 2,
     "why": "",
     "audio": "u4l3d3",
     "en": "Does your brother read too?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 4,
@@ -21680,7 +21680,7 @@
     "why": "",
     "audio": "u5l2d1",
     "en": "Do you like fish?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 5,
@@ -21710,7 +21710,7 @@
     "why": "",
     "audio": "u5l2d3",
     "en": "Try this salad. It is delicious.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 5,
@@ -21875,7 +21875,7 @@
     "why": "",
     "audio": "u6l2d2",
     "en": "No, I work on Friday.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 6,
@@ -21905,7 +21905,7 @@
     "why": "",
     "audio": "u6l2d4",
     "en": "Saturday is good. See you then.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 6,
@@ -21920,7 +21920,7 @@
     "why": "",
     "audio": "u6l3d1",
     "en": "Are you always busy?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 6,
@@ -21950,7 +21950,7 @@
     "why": "",
     "audio": "u6l3d3",
     "en": "Do you ever play football?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 6,
@@ -22175,7 +22175,7 @@
     "why": "",
     "audio": "u8l1d2",
     "en": "It is cold and cloudy.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 8,
@@ -22205,7 +22205,7 @@
     "why": "",
     "audio": "u8l1d4",
     "en": "Lucky you!",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 8,
@@ -22220,7 +22220,7 @@
     "why": "",
     "audio": "u8l2d1",
     "en": "It is sunny. Can you come to the park?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 8,
@@ -22250,7 +22250,7 @@
     "why": "",
     "audio": "u8l2d3",
     "en": "Sure, but I can't run fast.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 8,
@@ -22415,7 +22415,7 @@
     "why": "",
     "audio": "u9l2d2",
     "en": "Yes, I need some potatoes.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 9,
@@ -22445,7 +22445,7 @@
     "why": "",
     "audio": "u9l2d4",
     "en": "Two kilos, please. Do you have any sugar?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 9,
@@ -22655,7 +22655,7 @@
     "why": "",
     "audio": "u10l3d2",
     "en": "You can go by train or by taxi.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 10,
@@ -22685,7 +22685,7 @@
     "why": "",
     "audio": "u10l3d4",
     "en": "The train. The ticket is three dollars.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
@@ -22700,7 +22700,7 @@
     "why": "",
     "audio": "u11l1d1",
     "en": "What do you like doing in your free time?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
@@ -22730,7 +22730,7 @@
     "why": "",
     "audio": "u11l1d3",
     "en": "Do you like reading?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
@@ -22812,15 +22812,15 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "لست ماهرة في الرسم.",
-     "تقدرين تتعلمين. هيا نتمرن معاً.",
+     "لست ماهراً في الرسم.",
+     "تقدر تتعلم. هيا نتمرن معاً.",
      "رسمك ممتاز!"
     ],
     "answer": 2,
     "why": "",
     "audio": "u11l3d1",
     "en": "You paint very well!",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
@@ -22829,13 +22829,13 @@
     "options": [
      "رسمك ممتاز!",
      "شكراً. أتمرن كل أسبوع.",
-     "لست ماهرة في الرسم."
+     "لست ماهراً في الرسم."
     ],
     "answer": 1,
     "why": "",
     "audio": "u11l3d2",
     "en": "Thank you. I practice every week.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
@@ -22843,29 +22843,29 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "شكراً. أتمرن كل أسبوع.",
-     "لست ماهرة في الرسم.",
-     "تقدرين تتعلمين. هيا نتمرن معاً."
+     "لست ماهراً في الرسم.",
+     "تقدر تتعلم. هيا نتمرن معاً."
     ],
     "answer": 1,
     "why": "",
     "audio": "u11l3d3",
     "en": "I am not good at painting.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 11,
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "لست ماهرة في الرسم.",
+     "لست ماهراً في الرسم.",
      "رسمك ممتاز!",
-     "تقدرين تتعلمين. هيا نتمرن معاً."
+     "تقدر تتعلم. هيا نتمرن معاً."
     ],
     "answer": 2,
     "why": "",
     "audio": "u11l3d4",
     "en": "You can learn. Let's practice together.",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 12,
@@ -23000,7 +23000,7 @@
     "why": "",
     "audio": "u12l3d1",
     "en": "What did you do on the weekend?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 12,
@@ -23030,7 +23030,7 @@
     "why": "",
     "audio": "u12l3d3",
     "en": "Did you play football?",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "unit": 12,
@@ -24569,7 +24569,7 @@
     "audio": "exam_sp1",
     "en": "Hello! My name is Omar. Nice to meet you.",
     "ar": "",
-    "voice": "female"
+    "voice": "male"
    },
    {
     "audio": "exam_sp2",

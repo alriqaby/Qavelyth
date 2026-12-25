@@ -19,7 +19,14 @@ def load():
     clips = {}
     for path in sorted(CONTENT.glob("*.json")):
         for node in walk(json.loads(path.read_text(encoding="utf-8"))):
+            if isinstance(node.get("example"), dict):
+                assert node["voice"] == node["example"]["voice"], f"two voices on the card {node['en']}"
+            if "lines" in node:
+                speakers = {(line["speaker"], line["voice"]) for line in node["lines"]}
+                assert len(speakers) == len({name for name, _ in speakers}), "a speaker changes voice"
             if "audio" in node:
+                female = node["voice"] == "female"
+                assert not (female and re.search(r"\b(you|two)\b", node["en"], re.I)), node["en"]
                 clip = (node["en"], VOICES[node["voice"]])
                 assert clips.setdefault(node["audio"], clip) == clip, f"duplicate id {node['audio']}"
             if node.get("type") == "choice":

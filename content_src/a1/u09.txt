@@ -52,9 +52,9 @@ s We need two bottles of water.|نحتاج قارورتي ماء.
 s There isn't any bread.|لا يوجد خبز.
 hl many much any
 d Clerk|m|Can I help you?|أقدر أساعدك؟
-d Lina|f|Yes, I need some potatoes.|نعم، أحتاج بطاطس.
+d Ben|m|Yes, I need some potatoes.|نعم، أحتاج بطاطس.
 d Clerk|m|How many kilos?|كم كيلو؟
-d Lina|f|Two kilos, please. Do you have any sugar?|كيلوين من فضلك. عندكم سكر؟
+d Ben|m|Two kilos, please. Do you have any sugar?|كيلوين من فضلك. عندكم سكر؟
 c How ___ bottles do you want?|much;many;any|1|القوارير تُعدّ.
 c We don't have ___ rice.|some;any;many|1|في النفي any.
 o كم بيضة تحتاج|How many eggs do you need

@@ -21,9 +21,9 @@ s Do you like drawing?|هل تحب الرسم؟
 s My father doesn't like driving.|أبي لا يحب القيادة.
 s I enjoy playing football.|أستمتع بلعب كرة القدم.
 hl reading cooking swimming drawing driving playing
-d Emma|f|What do you like doing in your free time?|ماذا تحب أن تفعل في فراغك؟
+d Jack|m|What do you like doing in your free time?|ماذا تحب أن تفعل في فراغك؟
 d Omar|m|I like playing football.|أحب لعب كرة القدم.
-d Emma|f|Do you like reading?|هل تحب القراءة؟
+d Jack|m|Do you like reading?|هل تحب القراءة؟
 d Omar|m|Not really. I enjoy cooking.|ليس كثيراً. أستمتع بالطبخ.
 c She likes ___.|swim;swimming;swims|1|بعد like نضيف ing.
 c He enjoys ___ food.|cooking;to cook;cook|0|بعد enjoy نضيف ing.
@@ -81,10 +81,10 @@ s Can you play tennis well?|هل تجيد التنس؟
 s I am not good at singing.|لست ماهراً في الغناء.
 s You are very good!|أنت ممتاز!
 hl well good at
-d Mia|f|You paint very well!|رسمك ممتاز!
-d Sara|f|Thank you. I practice every week.|شكراً. أتمرن كل أسبوع.
-d Mia|f|I am not good at painting.|لست ماهرة في الرسم.
-d Sara|f|You can learn. Let's practice together.|تقدرين تتعلمين. هيا نتمرن معاً.
+d Tom|m|You paint very well!|رسمك ممتاز!
+d Sam|m|Thank you. I practice every week.|شكراً. أتمرن كل أسبوع.
+d Tom|m|I am not good at painting.|لست ماهراً في الرسم.
+d Sam|m|You can learn. Let's practice together.|تقدر تتعلم. هيا نتمرن معاً.
 c He plays football ___.|good;well;very|1|بعد الفعل well.
 c She is good ___ cooking.|in;at;on|1|نقول good at.
 o أنا ماهر في الطبخ|I am good at cooking

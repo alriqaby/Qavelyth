@@ -52,9 +52,9 @@ s Do you like rice?|هل تحب الأرز؟
 s My sister loves bananas.|أختي تعشق الموز.
 s I don't like sweet coffee.|لا أحب القهوة الحلوة.
 hl like likes love loves
-d Mia|f|Do you like fish?|هل تحب السمك؟
+d Tom|m|Do you like fish?|هل تحب السمك؟
 d Adam|m|No, I don't. I like chicken.|لا. أحب الدجاج.
-d Mia|f|Try this salad. It is delicious.|جرّب هذه السلطة. إنها لذيذة.
+d Tom|m|Try this salad. It is delicious.|جرّب هذه السلطة. إنها لذيذة.
 d Adam|m|Thank you. I love salad.|شكراً. أنا أحب السلطة.
 c She ___ oranges.|like;likes;liking|1|مع she نقول likes.
 c ___ he like fish?|Do;Does;Is|1|مع he نقول Does.

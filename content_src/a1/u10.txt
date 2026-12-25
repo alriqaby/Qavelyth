@@ -82,9 +82,9 @@ s We go to the airport by taxi.|نذهب إلى المطار بالأجرة.
 s Where can I buy a ticket?|أين أشتري تذكرة؟
 hl by on
 d Omar|m|How can I go to the airport?|كيف أروح المطار؟
-d Lina|f|You can go by train or by taxi.|تقدر تروح بالقطار أو الأجرة.
+d Ben|m|You can go by train or by taxi.|تقدر تروح بالقطار أو الأجرة.
 d Omar|m|Which is cheap?|أيهما أرخص؟
-d Lina|f|The train. The ticket is three dollars.|القطار. التذكرة بثلاثة دولارات.
+d Ben|m|The train. The ticket is three dollars.|القطار. التذكرة بثلاثة دولارات.
 c She goes to school ___ bus.|with;by;on|1|الوسيلة بـ by.
 c I go to the mosque ___ foot.|by;on;in|1|نقول on foot.
 o أذهب إلى العمل بالقطار|I go to work by train

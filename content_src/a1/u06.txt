@@ -53,9 +53,9 @@ s I read in the evening.|أقرأ في المساء.
 s Are you free on Saturday?|هل أنت متفرغ يوم السبت؟
 hl on in at
 d Ali|m|Are you free on Friday?|هل أنت متفرغ يوم الجمعة؟
-d Emma|f|No, I work on Friday.|لا، أعمل يوم الجمعة.
+d Jack|m|No, I work on Friday.|لا، أعمل يوم الجمعة.
 d Ali|m|What about Saturday?|وماذا عن السبت؟
-d Emma|f|Saturday is good. See you then.|السبت مناسب. أراك حينها.
+d Jack|m|Saturday is good. See you then.|السبت مناسب. أراك حينها.
 c I play football ___ Monday.|in;on;at|1|مع اليوم on.
 c We eat ___ noon.|on;in;at|2|مع noon نقول at.
 o أراك غداً في الصباح|See you tomorrow in the morning
@@ -82,9 +82,9 @@ s She is usually free on Saturday.|عادة تكون متفرغة السبت.
 s I sometimes wake up late.|أستيقظ متأخراً أحياناً.
 s They never watch TV.|لا يشاهدون التلفاز أبداً.
 hl always usually sometimes never often
-d Mia|f|Are you always busy?|هل أنت مشغول دائماً؟
+d Tom|m|Are you always busy?|هل أنت مشغول دائماً؟
 d Omar|m|I am usually busy in the afternoon.|عادة أنشغل بعد الظهر.
-d Mia|f|Do you ever play football?|هل تلعب كرة القدم أبداً؟
+d Tom|m|Do you ever play football?|هل تلعب كرة القدم أبداً؟
 d Omar|m|Sometimes, on the weekend.|أحياناً في العطلة.
 c She ___ late.|is never;never is;never|0|بعد be يأتي الظرف.
 c I ___ tea in the morning.|drink always;always drink;am always drink|1|قبل الفعل.

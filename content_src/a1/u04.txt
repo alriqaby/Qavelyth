@@ -20,9 +20,9 @@ s I wake up at six every day.|أستيقظ السادسة كل يوم.
 s We drink water in the morning.|نشرب الماء في الصباح.
 s They eat breakfast at seven.|يفطرون الساعة السابعة.
 hl wake eat drink get wash
-d Mia|f|When do you wake up?|متى تستيقظ؟
+d Tom|m|When do you wake up?|متى تستيقظ؟
 d Omar|m|I wake up at six.|أستيقظ الساعة السادسة.
-d Mia|f|Do you eat breakfast?|هل تفطر؟
+d Tom|m|Do you eat breakfast?|هل تفطر؟
 d Omar|m|Yes. I eat eggs and drink coffee.|نعم. آكل البيض وأشرب القهوة.
 c I ___ coffee in the morning.|drinks;drink;am drink|1|مع I الفعل كما هو.
 c They ___ up early.|get;gets;getting|0|مع they دون s.
@@ -81,9 +81,9 @@ s I don't sleep late.|لا أنام متأخراً.
 s She doesn't drink coffee.|هي لا تشرب القهوة.
 s Do you cook dinner?|هل تطبخ العشاء؟
 hl don't doesn't Do Does
-d Lina|f|Do you watch TV in the evening?|هل تشاهدين التلفاز في المساء؟
+d Ben|m|Do you watch TV in the evening?|هل تشاهد التلفاز في المساء؟
 d Sara|f|No, I don't. I read.|لا. أقرأ.
-d Lina|f|Does your brother read too?|هل يقرأ أخوك أيضاً؟
+d Ben|m|Does your brother read too?|هل يقرأ أخوك أيضاً؟
 d Sara|f|No, he doesn't. He sleeps early.|لا. ينام مبكراً.
 c He ___ like coffee.|don't;doesn't;isn't|1|مع he نقول doesn't.
 c ___ you cook?|Do;Does;Are|0|مع you نقول Do.

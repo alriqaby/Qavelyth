@@ -47,6 +47,39 @@ def reply(rng, parts):
     return choice(rng, "اختر الرد المناسب", parts[1], list(parts[2:4]), show=parts[0])
 
 
+FEMALE_NAMES = re.compile(r"\b(Sara|Lina|Emma|Mia)\b")
+NEEDS_MALE = re.compile(r"\b(you|two)\b", re.I)  # only the male voice says these clearly
+
+
+def nodes(node):
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from nodes(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from nodes(v)
+
+
+def assign_voices(data):
+    """Every sentence with "you" or "two" is male, and so is every third word card and second
+    grammar example, so both voices are heard. A card and its example share one voice."""
+    male = set()
+    for step in (n for n in nodes(data) if "type" in n):
+        cards = [[w, w["example"]] for w in step.get("items", [])][2::3]
+        examples = [[x] for x in step.get("examples", [])][1::2]
+        for group in cards + examples:
+            if not any(FEMALE_NAMES.search(c["en"]) for c in group):
+                male.update(c["audio"] for c in group)
+        for w in step.get("items", []):
+            pair = [w, w["example"]]
+            if any(c["audio"] in male or c["voice"] == "male" or NEEDS_MALE.search(c["en"]) for c in pair):
+                male.update(c["audio"] for c in pair)
+    for n in nodes(data):
+        if "audio" in n and (n["audio"] in male or NEEDS_MALE.search(n["en"])):
+            n["voice"] = "male"
+
+
 def parse(path):
     title, blocks = None, []
     for line in path.read_text(encoding="utf-8").splitlines():
@@ -72,10 +105,8 @@ def rows(block, key):
 
 def lesson(rng, unit, number, block):
     prefix = f"u{unit}l{number}"
-    # A word card uses one voice for the word and its example. "two" is only right in the male voice.
-    words = [clip(f"{prefix}w{i}", w, ar, who, pos=pos, example=clip(f"{prefix}x{i}", ex, exar, who))
-             for i, (w, ar, pos, ex, exar) in enumerate(rows(block, "w"), 1)
-             for who in ["male" if w == "two" else "female"]]
+    words = [clip(f"{prefix}w{i}", w, ar, pos=pos, example=clip(f"{prefix}x{i}", ex, exar))
+             for i, (w, ar, pos, ex, exar) in enumerate(rows(block, "w"), 1)]
     (g_title, g_intro), = rows(block, "g")
     grammar = {
         "type": "grammar", "title": g_title, "intro": g_intro,
@@ -221,6 +252,7 @@ def main():
                 "Excuse me, how much is this jacket?"]
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
     data["units"], data["exam"] = units, exam
+    assign_voices(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(units), "units,", sum(len(u["lessons"]) for u in units), "lessons,",
           sum(len(exam[k]) for k in bank1), "exam questions")

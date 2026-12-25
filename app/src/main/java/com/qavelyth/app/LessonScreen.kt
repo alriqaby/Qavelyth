@@ -120,7 +120,12 @@ fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finis
             listOf("items", "examples").forEach { field ->
                 step.optJSONArray(field)?.map { it }?.forEach { SentenceCard(it, translate, audio, mark) }
             }
-            step.optJSONArray("lines")?.map { it }?.forEach { DialogueBubble(it, translate, audio) }
+            step.optJSONArray("lines")?.map { it }?.let { lines ->
+                lines.forEach {
+                    val second = it.getString("speaker") != lines.first().getString("speaker")
+                    DialogueBubble(it, translate, audio, second)
+                }
+            }
             if (type == "story") Story(step, translate, audio)
             if (type == "writing") WritingTask(lesson.id, step)
             val questions = step.optJSONArray("questions")?.map { it }.orEmpty()

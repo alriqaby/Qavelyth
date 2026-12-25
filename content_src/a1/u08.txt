@@ -21,9 +21,9 @@ s It is cold and windy.|الجو بارد وعاصف.
 s It isn't warm today.|الجو ليس دافئاً اليوم.
 hl It it is isn't
 d Ali|m|How is the weather there?|كيف الطقس عندكم؟
-d Lina|f|It is cold and cloudy.|بارد وغائم.
+d Ben|m|It is cold and cloudy.|بارد وغائم.
 d Ali|m|It is very hot here.|هنا حار جداً.
-d Lina|f|Lucky you!|يا حظك!
+d Ben|m|Lucky you!|يا حظك!
 c ___ is sunny today.|He;It;There|1|الطقس يبدأ بـ It.
 c How ___ the weather?|is;are;does|0|weather مفرد.
 o الجو حار اليوم|It is hot today
@@ -50,9 +50,9 @@ s Can we walk to the beach?|هل نستطيع المشي إلى الشاطئ؟
 s We can't play outside today.|لا نستطيع اللعب في الخارج اليوم.
 s My brother can cook.|أخي يعرف يطبخ.
 hl can can't Can
-d Emma|f|It is sunny. Can you come to the park?|الجو مشمس. تقدر تجي الحديقة؟
+d Jack|m|It is sunny. Can you come to the park?|الجو مشمس. تقدر تجي الحديقة؟
 d Omar|m|Yes, I can. Can we play football?|نعم. نقدر نلعب كرة القدم؟
-d Emma|f|Sure, but I can't run fast.|أكيد، لكني لا أركض بسرعة.
+d Jack|m|Sure, but I can't run fast.|أكيد، لكني لا أركض بسرعة.
 d Omar|m|No problem. We can walk.|لا مشكلة. نقدر نمشي.
 c She can ___.|swims;swim;to swim|1|الفعل كما هو.
 c ___ you drive?|Are;Can;Have|1|السؤال عن القدرة.

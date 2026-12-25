@@ -112,8 +112,7 @@ fun SentenceCard(s: JSONObject, translate: Boolean, audio: AudioPlayer, mark: Li
 
 /** A chat bubble. The two speakers sit on opposite sides. */
 @Composable
-fun DialogueBubble(s: JSONObject, translate: Boolean, audio: AudioPlayer) {
-    val second = s.getString("voice") == "male"
+fun DialogueBubble(s: JSONObject, translate: Boolean, audio: AudioPlayer, second: Boolean) {
     val colors = MaterialTheme.colorScheme
     English {
         Panel(

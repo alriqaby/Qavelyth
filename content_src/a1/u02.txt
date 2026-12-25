@@ -21,9 +21,9 @@ s We have a small family.|عندنا عائلة صغيرة.
 s He has a big family.|عنده عائلة كبيرة.
 s Do you have a brother?|هل عندك أخ؟
 hl have has
-d Emma|f|Do you have a big family?|هل عندك عائلة كبيرة؟
+d Jack|m|Do you have a big family?|هل عندك عائلة كبيرة؟
 d Omar|m|Yes. I have two brothers and one sister.|نعم. عندي أخوان وأخت.
-d Emma|f|Are your parents in Boston?|هل والداك في بوسطن؟
+d Jack|m|Are your parents in Boston?|هل والداك في بوسطن؟
 d Omar|m|No, they are in Jeddah.|لا، هما في جدة.
 c She ___ two sisters.|have;has;is|1|مع she نقول has.
 c We ___ a big family.|have;has;are|0|مع we نقول have.
@@ -81,9 +81,9 @@ s How old is your sister?|كم عمر أختك؟
 s She is three years old.|عمرها ثلاث سنوات.
 s How old are your parents?|كم عمر والديك؟
 hl am is are old
-d Mia|f|How old is your brother?|كم عمر أخيك؟
+d Tom|m|How old is your brother?|كم عمر أخيك؟
 d Adam|m|He is twelve.|عمره اثنتا عشرة سنة.
-d Mia|f|And how old are you?|وأنت كم عمرك؟
+d Tom|m|And how old are you?|وأنت كم عمرك؟
 d Adam|m|I am twenty years old.|عمري عشرون سنة.
 c How old ___ your father?|am;is;are|1|أبوك مفرد فنقول is.
 c I ___ ten years old.|have;am;has|1|العمر مع be.

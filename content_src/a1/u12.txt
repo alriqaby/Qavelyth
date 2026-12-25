@@ -83,9 +83,9 @@ s What did you eat yesterday?|ماذا أكلت أمس؟
 s I visited my grandmother last week.|زرت جدتي الأسبوع الماضي.
 s She didn't call me.|لم تتصل بي.
 hl went saw ate had visited played called Did did didn't
-d Emma|f|What did you do on the weekend?|ماذا فعلت في العطلة؟
+d Jack|m|What did you do on the weekend?|ماذا فعلت في العطلة؟
 d Omar|m|I went to the park with Adam.|ذهبت إلى الحديقة مع آدم.
-d Emma|f|Did you play football?|هل لعبتم كرة القدم؟
+d Jack|m|Did you play football?|هل لعبتم كرة القدم؟
 d Omar|m|Yes, and then we ate pizza.|نعم، ثم أكلنا البيتزا.
 c Yesterday I ___ to the beach.|go;went;goed|1|ماضي go هو went.
 c Did you ___ the movie?|saw;see;seeing|1|بعد Did الفعل الأصلي.
