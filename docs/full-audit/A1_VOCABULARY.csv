@@ -1,0 +1,289 @@
+﻿Unit,Lesson,English Word,Arabic Translation,Part of Speech,Pronunciation,Example Sentence,Example Translation,Audio Reference,Difficulty,Notes
+1,1 - مرحباً! أنا…,hello,مرحباً,تحية,,"Hello, Sara!",مرحباً يا سارة!,word=audio/w_hello.ogg; example=audio/x_hello.ogg,,voice=female
+1,1 - مرحباً! أنا…,name,اسم,اسم,,My name is Omar.,اسمي عمر.,word=audio/w_name.ogg; example=audio/x_name.ogg,,voice=female
+1,1 - مرحباً! أنا…,I,أنا,ضمير,,I am Sara.,أنا سارة.,word=audio/w_i.ogg; example=audio/x_i.ogg,,voice=female
+1,1 - مرحباً! أنا…,you,أنتَ / أنتِ,ضمير,,You are Omar.,أنتَ عمر.,word=audio/w_you.ogg; example=audio/x_you.ogg,,voice=male
+1,1 - مرحباً! أنا…,nice,لطيف,صفة,,Nice to meet you.,تشرفت بمعرفتك.,word=audio/w_nice.ogg; example=audio/x_nice.ogg,,voice=male
+1,1 - مرحباً! أنا…,goodbye,مع السلامة,تحية,,"Goodbye, Omar!",مع السلامة يا عمر!,word=audio/w_goodbye.ogg; example=audio/x_goodbye.ogg,,voice=male
+1,2 - من أين أنت؟,from,من (للمكان),حرف جر,,I am from Riyadh.,أنا من الرياض.,word=audio/l2w1.ogg; example=audio/l2x1.ogg,,voice=female
+1,2 - من أين أنت؟,city,مدينة,اسم,,Jeddah is a city.,جدة مدينة.,word=audio/l2w2.ogg; example=audio/l2x2.ogg,,voice=female
+1,2 - من أين أنت؟,country,دولة,اسم,,Japan is a country.,اليابان دولة.,word=audio/l2w3.ogg; example=audio/l2x3.ogg,,voice=male
+1,2 - من أين أنت؟,he,هو,ضمير,,He is from Jeddah.,هو من جدة.,word=audio/l2w4.ogg; example=audio/l2x4.ogg,,voice=female
+1,2 - من أين أنت؟,she,هي,ضمير,,She is from Boston.,هي من بوسطن.,word=audio/l2w5.ogg; example=audio/l2x5.ogg,,voice=female
+1,2 - من أين أنت؟,friend,صديق,اسم,,Ali is my friend.,علي صديقي.,word=audio/l2w6.ogg; example=audio/l2x6.ogg,,voice=male
+1,3 - هل أنت طالب؟,yes,نعم,رد,,"Yes, I am.",نعم، أنا كذلك.,word=audio/l3w1.ogg; example=audio/l3x1.ogg,,voice=female
+1,3 - هل أنت طالب؟,no,لا,رد,,"No, he is not.",لا، ليس هو.,word=audio/l3w2.ogg; example=audio/l3x2.ogg,,voice=female
+1,3 - هل أنت طالب؟,not,ليس,أداة نفي,,I am not from Boston.,أنا لست من بوسطن.,word=audio/l3w3.ogg; example=audio/l3x3.ogg,,voice=male
+1,3 - هل أنت طالب؟,student,طالب,اسم,,She is a student.,هي طالبة.,word=audio/l3w4.ogg; example=audio/l3x4.ogg,,voice=female
+1,3 - هل أنت طالب؟,teacher,معلّم,اسم,,He is a teacher.,هو معلّم.,word=audio/l3w5.ogg; example=audio/l3x5.ogg,,voice=female
+1,3 - هل أنت طالب؟,new,جديد,صفة,,I am new here.,أنا جديد هنا.,word=audio/l3w6.ogg; example=audio/l3x6.ogg,,voice=male
+1,4 - هذا صديقي,this,هذا / هذه,اسم إشارة,,This is Ali.,هذا علي.,word=audio/l4w1.ogg; example=audio/l4x1.ogg,,voice=female
+1,4 - هذا صديقي,my,ـي (لي),ملكية,,This is my friend.,هذا صديقي.,word=audio/l4w2.ogg; example=audio/l4x2.ogg,,voice=female
+1,4 - هذا صديقي,your,ـكَ / ـكِ,ملكية,,What is your name?,ما اسمك؟,word=audio/l4w3.ogg; example=audio/l4x3.ogg,,voice=male
+1,4 - هذا صديقي,his,ـه (له),ملكية,,His name is Omar.,اسمه عمر.,word=audio/l4w4.ogg; example=audio/l4x4.ogg,,voice=female
+1,4 - هذا صديقي,her,ـها (لها),ملكية,,Her name is Lina.,اسمها لينا.,word=audio/l4w5.ogg; example=audio/l4x5.ogg,,voice=female
+1,4 - هذا صديقي,classmate,زميل الصف,اسم,,She is my classmate.,هي زميلتي في الصف.,word=audio/l4w6.ogg; example=audio/l4x6.ogg,,voice=male
+2,1 - عائلتي,mother,أم,اسم,,My mother is a teacher.,أمي معلّمة.,word=audio/u2l1w1.ogg; example=audio/u2l1x1.ogg,,voice=female
+2,1 - عائلتي,father,أب,اسم,,His father is from Jeddah.,أبوه من جدة.,word=audio/u2l1w2.ogg; example=audio/u2l1x2.ogg,,voice=female
+2,1 - عائلتي,brother,أخ,اسم,,I have one brother.,عندي أخ واحد.,word=audio/u2l1w3.ogg; example=audio/u2l1x3.ogg,,voice=male
+2,1 - عائلتي,sister,أخت,اسم,,She has two sisters.,عندها أختان.,word=audio/u2l1w4.ogg; example=audio/u2l1x4.ogg,,voice=male
+2,1 - عائلتي,parents,الوالدان,اسم جمع,,My parents are at home.,والداي في البيت.,word=audio/u2l1w5.ogg; example=audio/u2l1x5.ogg,,voice=female
+2,1 - عائلتي,family,عائلة,اسم,,We have a big family.,عندنا عائلة كبيرة.,word=audio/u2l1w6.ogg; example=audio/u2l1x6.ogg,,voice=male
+2,1 - عائلتي,big,كبير,صفة,,Our house is big.,بيتنا كبير.,word=audio/u2l1w7.ogg; example=audio/u2l1x7.ogg,,voice=female
+2,1 - عائلتي,small,صغير,صفة,,Her room is small.,غرفتها صغيرة.,word=audio/u2l1w8.ogg; example=audio/u2l1x8.ogg,,voice=female
+2,2 - صورة العائلة,grandfather,جدّ,اسم,,My grandfather is old.,جدي كبير في السن.,word=audio/u2l2w1.ogg; example=audio/u2l2x1.ogg,,voice=female
+2,2 - صورة العائلة,grandmother,جدّة,اسم,,Sara's grandmother is kind.,جدة سارة طيبة.,word=audio/u2l2w2.ogg; example=audio/u2l2x2.ogg,,voice=female
+2,2 - صورة العائلة,son,ابن,اسم,,Their son is five.,ابنهم عمره خمس سنوات.,word=audio/u2l2w3.ogg; example=audio/u2l2x3.ogg,,voice=male
+2,2 - صورة العائلة,daughter,ابنة,اسم,,Her daughter is a student.,ابنتها طالبة.,word=audio/u2l2w4.ogg; example=audio/u2l2x4.ogg,,voice=female
+2,2 - صورة العائلة,husband,زوج,اسم,,Her husband is a doctor.,زوجها طبيب.,word=audio/u2l2w5.ogg; example=audio/u2l2x5.ogg,,voice=female
+2,2 - صورة العائلة,wife,زوجة,اسم,,His wife is from Riyadh.,زوجته من الرياض.,word=audio/u2l2w6.ogg; example=audio/u2l2x6.ogg,,voice=male
+2,2 - صورة العائلة,old,كبير في السن,صفة,,The man is old.,الرجل كبير في السن.,word=audio/u2l2w7.ogg; example=audio/u2l2x7.ogg,,voice=female
+2,2 - صورة العائلة,young,صغير في السن,صفة,,My sister is young.,أختي صغيرة.,word=audio/u2l2w8.ogg; example=audio/u2l2x8.ogg,,voice=female
+2,3 - كم عمرك؟,one,واحد,عدد,,I have one son.,عندي ابن واحد.,word=audio/u2l3w1.ogg; example=audio/u2l3x1.ogg,,voice=female
+2,3 - كم عمرك؟,two,اثنان,عدد,,He has two daughters.,عنده ابنتان.,word=audio/u2l3w2.ogg; example=audio/u2l3x2.ogg,,voice=male
+2,3 - كم عمرك؟,three,ثلاثة,عدد,,We are three brothers.,نحن ثلاثة إخوة.,word=audio/u2l3w3.ogg; example=audio/u2l3x3.ogg,,voice=male
+2,3 - كم عمرك؟,five,خمسة,عدد,,My brother is five.,أخي عمره خمس سنوات.,word=audio/u2l3w4.ogg; example=audio/u2l3x4.ogg,,voice=female
+2,3 - كم عمرك؟,ten,عشرة,عدد,,The girl is ten.,البنت عمرها عشر سنوات.,word=audio/u2l3w5.ogg; example=audio/u2l3x5.ogg,,voice=female
+2,3 - كم عمرك؟,twelve,اثنا عشر,عدد,,Adam is twelve.,آدم عمره اثنتا عشرة سنة.,word=audio/u2l3w6.ogg; example=audio/u2l3x6.ogg,,voice=male
+2,3 - كم عمرك؟,twenty,عشرون,عدد,,I am twenty years old.,عمري عشرون سنة.,word=audio/u2l3w7.ogg; example=audio/u2l3x7.ogg,,voice=female
+2,3 - كم عمرك؟,age,العمر,اسم,,What is her age?,ما عمرها؟,word=audio/u2l3w8.ogg; example=audio/u2l3x8.ogg,,voice=female
+3,1 - غرف البيت,house,بيت,اسم,,Our house is new.,بيتنا جديد.,word=audio/u3l1w1.ogg; example=audio/u3l1x1.ogg,,voice=female
+3,1 - غرف البيت,room,غرفة,اسم,,My room is small.,غرفتي صغيرة.,word=audio/u3l1w2.ogg; example=audio/u3l1x2.ogg,,voice=female
+3,1 - غرف البيت,kitchen,مطبخ,اسم,,The kitchen is clean.,المطبخ نظيف.,word=audio/u3l1w3.ogg; example=audio/u3l1x3.ogg,,voice=male
+3,1 - غرف البيت,bedroom,غرفة النوم,اسم,,There are three bedrooms.,توجد ثلاث غرف نوم.,word=audio/u3l1w4.ogg; example=audio/u3l1x4.ogg,,voice=female
+3,1 - غرف البيت,bathroom,دورة المياه,اسم,,Where is the bathroom?,أين دورة المياه؟,word=audio/u3l1w5.ogg; example=audio/u3l1x5.ogg,,voice=female
+3,1 - غرف البيت,door,باب,اسم,,The door is open.,الباب مفتوح.,word=audio/u3l1w6.ogg; example=audio/u3l1x6.ogg,,voice=male
+3,1 - غرف البيت,window,نافذة,اسم,,There is a big window.,توجد نافذة كبيرة.,word=audio/u3l1w7.ogg; example=audio/u3l1x7.ogg,,voice=female
+3,1 - غرف البيت,clean,نظيف,صفة,,Her room is clean.,غرفتها نظيفة.,word=audio/u3l1w8.ogg; example=audio/u3l1x8.ogg,,voice=female
+3,2 - أين الأشياء؟,bed,سرير,اسم,,The cat is on the bed.,القطة على السرير.,word=audio/u3l2w1.ogg; example=audio/u3l2x1.ogg,,voice=female
+3,2 - أين الأشياء؟,table,طاولة,اسم,,The keys are on the table.,المفاتيح على الطاولة.,word=audio/u3l2w2.ogg; example=audio/u3l2x2.ogg,,voice=female
+3,2 - أين الأشياء؟,chair,كرسي,اسم,,The bag is under the chair.,الحقيبة تحت الكرسي.,word=audio/u3l2w3.ogg; example=audio/u3l2x3.ogg,,voice=male
+3,2 - أين الأشياء؟,sofa,أريكة,اسم,,He is on the sofa.,هو على الأريكة.,word=audio/u3l2w4.ogg; example=audio/u3l2x4.ogg,,voice=female
+3,2 - أين الأشياء؟,key,مفتاح,اسم,,Where is my key?,أين مفتاحي؟,word=audio/u3l2w5.ogg; example=audio/u3l2x5.ogg,,voice=female
+3,2 - أين الأشياء؟,box,صندوق,اسم,,The book is in the box.,الكتاب في الصندوق.,word=audio/u3l2w6.ogg; example=audio/u3l2x6.ogg,,voice=male
+3,2 - أين الأشياء؟,under,تحت,حرف جر,,The shoes are under the bed.,الحذاء تحت السرير.,word=audio/u3l2w7.ogg; example=audio/u3l2x7.ogg,,voice=female
+3,2 - أين الأشياء؟,behind,خلف,حرف جر,,The box is behind the door.,الصندوق خلف الباب.,word=audio/u3l2w8.ogg; example=audio/u3l2x8.ogg,,voice=female
+3,3 - هذا وذلك,that,ذلك,اسم إشارة,,That is my house.,ذلك بيتي.,word=audio/u3l3w1.ogg; example=audio/u3l3x1.ogg,,voice=female
+3,3 - هذا وذلك,these,هؤلاء / هذه,اسم إشارة,,These are my books.,هذه كتبي.,word=audio/u3l3w2.ogg; example=audio/u3l3x2.ogg,,voice=female
+3,3 - هذا وذلك,those,أولئك / تلك,اسم إشارة,,Those are your shoes.,تلك أحذيتك.,word=audio/u3l3w3.ogg; example=audio/u3l3x3.ogg,,voice=male
+3,3 - هذا وذلك,lamp,مصباح,اسم,,This lamp is new.,هذا المصباح جديد.,word=audio/u3l3w4.ogg; example=audio/u3l3x4.ogg,,voice=female
+3,3 - هذا وذلك,garden,حديقة,اسم,,The garden is beautiful.,الحديقة جميلة.,word=audio/u3l3w5.ogg; example=audio/u3l3x5.ogg,,voice=female
+3,3 - هذا وذلك,car,سيارة,اسم,,That car is old.,تلك السيارة قديمة.,word=audio/u3l3w6.ogg; example=audio/u3l3x6.ogg,,voice=male
+3,3 - هذا وذلك,beautiful,جميل,صفة,,What a beautiful room!,يا لها من غرفة جميلة!,word=audio/u3l3w7.ogg; example=audio/u3l3x7.ogg,,voice=female
+3,3 - هذا وذلك,here,هنا,ظرف,,"Come here, please.",تعال هنا من فضلك.,word=audio/u3l3w8.ogg; example=audio/u3l3x8.ogg,,voice=female
+4,1 - صباحي,wake up,يستيقظ,فعل,,I wake up early.,أستيقظ مبكراً.,word=audio/u4l1w1.ogg; example=audio/u4l1x1.ogg,,voice=female
+4,1 - صباحي,get up,ينهض من السرير,فعل,,I get up at six.,أنهض الساعة السادسة.,word=audio/u4l1w2.ogg; example=audio/u4l1x2.ogg,,voice=female
+4,1 - صباحي,wash,يغسل,فعل,,I wash my face.,أغسل وجهي.,word=audio/u4l1w3.ogg; example=audio/u4l1x3.ogg,,voice=male
+4,1 - صباحي,eat,يأكل,فعل,,We eat breakfast together.,نفطر معاً.,word=audio/u4l1w4.ogg; example=audio/u4l1x4.ogg,,voice=female
+4,1 - صباحي,drink,يشرب,فعل,,I drink coffee in the morning.,أشرب القهوة في الصباح.,word=audio/u4l1w5.ogg; example=audio/u4l1x5.ogg,,voice=female
+4,1 - صباحي,breakfast,الفطور,اسم,,Breakfast is ready.,الفطور جاهز.,word=audio/u4l1w6.ogg; example=audio/u4l1x6.ogg,,voice=male
+4,1 - صباحي,morning,الصباح,اسم,,"Good morning, Mom.",صباح الخير يا أمي.,word=audio/u4l1w7.ogg; example=audio/u4l1x7.ogg,,voice=female
+4,1 - صباحي,early,مبكراً,ظرف,,My father gets up early.,أبي ينهض مبكراً.,word=audio/u4l1w8.ogg; example=audio/u4l1x8.ogg,,voice=female
+4,2 - يومه ويومها,work,يعمل,فعل,,He works in a hospital.,هو يعمل في مستشفى.,word=audio/u4l2w1.ogg; example=audio/u4l2x1.ogg,,voice=female
+4,2 - يومه ويومها,study,يدرس,فعل,,She studies English.,هي تدرس الإنجليزية.,word=audio/u4l2w2.ogg; example=audio/u4l2x2.ogg,,voice=female
+4,2 - يومه ويومها,go,يذهب,فعل,,He goes to work by car.,يذهب إلى العمل بالسيارة.,word=audio/u4l2w3.ogg; example=audio/u4l2x3.ogg,,voice=male
+4,2 - يومه ويومها,school,مدرسة,اسم,,The school is near my house.,المدرسة قريبة من بيتي.,word=audio/u4l2w4.ogg; example=audio/u4l2x4.ogg,,voice=female
+4,2 - يومه ويومها,job,وظيفة,اسم,,I like my job.,أحب وظيفتي.,word=audio/u4l2w5.ogg; example=audio/u4l2x5.ogg,,voice=female
+4,2 - يومه ويومها,bus,حافلة,اسم,,She takes the bus.,هي تركب الحافلة.,word=audio/u4l2w6.ogg; example=audio/u4l2x6.ogg,,voice=male
+4,2 - يومه ويومها,lunch,الغداء,اسم,,We have lunch at one.,نتغدى الساعة الواحدة.,word=audio/u4l2w7.ogg; example=audio/u4l2x7.ogg,,voice=female
+4,2 - يومه ويومها,finish,ينهي,فعل,,He finishes work at four.,ينهي عمله الساعة الرابعة.,word=audio/u4l2w8.ogg; example=audio/u4l2x8.ogg,,voice=female
+4,3 - لا أفعل,sleep,ينام,فعل,,I sleep at eleven.,أنام الساعة الحادية عشرة.,word=audio/u4l3w1.ogg; example=audio/u4l3x1.ogg,,voice=female
+4,3 - لا أفعل,watch,يشاهد,فعل,,He watches TV at night.,يشاهد التلفاز ليلاً.,word=audio/u4l3w2.ogg; example=audio/u4l3x2.ogg,,voice=female
+4,3 - لا أفعل,read,يقرأ,فعل,,I read before bed.,أقرأ قبل النوم.,word=audio/u4l3w3.ogg; example=audio/u4l3x3.ogg,,voice=male
+4,3 - لا أفعل,cook,يطبخ,فعل,,My mother cooks dinner.,أمي تطبخ العشاء.,word=audio/u4l3w4.ogg; example=audio/u4l3x4.ogg,,voice=female
+4,3 - لا أفعل,dinner,العشاء,اسم,,Dinner is at eight.,العشاء الساعة الثامنة.,word=audio/u4l3w5.ogg; example=audio/u4l3x5.ogg,,voice=female
+4,3 - لا أفعل,evening,المساء,اسم,,I study in the evening.,أذاكر في المساء.,word=audio/u4l3w6.ogg; example=audio/u4l3x6.ogg,,voice=male
+4,3 - لا أفعل,night,الليل,اسم,,He works at night.,يعمل ليلاً.,word=audio/u4l3w7.ogg; example=audio/u4l3x7.ogg,,voice=female
+4,3 - لا أفعل,late,متأخراً,ظرف,,She goes to bed late.,تنام متأخرة.,word=audio/u4l3w8.ogg; example=audio/u4l3x8.ogg,,voice=female
+5,1 - على المائدة,apple,تفاحة,اسم,,I eat an apple every day.,آكل تفاحة كل يوم.,word=audio/u5l1w1.ogg; example=audio/u5l1x1.ogg,,voice=female
+5,1 - على المائدة,egg,بيضة,اسم,,Do you want an egg?,هل تريد بيضة؟,word=audio/u5l1w2.ogg; example=audio/u5l1x2.ogg,,voice=male
+5,1 - على المائدة,bread,خبز,اسم,,There is some bread.,يوجد بعض الخبز.,word=audio/u5l1w3.ogg; example=audio/u5l1x3.ogg,,voice=male
+5,1 - على المائدة,rice,أرز,اسم,,We eat rice for lunch.,نأكل الأرز على الغداء.,word=audio/u5l1w4.ogg; example=audio/u5l1x4.ogg,,voice=female
+5,1 - على المائدة,chicken,دجاج,اسم,,The chicken is hot.,الدجاج ساخن.,word=audio/u5l1w5.ogg; example=audio/u5l1x5.ogg,,voice=female
+5,1 - على المائدة,water,ماء,اسم,,Can I have some water?,ممكن بعض الماء؟,word=audio/u5l1w6.ogg; example=audio/u5l1x6.ogg,,voice=male
+5,1 - على المائدة,milk,حليب,اسم,,There is no milk.,لا يوجد حليب.,word=audio/u5l1w7.ogg; example=audio/u5l1x7.ogg,,voice=female
+5,1 - على المائدة,banana,موزة,اسم,,He has a banana.,معه موزة.,word=audio/u5l1w8.ogg; example=audio/u5l1x8.ogg,,voice=female
+5,2 - أحب ولا أحب,like,يحب,فعل,,I like fish.,أحب السمك.,word=audio/u5l2w1.ogg; example=audio/u5l2x1.ogg,,voice=female
+5,2 - أحب ولا أحب,love,يحب كثيراً,فعل,,She loves chocolate.,هي تعشق الشوكولاتة.,word=audio/u5l2w2.ogg; example=audio/u5l2x2.ogg,,voice=female
+5,2 - أحب ولا أحب,fish,سمك,اسم,,He doesn't like fish.,لا يحب السمك.,word=audio/u5l2w3.ogg; example=audio/u5l2x3.ogg,,voice=male
+5,2 - أحب ولا أحب,meat,لحم,اسم,,We don't eat much meat.,لا نأكل لحماً كثيراً.,word=audio/u5l2w4.ogg; example=audio/u5l2x4.ogg,,voice=female
+5,2 - أحب ولا أحب,salad,سلطة,اسم,,This salad is fresh.,هذه السلطة طازجة.,word=audio/u5l2w5.ogg; example=audio/u5l2x5.ogg,,voice=female
+5,2 - أحب ولا أحب,orange,برتقالة,اسم,,Oranges are sweet.,البرتقال حلو.,word=audio/u5l2w6.ogg; example=audio/u5l2x6.ogg,,voice=male
+5,2 - أحب ولا أحب,sweet,حلو,صفة,,The tea is too sweet.,الشاي حلو جداً.,word=audio/u5l2w7.ogg; example=audio/u5l2x7.ogg,,voice=female
+5,2 - أحب ولا أحب,delicious,لذيذ,صفة,,This food is delicious.,هذا الأكل لذيذ.,word=audio/u5l2w8.ogg; example=audio/u5l2x8.ogg,,voice=female
+5,3 - في المطعم,menu,قائمة الطعام,اسم,,Can I see the menu?,ممكن أرى القائمة؟,word=audio/u5l3w1.ogg; example=audio/u5l3x1.ogg,,voice=female
+5,3 - في المطعم,soup,شوربة,اسم,,The soup is very hot.,الشوربة حارة جداً.,word=audio/u5l3w2.ogg; example=audio/u5l3x2.ogg,,voice=female
+5,3 - في المطعم,sandwich,شطيرة,اسم,,I would like a sandwich.,أريد شطيرة.,word=audio/u5l3w3.ogg; example=audio/u5l3x3.ogg,,voice=male
+5,3 - في المطعم,juice,عصير,اسم,,She wants orange juice.,تريد عصير برتقال.,word=audio/u5l3w4.ogg; example=audio/u5l3x4.ogg,,voice=female
+5,3 - في المطعم,tea,شاي,اسم,,Would you like some tea?,هل تريد شاياً؟,word=audio/u5l3w5.ogg; example=audio/u5l3x5.ogg,,voice=male
+5,3 - في المطعم,please,من فضلك,تعبير,,"Water, please.",ماء من فضلك.,word=audio/u5l3w6.ogg; example=audio/u5l3x6.ogg,,voice=male
+5,3 - في المطعم,thanks,شكراً,تعبير,,"No, thanks.",لا، شكراً.,word=audio/u5l3w7.ogg; example=audio/u5l3x7.ogg,,voice=female
+5,3 - في المطعم,bill,الفاتورة,اسم,,Can we have the bill?,ممكن الحساب؟,word=audio/u5l3w8.ogg; example=audio/u5l3x8.ogg,,voice=female
+6,1 - كم الساعة؟,time,الوقت,اسم,,What time is it?,كم الساعة؟,word=audio/u6l1w1.ogg; example=audio/u6l1x1.ogg,,voice=female
+6,1 - كم الساعة؟,clock,ساعة حائط,اسم,,The clock is on the wall.,الساعة على الجدار.,word=audio/u6l1w2.ogg; example=audio/u6l1x2.ogg,,voice=female
+6,1 - كم الساعة؟,hour,ساعة (مدة),اسم,,One hour is sixty minutes.,الساعة ستون دقيقة.,word=audio/u6l1w3.ogg; example=audio/u6l1x3.ogg,,voice=male
+6,1 - كم الساعة؟,minute,دقيقة,اسم,,"Wait a minute, please.",انتظر دقيقة من فضلك.,word=audio/u6l1w4.ogg; example=audio/u6l1x4.ogg,,voice=female
+6,1 - كم الساعة؟,half,نصف,اسم,,It is half past two.,الساعة الثانية والنصف.,word=audio/u6l1w5.ogg; example=audio/u6l1x5.ogg,,voice=male
+6,1 - كم الساعة؟,quarter,ربع,اسم,,It is a quarter past five.,الساعة الخامسة والربع.,word=audio/u6l1w6.ogg; example=audio/u6l1x6.ogg,,voice=male
+6,1 - كم الساعة؟,noon,الظهر,اسم,,We eat at noon.,نأكل وقت الظهر.,word=audio/u6l1w7.ogg; example=audio/u6l1x7.ogg,,voice=female
+6,1 - كم الساعة؟,now,الآن,ظرف,,It is eight now.,الساعة الثامنة الآن.,word=audio/u6l1w8.ogg; example=audio/u6l1x8.ogg,,voice=female
+6,2 - أيام الأسبوع,Sunday,الأحد,اسم يوم,,Sunday is the first day here.,الأحد أول يوم هنا.,word=audio/u6l2w1.ogg; example=audio/u6l2x1.ogg,,voice=female
+6,2 - أيام الأسبوع,Monday,الاثنين,اسم يوم,,I have a class on Monday.,عندي درس يوم الاثنين.,word=audio/u6l2w2.ogg; example=audio/u6l2x2.ogg,,voice=female
+6,2 - أيام الأسبوع,Friday,الجمعة,اسم يوم,,We visit my grandmother on Friday.,نزور جدتي يوم الجمعة.,word=audio/u6l2w3.ogg; example=audio/u6l2x3.ogg,,voice=male
+6,2 - أيام الأسبوع,Saturday,السبت,اسم يوم,,He sleeps late on Saturday.,ينام متأخراً يوم السبت.,word=audio/u6l2w4.ogg; example=audio/u6l2x4.ogg,,voice=female
+6,2 - أيام الأسبوع,week,أسبوع,اسم,,There are seven days in a week.,في الأسبوع سبعة أيام.,word=audio/u6l2w5.ogg; example=audio/u6l2x5.ogg,,voice=female
+6,2 - أيام الأسبوع,weekend,عطلة نهاية الأسبوع,اسم,,What do you do on the weekend?,ماذا تفعل في العطلة؟,word=audio/u6l2w6.ogg; example=audio/u6l2x6.ogg,,voice=male
+6,2 - أيام الأسبوع,today,اليوم,ظرف,,Today is Tuesday.,اليوم الثلاثاء.,word=audio/u6l2w7.ogg; example=audio/u6l2x7.ogg,,voice=female
+6,2 - أيام الأسبوع,tomorrow,غداً,ظرف,,See you tomorrow.,أراك غداً.,word=audio/u6l2w8.ogg; example=audio/u6l2x8.ogg,,voice=male
+6,3 - دائماً وأحياناً,always,دائماً,ظرف تكرار,,I always drink water.,أشرب الماء دائماً.,word=audio/u6l3w1.ogg; example=audio/u6l3x1.ogg,,voice=female
+6,3 - دائماً وأحياناً,usually,عادةً,ظرف تكرار,,He usually walks to work.,عادة يمشي إلى العمل.,word=audio/u6l3w2.ogg; example=audio/u6l3x2.ogg,,voice=female
+6,3 - دائماً وأحياناً,sometimes,أحياناً,ظرف تكرار,,We sometimes eat out.,نأكل خارج البيت أحياناً.,word=audio/u6l3w3.ogg; example=audio/u6l3x3.ogg,,voice=male
+6,3 - دائماً وأحياناً,never,أبداً,ظرف تكرار,,She never drinks coffee.,لا تشرب القهوة أبداً.,word=audio/u6l3w4.ogg; example=audio/u6l3x4.ogg,,voice=female
+6,3 - دائماً وأحياناً,often,كثيراً ما,ظرف تكرار,,I often call my mother.,كثيراً ما أتصل بأمي.,word=audio/u6l3w5.ogg; example=audio/u6l3x5.ogg,,voice=female
+6,3 - دائماً وأحياناً,busy,مشغول,صفة,,I am busy today.,أنا مشغول اليوم.,word=audio/u6l3w6.ogg; example=audio/u6l3x6.ogg,,voice=male
+6,3 - دائماً وأحياناً,free,متفرغ,صفة,,Are you free now?,هل أنت متفرغ الآن؟,word=audio/u6l3w7.ogg; example=audio/u6l3x7.ogg,,voice=male
+6,3 - دائماً وأحياناً,again,مرة أخرى,ظرف,,"Say that again, please.",أعد ما قلت من فضلك.,word=audio/u6l3w8.ogg; example=audio/u6l3x8.ogg,,voice=female
+7,1 - ماذا ألبس؟,shirt,قميص,اسم,,This is a white shirt.,هذا قميص أبيض.,word=audio/u7l1w1.ogg; example=audio/u7l1x1.ogg,,voice=female
+7,1 - ماذا ألبس؟,shoes,حذاء,اسم جمع,,My shoes are black.,حذائي أسود.,word=audio/u7l1w2.ogg; example=audio/u7l1x2.ogg,,voice=female
+7,1 - ماذا ألبس؟,dress,فستان,اسم,,She has a red dress.,عندها فستان أحمر.,word=audio/u7l1w3.ogg; example=audio/u7l1x3.ogg,,voice=male
+7,1 - ماذا ألبس؟,jacket,سترة,اسم,,Take your jacket.,خذ سترتك.,word=audio/u7l1w4.ogg; example=audio/u7l1x4.ogg,,voice=female
+7,1 - ماذا ألبس؟,hat,قبعة,اسم,,His hat is blue.,قبعته زرقاء.,word=audio/u7l1w5.ogg; example=audio/u7l1x5.ogg,,voice=female
+7,1 - ماذا ألبس؟,white,أبيض,لون,,The wall is white.,الجدار أبيض.,word=audio/u7l1w6.ogg; example=audio/u7l1x6.ogg,,voice=male
+7,1 - ماذا ألبس؟,black,أسود,لون,,I like black coffee.,أحب القهوة السوداء.,word=audio/u7l1w7.ogg; example=audio/u7l1x7.ogg,,voice=female
+7,1 - ماذا ألبس؟,blue,أزرق,لون,,The sky is blue.,السماء زرقاء.,word=audio/u7l1w8.ogg; example=audio/u7l1x8.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,wear,يلبس,فعل,,He is wearing a hat.,هو لابس قبعة.,word=audio/u7l2w1.ogg; example=audio/u7l2x1.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,wait,ينتظر,فعل,,I am waiting for the bus.,أنا أنتظر الحافلة.,word=audio/u7l2w2.ogg; example=audio/u7l2x2.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,sit,يجلس,فعل,,She is sitting on a chair.,هي جالسة على كرسي.,word=audio/u7l2w3.ogg; example=audio/u7l2x3.ogg,,voice=male
+7,2 - ماذا تلبس الآن؟,stand,يقف,فعل,,The man is standing.,الرجل واقف.,word=audio/u7l2w4.ogg; example=audio/u7l2x4.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,talk,يتحدث,فعل,,They are talking now.,هم يتحدثون الآن.,word=audio/u7l2w5.ogg; example=audio/u7l2x5.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,carry,يحمل,فعل,,She is carrying a bag.,هي تحمل حقيبة.,word=audio/u7l2w6.ogg; example=audio/u7l2x6.ogg,,voice=male
+7,2 - ماذا تلبس الآن؟,bag,حقيبة,اسم,,My bag is heavy.,حقيبتي ثقيلة.,word=audio/u7l2w7.ogg; example=audio/u7l2x7.ogg,,voice=female
+7,2 - ماذا تلبس الآن؟,glasses,نظارة,اسم جمع,,He wears glasses.,هو يلبس نظارة.,word=audio/u7l2w8.ogg; example=audio/u7l2x8.ogg,,voice=female
+7,3 - هل هو مناسب؟,size,مقاس,اسم,,What size are you?,ما مقاسك؟,word=audio/u7l3w1.ogg; example=audio/u7l3x1.ogg,,voice=male
+7,3 - هل هو مناسب؟,long,طويل,صفة,,This dress is too long.,هذا الفستان طويل جداً.,word=audio/u7l3w2.ogg; example=audio/u7l3x2.ogg,,voice=female
+7,3 - هل هو مناسب؟,short,قصير,صفة,,The pants are short.,البنطال قصير.,word=audio/u7l3w3.ogg; example=audio/u7l3x3.ogg,,voice=male
+7,3 - هل هو مناسب؟,pants,بنطال,اسم جمع,,I need new pants.,أحتاج بنطالاً جديداً.,word=audio/u7l3w4.ogg; example=audio/u7l3x4.ogg,,voice=female
+7,3 - هل هو مناسب؟,socks,جوارب,اسم جمع,,Where are my socks?,أين جواربي؟,word=audio/u7l3w5.ogg; example=audio/u7l3x5.ogg,,voice=female
+7,3 - هل هو مناسب؟,try,يجرّب,فعل,,Can I try it on?,ممكن أجرّبه؟,word=audio/u7l3w6.ogg; example=audio/u7l3x6.ogg,,voice=male
+7,3 - هل هو مناسب؟,need,يحتاج,فعل,,I need a jacket.,أحتاج سترة.,word=audio/u7l3w7.ogg; example=audio/u7l3x7.ogg,,voice=female
+7,3 - هل هو مناسب؟,too,أكثر من اللازم,ظرف,,It is too big.,إنه كبير زيادة.,word=audio/u7l3w8.ogg; example=audio/u7l3x8.ogg,,voice=female
+8,1 - كيف الجو؟,weather,الطقس,اسم,,The weather is nice today.,الطقس جميل اليوم.,word=audio/u8l1w1.ogg; example=audio/u8l1x1.ogg,,voice=female
+8,1 - كيف الجو؟,sunny,مشمس,صفة,,It is sunny in Jeddah.,الجو مشمس في جدة.,word=audio/u8l1w2.ogg; example=audio/u8l1x2.ogg,,voice=female
+8,1 - كيف الجو؟,rainy,ممطر,صفة,,Monday is rainy.,الاثنين ممطر.,word=audio/u8l1w3.ogg; example=audio/u8l1x3.ogg,,voice=male
+8,1 - كيف الجو؟,windy,عاصف بالرياح,صفة,,It is very windy.,الجو عاصف جداً.,word=audio/u8l1w4.ogg; example=audio/u8l1x4.ogg,,voice=female
+8,1 - كيف الجو؟,cloudy,غائم,صفة,,The sky is cloudy.,السماء غائمة.,word=audio/u8l1w5.ogg; example=audio/u8l1x5.ogg,,voice=female
+8,1 - كيف الجو؟,hot,حار,صفة,,It is hot in summer.,الجو حار في الصيف.,word=audio/u8l1w6.ogg; example=audio/u8l1x6.ogg,,voice=male
+8,1 - كيف الجو؟,cold,بارد,صفة,,I feel cold.,أشعر بالبرد.,word=audio/u8l1w7.ogg; example=audio/u8l1x7.ogg,,voice=female
+8,1 - كيف الجو؟,warm,دافئ,صفة,,My room is warm.,غرفتي دافئة.,word=audio/u8l1w8.ogg; example=audio/u8l1x8.ogg,,voice=female
+8,2 - أستطيع,can,يستطيع,فعل مساعد,,I can swim.,أستطيع السباحة.,word=audio/u8l2w1.ogg; example=audio/u8l2x1.ogg,,voice=female
+8,2 - أستطيع,swim,يسبح,فعل,,We swim in summer.,نسبح في الصيف.,word=audio/u8l2w2.ogg; example=audio/u8l2x2.ogg,,voice=female
+8,2 - أستطيع,walk,يمشي,فعل,,Let us walk in the park.,لنمشِ في الحديقة.,word=audio/u8l2w3.ogg; example=audio/u8l2x3.ogg,,voice=male
+8,2 - أستطيع,drive,يقود,فعل,,He can drive a car.,يستطيع قيادة السيارة.,word=audio/u8l2w4.ogg; example=audio/u8l2x4.ogg,,voice=female
+8,2 - أستطيع,play,يلعب,فعل,,The children play outside.,الأطفال يلعبون في الخارج.,word=audio/u8l2w5.ogg; example=audio/u8l2x5.ogg,,voice=female
+8,2 - أستطيع,park,حديقة عامة,اسم,,The park is near here.,الحديقة قريبة من هنا.,word=audio/u8l2w6.ogg; example=audio/u8l2x6.ogg,,voice=male
+8,2 - أستطيع,beach,شاطئ,اسم,,The beach is beautiful.,الشاطئ جميل.,word=audio/u8l2w7.ogg; example=audio/u8l2x7.ogg,,voice=female
+8,2 - أستطيع,outside,في الخارج,ظرف,,It is cold outside.,الجو بارد في الخارج.,word=audio/u8l2w8.ogg; example=audio/u8l2x8.ogg,,voice=female
+8,3 - الفصول,spring,الربيع,اسم,,Flowers grow in spring.,تنبت الأزهار في الربيع.,word=audio/u8l3w1.ogg; example=audio/u8l3x1.ogg,,voice=female
+8,3 - الفصول,summer,الصيف,اسم,,Summer is very hot.,الصيف حار جداً.,word=audio/u8l3w2.ogg; example=audio/u8l3x2.ogg,,voice=female
+8,3 - الفصول,fall,الخريف,اسم,,The trees are yellow in fall.,الأشجار صفراء في الخريف.,word=audio/u8l3w3.ogg; example=audio/u8l3x3.ogg,,voice=male
+8,3 - الفصول,winter,الشتاء,اسم,,It snows in winter.,تثلج في الشتاء.,word=audio/u8l3w4.ogg; example=audio/u8l3x4.ogg,,voice=female
+8,3 - الفصول,snow,ثلج,اسم,,I love the snow.,أحب الثلج.,word=audio/u8l3w5.ogg; example=audio/u8l3x5.ogg,,voice=female
+8,3 - الفصول,rain,مطر,اسم,,The rain is heavy.,المطر غزير.,word=audio/u8l3w6.ogg; example=audio/u8l3x6.ogg,,voice=male
+8,3 - الفصول,umbrella,مظلة,اسم,,Take an umbrella.,خذ مظلة.,word=audio/u8l3w7.ogg; example=audio/u8l3x7.ogg,,voice=female
+8,3 - الفصول,favorite,المفضّل,صفة,,Spring is my favorite season.,الربيع فصلي المفضل.,word=audio/u8l3w8.ogg; example=audio/u8l3x8.ogg,,voice=female
+9,1 - بكم هذا؟,price,سعر,اسم,,The price is on the bag.,السعر على الحقيبة.,word=audio/u9l1w1.ogg; example=audio/u9l1x1.ogg,,voice=female
+9,1 - بكم هذا؟,money,مال,اسم,,I don't have much money.,ليس معي مال كثير.,word=audio/u9l1w2.ogg; example=audio/u9l1x2.ogg,,voice=female
+9,1 - بكم هذا؟,dollar,دولار,اسم,,It is ten dollars.,سعره عشرة دولارات.,word=audio/u9l1w3.ogg; example=audio/u9l1x3.ogg,,voice=male
+9,1 - بكم هذا؟,cheap,رخيص,صفة,,This shirt is cheap.,هذا القميص رخيص.,word=audio/u9l1w4.ogg; example=audio/u9l1x4.ogg,,voice=female
+9,1 - بكم هذا؟,expensive,غالٍ,صفة,,That watch is expensive.,تلك الساعة غالية.,word=audio/u9l1w5.ogg; example=audio/u9l1x5.ogg,,voice=female
+9,1 - بكم هذا؟,pay,يدفع,فعل,,Can I pay by card?,ممكن أدفع بالبطاقة؟,word=audio/u9l1w6.ogg; example=audio/u9l1x6.ogg,,voice=male
+9,1 - بكم هذا؟,cash,نقداً,اسم,,I pay in cash.,أدفع نقداً.,word=audio/u9l1w7.ogg; example=audio/u9l1x7.ogg,,voice=female
+9,1 - بكم هذا؟,fifty,خمسون,عدد,,It costs fifty dollars.,يكلف خمسين دولاراً.,word=audio/u9l1w8.ogg; example=audio/u9l1x8.ogg,,voice=female
+9,2 - في السوق,many,كثير (للمعدود),محدد,,I have many books.,عندي كتب كثيرة.,word=audio/u9l2w1.ogg; example=audio/u9l2x1.ogg,,voice=female
+9,2 - في السوق,much,كثير (لغير المعدود),محدد,,There isn't much water.,لا يوجد ماء كثير.,word=audio/u9l2w2.ogg; example=audio/u9l2x2.ogg,,voice=female
+9,2 - في السوق,tomato,طماطم,اسم,,I need three tomatoes.,أحتاج ثلاث حبات طماطم.,word=audio/u9l2w3.ogg; example=audio/u9l2x3.ogg,,voice=male
+9,2 - في السوق,potato,بطاطس,اسم,,Potatoes are cheap.,البطاطس رخيصة.,word=audio/u9l2w4.ogg; example=audio/u9l2x4.ogg,,voice=female
+9,2 - في السوق,sugar,سكر,اسم,,We don't have any sugar.,ليس عندنا سكر.,word=audio/u9l2w5.ogg; example=audio/u9l2x5.ogg,,voice=female
+9,2 - في السوق,bottle,قارورة,اسم,,"A bottle of water, please.",قارورة ماء من فضلك.,word=audio/u9l2w6.ogg; example=audio/u9l2x6.ogg,,voice=male
+9,2 - في السوق,kilo,كيلو,اسم,,"A kilo of rice, please.",كيلو أرز من فضلك.,word=audio/u9l2w7.ogg; example=audio/u9l2x7.ogg,,voice=female
+9,2 - في السوق,any,أي (للنفي والسؤال),محدد,,Do you have any milk?,هل عندك حليب؟,word=audio/u9l2w8.ogg; example=audio/u9l2x8.ogg,,voice=male
+9,3 - أريد هذا,shop,متجر,اسم,,The shop opens at nine.,يفتح المتجر التاسعة.,word=audio/u9l3w1.ogg; example=audio/u9l3x1.ogg,,voice=female
+9,3 - أريد هذا,buy,يشتري,فعل,,I want to buy a phone.,أريد شراء هاتف.,word=audio/u9l3w2.ogg; example=audio/u9l3x2.ogg,,voice=female
+9,3 - أريد هذا,sell,يبيع,فعل,,They sell fresh bread.,يبيعون خبزاً طازجاً.,word=audio/u9l3w3.ogg; example=audio/u9l3x3.ogg,,voice=male
+9,3 - أريد هذا,open,مفتوح / يفتح,صفة,,Is the shop open?,هل المتجر مفتوح؟,word=audio/u9l3w4.ogg; example=audio/u9l3x4.ogg,,voice=female
+9,3 - أريد هذا,closed,مغلق,صفة,,The bank is closed today.,البنك مغلق اليوم.,word=audio/u9l3w5.ogg; example=audio/u9l3x5.ogg,,voice=female
+9,3 - أريد هذا,card,بطاقة,اسم,,Here is my card.,تفضل بطاقتي.,word=audio/u9l3w6.ogg; example=audio/u9l3x6.ogg,,voice=male
+9,3 - أريد هذا,change,الباقي (من المال),اسم,,Here is your change.,تفضل الباقي.,word=audio/u9l3w7.ogg; example=audio/u9l3x7.ogg,,voice=female
+9,3 - أريد هذا,gift,هدية,اسم,,This is a gift for my mother.,هذه هدية لأمي.,word=audio/u9l3w8.ogg; example=audio/u9l3x8.ogg,,voice=female
+10,1 - في المدينة,bank,بنك,اسم,,The bank is on this street.,البنك في هذا الشارع.,word=audio/u10l1w1.ogg; example=audio/u10l1x1.ogg,,voice=female
+10,1 - في المدينة,hospital,مستشفى,اسم,,My aunt works at the hospital.,خالتي تعمل في المستشفى.,word=audio/u10l1w2.ogg; example=audio/u10l1x2.ogg,,voice=female
+10,1 - في المدينة,mosque,مسجد,اسم,,The mosque is near our house.,المسجد قريب من بيتنا.,word=audio/u10l1w3.ogg; example=audio/u10l1x3.ogg,,voice=male
+10,1 - في المدينة,restaurant,مطعم,اسم,,This restaurant is good.,هذا المطعم جيد.,word=audio/u10l1w4.ogg; example=audio/u10l1x4.ogg,,voice=female
+10,1 - في المدينة,library,مكتبة,اسم,,I study at the library.,أذاكر في المكتبة.,word=audio/u10l1w5.ogg; example=audio/u10l1x5.ogg,,voice=female
+10,1 - في المدينة,street,شارع,اسم,,The street is very long.,الشارع طويل جداً.,word=audio/u10l1w6.ogg; example=audio/u10l1x6.ogg,,voice=male
+10,1 - في المدينة,next to,بجانب,حرف جر,,The bank is next to the cafe.,البنك بجانب المقهى.,word=audio/u10l1w7.ogg; example=audio/u10l1x7.ogg,,voice=female
+10,1 - في المدينة,between,بين,حرف جر,,It is between the bank and the shop.,هو بين البنك والمتجر.,word=audio/u10l1w8.ogg; example=audio/u10l1x8.ogg,,voice=female
+10,2 - كيف أصل؟,left,يسار,اسم,,Turn left here.,انعطف يساراً هنا.,word=audio/u10l2w1.ogg; example=audio/u10l2x1.ogg,,voice=female
+10,2 - كيف أصل؟,right,يمين,اسم,,The shop is on your right.,المتجر على يمينك.,word=audio/u10l2w2.ogg; example=audio/u10l2x2.ogg,,voice=female
+10,2 - كيف أصل؟,straight,على طول,ظرف,,Go straight ahead.,امشِ على طول.,word=audio/u10l2w3.ogg; example=audio/u10l2x3.ogg,,voice=male
+10,2 - كيف أصل؟,turn,ينعطف,فعل,,Turn right at the bank.,انعطف يميناً عند البنك.,word=audio/u10l2w4.ogg; example=audio/u10l2x4.ogg,,voice=female
+10,2 - كيف أصل؟,corner,زاوية,اسم,,Wait at the corner.,انتظر عند الزاوية.,word=audio/u10l2w5.ogg; example=audio/u10l2x5.ogg,,voice=female
+10,2 - كيف أصل؟,far,بعيد,صفة,,Is it far from here?,هل هو بعيد من هنا؟,word=audio/u10l2w6.ogg; example=audio/u10l2x6.ogg,,voice=male
+10,2 - كيف أصل؟,near,قريب,صفة,,The station is near.,المحطة قريبة.,word=audio/u10l2w7.ogg; example=audio/u10l2x7.ogg,,voice=female
+10,2 - كيف أصل؟,station,محطة,اسم,,The bus station is over there.,محطة الحافلات هناك.,word=audio/u10l2w8.ogg; example=audio/u10l2x8.ogg,,voice=female
+10,3 - المواصلات,train,قطار,اسم,,The train is fast.,القطار سريع.,word=audio/u10l3w1.ogg; example=audio/u10l3x1.ogg,,voice=female
+10,3 - المواصلات,taxi,سيارة أجرة,اسم,,Let's take a taxi.,لنأخذ سيارة أجرة.,word=audio/u10l3w2.ogg; example=audio/u10l3x2.ogg,,voice=female
+10,3 - المواصلات,airport,مطار,اسم,,The airport is far.,المطار بعيد.,word=audio/u10l3w3.ogg; example=audio/u10l3x3.ogg,,voice=male
+10,3 - المواصلات,ticket,تذكرة,اسم,,I need a ticket.,أحتاج تذكرة.,word=audio/u10l3w4.ogg; example=audio/u10l3x4.ogg,,voice=female
+10,3 - المواصلات,map,خريطة,اسم,,Look at the map.,انظر إلى الخريطة.,word=audio/u10l3w5.ogg; example=audio/u10l3x5.ogg,,voice=female
+10,3 - المواصلات,fast,سريع,صفة,,This bus is not fast.,هذه الحافلة ليست سريعة.,word=audio/u10l3w6.ogg; example=audio/u10l3x6.ogg,,voice=male
+10,3 - المواصلات,slow,بطيء,صفة,,The old car is slow.,السيارة القديمة بطيئة.,word=audio/u10l3w7.ogg; example=audio/u10l3x7.ogg,,voice=female
+10,3 - المواصلات,foot,قدم,اسم,,I go to work on foot.,أذهب إلى العمل مشياً.,word=audio/u10l3w8.ogg; example=audio/u10l3x8.ogg,,voice=female
+11,1 - أحب أن,hobby,هواية,اسم,,My hobby is reading.,هوايتي القراءة.,word=audio/u11l1w1.ogg; example=audio/u11l1x1.ogg,,voice=female
+11,1 - أحب أن,reading,القراءة,اسم,,She likes reading.,تحب القراءة.,word=audio/u11l1w2.ogg; example=audio/u11l1x2.ogg,,voice=female
+11,1 - أحب أن,swimming,السباحة,اسم,,Swimming is good for you.,السباحة مفيدة لك.,word=audio/u11l1w3.ogg; example=audio/u11l1x3.ogg,,voice=male
+11,1 - أحب أن,cooking,الطبخ,اسم,,He enjoys cooking.,يستمتع بالطبخ.,word=audio/u11l1w4.ogg; example=audio/u11l1x4.ogg,,voice=female
+11,1 - أحب أن,drawing,الرسم,اسم,,I love drawing.,أحب الرسم.,word=audio/u11l1w5.ogg; example=audio/u11l1x5.ogg,,voice=female
+11,1 - أحب أن,football,كرة القدم,اسم,,We play football on Friday.,نلعب كرة القدم الجمعة.,word=audio/u11l1w6.ogg; example=audio/u11l1x6.ogg,,voice=male
+11,1 - أحب أن,enjoy,يستمتع,فعل,,I enjoy walking.,أستمتع بالمشي.,word=audio/u11l1w7.ogg; example=audio/u11l1x7.ogg,,voice=female
+11,1 - أحب أن,free time,وقت الفراغ,اسم,,What do you do in your free time?,ماذا تفعل في فراغك؟,word=audio/u11l1w8.ogg; example=audio/u11l1x8.ogg,,voice=male
+11,2 - الرياضة والموسيقى,tennis,التنس,اسم,,She plays tennis.,هي تلعب التنس.,word=audio/u11l2w1.ogg; example=audio/u11l2x1.ogg,,voice=female
+11,2 - الرياضة والموسيقى,guitar,القيتار,اسم,,He can play the guitar.,يعرف يعزف القيتار.,word=audio/u11l2w2.ogg; example=audio/u11l2x2.ogg,,voice=female
+11,2 - الرياضة والموسيقى,sing,يغني,فعل,,The birds sing in the morning.,العصافير تغرد صباحاً.,word=audio/u11l2w3.ogg; example=audio/u11l2x3.ogg,,voice=male
+11,2 - الرياضة والموسيقى,run,يركض,فعل,,I run in the park.,أركض في الحديقة.,word=audio/u11l2w4.ogg; example=audio/u11l2x4.ogg,,voice=female
+11,2 - الرياضة والموسيقى,team,فريق,اسم,,Our team is good.,فريقنا جيد.,word=audio/u11l2w5.ogg; example=audio/u11l2x5.ogg,,voice=female
+11,2 - الرياضة والموسيقى,game,مباراة / لعبة,اسم,,The game is on Saturday.,المباراة السبت.,word=audio/u11l2w6.ogg; example=audio/u11l2x6.ogg,,voice=male
+11,2 - الرياضة والموسيقى,join,ينضم,فعل,,Do you want to join us?,تبغى تنضم لنا؟,word=audio/u11l2w7.ogg; example=audio/u11l2x7.ogg,,voice=male
+11,2 - الرياضة والموسيقى,together,معاً,ظرف,,Let's play together.,لنلعب معاً.,word=audio/u11l2w8.ogg; example=audio/u11l2x8.ogg,,voice=female
+11,3 - أستطيع جيداً,well,جيداً,ظرف,,She sings very well.,تغني بشكل ممتاز.,word=audio/u11l3w1.ogg; example=audio/u11l3x1.ogg,,voice=female
+11,3 - أستطيع جيداً,good at,ماهر في,تعبير,,He is good at tennis.,هو ماهر في التنس.,word=audio/u11l3w2.ogg; example=audio/u11l3x2.ogg,,voice=female
+11,3 - أستطيع جيداً,learn,يتعلم,فعل,,I want to learn English.,أريد تعلم الإنجليزية.,word=audio/u11l3w3.ogg; example=audio/u11l3x3.ogg,,voice=male
+11,3 - أستطيع جيداً,practice,يتمرن,فعل,,We practice every day.,نتمرن كل يوم.,word=audio/u11l3w4.ogg; example=audio/u11l3x4.ogg,,voice=female
+11,3 - أستطيع جيداً,paint,يرسم بالألوان,فعل,,My sister can paint.,أختي تعرف ترسم.,word=audio/u11l3w5.ogg; example=audio/u11l3x5.ogg,,voice=female
+11,3 - أستطيع جيداً,camera,كاميرا,اسم,,This camera is new.,هذه الكاميرا جديدة.,word=audio/u11l3w6.ogg; example=audio/u11l3x6.ogg,,voice=male
+11,3 - أستطيع جيداً,movie,فيلم,اسم,,Let's watch a movie.,هيا نشاهد فيلماً.,word=audio/u11l3w7.ogg; example=audio/u11l3x7.ogg,,voice=female
+11,3 - أستطيع جيداً,music,موسيقى,اسم,,He listens to music.,يستمع إلى الموسيقى.,word=audio/u11l3w8.ogg; example=audio/u11l3x8.ogg,,voice=female
+12,1 - أين كنت؟,yesterday,أمس,ظرف,,I was busy yesterday.,كنت مشغولاً أمس.,word=audio/u12l1w1.ogg; example=audio/u12l1x1.ogg,,voice=female
+12,1 - أين كنت؟,was,كان,فعل ماضٍ,,He was at home.,كان في البيت.,word=audio/u12l1w2.ogg; example=audio/u12l1x2.ogg,,voice=female
+12,1 - أين كنت؟,were,كانوا / كنت,فعل ماضٍ,,They were happy.,كانوا سعداء.,word=audio/u12l1w3.ogg; example=audio/u12l1x3.ogg,,voice=male
+12,1 - أين كنت؟,last,الماضي,صفة,,Last week was long.,الأسبوع الماضي كان طويلاً.,word=audio/u12l1w4.ogg; example=audio/u12l1x4.ogg,,voice=female
+12,1 - أين كنت؟,ago,قبل (مدة),ظرف,,I was there two days ago.,كنت هناك قبل يومين.,word=audio/u12l1w5.ogg; example=audio/u12l1x5.ogg,,voice=male
+12,1 - أين كنت؟,tired,متعب,صفة,,She was very tired.,كانت متعبة جداً.,word=audio/u12l1w6.ogg; example=audio/u12l1x6.ogg,,voice=male
+12,1 - أين كنت؟,happy,سعيد,صفة,,We were happy to see you.,سعدنا برؤيتك.,word=audio/u12l1w7.ogg; example=audio/u12l1x7.ogg,,voice=male
+12,1 - أين كنت؟,sick,مريض,صفة,,My son was sick.,ابني كان مريضاً.,word=audio/u12l1w8.ogg; example=audio/u12l1x8.ogg,,voice=female
+12,2 - لم يكن,party,حفلة,اسم,,The party was fun.,كانت الحفلة ممتعة.,word=audio/u12l2w1.ogg; example=audio/u12l2x1.ogg,,voice=female
+12,2 - لم يكن,fun,ممتع,صفة,,Was it fun?,هل كانت ممتعة؟,word=audio/u12l2w2.ogg; example=audio/u12l2x2.ogg,,voice=female
+12,2 - لم يكن,boring,ممل,صفة,,The movie wasn't boring.,لم يكن الفيلم مملاً.,word=audio/u12l2w3.ogg; example=audio/u12l2x3.ogg,,voice=male
+12,2 - لم يكن,easy,سهل,صفة,,The lesson was easy.,كان الدرس سهلاً.,word=audio/u12l2w4.ogg; example=audio/u12l2x4.ogg,,voice=female
+12,2 - لم يكن,difficult,صعب,صفة,,The test wasn't difficult.,لم يكن الاختبار صعباً.,word=audio/u12l2w5.ogg; example=audio/u12l2x5.ogg,,voice=female
+12,2 - لم يكن,trip,رحلة,اسم,,How was your trip?,كيف كانت رحلتك؟,word=audio/u12l2w6.ogg; example=audio/u12l2x6.ogg,,voice=male
+12,2 - لم يكن,born,مولود,صفة,,I was born in Jeddah.,وُلدت في جدة.,word=audio/u12l2w7.ogg; example=audio/u12l2x7.ogg,,voice=female
+12,2 - لم يكن,there,هناك,ظرف,,Were you there?,هل كنت هناك؟,word=audio/u12l2w8.ogg; example=audio/u12l2x8.ogg,,voice=male
+12,3 - ماذا فعلت؟,went,ذهب,فعل ماضٍ,,I went to the beach.,ذهبت إلى الشاطئ.,word=audio/u12l3w1.ogg; example=audio/u12l3x1.ogg,,voice=female
+12,3 - ماذا فعلت؟,saw,رأى,فعل ماضٍ,,We saw a good movie.,شاهدنا فيلماً جيداً.,word=audio/u12l3w2.ogg; example=audio/u12l3x2.ogg,,voice=female
+12,3 - ماذا فعلت؟,ate,أكل,فعل ماضٍ,,He ate two sandwiches.,أكل شطيرتين.,word=audio/u12l3w3.ogg; example=audio/u12l3x3.ogg,,voice=male
+12,3 - ماذا فعلت؟,had,كان عنده / تناول,فعل ماضٍ,,I had a great day.,قضيت يوماً رائعاً.,word=audio/u12l3w4.ogg; example=audio/u12l3x4.ogg,,voice=female
+12,3 - ماذا فعلت؟,visited,زار,فعل ماضٍ,,She visited her family.,زارت عائلتها.,word=audio/u12l3w5.ogg; example=audio/u12l3x5.ogg,,voice=female
+12,3 - ماذا فعلت؟,played,لعب,فعل ماضٍ,,They played in the park.,لعبوا في الحديقة.,word=audio/u12l3w6.ogg; example=audio/u12l3x6.ogg,,voice=male
+12,3 - ماذا فعلت؟,called,اتصل,فعل ماضٍ,,My mother called me.,اتصلت بي أمي.,word=audio/u12l3w7.ogg; example=audio/u12l3x7.ogg,,voice=female
+12,3 - ماذا فعلت؟,did,فعل,فعل ماضٍ,,What did you do?,ماذا فعلت؟,word=audio/u12l3w8.ogg; example=audio/u12l3x8.ogg,,voice=male

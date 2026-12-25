@@ -1,0 +1,937 @@
+﻿id,file,text,voice_in_content,generator_signature,bytes,seconds,mean_dB,max_dB,sha256_16,references
+w_hello,audio/w_hello.ogg,hello,female,af_heart|0.95|hello.,4395,1.406500,-27.5,-11.0,2e1d597f896e5ef2,$.units[0].lessons[0].steps[1].items[0]
+x_hello,audio/x_hello.ogg,"Hello, Sara!",female,"af_heart|0.95|Hello, [Sara](/sˈɛɹə/)!",5694,1.731500,-26.7,-9.6,4c45d7f688af7d5d,$.units[0].lessons[0].steps[1].items[0].example
+w_name,audio/w_name.ogg,name,female,af_heart|0.95|name.,4339,1.381500,-27.7,-11.6,19806dbd1c9e307b,$.units[0].lessons[0].steps[1].items[1]
+x_name,audio/x_name.ogg,My name is Omar.,female,af_heart|0.95|My name is [Omar](/ˈOmˌɑɹ/).,6364,1.856500,-26.6,-9.9,feca62b074337b28,$.units[0].lessons[0].steps[1].items[1].example
+w_i,audio/w_i.ogg,I,female,af_heart|0.95|I.,2459,0.781500,-30.1,-11.4,8482771f06b29c1d,$.units[0].lessons[0].steps[1].items[2]
+x_i,audio/x_i.ogg,I am Sara.,female,af_heart|0.95|I am [Sara](/sˈɛɹə/).,5509,1.681500,-26.7,-6.8,44456ec57d33433b,$.units[0].lessons[0].steps[1].items[2].example
+w_you,audio/w_you.ogg,you,male,am_michael|0.95|you!,3904,1.181500,-28.5,-9.9,d28cc31037b08f52,$.units[0].lessons[0].steps[1].items[3]
+x_you,audio/x_you.ogg,You are Omar.,male,am_michael|0.95|You are [Omar](/ˈOmˌɑɹ/).,6762,1.956500,-27.5,-8.9,a4ed5b4ac2a81647,$.units[0].lessons[0].steps[1].items[3].example
+w_nice,audio/w_nice.ogg,nice,male,am_michael|0.95|nice.,4538,1.381500,-27.0,-5.5,591eb17cb3abcfb1,$.units[0].lessons[0].steps[1].items[4]
+x_nice,audio/x_nice.ogg,Nice to meet you.,male,am_michael|0.95|Nice to meet you.,6772,1.931500,-27.0,-5.0,cd91257a3fddc235,$.units[0].lessons[0].steps[1].items[4].example
+w_goodbye,audio/w_goodbye.ogg,goodbye,male,am_michael|0.95|goodbye.,5236,1.556500,-26.5,-7.7,170f9888bf38d8f3,$.units[0].lessons[0].steps[1].items[5]
+x_goodbye,audio/x_goodbye.ogg,"Goodbye, Omar!",male,"am_michael|0.95|Goodbye, [Omar](/ˈOmˌɑɹ/)!",7143,2.031500,-27.5,-8.9,5cc3c6f296244c36,$.units[0].lessons[0].steps[1].items[5].example
+g_1,audio/g_1.ogg,I am Sara.,female,af_heart|0.95|I am [Sara](/sˈɛɹə/).,5507,1.681500,-26.6,-6.8,1f0171979d712f7a,$.units[0].lessons[0].steps[2].examples[0]
+g_2,audio/g_2.ogg,I'm from Jeddah.,male,am_michael|0.95|I'm from [Jeddah](/ʤˈɛdə/).,6660,1.931500,-27.3,-6.8,73b9dc248ca71343,$.units[0].lessons[0].steps[2].examples[1]
+g_3,audio/g_3.ogg,You are my friend.,male,am_michael|0.95|You are my friend.,7034,2.031500,-27.7,-9.5,c7a0a680a3ffed47,$.units[0].lessons[0].steps[2].examples[2]
+d_1,audio/d_1.ogg,Hello! My name is Sam.,male,am_michael|0.95|Hello! My name is Sam.,8015,2.281500,-27.2,-9.8,37eaa973a1dc245f,$.units[0].lessons[0].steps[3].lines[0] ; $.exam.listening[0]
+d_2,audio/d_2.ogg,"Hi, Sam. I'm Omar.",male,"am_michael|0.95|Hi, Sam. I'm [Omar](/ˈOmˌɑɹ/).",7979,2.256500,-28.3,-7.6,a12f68a51c2febb2,$.units[0].lessons[0].steps[3].lines[1] ; $.exam.listening[1]
+d_3,audio/d_3.ogg,"Nice to meet you, Omar.",male,"am_michael|0.95|Nice to meet you, [Omar](/ˈOmˌɑɹ/).",8748,2.431500,-27.6,-7.0,62e8a55b095f3583,$.units[0].lessons[0].steps[3].lines[2] ; $.exam.listening[2]
+d_4,audio/d_4.ogg,Nice to meet you too.,male,am_michael|0.95|Nice to meet you too.,7598,2.131500,-26.9,-4.7,7073d667e3af6d77,$.units[0].lessons[0].steps[3].lines[3] ; $.exam.listening[3]
+q_1,audio/q_1.ogg,Hello!,female,af_heart|0.95|Hello!,4463,1.431500,-27.4,-11.2,2f8e953b13eab081,$.units[0].lessons[0].steps[4].questions[2]
+q_2,audio/q_2.ogg,Nice to meet you.,male,am_michael|0.95|Nice to meet you.,6757,1.931500,-27.0,-4.5,f1225827dc96b45f,$.units[0].lessons[0].steps[5].questions[2]
+l2w1,audio/l2w1.ogg,from,female,af_heart|0.95|from.,4195,1.356500,-27.0,-7.6,aa5994febddb809c,$.units[0].lessons[1].steps[1].items[0]
+l2x1,audio/l2x1.ogg,I am from Riyadh.,female,af_heart|0.95|I am from [Riyadh](/ɹijˈɑd/).,6371,1.856500,-27.2,-5.0,ac61a231582c1269,$.units[0].lessons[1].steps[1].items[0].example
+l2w2,audio/l2w2.ogg,city,female,af_heart|0.95|city.,4504,1.431500,-27.2,-8.8,6e799cf841eec38e,$.units[0].lessons[1].steps[1].items[1]
+l2x2,audio/l2x2.ogg,Jeddah is a city.,female,af_heart|0.95|[Jeddah](/ʤˈɛdə/) is a city.,6282,1.856500,-26.8,-9.2,9c13bdf031fd226c,$.units[0].lessons[1].steps[1].items[1].example
+l2w3,audio/l2w3.ogg,country,male,am_michael|0.95|country.,4969,1.481500,-26.6,-5.4,059f3a8e71688e0e,$.units[0].lessons[1].steps[1].items[2]
+l2x3,audio/l2x3.ogg,Japan is a country.,male,am_michael|0.95|Japan is a country.,8437,2.281500,-28.0,-9.7,3edcecc931e3037d,$.units[0].lessons[1].steps[1].items[2].example
+l2w4,audio/l2w4.ogg,he,female,af_heart|0.95|he.,3863,1.281500,-28.5,-12.7,8b2f088074f453f4,$.units[0].lessons[1].steps[1].items[3]
+l2x4,audio/l2x4.ogg,He is from Jeddah.,female,af_heart|0.95|He is from [Jeddah](/ʤˈɛdə/).,6074,1.781500,-26.5,-9.2,665d31011cc5c8f7,$.units[0].lessons[1].steps[1].items[3].example
+l2w5,audio/l2w5.ogg,she,female,af_heart|0.95|she.,3717,1.231500,-29.1,-11.8,2af1e593ca786c6f,$.units[0].lessons[1].steps[1].items[4]
+l2x5,audio/l2x5.ogg,She is from Boston.,female,af_heart|0.95|She is from Boston.,6711,1.956500,-26.6,-8.7,65801c65478ba079,$.units[0].lessons[1].steps[1].items[4].example
+l2w6,audio/l2w6.ogg,friend,male,am_michael|0.95|friend.,5042,1.506500,-27.2,-7.9,0c558c48c3c85a5b,$.units[0].lessons[1].steps[1].items[5]
+l2x6,audio/l2x6.ogg,Ali is my friend.,male,am_michael|0.95|[Ali](/ˈɑli/) is my friend.,7743,2.206500,-27.7,-6.7,5c9b3222bb8fee0c,$.units[0].lessons[1].steps[1].items[5].example
+l2g1,audio/l2g1.ogg,Where are you from?,male,am_michael|0.95|Where are you from?,6509,1.881500,-27.4,-10.2,0d88389ed7b7040a,$.units[0].lessons[1].steps[2].examples[0]
+l2g2,audio/l2g2.ogg,Where is she from?,male,am_michael|0.95|Where is she from?,6485,1.881500,-27.4,-9.1,b181b6f70188a05d,$.units[0].lessons[1].steps[2].examples[1]
+l2g3,audio/l2g3.ogg,He's from Riyadh.,female,af_heart|0.95|He's from [Riyadh](/ɹijˈɑd/).,6046,1.781500,-26.5,-10.0,daa7a4b1f9029c9e,$.units[0].lessons[1].steps[2].examples[2]
+l2d1,audio/l2d1.ogg,Hi! Where are you from?,male,am_michael|0.95|Hi! Where are you from?,7345,2.081500,-27.7,-7.8,505c337526ee1e61,$.units[0].lessons[1].steps[3].lines[0] ; $.exam.listening[4]
+l2d2,audio/l2d2.ogg,I'm from Riyadh. And you?,male,am_michael|0.95|I'm from [Riyadh](/ɹijˈɑd/). And you?,9555,2.656500,-28.0,-8.0,df14df833ec5d4d9,$.units[0].lessons[1].steps[3].lines[1] ; $.exam.listening[5]
+l2d3,audio/l2d3.ogg,I'm from Jeddah.,male,am_michael|0.95|I'm from [Jeddah](/ʤˈɛdə/).,6665,1.931500,-27.3,-6.1,aa1afec4e5b18b72,$.units[0].lessons[1].steps[3].lines[2] ; $.exam.listening[6]
+l2d4,audio/l2d4.ogg,Is your friend from Jeddah too?,male,am_michael|0.95|Is your friend from [Jeddah](/ʤˈɛdə/) too?,9050,2.531500,-27.6,-7.6,70d5b4022667bdb5,$.units[0].lessons[1].steps[3].lines[3] ; $.exam.listening[7]
+l2d5,audio/l2d5.ogg,No. She is from Boston.,male,am_michael|0.95|No. She is from Boston.,8516,2.381500,-27.4,-8.9,fb51b2df5c54a0a9,$.units[0].lessons[1].steps[3].lines[4] ; $.exam.listening[8]
+l2q1,audio/l2q1.ogg,Where are you from?,male,am_michael|0.95|Where are you from?,6519,1.881500,-27.5,-10.2,c63e9048e9e01e49,$.units[0].lessons[1].steps[4].questions[2]
+l2q2,audio/l2q2.ogg,He is from Jeddah.,female,af_heart|0.95|He is from [Jeddah](/ʤˈɛdə/).,6092,1.781500,-26.5,-9.8,b6b7c57d18a87547,$.units[0].lessons[1].steps[5].questions[2]
+l3w1,audio/l3w1.ogg,yes,female,af_heart|0.95|yes.,4586,1.456500,-26.9,-8.3,ae3891d5643d6b89,$.units[0].lessons[2].steps[1].items[0]
+l3x1,audio/l3x1.ogg,"Yes, I am.",female,"af_heart|0.95|Yes, I am.",5711,1.706500,-27.2,-8.6,3029798ea559e7a6,$.units[0].lessons[2].steps[1].items[0].example
+l3w2,audio/l3w2.ogg,no,female,af_heart|0.95|no.,4322,1.381500,-27.5,-11.4,ac548bea4ac204ed,$.units[0].lessons[2].steps[1].items[1]
+l3x2,audio/l3x2.ogg,"No, he is not.",female,"af_heart|0.95|No, he is not.",6340,1.881500,-26.5,-12.1,59590fdf7e7165ac,$.units[0].lessons[2].steps[1].items[1].example
+l3w3,audio/l3w3.ogg,not,male,am_michael|0.95|not.,4218,1.281500,-27.1,-7.5,b7a84840f9317b9c,$.units[0].lessons[2].steps[1].items[2]
+l3x3,audio/l3x3.ogg,I am not from Boston.,male,am_michael|0.95|I am not from Boston.,8598,2.406500,-28.1,-8.9,9ebbe2e2174f05f0,$.units[0].lessons[2].steps[1].items[2].example
+l3w4,audio/l3w4.ogg,student,female,af_heart|0.95|student.,4802,1.506500,-27.5,-8.8,2abed3b5fcc20475,$.units[0].lessons[2].steps[1].items[3]
+l3x4,audio/l3x4.ogg,She is a student.,female,af_heart|0.95|She is a student.,6131,1.806500,-27.2,-8.5,0131dcf055162b0d,$.units[0].lessons[2].steps[1].items[3].example
+l3w5,audio/l3w5.ogg,teacher,female,af_heart|0.95|teacher.,4899,1.556500,-27.8,-8.9,f393667b88e30af3,$.units[0].lessons[2].steps[1].items[4]
+l3x5,audio/l3x5.ogg,He is a teacher.,female,af_heart|0.95|He is a teacher.,6048,1.781500,-26.6,-8.5,b6df0cc54bdadac1,$.units[0].lessons[2].steps[1].items[4].example
+l3w6,audio/l3w6.ogg,new,male,am_michael|0.95|new.,4390,1.331500,-27.8,-8.5,35a2d066603506f1,$.units[0].lessons[2].steps[1].items[5]
+l3x6,audio/l3x6.ogg,I am new here.,male,am_michael|0.95|I am new here.,6701,1.931500,-27.5,-4.4,4111c7ad7ca5edf3,$.units[0].lessons[2].steps[1].items[5].example
+l3g1,audio/l3g1.ogg,Are you a student?,male,am_michael|0.95|Are you a student?,6897,1.981500,-27.3,-5.3,32313710f14acc6f,$.units[0].lessons[2].steps[2].examples[0]
+l3g2,audio/l3g2.ogg,"Yes, I am.",male,"am_michael|0.95|Yes, I am.",6129,1.806500,-27.0,-6.9,24049f330798d20b,$.units[0].lessons[2].steps[2].examples[1]
+l3g3,audio/l3g3.ogg,"No, I'm not. I am a teacher.",female,"af_heart|0.95|No, I'm not. I am a teacher.",8328,2.356500,-26.6,-11.5,3ce10a100af6bfeb,$.units[0].lessons[2].steps[2].examples[2]
+l3d1,audio/l3d1.ogg,Are you a new student?,male,am_michael|0.95|Are you a new student?,7728,2.181500,-27.3,-6.2,cb8995b38d10139f,$.units[0].lessons[2].steps[3].lines[0] ; $.exam.listening[9]
+l3d2,audio/l3d2.ogg,"Yes, I am. Are you a student too?",male,"am_michael|0.95|Yes, I am. Are you a student too?",11542,3.156500,-27.4,-4.9,caf5a137be88d6e6,$.units[0].lessons[2].steps[3].lines[1] ; $.exam.listening[10]
+l3d3,audio/l3d3.ogg,"No, I'm not. I'm a teacher.",male,"am_michael|0.95|No, I'm not. I'm a teacher.",9177,2.556500,-27.8,-8.3,b97c174e9ebf9fa3,$.units[0].lessons[2].steps[3].lines[2] ; $.exam.listening[11]
+l3d4,audio/l3d4.ogg,Oh! Nice to meet you.,male,am_michael|0.95|Oh! Nice to meet you.,7603,2.156500,-26.7,-6.7,24aee09d9f669fea,$.units[0].lessons[2].steps[3].lines[3] ; $.exam.listening[12]
+l3q1,audio/l3q1.ogg,I am not new.,female,af_heart|0.95|I am not new.,5701,1.706500,-27.0,-7.8,832c998101f66bcb,$.units[0].lessons[2].steps[4].questions[2]
+l3q2,audio/l3q2.ogg,Are you a student?,male,am_michael|0.95|Are you a student?,6949,1.981500,-27.3,-5.6,8e15d5c2442ee6ff,$.units[0].lessons[2].steps[5].questions[2]
+l4w1,audio/l4w1.ogg,this,female,af_heart|0.95|this.,4203,1.356500,-27.0,-8.3,58ce5eb0c926a9c3,$.units[0].lessons[3].steps[1].items[0]
+l4x1,audio/l4x1.ogg,This is Ali.,female,af_heart|0.95|This is [Ali](/ˈɑli/).,5594,1.681500,-26.7,-6.8,f2e02d3c524e379f,$.units[0].lessons[3].steps[1].items[0].example
+l4w2,audio/l4w2.ogg,my,female,af_heart|0.95|my.,4378,1.406500,-27.2,-10.2,c962e5c4103da11a,$.units[0].lessons[3].steps[1].items[1]
+l4x2,audio/l4x2.ogg,This is my friend.,female,af_heart|0.95|This is my friend.,6429,1.881500,-26.6,-8.8,0034de7b3b07d3a7,$.units[0].lessons[3].steps[1].items[1].example
+l4w3,audio/l4w3.ogg,your,male,am_michael|0.95|your.,4227,1.281500,-26.5,-8.1,139e791ddcca83b6,$.units[0].lessons[3].steps[1].items[2]
+l4x3,audio/l4x3.ogg,What is your name?,male,am_michael|0.95|What is your name?,6953,2.006500,-26.4,-3.6,d17c3909ed70b12d,$.units[0].lessons[3].steps[1].items[2].example
+l4w4,audio/l4w4.ogg,his,female,af_heart|0.95|his.,4419,1.431500,-27.5,-8.9,45c6da300544ea4f,$.units[0].lessons[3].steps[1].items[3]
+l4x4,audio/l4x4.ogg,His name is Omar.,female,af_heart|0.95|His name is [Omar](/ˈOmˌɑɹ/).,6687,1.931500,-27.0,-11.5,42fe68ab4c524c64,$.units[0].lessons[3].steps[1].items[3].example
+l4w5,audio/l4w5.ogg,her,female,af_heart|0.95|her.,4136,1.331500,-27.9,-8.6,be9ce4c9490c5889,$.units[0].lessons[3].steps[1].items[4]
+l4x5,audio/l4x5.ogg,Her name is Lina.,female,af_heart|0.95|Her name is [Lina](/lˈinə/).,6218,1.831500,-26.8,-11.3,d79517f8cc16e7d4,$.units[0].lessons[3].steps[1].items[4].example
+l4w6,audio/l4w6.ogg,classmate,male,am_michael|0.95|classmate.,5412,1.606500,-27.2,-7.4,df37936c65741a2d,$.units[0].lessons[3].steps[1].items[5]
+l4x6,audio/l4x6.ogg,She is my classmate.,male,am_michael|0.95|She is my classmate.,7744,2.206500,-27.9,-9.6,99450c225526b63b,$.units[0].lessons[3].steps[1].items[5].example
+l4g1,audio/l4g1.ogg,What's his name?,female,af_heart|0.95|What's his name?,5755,1.706500,-26.3,-4.9,7a9e521b93637eb8,$.units[0].lessons[3].steps[2].examples[0]
+l4g2,audio/l4g2.ogg,This is my classmate. Her name is Lina.,female,af_heart|0.95|This is my classmate. Her name is [Lina](/lˈinə/).,11351,3.106500,-26.3,-8.1,42d23ee329c8ca05,$.units[0].lessons[3].steps[2].examples[1]
+l4d1,audio/l4d1.ogg,"Omar, this is my friend.",female,"af_heart|0.95|[Omar](/ˈOmˌɑɹ/), this is my friend.",7669,2.181500,-26.6,-8.9,633d090227509176,$.units[0].lessons[3].steps[3].lines[0] ; $.exam.listening[13]
+l4d2,audio/l4d2.ogg,Hi! What's your name?,male,am_michael|0.95|Hi! What's your name?,7322,2.081500,-27.3,-5.9,57a0726df5f81083,$.units[0].lessons[3].steps[3].lines[1] ; $.exam.listening[14]
+l4d3,audio/l4d3.ogg,My name is Lina.,female,af_heart|0.95|My name is [Lina](/lˈinə/).,6429,1.881500,-26.7,-8.3,cf2401b4ace371b5,$.units[0].lessons[3].steps[3].lines[2] ; $.exam.listening[15]
+l4d4,audio/l4d4.ogg,"Nice to meet you, Lina. Are you Sara's classmate?",male,"am_michael|0.95|Nice to meet you, [Lina](/lˈinə/). Are you [Sara](/sˈɛɹə/)'s classmate?",14685,3.956500,-28.1,-7.6,6ff2f90b1c2cda32,$.units[0].lessons[3].steps[3].lines[3] ; $.exam.listening[16]
+l4d5,audio/l4d5.ogg,"Yes, she is. Her class is my class.",female,"af_heart|0.95|Yes, she is. Her class is my class.",10891,3.006500,-26.8,-8.4,7286e0aa87b59137,$.units[0].lessons[3].steps[3].lines[4] ; $.exam.listening[17]
+l4q1,audio/l4q1.ogg,His name is Ali.,female,af_heart|0.95|His name is [Ali](/ˈɑli/).,6563,1.931500,-26.7,-10.5,70af435054d80c77,$.units[0].lessons[3].steps[4].questions[2]
+l4q2,audio/l4q2.ogg,This is my friend.,female,af_heart|0.95|This is my friend.,6447,1.881500,-26.6,-8.6,a82fa7448101e05d,$.units[0].lessons[3].steps[5].questions[2]
+s1,audio/s1.ogg,Omar is new in Boston.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) is new in Boston.,7936,2.256500,-26.8,-11.0,d763921628607b8c,$.units[0].lessons[4].steps[0].sentences[0]
+s2,audio/s2.ogg,He is a student.,female,af_heart|0.95|He is a student.,5998,1.756500,-26.7,-8.5,2e25f56510388d3d,$.units[0].lessons[4].steps[0].sentences[1]
+s3,audio/s3.ogg,Today is his first day.,female,af_heart|0.95|Today is his first day.,7061,2.031500,-27.1,-10.0,700550d3daa19212,$.units[0].lessons[4].steps[0].sentences[2]
+s4,audio/s4.ogg,A woman says hello.,female,af_heart|0.95|A woman says hello.,6648,1.931500,-26.5,-8.7,5ff83747091eafc3,$.units[0].lessons[4].steps[0].sentences[3]
+s5,audio/s5.ogg,Her name is Emma.,female,af_heart|0.95|Her name is Emma.,6192,1.831500,-26.8,-8.7,f9d0bd73c22d7fe5,$.units[0].lessons[4].steps[0].sentences[4]
+s6,audio/s6.ogg,She is his teacher.,female,af_heart|0.95|She is his teacher.,6219,1.831500,-26.9,-8.7,aae89f2a57d291b4,$.units[0].lessons[4].steps[0].sentences[5]
+s7,audio/s7.ogg,"“Where are you from, Omar?”",male,"am_michael|0.95|“Where are you from, [Omar](/ˈOmˌɑɹ/)?”",8148,2.281500,-27.7,-10.1,e58543ffb402f435,$.units[0].lessons[4].steps[0].sentences[6]
+s8,audio/s8.ogg,"“I am from Jeddah,” he says.",male,"am_michael|0.95|“I am from [Jeddah](/ʤˈɛdə/),” he says.",9162,2.556500,-27.1,-7.0,9877e23aebbb68c5,$.units[0].lessons[4].steps[0].sentences[7]
+s9,audio/s9.ogg,“Welcome to your new class!”,female,af_heart|0.95|“Welcome to your new class!”,7486,2.131500,-26.4,-9.0,0326ca40356cc0a7,$.units[0].lessons[4].steps[0].sentences[8]
+u1q1,audio/u1q1.ogg,Where are you from?,male,am_michael|0.95|Where are you from?,6544,1.881500,-27.5,-10.5,fb7b8ea9309da7bf,$.units[0].lessons[4].steps[2].questions[5]
+u1q2,audio/u1q2.ogg,What is your name?,female,af_heart|0.95|What is your name?,5570,1.656500,-26.7,-6.9,7bb75b62663d3b68,$.units[0].lessons[4].steps[2].questions[6]
+u2l1w1,audio/u2l1w1.ogg,mother,female,af_heart|0.95|mother.,4445,1.381500,-26.2,-9.5,1568fba9f9b0e385,$.units[1].lessons[0].steps[1].items[0]
+u2l1x1,audio/u2l1x1.ogg,My mother is a teacher.,female,af_heart|0.95|My mother is a teacher.,6989,1.981500,-26.5,-11.2,ec18e30a3900d32a,$.units[1].lessons[0].steps[1].items[0].example
+u2l1w2,audio/u2l1w2.ogg,father,female,af_heart|0.95|father.,4485,1.406500,-26.9,-6.6,a49818951a41cb51,$.units[1].lessons[0].steps[1].items[1]
+u2l1x2,audio/u2l1x2.ogg,His father is from Jeddah.,female,af_heart|0.95|His father is from [Jeddah](/ʤˈɛdə/).,7553,2.156500,-26.9,-9.1,84754648a7813bc3,$.units[1].lessons[0].steps[1].items[1].example
+u2l1w3,audio/u2l1w3.ogg,brother,male,am_michael|0.95|brother.,4827,1.431500,-26.1,-6.3,a5f9b83e2143174c,$.units[1].lessons[0].steps[1].items[2]
+u2l1x3,audio/u2l1x3.ogg,I have one brother.,male,am_michael|0.95|I have one brother.,7704,2.181500,-28.2,-9.1,7ebc6285c9e91ff6,$.units[1].lessons[0].steps[1].items[2].example
+u2l1w4,audio/u2l1w4.ogg,sister,male,am_michael|0.95|sister.,4975,1.481500,-27.2,-8.0,4eab041e0f9f69a7,$.units[1].lessons[0].steps[1].items[3]
+u2l1x4,audio/u2l1x4.ogg,She has two sisters.,male,am_michael|0.95|She has two sisters.,7734,2.206500,-27.4,-8.6,fbe9106884105436,$.units[1].lessons[0].steps[1].items[3].example
+u2l1w5,audio/u2l1w5.ogg,parents,female,af_heart|0.95|parents.,4893,1.531500,-27.5,-11.9,a09f51306acc9bc9,$.units[1].lessons[0].steps[1].items[4]
+u2l1x5,audio/u2l1x5.ogg,My parents are at home.,female,af_heart|0.95|My parents are at home.,6823,1.956500,-27.0,-9.5,ca148966b8847400,$.units[1].lessons[0].steps[1].items[4].example
+u2l1w6,audio/u2l1w6.ogg,family,male,am_michael|0.95|family.,5208,1.556500,-27.0,-5.4,ff0deb05effb1cde,$.units[1].lessons[0].steps[1].items[5]
+u2l1x6,audio/u2l1x6.ogg,We have a big family.,male,am_michael|0.95|We have a big family.,8127,2.281500,-27.6,-7.9,c8b5ae8476cf9d8c,$.units[1].lessons[0].steps[1].items[5].example
+u2l1w7,audio/u2l1w7.ogg,big,female,af_heart|0.95|big.,4639,1.381500,-27.5,-8.9,616f12a37e8d01be,$.units[1].lessons[0].steps[1].items[6]
+u2l1x7,audio/u2l1x7.ogg,Our house is big.,female,af_heart|0.95|Our house is big.,6176,1.831500,-27.0,-9.6,49ed912b612babe2,$.units[1].lessons[0].steps[1].items[6].example
+u2l1w8,audio/u2l1w8.ogg,small,female,af_heart|0.95|small.,4517,1.431500,-26.5,-10.3,714a3320755e308a,$.units[1].lessons[0].steps[1].items[7]
+u2l1x8,audio/u2l1x8.ogg,Her room is small.,female,af_heart|0.95|Her room is small.,6102,1.781500,-26.3,-10.8,39d9b143676ce6c6,$.units[1].lessons[0].steps[1].items[7].example
+u2l1g1,audio/u2l1g1.ogg,We have a small family.,female,af_heart|0.95|We have a small family.,6815,1.956500,-26.4,-8.8,776be63f2267c755,$.units[1].lessons[0].steps[2].examples[0]
+u2l1g2,audio/u2l1g2.ogg,He has a big family.,male,am_michael|0.95|He has a big family.,8077,2.281500,-27.6,-9.7,4eb7b0b873f4e27f,$.units[1].lessons[0].steps[2].examples[1]
+u2l1g3,audio/u2l1g3.ogg,Do you have a brother?,male,am_michael|0.95|Do you have a brother?,7433,2.131500,-27.8,-7.3,16999af2c0a91a4a,$.units[1].lessons[0].steps[2].examples[2]
+u2l1d1,audio/u2l1d1.ogg,Do you have a big family?,male,am_michael|0.95|Do you have a big family?,8187,2.306500,-27.9,-7.7,c12808d892299a0e,$.units[1].lessons[0].steps[3].lines[0] ; $.units[1].lessons[0].steps[4].questions[2] ; $.exam.listening[18]
+u2l1d2,audio/u2l1d2.ogg,Yes. I have two brothers and one sister.,male,am_michael|0.95|Yes. I have two brothers and one sister.,12733,3.456500,-27.2,-4.9,447ee74a1429397d,$.units[1].lessons[0].steps[3].lines[1] ; $.units[1].lessons[3].steps[2].questions[6] ; $.exam.listening[19]
+u2l1d3,audio/u2l1d3.ogg,Are your parents in Boston?,male,am_michael|0.95|Are your parents in Boston?,9159,2.556500,-28.1,-7.5,1d589e58fb7c730f,$.units[1].lessons[0].steps[3].lines[2] ; $.units[1].lessons[0].steps[5].questions[3] ; $.exam.listening[20]
+u2l1d4,audio/u2l1d4.ogg,"No, they are in Jeddah.",male,"am_michael|0.95|No, they are in [Jeddah](/ʤˈɛdə/).",7634,2.181500,-27.9,-10.0,3834dc70c922cd6f,$.units[1].lessons[0].steps[3].lines[3] ; $.exam.listening[21]
+u2l2w1,audio/u2l2w1.ogg,grandfather,female,af_heart|0.95|grandfather.,5502,1.656500,-26.3,-8.6,8c118db92d652a28,$.units[1].lessons[1].steps[1].items[0]
+u2l2x1,audio/u2l2x1.ogg,My grandfather is old.,female,af_heart|0.95|My grandfather is old.,7640,2.156500,-27.0,-9.4,2f64de50e068a8bb,$.units[1].lessons[1].steps[1].items[0].example
+u2l2w2,audio/u2l2w2.ogg,grandmother,female,af_heart|0.95|grandmother.,5409,1.631500,-26.9,-9.9,f0eb7d034d78d5ed,$.units[1].lessons[1].steps[1].items[1]
+u2l2x2,audio/u2l2x2.ogg,Sara's grandmother is kind.,female,af_heart|0.95|[Sara](/sˈɛɹə/)'s grandmother is kind.,8303,2.331500,-27.2,-11.2,d9e885944d3abaf1,$.units[1].lessons[1].steps[1].items[1].example
+u2l2w3,audio/u2l2w3.ogg,son,male,am_michael|0.95|son.,4535,1.381500,-25.7,-5.2,8bc8386cfaa97f43,$.units[1].lessons[1].steps[1].items[2]
+u2l2x3,audio/u2l2x3.ogg,Their son is five.,male,am_michael|0.95|Their son is five.,7396,2.131500,-27.5,-8.5,4cc8c9f7d4aa41e8,$.units[1].lessons[1].steps[1].items[2].example
+u2l2w4,audio/u2l2w4.ogg,daughter,female,af_heart|0.95|daughter.,4554,1.431500,-27.3,-10.2,3b284660baa607ed,$.units[1].lessons[1].steps[1].items[3]
+u2l2x4,audio/u2l2x4.ogg,Her daughter is a student.,female,af_heart|0.95|Her daughter is a student.,7145,2.006500,-26.8,-9.2,a57f6077b37fa473,$.units[1].lessons[1].steps[1].items[3].example
+u2l2w5,audio/u2l2w5.ogg,husband,female,af_heart|0.95|husband.,4838,1.506500,-26.9,-8.1,6ca265794dc58374,$.units[1].lessons[1].steps[1].items[4]
+u2l2x5,audio/u2l2x5.ogg,Her husband is a doctor.,female,af_heart|0.95|Her husband is a doctor.,7406,2.106500,-26.8,-10.0,bd0bcde93a1c6666,$.units[1].lessons[1].steps[1].items[4].example
+u2l2w6,audio/u2l2w6.ogg,wife,male,am_michael|0.95|wife.,4543,1.381500,-25.8,-4.7,6b78c02a3b3f2aa0,$.units[1].lessons[1].steps[1].items[5]
+u2l2x6,audio/u2l2x6.ogg,His wife is from Riyadh.,male,am_michael|0.95|His wife is from [Riyadh](/ɹijˈɑd/).,9109,2.556500,-27.6,-7.6,e112275c19d6af47,$.units[1].lessons[1].steps[1].items[5].example
+u2l2w7,audio/u2l2w7.ogg,old,female,af_heart|0.95|old.,4434,1.431500,-27.4,-7.7,e464f6b16f933cd8,$.units[1].lessons[1].steps[1].items[6]
+u2l2x7,audio/u2l2x7.ogg,The man is old.,female,af_heart|0.95|The man is old.,6255,1.856500,-26.5,-9.5,01f3f946019c1b51,$.units[1].lessons[1].steps[1].items[6].example
+u2l2w8,audio/u2l2w8.ogg,young,female,af_heart|0.95|young.,4501,1.381500,-27.6,-10.8,39bb68e98019f2bf,$.units[1].lessons[1].steps[1].items[7]
+u2l2x8,audio/u2l2x8.ogg,My sister is young.,female,af_heart|0.95|My sister is young.,6659,1.931500,-27.0,-9.4,85cc7f109a9a5f89,$.units[1].lessons[1].steps[1].items[7].example
+u2l2g1,audio/u2l2g1.ogg,This is Lina's daughter.,female,af_heart|0.95|This is [Lina](/lˈinə/)'s daughter.,6696,1.931500,-26.7,-9.6,5b5184e31698a7a7,$.units[1].lessons[1].steps[2].examples[0]
+u2l2g2,audio/u2l2g2.ogg,My brother's name is Adam.,male,am_michael|0.95|My brother's name is Adam.,9478,2.631500,-27.5,-8.9,b3b9389647af519f,$.units[1].lessons[1].steps[2].examples[1]
+u2l2g3,audio/u2l2g3.ogg,Omar's parents are in Jeddah.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/)'s parents are in [Jeddah](/ʤˈɛdə/).,8584,2.431500,-26.9,-10.8,bb3b4b7ae0ab72fb,$.units[1].lessons[1].steps[2].examples[2]
+u2l2d1,audio/u2l2d1.ogg,Who is this in the photo?,female,af_heart|0.95|Who is this in the photo?,6930,1.981500,-26.7,-8.7,7a9f13d440a93b2c,$.units[1].lessons[1].steps[3].lines[0] ; $.exam.listening[22]
+u2l2d2,audio/u2l2d2.ogg,This is my grandfather.,male,am_michael|0.95|This is my grandfather.,9407,2.631500,-27.3,-8.0,cb1e6e0f783c6870,$.units[1].lessons[1].steps[3].lines[1] ; $.exam.listening[23]
+u2l2d3,audio/u2l2d3.ogg,And who is the young woman?,female,af_heart|0.95|And who is the young woman?,7699,2.181500,-26.9,-6.9,5e261040c2a17916,$.units[1].lessons[1].steps[3].lines[2] ; $.units[1].lessons[1].steps[4].questions[2] ; $.exam.listening[24]
+u2l2d4,audio/u2l2d4.ogg,She is my uncle's daughter.,male,am_michael|0.95|She is my uncle's daughter.,9061,2.531500,-28.2,-7.7,4ce14b1cc6a1e9a0,$.units[1].lessons[1].steps[3].lines[3] ; $.units[1].lessons[1].steps[5].questions[3] ; $.exam.listening[25]
+u2l3w1,audio/u2l3w1.ogg,one,female,af_heart|0.95|one.,4087,1.306500,-26.7,-10.1,5dafd7efc608714e,$.units[1].lessons[2].steps[1].items[0]
+u2l3x1,audio/u2l3x1.ogg,I have one son.,female,af_heart|0.95|I have one son.,6168,1.831500,-27.2,-8.9,c70fe7d82bdda228,$.units[1].lessons[2].steps[1].items[0].example
+u2l3w2,audio/u2l3w2.ogg,two,male,am_michael|0.95|two!,4216,1.281500,-27.3,-8.5,5175bbcddf7017cb,$.units[1].lessons[2].steps[1].items[1]
+u2l3x2,audio/u2l3x2.ogg,He has two daughters.,male,am_michael|0.95|He has two daughters.,7493,2.131500,-27.5,-7.5,b4a50cf336c877b7,$.units[1].lessons[2].steps[1].items[1].example
+u2l3w3,audio/u2l3w3.ogg,three,male,am_michael|0.95|three.,4598,1.406500,-27.3,-8.2,2c5449a2242d6845,$.units[1].lessons[2].steps[1].items[2]
+u2l3x3,audio/u2l3x3.ogg,We are three brothers.,male,am_michael|0.95|We are three brothers.,8168,2.306500,-27.4,-6.9,1d86856cbfea7a9e,$.units[1].lessons[2].steps[1].items[2].example
+u2l3w4,audio/u2l3w4.ogg,five,female,af_heart|0.95|five.,4638,1.481500,-27.6,-8.5,6289d1a86b957ba8,$.units[1].lessons[2].steps[1].items[3]
+u2l3x4,audio/u2l3x4.ogg,My brother is five.,female,af_heart|0.95|My brother is five.,6400,1.856500,-26.7,-10.0,12670d3a125e85b6,$.units[1].lessons[2].steps[1].items[3].example
+u2l3w5,audio/u2l3w5.ogg,ten,female,af_heart|0.95|ten.,4323,1.406500,-27.9,-10.7,cd72999d6e20ef5c,$.units[1].lessons[2].steps[1].items[4]
+u2l3x5,audio/u2l3x5.ogg,The girl is ten.,female,af_heart|0.95|The girl is ten.,6446,1.881500,-26.8,-7.6,57f07d55796fa8cb,$.units[1].lessons[2].steps[1].items[4].example
+u2l3w6,audio/u2l3w6.ogg,twelve,male,am_michael|0.95|twelve.,4932,1.481500,-26.6,-7.6,3d1f00574a4dc5f2,$.units[1].lessons[2].steps[1].items[5]
+u2l3x6,audio/u2l3x6.ogg,Adam is twelve.,male,am_michael|0.95|Adam is twelve.,7635,2.056500,-27.4,-9.8,a7558614a3026e16,$.units[1].lessons[2].steps[1].items[5].example
+u2l3w7,audio/u2l3w7.ogg,twenty,female,af_heart|0.95|twenty.,4957,1.556500,-26.5,-6.9,f34c41294d21f101,$.units[1].lessons[2].steps[1].items[6]
+u2l3x7,audio/u2l3x7.ogg,I am twenty years old.,female,af_heart|0.95|I am twenty years old.,7230,2.056500,-27.2,-8.9,14121d7c49f9ed54,$.units[1].lessons[2].steps[1].items[6].example
+u2l3w8,audio/u2l3w8.ogg,age,female,af_heart|0.95|age.,4784,1.431500,-28.1,-11.8,a3d01f55f38d3c5f,$.units[1].lessons[2].steps[1].items[7]
+u2l3x8,audio/u2l3x8.ogg,What is her age?,female,af_heart|0.95|What is her age?,5709,1.681500,-26.9,-7.5,decdc1740dbbf967,$.units[1].lessons[2].steps[1].items[7].example
+u2l3g1,audio/u2l3g1.ogg,How old is your sister?,female,af_heart|0.95|How old is your sister?,7295,2.081500,-26.4,-8.9,1d3bcfe02eb72cd8,$.units[1].lessons[2].steps[2].examples[0]
+u2l3g2,audio/u2l3g2.ogg,She is three years old.,male,am_michael|0.95|She is three years old.,8248,2.331500,-27.9,-8.1,d361f18877be6e01,$.units[1].lessons[2].steps[2].examples[1]
+u2l3g3,audio/u2l3g3.ogg,How old are your parents?,female,af_heart|0.95|How old are your parents?,7027,2.006500,-26.4,-8.7,6124c89f7968cf01,$.units[1].lessons[2].steps[2].examples[2]
+u2l3d1,audio/u2l3d1.ogg,How old is your brother?,male,am_michael|0.95|How old is your brother?,9056,2.531500,-27.7,-8.6,cdf6937fec6c761f,$.units[1].lessons[2].steps[3].lines[0] ; $.units[1].lessons[2].steps[5].questions[3] ; $.exam.listening[26]
+u2l3d2,audio/u2l3d2.ogg,He is twelve.,male,am_michael|0.95|He is twelve.,6542,1.881500,-26.7,-7.9,c9af038d23b5169c,$.units[1].lessons[2].steps[3].lines[1] ; $.units[1].lessons[2].steps[4].questions[2] ; $.exam.listening[27]
+u2l3d3,audio/u2l3d3.ogg,And how old are you?,male,am_michael|0.95|And how old are you?,7692,2.181500,-27.5,-10.1,5da99702c6723b73,$.units[1].lessons[2].steps[3].lines[2] ; $.exam.listening[28]
+u2l3d4,audio/u2l3d4.ogg,I am twenty years old.,male,am_michael|0.95|I am twenty years old.,8546,2.381500,-28.0,-6.7,17182e7196cc5eb8,$.units[1].lessons[2].steps[3].lines[3] ; $.exam.listening[29]
+u2s1,audio/u2s1.ogg,Omar has a photo on his phone.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) has a photo on his phone.,8955,2.506500,-26.7,-11.3,7cb24a84aeb02b17,$.units[1].lessons[3].steps[0].sentences[0]
+u2s2,audio/u2s2.ogg,It is a photo of his family.,female,af_heart|0.95|It is a photo of his family.,8267,2.331500,-26.9,-10.1,882aa003d921a383,$.units[1].lessons[3].steps[0].sentences[1]
+u2s3,audio/u2s3.ogg,His mother and father are in Jeddah.,female,af_heart|0.95|His mother and father are in [Jeddah](/ʤˈɛdə/).,9291,2.581500,-26.6,-9.9,a86e9b019b078bf7,$.units[1].lessons[3].steps[0].sentences[2]
+u2s4,audio/u2s4.ogg,His sister Sara is ten years old.,female,af_heart|0.95|His sister [Sara](/sˈɛɹə/) is ten years old.,9522,2.631500,-27.3,-11.1,8098634a6ef88562,$.units[1].lessons[3].steps[0].sentences[3]
+u2s5,audio/u2s5.ogg,Omar misses them.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) misses them.,6298,1.856500,-26.2,-9.9,1d776db8590af165,$.units[1].lessons[3].steps[0].sentences[4]
+u2s6,audio/u2s6.ogg,Tonight he calls his mother.,female,af_heart|0.95|Tonight he calls his mother.,7743,2.206500,-26.6,-10.5,01bc024b0da50e19,$.units[1].lessons[3].steps[0].sentences[5]
+u2s7,audio/u2s7.ogg,She is very happy.,female,af_heart|0.95|She is very happy.,6748,1.981500,-27.2,-9.9,632717c0be195cb4,$.units[1].lessons[3].steps[0].sentences[6]
+u3l1w1,audio/u3l1w1.ogg,house,female,af_heart|0.95|house.,4415,1.406500,-27.6,-10.1,1fe75eb52dfe609a,$.units[2].lessons[0].steps[1].items[0]
+u3l1x1,audio/u3l1x1.ogg,Our house is new.,female,af_heart|0.95|Our house is new.,6078,1.806500,-27.0,-7.9,e207051c29d45381,$.units[2].lessons[0].steps[1].items[0].example
+u3l1w2,audio/u3l1w2.ogg,room,female,af_heart|0.95|room.,4392,1.406500,-27.4,-9.9,2ce2e172af5fb00c,$.units[2].lessons[0].steps[1].items[1]
+u3l1x2,audio/u3l1x2.ogg,My room is small.,female,af_heart|0.95|My room is small.,6043,1.781500,-26.5,-10.5,6581d48efdebccf3,$.units[2].lessons[0].steps[1].items[1].example
+u3l1w3,audio/u3l1w3.ogg,kitchen,male,am_michael|0.95|kitchen.,4796,1.456500,-26.6,-6.6,5a6447d53fb6315f,$.units[2].lessons[0].steps[1].items[2]
+u3l1x3,audio/u3l1x3.ogg,The kitchen is clean.,male,am_michael|0.95|The kitchen is clean.,7667,2.181500,-27.8,-8.1,7b624c1a6526d566,$.units[2].lessons[0].steps[1].items[2].example
+u3l1w4,audio/u3l1w4.ogg,bedroom,female,af_heart|0.95|bedroom.,4960,1.531500,-27.3,-8.7,f22111c398818029,$.units[2].lessons[0].steps[1].items[3]
+u3l1x4,audio/u3l1x4.ogg,There are three bedrooms.,female,af_heart|0.95|There are three bedrooms.,7162,2.031500,-27.0,-9.2,454b71b007840077,$.units[2].lessons[0].steps[1].items[3].example
+u3l1w5,audio/u3l1w5.ogg,bathroom,female,af_heart|0.95|bathroom.,5144,1.581500,-27.5,-8.0,03c79563e0d567eb,$.units[2].lessons[0].steps[1].items[4]
+u3l1x5,audio/u3l1x5.ogg,Where is the bathroom?,female,af_heart|0.95|Where is the bathroom?,6593,1.906500,-26.6,-10.3,a332c6b0625ac87d,$.units[2].lessons[0].steps[1].items[4].example
+u3l1w6,audio/u3l1w6.ogg,door,male,am_michael|0.95|door.,4455,1.356500,-26.5,-7.2,7bf0fbb9a6d2f2a5,$.units[2].lessons[0].steps[1].items[5]
+u3l1x6,audio/u3l1x6.ogg,The door is open.,male,am_michael|0.95|The door is open.,7385,2.106500,-27.6,-9.9,986bf258c50bdc63,$.units[2].lessons[0].steps[1].items[5].example
+u3l1w7,audio/u3l1w7.ogg,window,female,af_heart|0.95|window.,4815,1.506500,-26.8,-9.2,2f75351eae620ff5,$.units[2].lessons[0].steps[1].items[6]
+u3l1x7,audio/u3l1x7.ogg,There is a big window.,female,af_heart|0.95|There is a big window.,6798,1.956500,-26.9,-9.4,c377701234510afc,$.units[2].lessons[0].steps[1].items[6].example
+u3l1w8,audio/u3l1w8.ogg,clean,female,af_heart|0.95|clean.,4760,1.506500,-27.9,-10.1,b8e49142fe094f51,$.units[2].lessons[0].steps[1].items[7]
+u3l1x8,audio/u3l1x8.ogg,Her room is clean.,female,af_heart|0.95|Her room is clean.,6524,1.881500,-26.6,-8.0,4ad051f2c5ffaed7,$.units[2].lessons[0].steps[1].items[7].example
+u3l1g1,audio/u3l1g1.ogg,There is a bathroom here.,female,af_heart|0.95|There is a bathroom here.,6629,1.906500,-26.4,-10.0,9d3a19dcdc40feeb,$.units[2].lessons[0].steps[2].examples[0]
+u3l1g2,audio/u3l1g2.ogg,There are five rooms.,male,am_michael|0.95|There are five rooms.,7796,2.231500,-27.6,-8.3,f51e82e73f9c7b43,$.units[2].lessons[0].steps[2].examples[1]
+u3l1g3,audio/u3l1g3.ogg,Is there a window?,female,af_heart|0.95|Is there a window?,6074,1.781500,-26.6,-9.8,7bf3eab40e3ce488,$.units[2].lessons[0].steps[2].examples[2]
+u3l1d1,audio/u3l1d1.ogg,Is your new house big?,female,af_heart|0.95|Is your new house big?,6633,1.931500,-26.5,-8.7,7ece0b5630957696,$.units[2].lessons[0].steps[3].lines[0] ; $.units[2].lessons[0].steps[5].questions[3] ; $.exam.listening[30]
+u3l1d2,audio/u3l1d2.ogg,Yes. There are three bedrooms.,male,am_michael|0.95|Yes. There are three bedrooms.,9509,2.656500,-26.4,-4.1,be6606722af6321c,$.units[2].lessons[0].steps[3].lines[1] ; $.units[2].lessons[0].steps[4].questions[2] ; $.exam.listening[31]
+u3l1d3,audio/u3l1d3.ogg,Is there a garden?,female,af_heart|0.95|Is there a garden?,6073,1.781500,-26.7,-10.3,9c824122ddc85565,$.units[2].lessons[0].steps[3].lines[2] ; $.exam.listening[32]
+u3l1d4,audio/u3l1d4.ogg,"No, but there is a big kitchen.",male,"am_michael|0.95|No, but there is a big kitchen.",9434,2.606500,-27.2,-7.1,0e042c82e9e940cb,$.units[2].lessons[0].steps[3].lines[3] ; $.units[2].lessons[3].steps[2].questions[6] ; $.exam.listening[33]
+u3l2w1,audio/u3l2w1.ogg,bed,female,af_heart|0.95|bed.,4638,1.381500,-27.8,-8.6,3ed67a227ad767e9,$.units[2].lessons[1].steps[1].items[0]
+u3l2x1,audio/u3l2x1.ogg,The cat is on the bed.,female,af_heart|0.95|The cat is on the bed.,6600,1.906500,-27.3,-10.3,9a5fcc3330c09543,$.units[2].lessons[1].steps[1].items[0].example
+u3l2w2,audio/u3l2w2.ogg,table,female,af_heart|0.95|table.,4708,1.481500,-27.7,-7.6,10627f619ce0e51f,$.units[2].lessons[1].steps[1].items[1]
+u3l2x2,audio/u3l2x2.ogg,The keys are on the table.,female,af_heart|0.95|The keys are on the table.,7052,2.031500,-27.3,-8.0,7f2b758af4d25f3f,$.units[2].lessons[1].steps[1].items[1].example
+u3l2w3,audio/u3l2w3.ogg,chair,male,am_michael|0.95|chair.,4505,1.381500,-26.6,-9.8,74ac867601f31651,$.units[2].lessons[1].steps[1].items[2]
+u3l2x3,audio/u3l2x3.ogg,The bag is under the chair.,male,am_michael|0.95|The bag is under the chair.,8799,2.456500,-28.0,-9.2,d11027ea2cb71dd2,$.units[2].lessons[1].steps[1].items[2].example
+u3l2w4,audio/u3l2w4.ogg,sofa,female,af_heart|0.95|sofa.,4852,1.556500,-27.5,-9.1,c72a69adf2fbd353,$.units[2].lessons[1].steps[1].items[3]
+u3l2x4,audio/u3l2x4.ogg,He is on the sofa.,female,af_heart|0.95|He is on the sofa.,6263,1.831500,-26.6,-10.1,35a13d6aa5a1e19c,$.units[2].lessons[1].steps[1].items[3].example
+u3l2w5,audio/u3l2w5.ogg,key,female,af_heart|0.95|key.,4032,1.331500,-28.6,-10.9,996cd3eaeffc8f1e,$.units[2].lessons[1].steps[1].items[4]
+u3l2x5,audio/u3l2x5.ogg,Where is my key?,female,af_heart|0.95|Where is my key?,6151,1.831500,-26.5,-9.6,eb3db9ebe0a3546d,$.units[2].lessons[1].steps[1].items[4].example
+u3l2w6,audio/u3l2w6.ogg,box,male,am_michael|0.95|box.,4660,1.406500,-26.1,-4.7,5d24c67afdfe982f,$.units[2].lessons[1].steps[1].items[5]
+u3l2x6,audio/u3l2x6.ogg,The book is in the box.,male,am_michael|0.95|The book is in the box.,8674,2.306500,-26.6,-7.0,17072d79386d7485,$.units[2].lessons[1].steps[1].items[5].example
+u3l2w7,audio/u3l2w7.ogg,under,female,af_heart|0.95|under.,4459,1.406500,-27.0,-9.3,334d31dce7cbe0b9,$.units[2].lessons[1].steps[1].items[6]
+u3l2x7,audio/u3l2x7.ogg,The shoes are under the bed.,female,af_heart|0.95|The shoes are under the bed.,7286,2.081500,-27.5,-8.7,3419b422a94896a1,$.units[2].lessons[1].steps[1].items[6].example
+u3l2w8,audio/u3l2w8.ogg,behind,female,af_heart|0.95|behind.,5002,1.556500,-27.4,-9.4,6b519791632422f8,$.units[2].lessons[1].steps[1].items[7]
+u3l2x8,audio/u3l2x8.ogg,The box is behind the door.,female,af_heart|0.95|The box is behind the door.,7912,2.231500,-26.6,-9.2,b7969f7d60137cd2,$.units[2].lessons[1].steps[1].items[7].example
+u3l2g1,audio/u3l2g1.ogg,Where are the chairs?,female,af_heart|0.95|Where are the chairs?,6119,1.806500,-26.7,-10.6,8e8d1fab179a5619,$.units[2].lessons[1].steps[2].examples[0]
+u3l2g2,audio/u3l2g2.ogg,Your bag is behind the sofa.,male,am_michael|0.95|Your bag is behind the sofa.,10166,2.831500,-28.1,-9.9,2d29022bea15b306,$.units[2].lessons[1].steps[2].examples[1]
+u3l2g3,audio/u3l2g3.ogg,My phone is in my room.,female,af_heart|0.95|My phone is in my room.,7179,2.056500,-27.0,-9.8,7bc1bb5eb13c1a62,$.units[2].lessons[1].steps[2].examples[2]
+u3l2d1,audio/u3l2d1.ogg,Where is my key?,male,am_michael|0.95|Where is my key?,6983,2.006500,-27.3,-9.1,04af59a5a069395f,$.units[2].lessons[1].steps[3].lines[0] ; $.units[2].lessons[1].steps[4].questions[2] ; $.exam.listening[34]
+u3l2d2,audio/u3l2d2.ogg,Is it on the table?,female,af_heart|0.95|Is it on the table?,6242,1.831500,-26.6,-9.2,212245f7dedb0d98,$.units[2].lessons[1].steps[3].lines[1] ; $.units[2].lessons[1].steps[5].questions[3] ; $.exam.listening[35]
+u3l2d3,audio/u3l2d3.ogg,"No, it is not.",male,"am_michael|0.95|No, it is not.",6571,1.906500,-27.6,-8.9,fb9d8f2d576ef67c,$.units[2].lessons[1].steps[3].lines[2] ; $.exam.listening[36]
+u3l2d4,audio/u3l2d4.ogg,Look! It is under the sofa.,female,af_heart|0.95|Look! It is under the sofa.,7776,2.206500,-26.7,-8.8,ac9aaa2320460c42,$.units[2].lessons[1].steps[3].lines[3] ; $.exam.listening[37]
+u3l3w1,audio/u3l3w1.ogg,that,female,af_heart|0.95|that.,4113,1.281500,-27.5,-10.8,5d1becaa7b79ae80,$.units[2].lessons[2].steps[1].items[0]
+u3l3x1,audio/u3l3x1.ogg,That is my house.,female,af_heart|0.95|That is my house.,6200,1.831500,-27.2,-11.6,75e49001d7310eb2,$.units[2].lessons[2].steps[1].items[0].example
+u3l3w2,audio/u3l3w2.ogg,these,female,af_heart|0.95|these.,4720,1.506500,-28.0,-10.6,3b6f2a159df2c854,$.units[2].lessons[2].steps[1].items[1]
+u3l3x2,audio/u3l3x2.ogg,These are my books.,female,af_heart|0.95|These are my books.,6081,1.781500,-26.8,-9.5,2f7e77ecbea28834,$.units[2].lessons[2].steps[1].items[1].example
+u3l3w3,audio/u3l3w3.ogg,those,male,am_michael|0.95|those.,4912,1.481500,-26.0,-7.1,3bd95fb180fbf047,$.units[2].lessons[2].steps[1].items[2]
+u3l3x3,audio/u3l3x3.ogg,Those are your shoes.,male,am_michael|0.95|Those are your shoes.,7669,2.181500,-26.9,-7.3,9e00f0a895fa46a9,$.units[2].lessons[2].steps[1].items[2].example
+u3l3w4,audio/u3l3w4.ogg,lamp,female,af_heart|0.95|lamp.,4559,1.456500,-27.2,-9.9,2dcc5cfbe64ce17a,$.units[2].lessons[2].steps[1].items[3]
+u3l3x4,audio/u3l3x4.ogg,This lamp is new.,female,af_heart|0.95|This lamp is new.,6317,1.856500,-26.8,-7.7,802a0dfe81af92dd,$.units[2].lessons[2].steps[1].items[3].example
+u3l3w5,audio/u3l3w5.ogg,garden,female,af_heart|0.95|garden.,4837,1.481500,-27.1,-9.1,98d61acb469450d5,$.units[2].lessons[2].steps[1].items[4]
+u3l3x5,audio/u3l3x5.ogg,The garden is beautiful.,female,af_heart|0.95|The garden is beautiful.,7146,2.031500,-26.5,-8.8,9116a4e161fbe104,$.units[2].lessons[2].steps[1].items[4].example
+u3l3w6,audio/u3l3w6.ogg,car,male,am_michael|0.95|car.,4374,1.331500,-27.3,-7.2,37fe7c62ffdfd485,$.units[2].lessons[2].steps[1].items[5]
+u3l3x6,audio/u3l3x6.ogg,That car is old.,male,am_michael|0.95|That car is old.,7811,2.206500,-28.1,-8.5,851733c2a4459db9,$.units[2].lessons[2].steps[1].items[5].example
+u3l3w7,audio/u3l3w7.ogg,beautiful,female,af_heart|0.95|beautiful.,5199,1.581500,-27.1,-9.1,c3b38f12a1f59c6e,$.units[2].lessons[2].steps[1].items[6]
+u3l3x7,audio/u3l3x7.ogg,What a beautiful room!,female,af_heart|0.95|What a beautiful room!,6257,1.781500,-27.3,-9.5,e6d2f2f9566cd1d4,$.units[2].lessons[2].steps[1].items[6].example
+u3l3w8,audio/u3l3w8.ogg,here,female,af_heart|0.95|here.,4073,1.331500,-27.4,-9.4,f04dadbc4187ce5d,$.units[2].lessons[2].steps[1].items[7]
+u3l3x8,audio/u3l3x8.ogg,"Come here, please.",female,"af_heart|0.95|Come here, please.",6215,1.831500,-26.3,-8.1,91a0da7426ee2418,$.units[2].lessons[2].steps[1].items[7].example
+u3l3g1,audio/u3l3g1.ogg,Is that your car?,female,af_heart|0.95|Is that your car?,5967,1.756500,-26.5,-9.6,2539ceb33a92cfce,$.units[2].lessons[2].steps[2].examples[0]
+u3l3g2,audio/u3l3g2.ogg,These chairs are new.,male,am_michael|0.95|These chairs are new.,7473,2.131500,-28.3,-9.9,714fd95fa1f03417,$.units[2].lessons[2].steps[2].examples[1]
+u3l3g3,audio/u3l3g3.ogg,Those windows are clean.,female,af_heart|0.95|Those windows are clean.,7014,2.006500,-26.7,-10.0,087682c4ac2eaaf6,$.units[2].lessons[2].steps[2].examples[2]
+u3l3d1,audio/u3l3d1.ogg,Is this your room?,female,af_heart|0.95|Is this your room?,6148,1.806500,-27.0,-8.9,a06287ff3299680f,$.units[2].lessons[2].steps[3].lines[0] ; $.exam.listening[38]
+u3l3d2,audio/u3l3d2.ogg,"No, that is my room over there.",male,"am_michael|0.95|No, that is my room over there.",10329,2.831500,-28.3,-9.9,4b24b7d0870182b7,$.units[2].lessons[2].steps[3].lines[1] ; $.units[2].lessons[2].steps[5].questions[3] ; $.exam.listening[39]
+u3l3d3,audio/u3l3d3.ogg,And are these your books?,female,af_heart|0.95|And are these your books?,6448,1.856500,-26.7,-10.1,ea410d924a7c6ff0,$.units[2].lessons[2].steps[3].lines[2] ; $.units[2].lessons[2].steps[4].questions[2] ; $.exam.listening[40]
+u3l3d4,audio/u3l3d4.ogg,"Yes, they are.",male,"am_michael|0.95|Yes, they are.",6290,1.831500,-26.9,-6.2,6786b1b5fe7350f7,$.units[2].lessons[2].steps[3].lines[3] ; $.exam.listening[41]
+u3s1,audio/u3s1.ogg,Adam shows Omar a small apartment.,female,af_heart|0.95|Adam shows [Omar](/ˈOmˌɑɹ/) a small apartment.,9877,2.756500,-27.1,-4.0,e09a8170345d026a,$.units[2].lessons[3].steps[0].sentences[0]
+u3s2,audio/u3s2.ogg,There is one bedroom and a kitchen.,female,af_heart|0.95|There is one bedroom and a kitchen.,8916,2.506500,-26.7,-10.4,eb9f2a04449a65b3,$.units[2].lessons[3].steps[0].sentences[1]
+u3s3,audio/u3s3.ogg,The window is big.,female,af_heart|0.95|The window is big.,6445,1.881500,-26.6,-9.8,cd3c24314246d20c,$.units[2].lessons[3].steps[0].sentences[2]
+u3s4,audio/u3s4.ogg,You can see the river from here.,male,am_michael|0.95|You can see the river from here.,9582,2.656500,-26.7,-5.1,e49ed3c7e5e63cd4,$.units[2].lessons[3].steps[0].sentences[3]
+u3s5,audio/u3s5.ogg,Omar likes it very much.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) likes it very much.,7751,2.181500,-26.7,-9.5,0aba5b0511038746,$.units[2].lessons[3].steps[0].sentences[4]
+u3s6,audio/u3s6.ogg,"“The key is on the table,” Adam says.",male,"am_michael|0.95|“The key is on the table,” Adam says.",11794,3.206500,-28.1,-8.4,7736fe965601dc0c,$.units[2].lessons[3].steps[0].sentences[5]
+u3s7,audio/u3s7.ogg,Now Omar has a home.,female,af_heart|0.95|Now [Omar](/ˈOmˌɑɹ/) has a home.,7392,2.131500,-26.7,-9.3,809e13d3c0488172,$.units[2].lessons[3].steps[0].sentences[6]
+u4l1w1,audio/u4l1w1.ogg,wake up,female,af_heart|0.95|wake up,4596,1.406500,-26.6,-8.7,2afdcb4338858e2f,$.units[3].lessons[0].steps[1].items[0]
+u4l1x1,audio/u4l1x1.ogg,I wake up early.,female,af_heart|0.95|I wake up early.,6200,1.806500,-27.0,-6.5,7b2987ecb5e1eb64,$.units[3].lessons[0].steps[1].items[0].example
+u4l1w2,audio/u4l1w2.ogg,get up,female,af_heart|0.95|get up,4243,1.331500,-27.0,-9.4,a10f03efcf9f8315,$.units[3].lessons[0].steps[1].items[1]
+u4l1x2,audio/u4l1x2.ogg,I get up at six.,female,af_heart|0.95|I get up at six.,6149,1.781500,-26.7,-8.9,b16f432597c58cf7,$.units[3].lessons[0].steps[1].items[1].example
+u4l1w3,audio/u4l1w3.ogg,wash,male,am_michael|0.95|wash.,4601,1.406500,-25.5,-5.8,91bb08758cdb26dc,$.units[3].lessons[0].steps[1].items[2]
+u4l1x3,audio/u4l1x3.ogg,I wash my face.,male,am_michael|0.95|I wash my face.,7391,2.106500,-27.0,-7.6,641969cde49bef44,$.units[3].lessons[0].steps[1].items[2].example
+u4l1w4,audio/u4l1w4.ogg,eat,female,af_heart|0.95|eat.,4135,1.331500,-27.9,-11.8,a6a0af9586eaaf96,$.units[3].lessons[0].steps[1].items[3]
+u4l1x4,audio/u4l1x4.ogg,We eat breakfast together.,female,af_heart|0.95|We eat breakfast together.,7808,2.181500,-26.7,-7.8,c6e0ef107a1ebf53,$.units[3].lessons[0].steps[1].items[3].example
+u4l1w5,audio/u4l1w5.ogg,drink,female,af_heart|0.95|drink.,4511,1.431500,-27.1,-9.7,0302a010cafa9f9c,$.units[3].lessons[0].steps[1].items[4]
+u4l1x5,audio/u4l1x5.ogg,I drink coffee in the morning.,female,af_heart|0.95|I drink coffee in the morning.,7832,2.206500,-26.7,-7.0,4081695c935dcda1,$.units[3].lessons[0].steps[1].items[4].example
+u4l1w6,audio/u4l1w6.ogg,breakfast,male,am_michael|0.95|breakfast.,5266,1.556500,-25.7,-6.6,957533bc2bfd2be1,$.units[3].lessons[0].steps[1].items[5]
+u4l1x6,audio/u4l1x6.ogg,Breakfast is ready.,male,am_michael|0.95|Breakfast is ready.,7933,2.256500,-26.6,-6.9,a56dd9512a5f9bcd,$.units[3].lessons[0].steps[1].items[5].example
+u4l1w7,audio/u4l1w7.ogg,morning,female,af_heart|0.95|morning.,4671,1.456500,-26.1,-10.0,a07f89a4061c93e0,$.units[3].lessons[0].steps[1].items[6]
+u4l1x7,audio/u4l1x7.ogg,"Good morning, Mom.",female,"af_heart|0.95|Good morning, Mom.",6130,1.806500,-26.7,-10.7,b40fa08d9294326a,$.units[3].lessons[0].steps[1].items[6].example
+u4l1w8,audio/u4l1w8.ogg,early,female,af_heart|0.95|early.,4764,1.506500,-27.7,-11.7,46c3db63cace9147,$.units[3].lessons[0].steps[1].items[7]
+u4l1x8,audio/u4l1x8.ogg,My father gets up early.,female,af_heart|0.95|My father gets up early.,7767,2.206500,-26.6,-10.0,8793507ae586bf1d,$.units[3].lessons[0].steps[1].items[7].example
+u4l1g1,audio/u4l1g1.ogg,I wake up at six every day.,female,af_heart|0.95|I wake up at six every day.,8310,2.306500,-26.6,-9.3,ef986f6619f2acb1,$.units[3].lessons[0].steps[2].examples[0]
+u4l1g2,audio/u4l1g2.ogg,We drink water in the morning.,male,am_michael|0.95|We drink water in the morning.,9583,2.631500,-27.3,-6.7,3a84edb293e8cd6d,$.units[3].lessons[0].steps[2].examples[1]
+u4l1g3,audio/u4l1g3.ogg,They eat breakfast at seven.,female,af_heart|0.95|They eat breakfast at seven.,8263,2.306500,-26.7,-8.5,56c7b00297b56165,$.units[3].lessons[0].steps[2].examples[2]
+u4l1d1,audio/u4l1d1.ogg,When do you wake up?,male,am_michael|0.95|When do you wake up?,7112,2.006500,-27.7,-7.6,46ff46a57716dc99,$.units[3].lessons[0].steps[3].lines[0] ; $.units[3].lessons[0].steps[5].questions[3] ; $.units[3].lessons[3].steps[2].questions[6] ; $.exam.listening[42]
+u4l1d2,audio/u4l1d2.ogg,I wake up at six.,male,am_michael|0.95|I wake up at six.,7180,2.031500,-27.2,-6.6,3dd8a9c1342cbb12,$.units[3].lessons[0].steps[3].lines[1] ; $.exam.listening[43]
+u4l1d3,audio/u4l1d3.ogg,Do you eat breakfast?,male,am_michael|0.95|Do you eat breakfast?,7441,2.106500,-27.4,-7.7,1798ecc503d1c0a7,$.units[3].lessons[0].steps[3].lines[2] ; $.units[3].lessons[0].steps[4].questions[2] ; $.exam.listening[44]
+u4l1d4,audio/u4l1d4.ogg,Yes. I eat eggs and drink coffee.,male,am_michael|0.95|Yes. I eat eggs and drink coffee.,11156,3.056500,-27.4,-5.1,39c79773b3033e5d,$.units[3].lessons[0].steps[3].lines[3] ; $.exam.listening[45]
+u4l2w1,audio/u4l2w1.ogg,work,female,af_heart|0.95|work.,4367,1.381500,-26.4,-8.4,6177f20ae0550e5e,$.units[3].lessons[1].steps[1].items[0]
+u4l2x1,audio/u4l2x1.ogg,He works in a hospital.,female,af_heart|0.95|He works in a hospital.,7258,2.056500,-26.4,-9.2,be2f5910482e43c9,$.units[3].lessons[1].steps[1].items[0].example
+u4l2w2,audio/u4l2w2.ogg,study,female,af_heart|0.95|study.,4710,1.481500,-27.0,-7.8,3d4496bf4a5cca3e,$.units[3].lessons[1].steps[1].items[1]
+u4l2x2,audio/u4l2x2.ogg,She studies English.,female,af_heart|0.95|She studies English.,6703,1.956500,-26.5,-8.4,719ab5da56784b6d,$.units[3].lessons[1].steps[1].items[1].example
+u4l2w3,audio/u4l2w3.ogg,go,male,am_michael|0.95|go.,4361,1.331500,-26.5,-7.9,4abfa0f03b97e102,$.units[3].lessons[1].steps[1].items[2]
+u4l2x3,audio/u4l2x3.ogg,He goes to work by car.,male,am_michael|0.95|He goes to work by car.,8950,2.481500,-27.2,-8.0,e6f63d7527f2303f,$.units[3].lessons[1].steps[1].items[2].example
+u4l2w4,audio/u4l2w4.ogg,school,female,af_heart|0.95|school.,4815,1.531500,-27.4,-11.0,096037889ac196cf,$.units[3].lessons[1].steps[1].items[3]
+u4l2x4,audio/u4l2x4.ogg,The school is near my house.,female,af_heart|0.95|The school is near my house.,7548,2.156500,-27.4,-10.2,7c2e009523969050,$.units[3].lessons[1].steps[1].items[3].example
+u4l2w5,audio/u4l2w5.ogg,job,female,af_heart|0.95|job.,4240,1.356500,-27.6,-10.3,7dafdece9ad95e9b,$.units[3].lessons[1].steps[1].items[4]
+u4l2x5,audio/u4l2x5.ogg,I like my job.,female,af_heart|0.95|I like my job.,6306,1.856500,-27.2,-8.3,853a761c5a3ecae8,$.units[3].lessons[1].steps[1].items[4].example
+u4l2w6,audio/u4l2w6.ogg,bus,male,am_michael|0.95|bus.,4355,1.331500,-25.5,-6.2,b8ed136ea0eaea64,$.units[3].lessons[1].steps[1].items[5]
+u4l2x6,audio/u4l2x6.ogg,She takes the bus.,male,am_michael|0.95|She takes the bus.,6907,1.981500,-26.7,-6.2,607a136bec451e9f,$.units[3].lessons[1].steps[1].items[5].example
+u4l2w7,audio/u4l2w7.ogg,lunch,female,af_heart|0.95|lunch.,4745,1.506500,-26.8,-9.0,8003b83d27e76327,$.units[3].lessons[1].steps[1].items[6]
+u4l2x7,audio/u4l2x7.ogg,We have lunch at one.,female,af_heart|0.95|We have lunch at one.,6442,1.856500,-27.2,-9.3,df8f4e923b486e3a,$.units[3].lessons[1].steps[1].items[6].example
+u4l2w8,audio/u4l2w8.ogg,finish,female,af_heart|0.95|finish.,4741,1.481500,-26.9,-8.2,2a541a6be81a17b8,$.units[3].lessons[1].steps[1].items[7]
+u4l2x8,audio/u4l2x8.ogg,He finishes work at four.,female,af_heart|0.95|He finishes work at four.,7777,2.206500,-26.8,-9.8,ab4bcb97322f7b77,$.units[3].lessons[1].steps[1].items[7].example
+u4l2g1,audio/u4l2g1.ogg,My sister studies at this school.,female,af_heart|0.95|My sister studies at this school.,8681,2.431500,-27.0,-8.8,a1b58994c7b61fe1,$.units[3].lessons[1].steps[2].examples[0]
+u4l2g2,audio/u4l2g2.ogg,My father works every day.,male,am_michael|0.95|My father works every day.,9550,2.631500,-27.8,-7.1,b1aa3a73845d8c9a,$.units[3].lessons[1].steps[2].examples[1]
+u4l2g3,audio/u4l2g3.ogg,She finishes at three.,female,af_heart|0.95|She finishes at three.,7099,2.031500,-26.9,-6.8,1e6c762ff7447a75,$.units[3].lessons[1].steps[2].examples[2]
+u4l2d1,audio/u4l2d1.ogg,What does your brother do?,female,af_heart|0.95|What does your brother do?,6582,1.881500,-27.1,-8.1,590d67b0fdd438fa,$.units[3].lessons[1].steps[3].lines[0] ; $.units[3].lessons[1].steps[5].questions[3] ; $.exam.listening[46]
+u4l2d2,audio/u4l2d2.ogg,He works in a bank.,male,am_michael|0.95|He works in a bank.,7218,2.056500,-26.8,-8.3,c079f0efc1a79a1d,$.units[3].lessons[1].steps[3].lines[1] ; $.exam.listening[47]
+u4l2d3,audio/u4l2d3.ogg,Does he go by car?,female,af_heart|0.95|Does he go by car?,6368,1.856500,-26.6,-8.7,005750ece7501bbd,$.units[3].lessons[1].steps[3].lines[2] ; $.exam.listening[48]
+u4l2d4,audio/u4l2d4.ogg,"No, he takes the bus.",male,"am_michael|0.95|No, he takes the bus.",7899,2.231500,-27.1,-8.1,825ef351bdd21087,$.units[3].lessons[1].steps[3].lines[3] ; $.units[3].lessons[1].steps[4].questions[2] ; $.exam.listening[49]
+u4l3w1,audio/u4l3w1.ogg,sleep,female,af_heart|0.95|sleep.,4562,1.431500,-27.4,-8.6,8dfe8e616ef8f139,$.units[3].lessons[2].steps[1].items[0]
+u4l3x1,audio/u4l3x1.ogg,I sleep at eleven.,female,af_heart|0.95|I sleep at eleven.,6662,1.931500,-27.1,-10.2,66e7d930435833ab,$.units[3].lessons[2].steps[1].items[0].example
+u4l3w2,audio/u4l3w2.ogg,watch,female,af_heart|0.95|watch.,4495,1.431500,-26.8,-8.9,482be82c7f38255a,$.units[3].lessons[2].steps[1].items[1]
+u4l3x2,audio/u4l3x2.ogg,He watches TV at night.,female,af_heart|0.95|He watches TV at night.,7995,2.231500,-26.2,-9.2,84353ab4b1c897dc,$.units[3].lessons[2].steps[1].items[1].example
+u4l3w3,audio/u4l3w3.ogg,read,male,am_michael|0.95|read.,4637,1.406500,-27.5,-7.7,755f58fba3898925,$.units[3].lessons[2].steps[1].items[2]
+u4l3x3,audio/u4l3x3.ogg,I read before bed.,male,am_michael|0.95|I read before bed.,8085,2.281500,-27.6,-6.6,b44758512431afec,$.units[3].lessons[2].steps[1].items[2].example
+u4l3w4,audio/u4l3w4.ogg,cook,female,af_heart|0.95|cook.,4260,1.356500,-27.5,-8.3,9335ec2824248a34,$.units[3].lessons[2].steps[1].items[3]
+u4l3x4,audio/u4l3x4.ogg,My mother cooks dinner.,female,af_heart|0.95|My mother cooks dinner.,6763,1.931500,-26.3,-11.6,8e5af89c2d68c468,$.units[3].lessons[2].steps[1].items[3].example
+u4l3w5,audio/u4l3w5.ogg,dinner,female,af_heart|0.95|dinner.,4569,1.431500,-26.9,-9.8,94f76b2300ca93c1,$.units[3].lessons[2].steps[1].items[4]
+u4l3x5,audio/u4l3x5.ogg,Dinner is at eight.,female,af_heart|0.95|Dinner is at eight.,6071,1.781500,-26.9,-10.2,2a755c0738ea6fc9,$.units[3].lessons[2].steps[1].items[4].example
+u4l3w6,audio/u4l3w6.ogg,evening,male,am_michael|0.95|evening.,5235,1.581500,-28.6,-9.4,9cdf1c464daff520,$.units[3].lessons[2].steps[1].items[5]
+u4l3x6,audio/u4l3x6.ogg,I study in the evening.,male,am_michael|0.95|I study in the evening.,8269,2.331500,-26.6,-5.7,199b65fa6f43a781,$.units[3].lessons[2].steps[1].items[5].example
+u4l3w7,audio/u4l3w7.ogg,night,female,af_heart|0.95|night.,4361,1.381500,-26.8,-10.1,16cc026ca581d48b,$.units[3].lessons[2].steps[1].items[6]
+u4l3x7,audio/u4l3x7.ogg,He works at night.,female,af_heart|0.95|He works at night.,5979,1.731500,-26.4,-9.1,d1f06280110d2def,$.units[3].lessons[2].steps[1].items[6].example
+u4l3w8,audio/u4l3w8.ogg,late,female,af_heart|0.95|late.,4488,1.431500,-27.0,-9.1,37da0cc4a183c2af,$.units[3].lessons[2].steps[1].items[7]
+u4l3x8,audio/u4l3x8.ogg,She goes to bed late.,female,af_heart|0.95|She goes to bed late.,7092,2.006500,-27.1,-9.6,874624849d02632f,$.units[3].lessons[2].steps[1].items[7].example
+u4l3g1,audio/u4l3g1.ogg,I don't sleep late.,female,af_heart|0.95|I don't sleep late.,6064,1.756500,-26.7,-3.8,f81fe7f9486be290,$.units[3].lessons[2].steps[2].examples[0]
+u4l3g2,audio/u4l3g2.ogg,She doesn't drink coffee.,male,am_michael|0.95|She doesn't drink coffee.,8355,2.356500,-26.9,-7.8,f7aee6e6eaeee4d6,$.units[3].lessons[2].steps[2].examples[1]
+u4l3g3,audio/u4l3g3.ogg,Do you cook dinner?,male,am_michael|0.95|Do you cook dinner?,6739,1.931500,-26.7,-7.9,c39ecb8b53ba92cf,$.units[3].lessons[2].steps[2].examples[2]
+u4l3d1,audio/u4l3d1.ogg,Do you watch TV in the evening?,male,am_michael|0.95|Do you watch TV in the evening?,9745,2.706500,-26.8,-4.7,f71f483198817bd7,$.units[3].lessons[2].steps[3].lines[0] ; $.exam.listening[50]
+u4l3d2,audio/u4l3d2.ogg,"No, I don't. I read.",female,"af_heart|0.95|No, I don't. I read.",7198,2.031500,-27.2,-11.8,6aa0b1d66f7f290d,$.units[3].lessons[2].steps[3].lines[1] ; $.units[3].lessons[2].steps[4].questions[2] ; $.exam.listening[51]
+u4l3d3,audio/u4l3d3.ogg,Does your brother read too?,male,am_michael|0.95|Does your brother read too?,8642,2.406500,-27.0,-6.1,574b67581300b9ca,$.units[3].lessons[2].steps[3].lines[2] ; $.exam.listening[52]
+u4l3d4,audio/u4l3d4.ogg,"No, he doesn't. He sleeps early.",female,"af_heart|0.95|No, he doesn't. He sleeps early.",9342,2.606500,-26.3,-9.7,a5db2416dfad5ff4,$.units[3].lessons[2].steps[3].lines[3] ; $.units[3].lessons[2].steps[5].questions[3] ; $.exam.listening[53]
+u4s1,audio/u4s1.ogg,Omar wakes up at six every day.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) wakes up at six every day.,9450,2.631500,-26.3,-7.2,09eb75d07ed51073,$.units[3].lessons[3].steps[0].sentences[0]
+u4s2,audio/u4s2.ogg,He drinks coffee and takes the bus to school.,female,af_heart|0.95|He drinks coffee and takes the bus to school.,11316,3.081500,-26.3,-8.3,07a621e440429f38,$.units[3].lessons[3].steps[0].sentences[1]
+u4s3,audio/u4s3.ogg,He studies English in the morning.,female,af_heart|0.95|He studies English in the morning.,8608,2.406500,-26.6,-9.3,11e9f1d302b2309f,$.units[3].lessons[3].steps[0].sentences[2]
+u4s4,audio/u4s4.ogg,In the afternoon he works in a small cafe.,female,af_heart|0.95|In the afternoon he works in a small cafe.,11784,3.256500,-26.3,-5.8,20c036b0d10efa5a,$.units[3].lessons[3].steps[0].sentences[3]
+u4s5,audio/u4s5.ogg,His boss is Jack.,female,af_heart|0.95|His boss is Jack.,6667,1.931500,-26.6,-8.5,17947db6d09d2bd1,$.units[3].lessons[3].steps[0].sentences[4]
+u4s6,audio/u4s6.ogg,At night he is tired but happy.,female,af_heart|0.95|At night he is tired but happy.,8860,2.481500,-26.8,-8.7,73c27f58bef55e7e,$.units[3].lessons[3].steps[0].sentences[5]
+u4s7,audio/u4s7.ogg,He doesn't sleep late.,female,af_heart|0.95|He doesn't sleep late.,6346,1.806500,-26.4,-8.5,7844db1d2e087ee7,$.units[3].lessons[3].steps[0].sentences[6]
+u5l1w1,audio/u5l1w1.ogg,apple,female,af_heart|0.95|apple.,5008,1.481500,-28.1,-8.2,d4d00fe716a15234,$.units[4].lessons[0].steps[1].items[0]
+u5l1x1,audio/u5l1x1.ogg,I eat an apple every day.,female,af_heart|0.95|I eat an apple every day.,7974,2.231500,-27.4,-8.4,801e8eedec4134ae,$.units[4].lessons[0].steps[1].items[0].example
+u5l1w2,audio/u5l1w2.ogg,egg,male,am_michael|0.95|egg.,4596,1.331500,-27.3,-8.2,96f734b3aadd353f,$.units[4].lessons[0].steps[1].items[1]
+u5l1x2,audio/u5l1x2.ogg,Do you want an egg?,male,am_michael|0.95|Do you want an egg?,7254,2.081500,-27.0,-7.7,1a93f83813af8ead,$.units[4].lessons[0].steps[1].items[1].example
+u5l1w3,audio/u5l1w3.ogg,bread,male,am_michael|0.95|bread.,4764,1.431500,-26.8,-8.2,f31f11e359d4d28b,$.units[4].lessons[0].steps[1].items[2]
+u5l1x3,audio/u5l1x3.ogg,There is some bread.,male,am_michael|0.95|There is some bread.,7101,2.031500,-27.7,-7.8,7089f21bf5f940b4,$.units[4].lessons[0].steps[1].items[2].example
+u5l1w4,audio/u5l1w4.ogg,rice,female,af_heart|0.95|rice.,4584,1.456500,-26.9,-7.3,c4d063fce204ea2b,$.units[4].lessons[0].steps[1].items[3]
+u5l1x4,audio/u5l1x4.ogg,We eat rice for lunch.,female,af_heart|0.95|We eat rice for lunch.,6829,1.956500,-27.1,-7.9,5385bb20d529a99b,$.units[4].lessons[0].steps[1].items[3].example
+u5l1w5,audio/u5l1w5.ogg,chicken,female,af_heart|0.95|chicken.,4749,1.481500,-27.8,-8.5,9e9989ceabd4790d,$.units[4].lessons[0].steps[1].items[4]
+u5l1x5,audio/u5l1x5.ogg,The chicken is hot.,female,af_heart|0.95|The chicken is hot.,6284,1.831500,-26.8,-9.5,2e4c85d2d012fbe8,$.units[4].lessons[0].steps[1].items[4].example
+u5l1w6,audio/u5l1w6.ogg,water,male,am_michael|0.95|water.,4819,1.431500,-26.0,-6.1,2efa62ce31166f50,$.units[4].lessons[0].steps[1].items[5]
+u5l1x6,audio/u5l1x6.ogg,Can I have some water?,male,am_michael|0.95|Can I have some water?,7578,2.156500,-28.0,-7.5,b5dc8da53eb1fc85,$.units[4].lessons[0].steps[1].items[5].example
+u5l1w7,audio/u5l1w7.ogg,milk,female,af_heart|0.95|milk.,4701,1.406500,-26.3,-9.9,a72173374ec49cac,$.units[4].lessons[0].steps[1].items[6]
+u5l1x7,audio/u5l1x7.ogg,There is no milk.,female,af_heart|0.95|There is no milk.,5827,1.706500,-26.5,-11.0,d54972557b021362,$.units[4].lessons[0].steps[1].items[6].example
+u5l1w8,audio/u5l1w8.ogg,banana,female,af_heart|0.95|banana.,4845,1.506500,-26.9,-8.8,c6536c743cb80368,$.units[4].lessons[0].steps[1].items[7]
+u5l1x8,audio/u5l1x8.ogg,He has a banana.,female,af_heart|0.95|He has a banana.,6136,1.806500,-27.1,-9.6,6ee181a3aa919461,$.units[4].lessons[0].steps[1].items[7].example
+u5l1g1,audio/u5l1g1.ogg,There is an egg on the plate.,female,af_heart|0.95|There is an egg on the plate.,7546,2.131500,-26.6,-7.0,ff1448450f7c943e,$.units[4].lessons[0].steps[2].examples[0]
+u5l1g2,audio/u5l1g2.ogg,We have some rice and chicken.,male,am_michael|0.95|We have some rice and chicken.,9038,2.531500,-27.8,-8.7,a14e1e673abdfa5e,$.units[4].lessons[0].steps[2].examples[1]
+u5l1g3,audio/u5l1g3.ogg,"I would like some bread, please.",female,"af_heart|0.95|I would like some bread, please.",8195,2.306500,-26.9,-9.6,5bde6ce9c6117638,$.units[4].lessons[0].steps[2].examples[2]
+u5l1d1,audio/u5l1d1.ogg,Are you hungry?,male,am_michael|0.95|Are you hungry?,6625,1.931500,-27.7,-6.1,8e8b3bc98d24e9a3,$.units[4].lessons[0].steps[3].lines[0] ; $.units[4].lessons[0].steps[5].questions[3] ; $.exam.listening[54]
+u5l1d2,audio/u5l1d2.ogg,"Yes, I am. What do we have?",male,"am_michael|0.95|Yes, I am. What do we have?",9641,2.656500,-27.4,-7.1,550c42b9af5cbca5,$.units[4].lessons[0].steps[3].lines[1] ; $.units[4].lessons[0].steps[4].questions[2] ; $.units[4].lessons[3].steps[2].questions[6] ; $.exam.listening[55]
+u5l1d3,audio/u5l1d3.ogg,We have some chicken and rice.,male,am_michael|0.95|We have some chicken and rice.,9063,2.506500,-27.8,-7.1,66a388777110d09a,$.units[4].lessons[0].steps[3].lines[2] ; $.exam.listening[56]
+u5l1d4,audio/u5l1d4.ogg,Great. Can I have some water too?,male,am_michael|0.95|Great. Can I have some water too?,10390,2.856500,-27.4,-6.3,ca7c6bc1b3517b30,$.units[4].lessons[0].steps[3].lines[3] ; $.exam.listening[57]
+u5l2w1,audio/u5l2w1.ogg,like,female,af_heart|0.95|like.,4383,1.381500,-26.8,-9.6,d08f1614b82f9fd0,$.units[4].lessons[1].steps[1].items[0]
+u5l2x1,audio/u5l2x1.ogg,I like fish.,female,af_heart|0.95|I like fish.,5689,1.706500,-26.7,-8.2,2ea70a838efc640f,$.units[4].lessons[1].steps[1].items[0].example
+u5l2w2,audio/u5l2w2.ogg,love,female,af_heart|0.95|love.,4413,1.406500,-27.4,-11.3,4b79f88619a6321f,$.units[4].lessons[1].steps[1].items[1]
+u5l2x2,audio/u5l2x2.ogg,She loves chocolate.,female,af_heart|0.95|She loves chocolate.,6567,1.906500,-26.6,-9.1,adc2df68106f1763,$.units[4].lessons[1].steps[1].items[1].example
+u5l2w3,audio/u5l2w3.ogg,fish,male,am_michael|0.95|fish.,4534,1.381500,-25.9,-7.0,c6e2f29226f0be2d,$.units[4].lessons[1].steps[1].items[2]
+u5l2x3,audio/u5l2x3.ogg,He doesn't like fish.,male,am_michael|0.95|He doesn't like fish.,7232,2.056500,-26.4,-8.0,06ef279fe8d90ccb,$.units[4].lessons[1].steps[1].items[2].example
+u5l2w4,audio/u5l2w4.ogg,meat,female,af_heart|0.95|meat.,4315,1.381500,-26.9,-9.9,0f295686a95206fd,$.units[4].lessons[1].steps[1].items[3]
+u5l2x4,audio/u5l2x4.ogg,We don't eat much meat.,female,af_heart|0.95|We don't eat much meat.,6544,1.856500,-26.4,-8.9,bc8e570fce6db9a8,$.units[4].lessons[1].steps[1].items[3].example
+u5l2w5,audio/u5l2w5.ogg,salad,female,af_heart|0.95|salad.,4439,1.406500,-27.3,-8.0,83428c12255c4cf8,$.units[4].lessons[1].steps[1].items[4]
+u5l2x5,audio/u5l2x5.ogg,This salad is fresh.,female,af_heart|0.95|This salad is fresh.,6599,1.906500,-26.7,-9.3,1f708331edb83dad,$.units[4].lessons[1].steps[1].items[4].example
+u5l2w6,audio/u5l2w6.ogg,orange,male,am_michael|0.95|orange.,5177,1.556500,-26.9,-8.1,61f3e3ffb08ce70f,$.units[4].lessons[1].steps[1].items[5]
+u5l2x6,audio/u5l2x6.ogg,Oranges are sweet.,male,am_michael|0.95|Oranges are sweet.,7453,2.156500,-27.5,-7.1,ca9343aae069c2bc,$.units[4].lessons[1].steps[1].items[5].example
+u5l2w7,audio/u5l2w7.ogg,sweet,female,af_heart|0.95|sweet.,4514,1.431500,-27.8,-9.5,70d3b5a1b2f40e87,$.units[4].lessons[1].steps[1].items[6]
+u5l2x7,audio/u5l2x7.ogg,The tea is too sweet.,female,af_heart|0.95|The tea is too sweet.,6848,1.981500,-27.2,-9.1,c0e84df9d45e9b6e,$.units[4].lessons[1].steps[1].items[6].example
+u5l2w8,audio/u5l2w8.ogg,delicious,female,af_heart|0.95|delicious.,5145,1.581500,-27.0,-10.0,b078eb676ce6f579,$.units[4].lessons[1].steps[1].items[7]
+u5l2x8,audio/u5l2x8.ogg,This food is delicious.,female,af_heart|0.95|This food is delicious.,7461,2.131500,-27.2,-9.3,24a597fc54cea117,$.units[4].lessons[1].steps[1].items[7].example
+u5l2g1,audio/u5l2g1.ogg,Do you like rice?,male,am_michael|0.95|Do you like rice?,6700,1.931500,-27.4,-5.4,74e73395061a62a1,$.units[4].lessons[1].steps[2].examples[0]
+u5l2g2,audio/u5l2g2.ogg,My sister loves bananas.,male,am_michael|0.95|My sister loves bananas.,10033,2.781500,-27.7,-7.8,d339acca3084f3ff,$.units[4].lessons[1].steps[2].examples[1]
+u5l2g3,audio/u5l2g3.ogg,I don't like sweet coffee.,female,af_heart|0.95|I don't like sweet coffee.,7102,2.006500,-26.6,-6.0,3dcee4d274cf131a,$.units[4].lessons[1].steps[2].examples[2]
+u5l2d1,audio/u5l2d1.ogg,Do you like fish?,male,am_michael|0.95|Do you like fish?,6558,1.906500,-26.9,-6.1,77ac7b47db93579e,$.units[4].lessons[1].steps[3].lines[0] ; $.exam.listening[58]
+u5l2d2,audio/u5l2d2.ogg,"No, I don't. I like chicken.",male,"am_michael|0.95|No, I don't. I like chicken.",8821,2.456500,-27.6,-8.8,12c2947b54b8af53,$.units[4].lessons[1].steps[3].lines[1] ; $.exam.listening[59]
+u5l2d3,audio/u5l2d3.ogg,Try this salad. It is delicious.,male,am_michael|0.95|Try this salad. It is delicious.,10983,3.031500,-27.8,-7.4,a709bd678e17e081,$.units[4].lessons[1].steps[3].lines[2] ; $.units[4].lessons[1].steps[4].questions[2] ; $.exam.listening[60]
+u5l2d4,audio/u5l2d4.ogg,Thank you. I love salad.,male,am_michael|0.95|Thank you. I love salad.,8993,2.506500,-27.9,-5.7,6c657fcafaa7ad51,$.units[4].lessons[1].steps[3].lines[3] ; $.units[4].lessons[1].steps[5].questions[3] ; $.exam.listening[61]
+u5l3w1,audio/u5l3w1.ogg,menu,female,af_heart|0.95|menu.,4582,1.456500,-26.7,-7.8,82c64810da4659cd,$.units[4].lessons[2].steps[1].items[0]
+u5l3x1,audio/u5l3x1.ogg,Can I see the menu?,female,af_heart|0.95|Can I see the menu?,6191,1.806500,-27.0,-9.1,0ce8ca1b5f9beca6,$.units[4].lessons[2].steps[1].items[0].example
+u5l3w2,audio/u5l3w2.ogg,soup,female,af_heart|0.95|soup.,4315,1.381500,-27.6,-10.0,b084d4f026dfbab9,$.units[4].lessons[2].steps[1].items[1]
+u5l3x2,audio/u5l3x2.ogg,The soup is very hot.,female,af_heart|0.95|The soup is very hot.,6979,2.006500,-27.2,-10.9,24e5ae1d0831242a,$.units[4].lessons[2].steps[1].items[1].example
+u5l3w3,audio/u5l3w3.ogg,sandwich,male,am_michael|0.95|sandwich.,5486,1.631500,-27.1,-7.6,4edf221f90981e27,$.units[4].lessons[2].steps[1].items[2]
+u5l3x3,audio/u5l3x3.ogg,I would like a sandwich.,male,am_michael|0.95|I would like a sandwich.,8529,2.381500,-27.7,-6.4,1daedc55deb53ccb,$.units[4].lessons[2].steps[1].items[2].example
+u5l3w4,audio/u5l3w4.ogg,juice,female,af_heart|0.95|juice.,4576,1.456500,-27.3,-9.6,8260d4755aed8f2a,$.units[4].lessons[2].steps[1].items[3]
+u5l3x4,audio/u5l3x4.ogg,She wants orange juice.,female,af_heart|0.95|She wants orange juice.,7057,2.006500,-26.6,-10.8,3706ff3ae143f3d0,$.units[4].lessons[2].steps[1].items[3].example
+u5l3w5,audio/u5l3w5.ogg,tea,male,am_michael|0.95|tea.,4161,1.281500,-28.0,-9.2,d1a7ff524b916130,$.units[4].lessons[2].steps[1].items[4]
+u5l3x5,audio/u5l3x5.ogg,Would you like some tea?,male,am_michael|0.95|Would you like some tea?,7791,2.206500,-27.4,-5.7,19dae733c8b6b6e7,$.units[4].lessons[2].steps[1].items[4].example
+u5l3w6,audio/u5l3w6.ogg,please,male,am_michael|0.95|please.,4735,1.456500,-27.2,-6.1,c032b80134674e18,$.units[4].lessons[2].steps[1].items[5]
+u5l3x6,audio/u5l3x6.ogg,"Water, please.",male,"am_michael|0.95|Water, please.",6594,1.906500,-25.9,-5.4,f4d589c38cf2c036,$.units[4].lessons[2].steps[1].items[5].example
+u5l3w7,audio/u5l3w7.ogg,thanks,female,af_heart|0.95|thanks.,4535,1.431500,-26.9,-9.0,fb053b6da71daba1,$.units[4].lessons[2].steps[1].items[6]
+u5l3x7,audio/u5l3x7.ogg,"No, thanks.",female,"af_heart|0.95|No, thanks.",5356,1.631500,-26.1,-9.5,969ce94cedf59fef,$.units[4].lessons[2].steps[1].items[6].example
+u5l3w8,audio/u5l3w8.ogg,bill,female,af_heart|0.95|bill.,4200,1.356500,-27.1,-9.3,f81bdc5c5dab9f4f,$.units[4].lessons[2].steps[1].items[7]
+u5l3x8,audio/u5l3x8.ogg,Can we have the bill?,female,af_heart|0.95|Can we have the bill?,5965,1.756500,-26.8,-8.3,556bfb9304955bc8,$.units[4].lessons[2].steps[1].items[7].example
+u5l3g1,audio/u5l3g1.ogg,I'd like a chicken sandwich.,female,af_heart|0.95|I'd like a chicken sandwich.,7725,2.156500,-26.7,-8.3,a80df493baacacd2,$.units[4].lessons[2].steps[2].examples[0]
+u5l3g2,audio/u5l3g2.ogg,Would you like anything else?,male,am_michael|0.95|Would you like anything else?,9219,2.481500,-27.7,-7.6,1f5d663a10a523bd,$.units[4].lessons[2].steps[2].examples[1]
+u5l3g3,audio/u5l3g3.ogg,"Can I have the bill, please?",female,"af_heart|0.95|Can I have the bill, please?",7412,2.106500,-26.8,-10.3,ff727f5c22336abf,$.units[4].lessons[2].steps[2].examples[2]
+u5l3d1,audio/u5l3d1.ogg,What would you like?,male,am_michael|0.95|What would you like?,6555,1.881500,-26.3,-3.6,ef332f75d98d2e0e,$.units[4].lessons[2].steps[3].lines[0] ; $.units[4].lessons[2].steps[4].questions[2] ; $.exam.listening[62]
+u5l3d2,audio/u5l3d2.ogg,"I'd like the soup, please.",female,"af_heart|0.95|I'd like the soup, please.",7339,2.081500,-26.4,-8.3,bf6d460e49bfc3d2,$.units[4].lessons[2].steps[3].lines[1] ; $.units[4].lessons[2].steps[5].questions[3] ; $.exam.listening[63]
+u5l3d3,audio/u5l3d3.ogg,And to drink?,male,am_michael|0.95|And to drink?,6140,1.781500,-27.5,-8.3,908600aacc62c862,$.units[4].lessons[2].steps[3].lines[2] ; $.exam.listening[64]
+u5l3d4,audio/u5l3d4.ogg,"Orange juice, please.",female,"af_heart|0.95|Orange juice, please.",7154,2.081500,-26.0,-9.4,769b58870b5770d8,$.units[4].lessons[2].steps[3].lines[3] ; $.exam.listening[65]
+u5s1,audio/u5s1.ogg,Today Omar is at the cafe.,female,af_heart|0.95|Today [Omar](/ˈOmˌɑɹ/) is at the cafe.,8422,2.381500,-26.6,-11.0,b16b6946976c366c,$.units[4].lessons[3].steps[0].sentences[0]
+u5s2,audio/u5s2.ogg,"A woman says, “I would like tea and a sandwich, please.”",female,"af_heart|0.95|A woman says, “I would like tea and a sandwich, please.”",13585,3.681500,-26.1,-3.4,cf3951acf3d4c0cd,$.units[4].lessons[3].steps[0].sentences[1]
+u5s3,audio/u5s3.ogg,Omar gives her coffee.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) gives her coffee.,6987,2.006500,-26.2,-11.0,82633638e179269a,$.units[4].lessons[3].steps[0].sentences[2]
+u5s4,audio/u5s4.ogg,"“This is not my order,” she says.",female,"af_heart|0.95|“This is not my order,” she says.",9376,2.606500,-26.8,-9.4,7452935abd0ede97,$.units[4].lessons[3].steps[0].sentences[3]
+u5s5,audio/u5s5.ogg,“Sorry!” Omar says.,male,am_michael|0.95|“Sorry!” [Omar](/ˈOmˌɑɹ/) says.,8258,2.331500,-27.1,-6.7,22fb27906b16c1c6,$.units[4].lessons[3].steps[0].sentences[4]
+u5s6,audio/u5s6.ogg,He brings the tea and the sandwich.,female,af_heart|0.95|He brings the tea and the sandwich.,9244,2.581500,-26.6,-8.7,f615df2bd34fca98,$.units[4].lessons[3].steps[0].sentences[5]
+u5s7,audio/u5s7.ogg,She smiles. “It is delicious.”,female,af_heart|0.95|She smiles. “It is delicious.”,9584,2.681500,-26.9,-10.3,ccfee6e47485e5ee,$.units[4].lessons[3].steps[0].sentences[6]
+u6l1w1,audio/u6l1w1.ogg,time,female,af_heart|0.95|time.,4493,1.456500,-28.0,-11.4,b3666d48126ff2be,$.units[5].lessons[0].steps[1].items[0]
+u6l1x1,audio/u6l1x1.ogg,What time is it?,female,af_heart|0.95|What time is it?,5788,1.706500,-26.3,-6.7,f7c60567570dca78,$.units[5].lessons[0].steps[1].items[0].example
+u6l1w2,audio/u6l1w2.ogg,clock,female,af_heart|0.95|clock.,4462,1.406500,-27.1,-9.2,ee236c4baea341f8,$.units[5].lessons[0].steps[1].items[1]
+u6l1x2,audio/u6l1x2.ogg,The clock is on the wall.,female,af_heart|0.95|The clock is on the wall.,6898,1.981500,-27.3,-8.0,d7558f843ebbb842,$.units[5].lessons[0].steps[1].items[1].example
+u6l1w3,audio/u6l1w3.ogg,hour,male,am_michael|0.95|hour.,4647,1.406500,-27.5,-8.1,5ee3cdf375048474,$.units[5].lessons[0].steps[1].items[2]
+u6l1x3,audio/u6l1x3.ogg,One hour is sixty minutes.,male,am_michael|0.95|One hour is sixty minutes.,9419,2.606500,-27.9,-8.3,7eda862521287cb9,$.units[5].lessons[0].steps[1].items[2].example
+u6l1w4,audio/u6l1w4.ogg,minute,female,af_heart|0.95|minute.,4770,1.506500,-26.5,-10.7,93741d0e4c14cd7e,$.units[5].lessons[0].steps[1].items[3]
+u6l1x4,audio/u6l1x4.ogg,"Wait a minute, please.",female,"af_heart|0.95|Wait a minute, please.",6340,1.831500,-26.2,-8.3,7f58b65785bcec0c,$.units[5].lessons[0].steps[1].items[3].example
+u6l1w5,audio/u6l1w5.ogg,half,male,am_michael|0.95|half.,4231,1.306500,-27.5,-8.0,bf7e3cda2cef3309,$.units[5].lessons[0].steps[1].items[4]
+u6l1x5,audio/u6l1x5.ogg,It is half past two.,male,am_michael|0.95|It is half past two.,7829,2.206500,-28.0,-11.3,94b8680354ddc6fd,$.units[5].lessons[0].steps[1].items[4].example
+u6l1w6,audio/u6l1w6.ogg,quarter,male,am_michael|0.95|quarter.,4794,1.431500,-26.6,-7.0,c0bcd386c8738b2b,$.units[5].lessons[0].steps[1].items[5]
+u6l1x6,audio/u6l1x6.ogg,It is a quarter past five.,male,am_michael|0.95|It is a quarter past five.,9526,2.656500,-27.6,-9.6,54469bc732dfd74f,$.units[5].lessons[0].steps[1].items[5].example
+u6l1w7,audio/u6l1w7.ogg,noon,female,af_heart|0.95|noon.,4572,1.456500,-27.7,-12.5,0bd623b1ed18650d,$.units[5].lessons[0].steps[1].items[6]
+u6l1x7,audio/u6l1x7.ogg,We eat at noon.,female,af_heart|0.95|We eat at noon.,5799,1.706500,-27.5,-9.6,7601536173498263,$.units[5].lessons[0].steps[1].items[6].example
+u6l1w8,audio/u6l1w8.ogg,now,female,af_heart|0.95|now.,4330,1.381500,-27.6,-11.9,c9bfb60a2586233c,$.units[5].lessons[0].steps[1].items[7]
+u6l1x8,audio/u6l1x8.ogg,It is eight now.,female,af_heart|0.95|It is eight now.,5716,1.681500,-26.9,-8.0,95f081bdf5c82819,$.units[5].lessons[0].steps[1].items[7].example
+u6l1g1,audio/u6l1g1.ogg,It is half past six.,female,af_heart|0.95|It is half past six.,6904,1.981500,-26.9,-8.6,852ff161e8335129,$.units[5].lessons[0].steps[2].examples[0]
+u6l1g2,audio/u6l1g2.ogg,The film starts at eight.,male,am_michael|0.95|The film starts at eight.,7930,2.231500,-27.6,-10.0,4e4aa0745aca194c,$.units[5].lessons[0].steps[2].examples[1]
+u6l1g3,audio/u6l1g3.ogg,What time is the class?,female,af_heart|0.95|What time is the class?,6591,1.881500,-26.5,-9.3,dda73cd367e905cc,$.units[5].lessons[0].steps[2].examples[2]
+u6l1d1,audio/u6l1d1.ogg,"Excuse me, what time is it?",female,"af_heart|0.95|Excuse me, what time is it?",8504,2.381500,-26.9,-5.6,41a48f76a3a3d99f,$.units[5].lessons[0].steps[3].lines[0] ; $.units[5].lessons[3].steps[2].questions[6] ; $.exam.listening[66]
+u6l1d2,audio/u6l1d2.ogg,It is a quarter past three.,male,am_michael|0.95|It is a quarter past three.,9365,2.606500,-27.6,-7.9,2e0b8663011a4f84,$.units[5].lessons[0].steps[3].lines[1] ; $.units[5].lessons[0].steps[5].questions[3] ; $.exam.listening[67]
+u6l1d3,audio/u6l1d3.ogg,What time is the bus?,female,af_heart|0.95|What time is the bus?,6424,1.856500,-26.4,-9.3,d1106f87b59a6d17,$.units[5].lessons[0].steps[3].lines[2] ; $.units[5].lessons[0].steps[4].questions[2] ; $.exam.listening[68]
+u6l1d4,audio/u6l1d4.ogg,It is at half past three.,male,am_michael|0.95|It is at half past three.,8930,2.506500,-27.8,-9.2,b6ee8357fe45a691,$.units[5].lessons[0].steps[3].lines[3] ; $.exam.listening[69]
+u6l2w1,audio/u6l2w1.ogg,Sunday,female,af_heart|0.95|Sunday.,4916,1.556500,-26.4,-7.1,3ad8ccd7645f8bfd,$.units[5].lessons[1].steps[1].items[0]
+u6l2x1,audio/u6l2x1.ogg,Sunday is the first day here.,female,af_heart|0.95|Sunday is the first day here.,8213,2.331500,-26.4,-7.3,b55e69a412f629c8,$.units[5].lessons[1].steps[1].items[0].example
+u6l2w2,audio/u6l2w2.ogg,Monday,female,af_heart|0.95|Monday.,4970,1.556500,-26.3,-9.3,8f245b3ca27c8150,$.units[5].lessons[1].steps[1].items[1]
+u6l2x2,audio/u6l2x2.ogg,I have a class on Monday.,female,af_heart|0.95|I have a class on Monday.,7560,2.156500,-27.4,-10.8,8728ea8a01de9a0c,$.units[5].lessons[1].steps[1].items[1].example
+u6l2w3,audio/u6l2w3.ogg,Friday,male,am_michael|0.95|Friday.,5361,1.606500,-27.3,-7.3,b3d660489d4f9ed1,$.units[5].lessons[1].steps[1].items[2]
+u6l2x3,audio/u6l2x3.ogg,We visit my grandmother on Friday.,male,am_michael|0.95|We visit my grandmother on Friday.,11882,3.231500,-28.2,-10.3,5c8606a1f95be610,$.units[5].lessons[1].steps[1].items[2].example
+u6l2w4,audio/u6l2w4.ogg,Saturday,female,af_heart|0.95|Saturday.,5159,1.581500,-27.0,-8.7,1a9c350bcec1b053,$.units[5].lessons[1].steps[1].items[3]
+u6l2x4,audio/u6l2x4.ogg,He sleeps late on Saturday.,female,af_heart|0.95|He sleeps late on Saturday.,8311,2.331500,-26.9,-9.5,603abb95b61d2ee6,$.units[5].lessons[1].steps[1].items[3].example
+u6l2w5,audio/u6l2w5.ogg,week,female,af_heart|0.95|week.,4347,1.381500,-27.2,-8.9,01d1cd0ff3c65257,$.units[5].lessons[1].steps[1].items[4]
+u6l2x5,audio/u6l2x5.ogg,There are seven days in a week.,female,af_heart|0.95|There are seven days in a week.,8031,2.281500,-26.8,-9.8,dcc90fed32ebe98b,$.units[5].lessons[1].steps[1].items[4].example
+u6l2w6,audio/u6l2w6.ogg,weekend,male,am_michael|0.95|weekend.,5791,1.631500,-27.7,-8.1,71fb8cca458f87c1,$.units[5].lessons[1].steps[1].items[5]
+u6l2x6,audio/u6l2x6.ogg,What do you do on the weekend?,male,am_michael|0.95|What do you do on the weekend?,9496,2.631500,-27.7,-5.5,7b653efd6faf870d,$.units[5].lessons[1].steps[1].items[5].example
+u6l2w7,audio/u6l2w7.ogg,today,female,af_heart|0.95|today.,4501,1.431500,-27.5,-11.0,16a952a771122b8e,$.units[5].lessons[1].steps[1].items[6]
+u6l2x7,audio/u6l2x7.ogg,Today is Tuesday.,female,af_heart|0.95|Today is Tuesday.,6503,1.931500,-27.1,-11.7,de4d52bb78f880b2,$.units[5].lessons[1].steps[1].items[6].example
+u6l2w8,audio/u6l2w8.ogg,tomorrow,male,am_michael|0.95|tomorrow.,5271,1.581500,-27.6,-9.7,d90276799d707480,$.units[5].lessons[1].steps[1].items[7]
+u6l2x8,audio/u6l2x8.ogg,See you tomorrow.,male,am_michael|0.95|See you tomorrow.,6641,1.931500,-28.2,-6.1,ac79d749a88a5c32,$.units[5].lessons[1].steps[1].items[7].example
+u6l2g1,audio/u6l2g1.ogg,The shop is closed on Friday.,female,af_heart|0.95|The shop is closed on Friday.,8326,2.356500,-27.1,-10.0,f35e27ae40156b4a,$.units[5].lessons[1].steps[2].examples[0]
+u6l2g2,audio/u6l2g2.ogg,I read in the evening.,male,am_michael|0.95|I read in the evening.,7969,2.256500,-26.6,-4.8,42630a64700d2d22,$.units[5].lessons[1].steps[2].examples[1]
+u6l2g3,audio/u6l2g3.ogg,Are you free on Saturday?,male,am_michael|0.95|Are you free on Saturday?,8822,2.481500,-28.6,-8.2,abd891a86825529f,$.units[5].lessons[1].steps[2].examples[2]
+u6l2d1,audio/u6l2d1.ogg,Are you free on Friday?,male,am_michael|0.95|Are you free on Friday?,8538,2.406500,-28.3,-7.5,36776b8e31b4da99,$.units[5].lessons[1].steps[3].lines[0] ; $.units[5].lessons[1].steps[5].questions[3] ; $.exam.listening[70]
+u6l2d2,audio/u6l2d2.ogg,"No, I work on Friday.",male,"am_michael|0.95|No, I work on Friday.",8897,2.481500,-28.5,-10.7,39a661c9aa94852e,$.units[5].lessons[1].steps[3].lines[1] ; $.exam.listening[71]
+u6l2d3,audio/u6l2d3.ogg,What about Saturday?,male,am_michael|0.95|What about Saturday?,7603,2.156500,-27.4,-8.7,993469fce8ce5327,$.units[5].lessons[1].steps[3].lines[2] ; $.exam.listening[72]
+u6l2d4,audio/u6l2d4.ogg,Saturday is good. See you then.,male,am_michael|0.95|Saturday is good. See you then.,10163,2.806500,-27.0,-6.5,b0bbd314643dc0c9,$.units[5].lessons[1].steps[3].lines[3] ; $.units[5].lessons[1].steps[4].questions[2] ; $.exam.listening[73]
+u6l3w1,audio/u6l3w1.ogg,always,female,af_heart|0.95|always.,5138,1.581500,-26.3,-6.3,d1f5d163b78f1a7d,$.units[5].lessons[2].steps[1].items[0]
+u6l3x1,audio/u6l3x1.ogg,I always drink water.,female,af_heart|0.95|I always drink water.,7180,2.031500,-27.2,-9.3,e3c568c8a110a1ac,$.units[5].lessons[2].steps[1].items[0].example
+u6l3w2,audio/u6l3w2.ogg,usually,female,af_heart|0.95|usually.,5066,1.556500,-27.3,-8.2,728dad5d49a79935,$.units[5].lessons[2].steps[1].items[1]
+u6l3x2,audio/u6l3x2.ogg,He usually walks to work.,female,af_heart|0.95|He usually walks to work.,7772,2.206500,-26.5,-9.7,737bf013a79c4d52,$.units[5].lessons[2].steps[1].items[1].example
+u6l3w3,audio/u6l3w3.ogg,sometimes,male,am_michael|0.95|sometimes.,6041,1.781500,-26.8,-4.2,82f051a26aac7418,$.units[5].lessons[2].steps[1].items[2]
+u6l3x3,audio/u6l3x3.ogg,We sometimes eat out.,male,am_michael|0.95|We sometimes eat out.,8049,2.281500,-28.1,-8.0,7827838bc28432d1,$.units[5].lessons[2].steps[1].items[2].example
+u6l3w4,audio/u6l3w4.ogg,never,female,af_heart|0.95|never.,4572,1.431500,-26.6,-7.8,f61476a369bd6499,$.units[5].lessons[2].steps[1].items[3]
+u6l3x4,audio/u6l3x4.ogg,She never drinks coffee.,female,af_heart|0.95|She never drinks coffee.,7209,2.056500,-26.2,-11.9,884f70ac581d5d50,$.units[5].lessons[2].steps[1].items[3].example
+u6l3w5,audio/u6l3w5.ogg,often,female,af_heart|0.95|often.,4751,1.506500,-27.3,-7.5,f8d5cb79138de97e,$.units[5].lessons[2].steps[1].items[4]
+u6l3x5,audio/u6l3x5.ogg,I often call my mother.,female,af_heart|0.95|I often call my mother.,7401,2.106500,-27.6,-9.2,048e74a95bdb5dcb,$.units[5].lessons[2].steps[1].items[4].example
+u6l3w6,audio/u6l3w6.ogg,busy,male,am_michael|0.95|busy.,4608,1.381500,-25.4,-7.0,ed7517d764621956,$.units[5].lessons[2].steps[1].items[5]
+u6l3x6,audio/u6l3x6.ogg,I am busy today.,male,am_michael|0.95|I am busy today.,7874,2.231500,-27.1,-6.3,89165516eb15f88b,$.units[5].lessons[2].steps[1].items[5].example
+u6l3w7,audio/u6l3w7.ogg,free,male,am_michael|0.95|free.,4620,1.406500,-26.5,-7.1,6e7e369cf67b0a7d,$.units[5].lessons[2].steps[1].items[6]
+u6l3x7,audio/u6l3x7.ogg,Are you free now?,male,am_michael|0.95|Are you free now?,6844,1.981500,-27.9,-6.3,3a69f3f2a7a531c1,$.units[5].lessons[2].steps[1].items[6].example
+u6l3w8,audio/u6l3w8.ogg,again,female,af_heart|0.95|again.,4539,1.431500,-27.7,-10.4,67b8b81bec81026d,$.units[5].lessons[2].steps[1].items[7]
+u6l3x8,audio/u6l3x8.ogg,"Say that again, please.",female,"af_heart|0.95|Say that again, please.",6936,1.981500,-26.9,-10.7,04d8dddb56dc5244,$.units[5].lessons[2].steps[1].items[7].example
+u6l3g1,audio/u6l3g1.ogg,She is usually free on Saturday.,female,af_heart|0.95|She is usually free on Saturday.,9425,2.631500,-27.3,-10.1,a1d985c7bfb254dc,$.units[5].lessons[2].steps[2].examples[0]
+u6l3g2,audio/u6l3g2.ogg,I sometimes wake up late.,male,am_michael|0.95|I sometimes wake up late.,9291,2.581500,-28.0,-7.0,7d80a755efb2064d,$.units[5].lessons[2].steps[2].examples[1]
+u6l3g3,audio/u6l3g3.ogg,They never watch TV.,female,af_heart|0.95|They never watch TV.,7299,2.081500,-26.3,-11.7,3f916225f8ce210e,$.units[5].lessons[2].steps[2].examples[2]
+u6l3d1,audio/u6l3d1.ogg,Are you always busy?,male,am_michael|0.95|Are you always busy?,8127,2.281500,-26.8,-6.0,72a0c06eb6db6d5d,$.units[5].lessons[2].steps[3].lines[0] ; $.units[5].lessons[2].steps[5].questions[3] ; $.exam.listening[74]
+u6l3d2,audio/u6l3d2.ogg,I am usually busy in the afternoon.,male,am_michael|0.95|I am usually busy in the afternoon.,12084,3.281500,-28.0,-5.0,790b0af777f4078a,$.units[5].lessons[2].steps[3].lines[1] ; $.exam.listening[75]
+u6l3d3,audio/u6l3d3.ogg,Do you ever play football?,male,am_michael|0.95|Do you ever play football?,9471,2.631500,-28.1,-8.1,a9e1ef865f620190,$.units[5].lessons[2].steps[3].lines[2] ; $.exam.listening[76]
+u6l3d4,audio/u6l3d4.ogg,"Sometimes, on the weekend.",male,"am_michael|0.95|Sometimes, on the weekend.",9110,2.556500,-27.6,-5.4,cd40d220e2a73dd5,$.units[5].lessons[2].steps[3].lines[3] ; $.units[5].lessons[2].steps[4].questions[2] ; $.exam.listening[77]
+u6s1,audio/u6s1.ogg,On Friday Omar is free.,female,af_heart|0.95|On Friday [Omar](/ˈOmˌɑɹ/) is free.,8130,2.281500,-26.8,-9.3,084ef240f5817d96,$.units[5].lessons[3].steps[0].sentences[0]
+u6s2,audio/u6s2.ogg,Emma has a class at ten.,female,af_heart|0.95|Emma has a class at ten.,7686,2.181500,-26.9,-8.2,f38cfcf33d8e041f,$.units[5].lessons[3].steps[0].sentences[1]
+u6s3,audio/u6s3.ogg,It is nine now.,female,af_heart|0.95|It is nine now.,5973,1.781500,-26.9,-9.7,b39ed351f1240f84,$.units[5].lessons[3].steps[0].sentences[2]
+u6s4,audio/u6s4.ogg,Omar sleeps.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) sleeps.,6010,1.806500,-25.9,-8.5,b9b80a3e586a96e6,$.units[5].lessons[3].steps[0].sentences[3]
+u6s5,audio/u6s5.ogg,Then he looks at the clock.,female,af_heart|0.95|Then he looks at the clock.,7041,1.981500,-26.3,-10.0,be4d012a54bc1ee3,$.units[5].lessons[3].steps[0].sentences[4]
+u6s6,audio/u6s6.ogg,"“Oh no, I am late!”",male,"am_michael|0.95|“Oh no, I am late!”",7660,2.181500,-28.3,-10.3,905178937c040c66,$.units[5].lessons[3].steps[0].sentences[5]
+u6s7,audio/u6s7.ogg,He runs to the bus.,female,af_heart|0.95|He runs to the bus.,6686,1.906500,-26.6,-9.5,b1318b829ae096c5,$.units[5].lessons[3].steps[0].sentences[6]
+u6s8,audio/u6s8.ogg,"Emma says, “Today is Friday. The class is on Saturday.”",female,"af_heart|0.95|Emma says, “Today is Friday. The class is on Saturday.”",14791,4.031500,-26.7,-8.8,e4b0f1709f77d7d3,$.units[5].lessons[3].steps[0].sentences[7]
+u7l1w1,audio/u7l1w1.ogg,shirt,female,af_heart|0.95|shirt.,4417,1.406500,-27.4,-9.2,e042327fe0e2301f,$.units[6].lessons[0].steps[1].items[0]
+u7l1x1,audio/u7l1x1.ogg,This is a white shirt.,female,af_heart|0.95|This is a white shirt.,6501,1.881500,-26.8,-8.8,1425522f1ca9e341,$.units[6].lessons[0].steps[1].items[0].example
+u7l1w2,audio/u7l1w2.ogg,shoes,female,af_heart|0.95|shoes.,4756,1.531500,-28.2,-10.0,b011f3b96267c59f,$.units[6].lessons[0].steps[1].items[1]
+u7l1x2,audio/u7l1x2.ogg,My shoes are black.,female,af_heart|0.95|My shoes are black.,6243,1.831500,-26.7,-10.0,184643104729ad4a,$.units[6].lessons[0].steps[1].items[1].example
+u7l1w3,audio/u7l1w3.ogg,dress,male,am_michael|0.95|dress.,4776,1.456500,-25.9,-7.1,10ea9c1d4f99552a,$.units[6].lessons[0].steps[1].items[2]
+u7l1x3,audio/u7l1x3.ogg,She has a red dress.,male,am_michael|0.95|She has a red dress.,7822,2.231500,-27.6,-10.2,7751edc53c3ea16c,$.units[6].lessons[0].steps[1].items[2].example
+u7l1w4,audio/u7l1w4.ogg,jacket,female,af_heart|0.95|jacket.,4824,1.506500,-27.0,-9.2,5acea14bc8fd8fb0,$.units[6].lessons[0].steps[1].items[3]
+u7l1x4,audio/u7l1x4.ogg,Take your jacket.,female,af_heart|0.95|Take your jacket.,5934,1.756500,-26.8,-8.5,fad1cd8e3803d8aa,$.units[6].lessons[0].steps[1].items[3].example
+u7l1w5,audio/u7l1w5.ogg,hat,female,af_heart|0.95|hat.,4120,1.306500,-28.4,-9.8,d76a895b5a682f3f,$.units[6].lessons[0].steps[1].items[4]
+u7l1x5,audio/u7l1x5.ogg,His hat is blue.,female,af_heart|0.95|His hat is blue.,6151,1.806500,-27.2,-9.1,06ed12a76788e0cb,$.units[6].lessons[0].steps[1].items[4].example
+u7l1w6,audio/u7l1w6.ogg,white,male,am_michael|0.95|white.,4342,1.306500,-25.6,-4.3,30eb757478940a0d,$.units[6].lessons[0].steps[1].items[5]
+u7l1x6,audio/u7l1x6.ogg,The wall is white.,male,am_michael|0.95|The wall is white.,6877,1.981500,-27.2,-8.2,c9550ab3c3d90bc0,$.units[6].lessons[0].steps[1].items[5].example
+u7l1w7,audio/u7l1w7.ogg,black,female,af_heart|0.95|black.,4476,1.406500,-27.0,-11.0,99f6bf0a4219b8bc,$.units[6].lessons[0].steps[1].items[6]
+u7l1x7,audio/u7l1x7.ogg,I like black coffee.,female,af_heart|0.95|I like black coffee.,7219,2.081500,-27.0,-11.0,7e638568f51136f4,$.units[6].lessons[0].steps[1].items[6].example
+u7l1w8,audio/u7l1w8.ogg,blue,female,af_heart|0.95|blue.,4415,1.406500,-27.8,-10.6,585fa63db50592ef,$.units[6].lessons[0].steps[1].items[7]
+u7l1x8,audio/u7l1x8.ogg,The sky is blue.,female,af_heart|0.95|The sky is blue.,6195,1.856500,-27.1,-10.2,11ddd0df70e9a6d8,$.units[6].lessons[0].steps[1].items[7].example
+u7l1g1,audio/u7l1g1.ogg,She has a black jacket.,female,af_heart|0.95|She has a black jacket.,7028,1.981500,-26.9,-9.9,69ee862a5acacf86,$.units[6].lessons[0].steps[2].examples[0]
+u7l1g2,audio/u7l1g2.ogg,These are new shoes.,male,am_michael|0.95|These are new shoes.,7662,2.181500,-26.8,-6.4,a6c926bec47b7fcd,$.units[6].lessons[0].steps[2].examples[1]
+u7l1g3,audio/u7l1g3.ogg,What color is your dress?,female,af_heart|0.95|What color is your dress?,7236,2.056500,-26.9,-9.7,c01a9084d4f6877b,$.units[6].lessons[0].steps[2].examples[2]
+u7l1d1,audio/u7l1d1.ogg,What color is your new jacket?,female,af_heart|0.95|What color is your new jacket?,8203,2.306500,-27.0,-10.1,4cbe4d7be520ad69,$.units[6].lessons[0].steps[3].lines[0] ; $.units[6].lessons[0].steps[5].questions[3] ; $.exam.listening[78]
+u7l1d2,audio/u7l1d2.ogg,It is dark blue.,male,am_michael|0.95|It is dark blue.,7154,2.031500,-26.7,-6.9,ea741522b377275b,$.units[6].lessons[0].steps[3].lines[1] ; $.units[6].lessons[0].steps[4].questions[2] ; $.exam.listening[79]
+u7l1d3,audio/u7l1d3.ogg,And your shoes?,female,af_heart|0.95|And your shoes?,5659,1.706500,-26.5,-4.8,e61c475b68f08cf6,$.units[6].lessons[0].steps[3].lines[2] ; $.exam.listening[80]
+u7l1d4,audio/u7l1d4.ogg,They are white.,male,am_michael|0.95|They are white.,5926,1.731500,-27.1,-7.9,004ef4aebc97a8c3,$.units[6].lessons[0].steps[3].lines[3] ; $.units[6].lessons[3].steps[2].questions[6] ; $.exam.listening[81]
+u7l2w1,audio/u7l2w1.ogg,wear,female,af_heart|0.95|wear.,4161,1.331500,-27.3,-8.9,5a275722bf053ed5,$.units[6].lessons[1].steps[1].items[0]
+u7l2x1,audio/u7l2x1.ogg,He is wearing a hat.,female,af_heart|0.95|He is wearing a hat.,6490,1.881500,-27.0,-10.7,4be0b56f6f6aa766,$.units[6].lessons[1].steps[1].items[0].example
+u7l2w2,audio/u7l2w2.ogg,wait,female,af_heart|0.95|wait.,4254,1.356500,-26.9,-7.0,4b3d31b9ee27f360,$.units[6].lessons[1].steps[1].items[1]
+u7l2x2,audio/u7l2x2.ogg,I am waiting for the bus.,female,af_heart|0.95|I am waiting for the bus.,7247,2.056500,-26.9,-10.2,e171281eafa3fb2d,$.units[6].lessons[1].steps[1].items[1].example
+u7l2w3,audio/u7l2w3.ogg,sit,male,am_michael|0.95|sit.,4120,1.256500,-26.5,-8.1,bf42b6ab294231b7,$.units[6].lessons[1].steps[1].items[2]
+u7l2x3,audio/u7l2x3.ogg,She is sitting on a chair.,male,am_michael|0.95|She is sitting on a chair.,8066,2.281500,-27.7,-9.2,d0481b7fe9afc175,$.units[6].lessons[1].steps[1].items[2].example
+u7l2w4,audio/u7l2w4.ogg,stand,female,af_heart|0.95|stand.,4636,1.481500,-27.4,-8.4,78452594ea7ddb54,$.units[6].lessons[1].steps[1].items[3]
+u7l2x4,audio/u7l2x4.ogg,The man is standing.,female,af_heart|0.95|The man is standing.,6133,1.806500,-26.6,-9.9,7a577bb87949a4ca,$.units[6].lessons[1].steps[1].items[3].example
+u7l2w5,audio/u7l2w5.ogg,talk,female,af_heart|0.95|talk.,4203,1.331500,-27.4,-10.1,479271ffcc5bd2db,$.units[6].lessons[1].steps[1].items[4]
+u7l2x5,audio/u7l2x5.ogg,They are talking now.,female,af_heart|0.95|They are talking now.,6190,1.831500,-26.3,-9.1,7d840fee17a047b0,$.units[6].lessons[1].steps[1].items[4].example
+u7l2w6,audio/u7l2w6.ogg,carry,male,am_michael|0.95|carry.,4568,1.381500,-27.2,-8.6,b1b0d8aed8b8cd54,$.units[6].lessons[1].steps[1].items[5]
+u7l2x6,audio/u7l2x6.ogg,She is carrying a bag.,male,am_michael|0.95|She is carrying a bag.,8107,2.281500,-28.0,-10.8,a2bd72041b06d761,$.units[6].lessons[1].steps[1].items[5].example
+u7l2w7,audio/u7l2w7.ogg,bag,female,af_heart|0.95|bag.,4698,1.406500,-27.8,-8.8,056ca1d23bb0fc11,$.units[6].lessons[1].steps[1].items[6]
+u7l2x7,audio/u7l2x7.ogg,My bag is heavy.,female,af_heart|0.95|My bag is heavy.,6492,1.906500,-26.7,-10.7,3364592666b50ce0,$.units[6].lessons[1].steps[1].items[6].example
+u7l2w8,audio/u7l2w8.ogg,glasses,female,af_heart|0.95|glasses.,5284,1.631500,-27.2,-9.2,1d19d31e6de01e51,$.units[6].lessons[1].steps[1].items[7]
+u7l2x8,audio/u7l2x8.ogg,He wears glasses.,female,af_heart|0.95|He wears glasses.,6609,1.931500,-26.5,-10.0,bb803e8ce1d5d88a,$.units[6].lessons[1].steps[1].items[7].example
+u7l2g1,audio/u7l2g1.ogg,I am talking to my mother.,female,af_heart|0.95|I am talking to my mother.,7681,2.181500,-27.0,-10.7,f25b8902c2042c7c,$.units[6].lessons[1].steps[2].examples[0]
+u7l2g2,audio/u7l2g2.ogg,Who is standing at the door?,male,am_michael|0.95|Who is standing at the door?,8588,2.381500,-28.0,-11.1,353c0866b1f312f8,$.units[6].lessons[1].steps[2].examples[1]
+u7l2g3,audio/u7l2g3.ogg,We are waiting for you.,male,am_michael|0.95|We are waiting for you.,7821,2.206500,-27.4,-7.8,f79cf4cc5e62174d,$.units[6].lessons[1].steps[2].examples[2]
+u7l2d1,audio/u7l2d1.ogg,Where is Sara?,male,am_michael|0.95|Where is [Sara](/sˈɛɹə/)?,6526,1.906500,-27.9,-9.7,f892c2322536dbb5,$.units[6].lessons[1].steps[3].lines[0] ; $.exam.listening[82]
+u7l2d2,audio/u7l2d2.ogg,She is sitting near the window.,female,af_heart|0.95|She is sitting near the window.,7550,2.156500,-27.1,-10.6,515943bcbd1f52c5,$.units[6].lessons[1].steps[3].lines[1] ; $.exam.listening[83]
+u7l2d3,audio/u7l2d3.ogg,What is she wearing?,male,am_michael|0.95|What is she wearing?,6917,1.981500,-26.9,-5.7,12f5c0485fb2ea47,$.units[6].lessons[1].steps[3].lines[2] ; $.units[6].lessons[1].steps[5].questions[3] ; $.exam.listening[84]
+u7l2d4,audio/u7l2d4.ogg,She is wearing a red jacket.,female,af_heart|0.95|She is wearing a red jacket.,8226,2.306500,-27.3,-8.3,8a6c83aea571eb9e,$.units[6].lessons[1].steps[3].lines[3] ; $.units[6].lessons[1].steps[4].questions[2] ; $.exam.listening[85]
+u7l3w1,audio/u7l3w1.ogg,size,male,am_michael|0.95|size.,4768,1.456500,-26.5,-4.1,ebea55f4dd5ce2fc,$.units[6].lessons[2].steps[1].items[0]
+u7l3x1,audio/u7l3x1.ogg,What size are you?,male,am_michael|0.95|What size are you?,7045,2.006500,-26.8,-4.8,f4a345479da76422,$.units[6].lessons[2].steps[1].items[0].example
+u7l3w2,audio/u7l3w2.ogg,long,female,af_heart|0.95|long.,4838,1.456500,-27.6,-11.6,361b53b4298e0c3a,$.units[6].lessons[2].steps[1].items[1]
+u7l3x2,audio/u7l3x2.ogg,This dress is too long.,female,af_heart|0.95|This dress is too long.,7246,2.056500,-26.6,-7.8,a7277fffe80202bc,$.units[6].lessons[2].steps[1].items[1].example
+u7l3w3,audio/u7l3w3.ogg,short,male,am_michael|0.95|short.,4615,1.381500,-26.2,-7.8,96c0e0755e0ceca8,$.units[6].lessons[2].steps[1].items[2]
+u7l3x3,audio/u7l3x3.ogg,The pants are short.,male,am_michael|0.95|The pants are short.,7481,2.131500,-27.9,-9.7,de93e83efcbf9128,$.units[6].lessons[2].steps[1].items[2].example
+u7l3w4,audio/u7l3w4.ogg,pants,female,af_heart|0.95|pants.,4455,1.406500,-27.7,-9.1,c67697f6fd52b3c6,$.units[6].lessons[2].steps[1].items[3]
+u7l3x4,audio/u7l3x4.ogg,I need new pants.,female,af_heart|0.95|I need new pants.,6470,1.881500,-26.5,-2.9,6c7c0a379c38be67,$.units[6].lessons[2].steps[1].items[3].example
+u7l3w5,audio/u7l3w5.ogg,socks,female,af_heart|0.95|socks.,4698,1.481500,-27.2,-9.5,d3698fc5d6d97844,$.units[6].lessons[2].steps[1].items[4]
+u7l3x5,audio/u7l3x5.ogg,Where are my socks?,female,af_heart|0.95|Where are my socks?,5840,1.731500,-26.3,-8.9,ead5853f1c832786,$.units[6].lessons[2].steps[1].items[4].example
+u7l3w6,audio/u7l3w6.ogg,try,male,am_michael|0.95|try.,4501,1.381500,-26.4,-7.2,6a6700b1b03273fd,$.units[6].lessons[2].steps[1].items[5]
+u7l3x6,audio/u7l3x6.ogg,Can I try it on?,male,am_michael|0.95|Can I try it on?,7009,2.006500,-28.1,-10.5,fcf6e0b2be1fd2f9,$.units[6].lessons[2].steps[1].items[5].example
+u7l3w7,audio/u7l3w7.ogg,need,female,af_heart|0.95|need.,4307,1.381500,-27.5,-11.6,2dbc8b6fdb620e20,$.units[6].lessons[2].steps[1].items[6]
+u7l3x7,audio/u7l3x7.ogg,I need a jacket.,female,af_heart|0.95|I need a jacket.,6136,1.806500,-26.3,-10.3,4b31ea42f4f418b0,$.units[6].lessons[2].steps[1].items[6].example
+u7l3w8,audio/u7l3w8.ogg,too,female,af_heart|0.95|too.,4052,1.331500,-28.1,-9.5,da2cdb6753dc7d0f,$.units[6].lessons[2].steps[1].items[7]
+u7l3x8,audio/u7l3x8.ogg,It is too big.,female,af_heart|0.95|It is too big.,5927,1.756500,-27.1,-10.1,515eb26f940848c8,$.units[6].lessons[2].steps[1].items[7].example
+u7l3g1,audio/u7l3g1.ogg,Is she buying a dress?,female,af_heart|0.95|Is she buying a dress?,6675,1.931500,-26.8,-8.9,0a30f35767a79b4b,$.units[6].lessons[2].steps[2].examples[0]
+u7l3g2,audio/u7l3g2.ogg,I am not wearing socks.,male,am_michael|0.95|I am not wearing socks.,8257,2.331500,-28.1,-9.1,7ef161b57cb40d30,$.units[6].lessons[2].steps[2].examples[1]
+u7l3g3,audio/u7l3g3.ogg,What is he doing?,female,af_heart|0.95|What is he doing?,5869,1.731500,-26.4,-5.8,bfd3248216e1f11a,$.units[6].lessons[2].steps[2].examples[2]
+u7l3d1,audio/u7l3d1.ogg,Can I try this dress on?,female,af_heart|0.95|Can I try this dress on?,7618,2.156500,-26.9,-10.8,75b9ae7c8b792a8d,$.units[6].lessons[2].steps[3].lines[0] ; $.units[6].lessons[2].steps[5].questions[3] ; $.exam.listening[86]
+u7l3d2,audio/u7l3d2.ogg,Of course. What size are you?,male,am_michael|0.95|Of course. What size are you?,9372,2.606500,-27.3,-8.1,c9a5a83eba7eb1b5,$.units[6].lessons[2].steps[3].lines[1] ; $.exam.listening[87]
+u7l3d3,audio/u7l3d3.ogg,"Medium. Oh, it is too long.",female,"af_heart|0.95|Medium. Oh, it is too long.",8971,2.556500,-26.9,-10.7,2036eff2f682f3e5,$.units[6].lessons[2].steps[3].lines[2] ; $.exam.listening[88]
+u7l3d4,audio/u7l3d4.ogg,Try this one. It is shorter.,male,am_michael|0.95|Try this one. It is shorter.,9346,2.606500,-27.6,-5.7,776b846cb3999609,$.units[6].lessons[2].steps[3].lines[3] ; $.units[6].lessons[2].steps[4].questions[2] ; $.exam.listening[89]
+u7s1,audio/u7s1.ogg,It is Monday and it is cold.,female,af_heart|0.95|It is Monday and it is cold.,8813,2.481500,-26.5,-11.3,386f0780b079b929,$.units[6].lessons[3].steps[0].sentences[0]
+u7s2,audio/u7s2.ogg,Omar is wearing a white shirt.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) is wearing a white shirt.,8542,2.406500,-26.9,-11.8,e01d6a6f156edf49,$.units[6].lessons[3].steps[0].sentences[1]
+u7s3,audio/u7s3.ogg,He is not wearing a jacket.,female,af_heart|0.95|He is not wearing a jacket.,7846,2.206500,-26.8,-11.9,007a113a18935897,$.units[6].lessons[3].steps[0].sentences[2]
+u7s4,audio/u7s4.ogg,Emma is waiting at the bus stop.,female,af_heart|0.95|Emma is waiting at the bus stop.,8696,2.456500,-26.7,-8.4,80990a5661d07c10,$.units[6].lessons[3].steps[0].sentences[3]
+u7s5,audio/u7s5.ogg,"“Are you cold?” “Yes, I am!”",male,"am_michael|0.95|“Are you cold?” “Yes, I am!”",10444,2.881500,-27.0,-6.7,c062d0317ddfc7a3,$.units[6].lessons[3].steps[0].sentences[4]
+u7s6,audio/u7s6.ogg,Emma gives him her brother's old jacket.,female,af_heart|0.95|Emma gives him her brother's old jacket.,10856,3.006500,-26.7,-10.2,61ff40187f5cf3bc,$.units[6].lessons[3].steps[0].sentences[5]
+u7s7,audio/u7s7.ogg,"“It is too big, but it is warm,” Omar says. “Thank you.”",male,"am_michael|0.95|“It is too big, but it is warm,” [Omar](/ˈOmˌɑɹ/) says. “Thank you.”",17712,4.631500,-27.3,-6.7,dc1a6429095e3ad5,$.units[6].lessons[3].steps[0].sentences[6]
+u8l1w1,audio/u8l1w1.ogg,weather,female,af_heart|0.95|weather.,4415,1.381500,-27.0,-7.5,44651f13bb417bd5,$.units[7].lessons[0].steps[1].items[0]
+u8l1x1,audio/u8l1x1.ogg,The weather is nice today.,female,af_heart|0.95|The weather is nice today.,7339,2.081500,-26.9,-8.7,ace5d8008bd8aea0,$.units[7].lessons[0].steps[1].items[0].example
+u8l1w2,audio/u8l1w2.ogg,sunny,female,af_heart|0.95|sunny.,4514,1.456500,-26.9,-7.3,6d2cc819977a4421,$.units[7].lessons[0].steps[1].items[1]
+u8l1x2,audio/u8l1x2.ogg,It is sunny in Jeddah.,female,af_heart|0.95|It is sunny in [Jeddah](/ʤˈɛdə/).,6847,1.981500,-27.1,-11.3,dc5c9c30c463209f,$.units[7].lessons[0].steps[1].items[1].example
+u8l1w3,audio/u8l1w3.ogg,rainy,male,am_michael|0.95|rainy.,4939,1.481500,-27.1,-6.3,9262d649f4af68f9,$.units[7].lessons[0].steps[1].items[2]
+u8l1x3,audio/u8l1x3.ogg,Monday is rainy.,male,am_michael|0.95|Monday is rainy.,7824,2.156500,-27.1,-4.5,3b4373950bd7819c,$.units[7].lessons[0].steps[1].items[2].example
+u8l1w4,audio/u8l1w4.ogg,windy,female,af_heart|0.95|windy.,4790,1.506500,-26.6,-7.2,6554f53aec1a88bf,$.units[7].lessons[0].steps[1].items[3]
+u8l1x4,audio/u8l1x4.ogg,It is very windy.,female,af_heart|0.95|It is very windy.,6479,1.906500,-27.3,-11.2,a0247a0c42b4cd5e,$.units[7].lessons[0].steps[1].items[3].example
+u8l1w5,audio/u8l1w5.ogg,cloudy,female,af_heart|0.95|cloudy.,4460,1.406500,-26.9,-8.6,1f5f3b2fafdebc8e,$.units[7].lessons[0].steps[1].items[4]
+u8l1x5,audio/u8l1x5.ogg,The sky is cloudy.,female,af_heart|0.95|The sky is cloudy.,6412,1.881500,-27.1,-9.4,921ed30eabd391df,$.units[7].lessons[0].steps[1].items[4].example
+u8l1w6,audio/u8l1w6.ogg,hot,male,am_michael|0.95|hot.,4123,1.256500,-27.1,-7.6,7becb51193e1172d,$.units[7].lessons[0].steps[1].items[5]
+u8l1x6,audio/u8l1x6.ogg,It is hot in summer.,male,am_michael|0.95|It is hot in summer.,7998,2.281500,-27.7,-8.1,cd58ddbbe196cf92,$.units[7].lessons[0].steps[1].items[5].example
+u8l1w7,audio/u8l1w7.ogg,cold,female,af_heart|0.95|cold.,4397,1.431500,-27.1,-10.2,f2acd030de537332,$.units[7].lessons[0].steps[1].items[6]
+u8l1x7,audio/u8l1x7.ogg,I feel cold.,female,af_heart|0.95|I feel cold.,5785,1.731500,-27.0,-5.0,9e66807a42ca21f3,$.units[7].lessons[0].steps[1].items[6].example
+u8l1w8,audio/u8l1w8.ogg,warm,female,af_heart|0.95|warm.,4518,1.431500,-26.7,-10.6,cb80c7162205cede,$.units[7].lessons[0].steps[1].items[7]
+u8l1x8,audio/u8l1x8.ogg,My room is warm.,female,af_heart|0.95|My room is warm.,6341,1.856500,-26.8,-10.4,ed926611bb1b5482,$.units[7].lessons[0].steps[1].items[7].example
+u8l1g1,audio/u8l1g1.ogg,How is the weather in Boston?,female,af_heart|0.95|How is the weather in Boston?,7984,2.256500,-27.1,-10.7,fcfb58cd20db13bc,$.units[7].lessons[0].steps[2].examples[0]
+u8l1g2,audio/u8l1g2.ogg,It is cold and windy.,male,am_michael|0.95|It is cold and windy.,8725,2.456500,-27.1,-8.4,3db90080a80dc6ab,$.units[7].lessons[0].steps[2].examples[1]
+u8l1g3,audio/u8l1g3.ogg,It isn't warm today.,female,af_heart|0.95|It isn't warm today.,6818,1.956500,-27.0,-8.6,5db9ff130306c5b8,$.units[7].lessons[0].steps[2].examples[2]
+u8l1d1,audio/u8l1d1.ogg,How is the weather there?,male,am_michael|0.95|How is the weather there?,8008,2.256500,-27.7,-7.0,c0c32ce43016c23c,$.units[7].lessons[0].steps[3].lines[0] ; $.units[7].lessons[3].steps[2].questions[6] ; $.exam.listening[90]
+u8l1d2,audio/u8l1d2.ogg,It is cold and cloudy.,male,am_michael|0.95|It is cold and cloudy.,8877,2.481500,-27.2,-9.1,c4718a6ac140c343,$.units[7].lessons[0].steps[3].lines[1] ; $.units[7].lessons[0].steps[4].questions[2] ; $.exam.listening[91]
+u8l1d3,audio/u8l1d3.ogg,It is very hot here.,male,am_michael|0.95|It is very hot here.,8007,2.281500,-27.4,-8.3,86c312f3b7376f1d,$.units[7].lessons[0].steps[3].lines[2] ; $.exam.listening[92]
+u8l1d4,audio/u8l1d4.ogg,Lucky you!,male,am_michael|0.95|Lucky you!,6063,1.656500,-26.1,-2.6,c4a441c82c4a9bb4,$.units[7].lessons[0].steps[3].lines[3] ; $.units[7].lessons[0].steps[5].questions[3] ; $.exam.listening[93]
+u8l2w1,audio/u8l2w1.ogg,can,female,af_heart|0.95|can.,4361,1.431500,-28.1,-11.5,c19ede9916adc7df,$.units[7].lessons[1].steps[1].items[0]
+u8l2x1,audio/u8l2x1.ogg,I can swim.,female,af_heart|0.95|I can swim.,5783,1.731500,-26.4,-4.1,6c3b2db8bf32e9cd,$.units[7].lessons[1].steps[1].items[0].example
+u8l2w2,audio/u8l2w2.ogg,swim,female,af_heart|0.95|swim.,4445,1.431500,-27.4,-9.5,52743a19c2b28a73,$.units[7].lessons[1].steps[1].items[1]
+u8l2x2,audio/u8l2x2.ogg,We swim in summer.,female,af_heart|0.95|We swim in summer.,6533,1.906500,-27.0,-9.7,ba3e7719e2a07271,$.units[7].lessons[1].steps[1].items[1].example
+u8l2w3,audio/u8l2w3.ogg,walk,male,am_michael|0.95|walk.,4448,1.306500,-25.2,-5.8,7f781f0c3c69a134,$.units[7].lessons[1].steps[1].items[2]
+u8l2x3,audio/u8l2x3.ogg,Let us walk in the park.,male,am_michael|0.95|Let us walk in the park.,8612,2.406500,-27.0,-8.8,4f18d0534604ce12,$.units[7].lessons[1].steps[1].items[2].example
+u8l2w4,audio/u8l2w4.ogg,drive,female,af_heart|0.95|drive.,4836,1.531500,-27.6,-9.3,858d8328607307c3,$.units[7].lessons[1].steps[1].items[3]
+u8l2x4,audio/u8l2x4.ogg,He can drive a car.,female,af_heart|0.95|He can drive a car.,6557,1.881500,-26.6,-10.2,4f3e798f2c309db9,$.units[7].lessons[1].steps[1].items[3].example
+u8l2w5,audio/u8l2w5.ogg,play,female,af_heart|0.95|play.,4442,1.456500,-27.8,-9.8,81ab964c9cef9431,$.units[7].lessons[1].steps[1].items[4]
+u8l2x5,audio/u8l2x5.ogg,The children play outside.,female,af_heart|0.95|The children play outside.,7583,2.156500,-27.1,-10.3,2e613c20f258fc1f,$.units[7].lessons[1].steps[1].items[4].example
+u8l2w6,audio/u8l2w6.ogg,park,male,am_michael|0.95|park.,4409,1.331500,-26.4,-6.2,44b123a9d5ef08bd,$.units[7].lessons[1].steps[1].items[5]
+u8l2x6,audio/u8l2x6.ogg,The park is near here.,male,am_michael|0.95|The park is near here.,7924,2.231500,-26.3,-4.7,5bc063ee3ae29252,$.units[7].lessons[1].steps[1].items[5].example
+u8l2w7,audio/u8l2w7.ogg,beach,female,af_heart|0.95|beach.,4376,1.406500,-27.7,-7.2,067a54c591f3a667,$.units[7].lessons[1].steps[1].items[6]
+u8l2x7,audio/u8l2x7.ogg,The beach is beautiful.,female,af_heart|0.95|The beach is beautiful.,6904,1.981500,-27.1,-8.2,191d2bf618ac77a8,$.units[7].lessons[1].steps[1].items[6].example
+u8l2w8,audio/u8l2w8.ogg,outside,female,af_heart|0.95|outside.,5211,1.606500,-27.4,-7.5,432b0c0fb00f7cb2,$.units[7].lessons[1].steps[1].items[7]
+u8l2x8,audio/u8l2x8.ogg,It is cold outside.,female,af_heart|0.95|It is cold outside.,6703,1.931500,-26.7,-9.6,e5c4badcc73c6db4,$.units[7].lessons[1].steps[1].items[7].example
+u8l2g1,audio/u8l2g1.ogg,Can we walk to the beach?,female,af_heart|0.95|Can we walk to the beach?,6697,1.906500,-25.6,-8.8,350bff1e3464cb4b,$.units[7].lessons[1].steps[2].examples[0]
+u8l2g2,audio/u8l2g2.ogg,We can't play outside today.,male,am_michael|0.95|We can't play outside today.,9336,2.581500,-28.1,-11.5,862721a5720c8cd4,$.units[7].lessons[1].steps[2].examples[1]
+u8l2g3,audio/u8l2g3.ogg,My brother can cook.,female,af_heart|0.95|My brother can cook.,6458,1.856500,-26.7,-10.7,5502593e83006ea9,$.units[7].lessons[1].steps[2].examples[2]
+u8l2d1,audio/u8l2d1.ogg,It is sunny. Can you come to the park?,male,am_michael|0.95|It is sunny. Can you come to the park?,11346,3.081500,-27.3,-7.2,9d8f7ee9f1a7f5e8,$.units[7].lessons[1].steps[3].lines[0] ; $.units[7].lessons[1].steps[5].questions[3] ; $.exam.listening[94]
+u8l2d2,audio/u8l2d2.ogg,"Yes, I can. Can we play football?",male,"am_michael|0.95|Yes, I can. Can we play football?",11550,3.131500,-27.5,-6.2,825989b6ccd55f52,$.units[7].lessons[1].steps[3].lines[1] ; $.exam.listening[95]
+u8l2d3,audio/u8l2d3.ogg,"Sure, but I can't run fast.",male,"am_michael|0.95|Sure, but I can't run fast.",9331,2.581500,-27.7,-10.3,0a0c107fcc5ae8c2,$.units[7].lessons[1].steps[3].lines[2] ; $.units[7].lessons[1].steps[4].questions[2] ; $.exam.listening[96]
+u8l2d4,audio/u8l2d4.ogg,No problem. We can walk.,male,am_michael|0.95|No problem. We can walk.,9190,2.556500,-27.4,-7.9,001767916a1f5b8c,$.units[7].lessons[1].steps[3].lines[3] ; $.exam.listening[97]
+u8l3w1,audio/u8l3w1.ogg,spring,female,af_heart|0.95|spring.,4770,1.506500,-27.4,-8.8,18411ebfdb362a62,$.units[7].lessons[2].steps[1].items[0]
+u8l3x1,audio/u8l3x1.ogg,Flowers grow in spring.,female,af_heart|0.95|Flowers grow in spring.,7400,2.106500,-26.7,-9.1,c013d1410d665610,$.units[7].lessons[2].steps[1].items[0].example
+u8l3w2,audio/u8l3w2.ogg,summer,female,af_heart|0.95|summer.,4472,1.406500,-26.7,-9.1,baff8d5a9778c2b9,$.units[7].lessons[2].steps[1].items[1]
+u8l3x2,audio/u8l3x2.ogg,Summer is very hot.,female,af_heart|0.95|Summer is very hot.,6783,1.956500,-26.7,-10.2,13c37b2029c26202,$.units[7].lessons[2].steps[1].items[1].example
+u8l3w3,audio/u8l3w3.ogg,fall,male,am_michael|0.95|fall.,4476,1.356500,-26.3,-5.5,08b5aeeb66a932f5,$.units[7].lessons[2].steps[1].items[2]
+u8l3x3,audio/u8l3x3.ogg,The trees are yellow in fall.,male,am_michael|0.95|The trees are yellow in fall.,9324,2.606500,-28.2,-8.7,cc5f716bb38de179,$.units[7].lessons[2].steps[1].items[2].example
+u8l3w4,audio/u8l3w4.ogg,winter,female,af_heart|0.95|winter.,4927,1.531500,-26.5,-8.6,385b8b80ae13d890,$.units[7].lessons[2].steps[1].items[3]
+u8l3x4,audio/u8l3x4.ogg,It snows in winter.,female,af_heart|0.95|It snows in winter.,7223,2.081500,-26.9,-8.9,907c65989a930e8d,$.units[7].lessons[2].steps[1].items[3].example
+u8l3w5,audio/u8l3w5.ogg,snow,female,af_heart|0.95|snow.,4403,1.406500,-27.3,-10.3,f9e2e486437050a2,$.units[7].lessons[2].steps[1].items[4]
+u8l3x5,audio/u8l3x5.ogg,I love the snow.,female,af_heart|0.95|I love the snow.,6377,1.881500,-26.9,-6.4,a43c0b49df0d0ebb,$.units[7].lessons[2].steps[1].items[4].example
+u8l3w6,audio/u8l3w6.ogg,rain,male,am_michael|0.95|rain.,4633,1.406500,-27.0,-6.1,589f17d461c0703d,$.units[7].lessons[2].steps[1].items[5]
+u8l3x6,audio/u8l3x6.ogg,The rain is heavy.,male,am_michael|0.95|The rain is heavy.,7243,2.081500,-27.7,-9.7,fe129d1b696a8a03,$.units[7].lessons[2].steps[1].items[5].example
+u8l3w7,audio/u8l3w7.ogg,umbrella,female,af_heart|0.95|umbrella.,5043,1.556500,-26.4,-10.5,ca6178643b9e291f,$.units[7].lessons[2].steps[1].items[6]
+u8l3x7,audio/u8l3x7.ogg,Take an umbrella.,female,af_heart|0.95|Take an umbrella.,5698,1.681500,-26.6,-9.8,b78c60c975c96750,$.units[7].lessons[2].steps[1].items[6].example
+u8l3w8,audio/u8l3w8.ogg,favorite,female,af_heart|0.95|favorite.,5027,1.556500,-27.1,-8.2,155bb0776157627e,$.units[7].lessons[2].steps[1].items[7]
+u8l3x8,audio/u8l3x8.ogg,Spring is my favorite season.,female,af_heart|0.95|Spring is my favorite season.,8448,2.381500,-27.0,-10.4,689a9c43dba21dd3,$.units[7].lessons[2].steps[1].items[7].example
+u8l3g1,audio/u8l3g1.ogg,What is your favorite season?,female,af_heart|0.95|What is your favorite season?,7387,2.081500,-26.7,-7.5,8f5600c08785d50c,$.units[7].lessons[2].steps[2].examples[0]
+u8l3g2,audio/u8l3g2.ogg,It doesn't snow in Jeddah.,male,am_michael|0.95|It doesn't snow in [Jeddah](/ʤˈɛdə/).,8621,2.431500,-27.4,-7.3,ab1d215d450bf139,$.units[7].lessons[2].steps[2].examples[1]
+u8l3g3,audio/u8l3g3.ogg,I don't like the rain.,female,af_heart|0.95|I don't like the rain.,6231,1.781500,-27.2,-8.4,0bfbd18c36db09ae,$.units[7].lessons[2].steps[2].examples[2]
+u8l3d1,audio/u8l3d1.ogg,What is your favorite season?,female,af_heart|0.95|What is your favorite season?,7399,2.081500,-26.6,-6.8,7a91381e567fc26d,$.units[7].lessons[2].steps[3].lines[0] ; $.exam.listening[98]
+u8l3d2,audio/u8l3d2.ogg,I like winter. It isn't too hot.,male,am_michael|0.95|I like winter. It isn't too hot.,10692,2.906500,-27.8,-7.7,acb17499f57d5683,$.units[7].lessons[2].steps[3].lines[1] ; $.units[7].lessons[2].steps[4].questions[2] ; $.exam.listening[99]
+u8l3d3,audio/u8l3d3.ogg,In Boston it snows a lot.,female,af_heart|0.95|In Boston it snows a lot.,8305,2.331500,-26.4,-8.7,171816ddec7aba5b,$.units[7].lessons[2].steps[3].lines[2] ; $.units[7].lessons[2].steps[5].questions[3] ; $.exam.listening[100]
+u8l3d4,audio/u8l3d4.ogg,Really? I want to see snow!,male,am_michael|0.95|Really? I want to see snow!,9315,2.606500,-27.4,-8.5,55b1fc5a14061420,$.units[7].lessons[2].steps[3].lines[3] ; $.exam.listening[101]
+u8s1,audio/u8s1.ogg,It is winter in Boston.,female,af_heart|0.95|It is winter in Boston.,7786,2.206500,-26.9,-9.3,f0507e0dc965e8e3,$.units[7].lessons[3].steps[0].sentences[0]
+u8s2,audio/u8s2.ogg,Omar looks out the window.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) looks out the window.,7574,2.156500,-26.5,-8.3,1b8f45d6cef5041a,$.units[7].lessons[3].steps[0].sentences[1]
+u8s3,audio/u8s3.ogg,Everything is white. It is snowing!,female,af_heart|0.95|Everything is white. It is snowing!,9673,2.706500,-26.4,-7.8,9212ae5dfedc199a,$.units[7].lessons[3].steps[0].sentences[2]
+u8s4,audio/u8s4.ogg,He never sees snow in Jeddah.,female,af_heart|0.95|He never sees snow in [Jeddah](/ʤˈɛdə/).,8577,2.406500,-26.8,-10.3,20809de9ae962516,$.units[7].lessons[3].steps[0].sentences[3]
+u8s5,audio/u8s5.ogg,He calls Adam. “Can you come outside?”,male,am_michael|0.95|He calls Adam. “Can you come outside?”,12370,3.381500,-28.2,-9.4,7c39f59267b0b668,$.units[7].lessons[3].steps[0].sentences[4]
+u8s6,audio/u8s6.ogg,"“Yes, but wear a warm jacket!”",male,"am_michael|0.95|“Yes, but wear a warm jacket!”",10060,2.781500,-27.7,-6.5,f80ecf7072eb12c7,$.units[7].lessons[3].steps[0].sentences[5]
+u8s7,audio/u8s7.ogg,They play in the snow like children.,female,af_heart|0.95|They play in the snow like children.,9092,2.556500,-27.1,-11.5,f1983b3080e20a00,$.units[7].lessons[3].steps[0].sentences[6]
+u9l1w1,audio/u9l1w1.ogg,price,female,af_heart|0.95|price.,4671,1.481500,-27.2,-8.7,3f25f6604bfeedd8,$.units[8].lessons[0].steps[1].items[0]
+u9l1x1,audio/u9l1x1.ogg,The price is on the bag.,female,af_heart|0.95|The price is on the bag.,6727,1.931500,-27.2,-10.2,25dccb62ad80bfa1,$.units[8].lessons[0].steps[1].items[0].example
+u9l1w2,audio/u9l1w2.ogg,money,female,af_heart|0.95|money.,4477,1.431500,-26.4,-8.3,c7e534e85b47e53e,$.units[8].lessons[0].steps[1].items[1]
+u9l1x2,audio/u9l1x2.ogg,I don't have much money.,female,af_heart|0.95|I don't have much money.,6953,1.981500,-27.1,-7.5,982a08d43140113c,$.units[8].lessons[0].steps[1].items[1].example
+u9l1w3,audio/u9l1w3.ogg,dollar,male,am_michael|0.95|dollar.,4860,1.456500,-27.3,-8.2,40b6fac83552b637,$.units[8].lessons[0].steps[1].items[2]
+u9l1x3,audio/u9l1x3.ogg,It is ten dollars.,male,am_michael|0.95|It is ten dollars.,8098,2.281500,-27.6,-8.4,8c1f76e38ad01e4c,$.units[8].lessons[0].steps[1].items[2].example
+u9l1w4,audio/u9l1w4.ogg,cheap,female,af_heart|0.95|cheap.,4318,1.381500,-28.3,-10.2,009778b6947ce988,$.units[8].lessons[0].steps[1].items[3]
+u9l1x4,audio/u9l1x4.ogg,This shirt is cheap.,female,af_heart|0.95|This shirt is cheap.,6140,1.806500,-27.0,-9.3,6ff18acd146a31d4,$.units[8].lessons[0].steps[1].items[3].example
+u9l1w5,audio/u9l1w5.ogg,expensive,female,af_heart|0.95|expensive.,5846,1.781500,-27.0,-7.1,40368038c72304e3,$.units[8].lessons[0].steps[1].items[4]
+u9l1x5,audio/u9l1x5.ogg,That watch is expensive.,female,af_heart|0.95|That watch is expensive.,7732,2.181500,-27.1,-11.4,88b426fd88f2de97,$.units[8].lessons[0].steps[1].items[4].example
+u9l1w6,audio/u9l1w6.ogg,pay,male,am_michael|0.95|pay.,4215,1.306500,-27.0,-6.8,a46589ef7818cc30,$.units[8].lessons[0].steps[1].items[5]
+u9l1x6,audio/u9l1x6.ogg,Can I pay by card?,male,am_michael|0.95|Can I pay by card?,7856,2.206500,-28.2,-8.6,cd2e4f9ed00d6ce5,$.units[8].lessons[0].steps[1].items[5].example
+u9l1w7,audio/u9l1w7.ogg,cash,female,af_heart|0.95|cash.,4386,1.406500,-28.2,-11.2,0f53a694122d9dd6,$.units[8].lessons[0].steps[1].items[6]
+u9l1x7,audio/u9l1x7.ogg,I pay in cash.,female,af_heart|0.95|I pay in cash.,6165,1.831500,-27.0,-8.8,3a222edb51ad67b9,$.units[8].lessons[0].steps[1].items[6].example
+u9l1w8,audio/u9l1w8.ogg,fifty,female,af_heart|0.95|fifty.,4915,1.556500,-27.2,-7.1,7ac0c2bc07350b37,$.units[8].lessons[0].steps[1].items[7]
+u9l1x8,audio/u9l1x8.ogg,It costs fifty dollars.,female,af_heart|0.95|It costs fifty dollars.,7390,2.081500,-26.9,-9.2,46f10add5185b0f8,$.units[8].lessons[0].steps[1].items[7].example
+u9l1g1,audio/u9l1g1.ogg,It is twenty dollars.,female,af_heart|0.95|It is twenty dollars.,6864,1.956500,-26.8,-9.5,784e03111e6181ce,$.units[8].lessons[0].steps[2].examples[0]
+u9l1g2,audio/u9l1g2.ogg,They are very expensive.,male,am_michael|0.95|They are very expensive.,8550,2.406500,-27.6,-8.7,de3175ec8ad29db8,$.units[8].lessons[0].steps[2].examples[1]
+u9l1g3,audio/u9l1g3.ogg,Do you have a cheap one?,male,am_michael|0.95|Do you have a cheap one?,7757,2.181500,-27.7,-7.6,8b1818e2e4662e6c,$.units[8].lessons[0].steps[2].examples[2]
+u9l1d1,audio/u9l1d1.ogg,"Excuse me, how much is this jacket?",male,"am_michael|0.95|Excuse me, how much is this jacket?",11537,3.156500,-27.9,-7.7,2d56a36d18a9e52a,$.units[8].lessons[0].steps[3].lines[0] ; $.units[8].lessons[0].steps[4].questions[2] ; $.exam.listening[102]
+u9l1d2,audio/u9l1d2.ogg,It is fifty dollars.,female,af_heart|0.95|It is fifty dollars.,6814,1.956500,-26.6,-8.5,fee89331ac616764,$.units[8].lessons[0].steps[3].lines[1] ; $.units[8].lessons[0].steps[5].questions[3] ; $.exam.listening[103]
+u9l1d3,audio/u9l1d3.ogg,That is expensive. Do you have a cheaper one?,male,am_michael|0.95|That is expensive. Do you have a cheaper one?,13442,3.631500,-27.8,-7.0,ea483e4aa4b8c7a0,$.units[8].lessons[0].steps[3].lines[2] ; $.exam.listening[104]
+u9l1d4,audio/u9l1d4.ogg,This one is thirty dollars.,female,af_heart|0.95|This one is thirty dollars.,7815,2.206500,-26.5,-9.2,a3f809530f6dd5fc,$.units[8].lessons[0].steps[3].lines[3] ; $.units[8].lessons[3].steps[2].questions[6] ; $.exam.listening[105]
+u9l2w1,audio/u9l2w1.ogg,many,female,af_heart|0.95|many.,4572,1.456500,-26.9,-9.3,b75c8d0d73b293d5,$.units[8].lessons[1].steps[1].items[0]
+u9l2x1,audio/u9l2x1.ogg,I have many books.,female,af_heart|0.95|I have many books.,6256,1.831500,-26.9,-7.0,4f9774ea6109d150,$.units[8].lessons[1].steps[1].items[0].example
+u9l2w2,audio/u9l2w2.ogg,much,female,af_heart|0.95|much.,4372,1.381500,-26.3,-8.7,17c55c105041c59a,$.units[8].lessons[1].steps[1].items[1]
+u9l2x2,audio/u9l2x2.ogg,There isn't much water.,female,af_heart|0.95|There isn't much water.,6929,1.981500,-26.9,-11.2,a178d8dfd1234971,$.units[8].lessons[1].steps[1].items[1].example
+u9l2w3,audio/u9l2w3.ogg,tomato,male,am_michael|0.95|tomato.,5677,1.706500,-28.3,-9.8,4923e265133a5039,$.units[8].lessons[1].steps[1].items[2]
+u9l2x3,audio/u9l2x3.ogg,I need three tomatoes.,male,am_michael|0.95|I need three tomatoes.,8903,2.481500,-27.9,-4.8,a8a211eb02d58530,$.units[8].lessons[1].steps[1].items[2].example
+u9l2w4,audio/u9l2w4.ogg,potato,female,af_heart|0.95|potato.,5177,1.606500,-27.6,-9.3,9c147f4d68bf026f,$.units[8].lessons[1].steps[1].items[3]
+u9l2x4,audio/u9l2x4.ogg,Potatoes are cheap.,female,af_heart|0.95|Potatoes are cheap.,6555,1.956500,-27.0,-8.3,7bcef29b5667b419,$.units[8].lessons[1].steps[1].items[3].example
+u9l2w5,audio/u9l2w5.ogg,sugar,female,af_heart|0.95|sugar.,4584,1.431500,-27.6,-9.5,ba7c9d36fa8aca80,$.units[8].lessons[1].steps[1].items[4]
+u9l2x5,audio/u9l2x5.ogg,We don't have any sugar.,female,af_heart|0.95|We don't have any sugar.,6465,1.856500,-26.8,-10.2,33304b43d7d4a5a6,$.units[8].lessons[1].steps[1].items[4].example
+u9l2w6,audio/u9l2w6.ogg,bottle,male,am_michael|0.95|bottle.,4770,1.431500,-27.5,-7.3,a70a4be797eea8bf,$.units[8].lessons[1].steps[1].items[5]
+u9l2x6,audio/u9l2x6.ogg,"A bottle of water, please.",male,"am_michael|0.95|A bottle of water, please.",9119,2.556500,-27.8,-7.8,ac6e7923472718a5,$.units[8].lessons[1].steps[1].items[5].example
+u9l2w7,audio/u9l2w7.ogg,kilo,female,af_heart|0.95|kilo.,4878,1.531500,-27.5,-10.1,2ab6512129295584,$.units[8].lessons[1].steps[1].items[6]
+u9l2x7,audio/u9l2x7.ogg,"A kilo of rice, please.",female,"af_heart|0.95|A kilo of rice, please.",7515,2.131500,-26.9,-4.9,0a6d1cd8a8e62cdd,$.units[8].lessons[1].steps[1].items[6].example
+u9l2w8,audio/u9l2w8.ogg,any,male,am_michael|0.95|any.,4381,1.331500,-27.3,-7.5,d0e868fc79095f7d,$.units[8].lessons[1].steps[1].items[7]
+u9l2x8,audio/u9l2x8.ogg,Do you have any milk?,male,am_michael|0.95|Do you have any milk?,7370,2.106500,-27.8,-8.9,43f6aa4970b66c88,$.units[8].lessons[1].steps[1].items[7].example
+u9l2g1,audio/u9l2g1.ogg,Are there any tomatoes?,female,af_heart|0.95|Are there any tomatoes?,7179,2.031500,-26.7,-6.0,37170565fd99f95c,$.units[8].lessons[1].steps[2].examples[0]
+u9l2g2,audio/u9l2g2.ogg,We need two bottles of water.,male,am_michael|0.95|We need two bottles of water.,9923,2.731500,-28.1,-7.3,9206d8825c65b60e,$.units[8].lessons[1].steps[2].examples[1]
+u9l2g3,audio/u9l2g3.ogg,There isn't any bread.,female,af_heart|0.95|There isn't any bread.,6244,1.781500,-26.9,-11.8,1e53b3c038ca763c,$.units[8].lessons[1].steps[2].examples[2]
+u9l2d1,audio/u9l2d1.ogg,Can I help you?,male,am_michael|0.95|Can I help you?,6452,1.831500,-27.3,-7.7,3947d4672ce78e49,$.units[8].lessons[1].steps[3].lines[0] ; $.units[8].lessons[1].steps[4].questions[2] ; $.exam.listening[106]
+u9l2d2,audio/u9l2d2.ogg,"Yes, I need some potatoes.",male,"am_michael|0.95|Yes, I need some potatoes.",9977,2.756500,-27.0,-4.7,0a461db9fdf1f95c,$.units[8].lessons[1].steps[3].lines[1] ; $.exam.listening[107]
+u9l2d3,audio/u9l2d3.ogg,How many kilos?,male,am_michael|0.95|How many kilos?,7183,2.031500,-27.0,-4.7,d2c2c8bee3e2238b,$.units[8].lessons[1].steps[3].lines[2] ; $.exam.listening[108]
+u9l2d4,audio/u9l2d4.ogg,"Two kilos, please. Do you have any sugar?",male,"am_michael|0.95|Two kilos, please. Do you have any sugar?",13159,3.581500,-27.5,-8.3,188ad01189f5b577,$.units[8].lessons[1].steps[3].lines[3] ; $.units[8].lessons[1].steps[5].questions[3] ; $.exam.listening[109]
+u9l3w1,audio/u9l3w1.ogg,shop,female,af_heart|0.95|shop.,4322,1.381500,-27.5,-9.0,cb78a1f31892d016,$.units[8].lessons[2].steps[1].items[0]
+u9l3x1,audio/u9l3x1.ogg,The shop opens at nine.,female,af_heart|0.95|The shop opens at nine.,7116,2.031500,-26.9,-9.8,db1c71b9ebfcd450,$.units[8].lessons[2].steps[1].items[0].example
+u9l3w2,audio/u9l3w2.ogg,buy,female,af_heart|0.95|buy.,4364,1.406500,-27.8,-6.9,b539caae8df3e64d,$.units[8].lessons[2].steps[1].items[1]
+u9l3x2,audio/u9l3x2.ogg,I want to buy a phone.,female,af_heart|0.95|I want to buy a phone.,6650,1.906500,-27.4,-9.6,142c602f0616c71d,$.units[8].lessons[2].steps[1].items[1].example
+u9l3w3,audio/u9l3w3.ogg,sell,male,am_michael|0.95|sell.,4415,1.356500,-26.4,-6.1,4870c22d8e68d5bd,$.units[8].lessons[2].steps[1].items[2]
+u9l3x3,audio/u9l3x3.ogg,They sell fresh bread.,male,am_michael|0.95|They sell fresh bread.,7761,2.206500,-27.8,-9.0,7bbe75794d422773,$.units[8].lessons[2].steps[1].items[2].example
+u9l3w4,audio/u9l3w4.ogg,open,female,af_heart|0.95|open.,4619,1.456500,-27.3,-6.9,b4ab938ef55c02eb,$.units[8].lessons[2].steps[1].items[3]
+u9l3x4,audio/u9l3x4.ogg,Is the shop open?,female,af_heart|0.95|Is the shop open?,6239,1.831500,-26.6,-9.5,931ecc57a31ac136,$.units[8].lessons[2].steps[1].items[3].example
+u9l3w5,audio/u9l3w5.ogg,closed,female,af_heart|0.95|closed.,4876,1.531500,-27.1,-9.7,b1f285eef4c17030,$.units[8].lessons[2].steps[1].items[4]
+u9l3x5,audio/u9l3x5.ogg,The bank is closed today.,female,af_heart|0.95|The bank is closed today.,7159,2.031500,-26.9,-9.7,0acfe575bc675ea3,$.units[8].lessons[2].steps[1].items[4].example
+u9l3w6,audio/u9l3w6.ogg,card,male,am_michael|0.95|card.,4629,1.406500,-27.4,-7.7,df57dd2fff1a29d6,$.units[8].lessons[2].steps[1].items[5]
+u9l3x6,audio/u9l3x6.ogg,Here is my card.,male,am_michael|0.95|Here is my card.,7248,2.081500,-27.8,-7.6,cdf56d654b51fcb7,$.units[8].lessons[2].steps[1].items[5].example
+u9l3w7,audio/u9l3w7.ogg,change,female,af_heart|0.95|change.,4839,1.556500,-27.9,-10.8,b8ed15f67bc400be,$.units[8].lessons[2].steps[1].items[6]
+u9l3x7,audio/u9l3x7.ogg,Here is your change.,female,af_heart|0.95|Here is your change.,6261,1.856500,-26.7,-8.4,5eff8c82908ef1b1,$.units[8].lessons[2].steps[1].items[6].example
+u9l3w8,audio/u9l3w8.ogg,gift,female,af_heart|0.95|gift.,4833,1.406500,-27.0,-8.9,4d2fbdfc73d94809,$.units[8].lessons[2].steps[1].items[7]
+u9l3x8,audio/u9l3x8.ogg,This is a gift for my mother.,female,af_heart|0.95|This is a gift for my mother.,7732,2.181500,-27.0,-10.4,ecefd2daced5b5c6,$.units[8].lessons[2].steps[1].items[7].example
+u9l3g1,audio/u9l3g1.ogg,Can I try these?,female,af_heart|0.95|Can I try these?,6209,1.831500,-26.7,-9.6,65e002679d0f81f8,$.units[8].lessons[2].steps[2].examples[0]
+u9l3g2,audio/u9l3g2.ogg,"I'm just looking, thanks.",male,"am_michael|0.95|I'm just looking, thanks.",7953,2.231500,-26.9,-6.9,ff9bd6561215ad47,$.units[8].lessons[2].steps[2].examples[1]
+u9l3g3,audio/u9l3g3.ogg,"I'll take two, please.",male,"am_michael|0.95|I'll take two, please.",7932,2.231500,-26.8,-4.1,6152d2ee4196cac7,$.units[8].lessons[2].steps[2].examples[2]
+u9l3d1,audio/u9l3d1.ogg,Hello. I want to buy a gift.,female,af_heart|0.95|Hello. I want to buy a gift.,8130,2.306500,-27.2,-8.6,b1960dc6225c1685,$.units[8].lessons[2].steps[3].lines[0] ; $.units[8].lessons[2].steps[5].questions[3] ; $.exam.listening[110]
+u9l3d2,audio/u9l3d2.ogg,Who is it for?,male,am_michael|0.95|Who is it for?,6380,1.856500,-28.3,-11.0,1bf1ee2dc6418331,$.units[8].lessons[2].steps[3].lines[1] ; $.exam.listening[111]
+u9l3d3,audio/u9l3d3.ogg,For my father. Can I see that watch?,female,af_heart|0.95|For my father. Can I see that watch?,10085,2.781500,-26.5,-10.6,43a46143f92b5568,$.units[8].lessons[2].steps[3].lines[2] ; $.units[8].lessons[2].steps[4].questions[2] ; $.exam.listening[112]
+u9l3d4,audio/u9l3d4.ogg,Of course. Here you are.,male,am_michael|0.95|Of course. Here you are.,7948,2.256500,-27.1,-7.6,efeafc62b534abd3,$.units[8].lessons[2].steps[3].lines[3] ; $.exam.listening[113]
+u9s1,audio/u9s1.ogg,Omar wants to buy a gift for his mother.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) wants to buy a gift for his mother.,10204,2.831500,-26.5,-10.6,1a9adc870d81110a,$.units[8].lessons[3].steps[0].sentences[0]
+u9s2,audio/u9s2.ogg,He goes to a shop with Lina.,female,af_heart|0.95|He goes to a shop with [Lina](/lˈinə/).,7973,2.231500,-26.5,-8.0,3b5d0706b42f2535,$.units[8].lessons[3].steps[0].sentences[1]
+u9s3,audio/u9s3.ogg,He sees a beautiful watch. “How much is it?”,female,af_heart|0.95|He sees a beautiful watch. “How much is it?”,11680,3.206500,-26.3,-9.2,f1a6fc1505831899,$.units[8].lessons[3].steps[0].sentences[2]
+u9s4,audio/u9s4.ogg,It is a hundred dollars.,female,af_heart|0.95|It is a hundred dollars.,7585,2.156500,-26.6,-10.1,a04fc815cb8b8bf1,$.units[8].lessons[3].steps[0].sentences[3]
+u9s5,audio/u9s5.ogg,He has only forty dollars.,female,af_heart|0.95|He has only forty dollars.,8475,2.356500,-26.8,-10.5,7bfdb40c66186319,$.units[8].lessons[3].steps[0].sentences[4]
+u9s6,audio/u9s6.ogg,Then he sees a blue scarf for thirty dollars.,female,af_heart|0.95|Then he sees a blue scarf for thirty dollars.,11021,3.031500,-26.6,-9.1,34aabda0b4b3bc35,$.units[8].lessons[3].steps[0].sentences[5]
+u9s7,audio/u9s7.ogg,"“I'll take it,” he says. “Blue is her favorite color.”",male,"am_michael|0.95|“I'll take it,” he says. “Blue is her favorite color.”",15925,4.256500,-27.4,-5.8,b9df37343d57d508,$.units[8].lessons[3].steps[0].sentences[6]
+u10l1w1,audio/u10l1w1.ogg,bank,female,af_heart|0.95|bank.,4242,1.356500,-27.0,-9.3,3320bcdaaa374acf,$.units[9].lessons[0].steps[1].items[0]
+u10l1x1,audio/u10l1x1.ogg,The bank is on this street.,female,af_heart|0.95|The bank is on this street.,7095,2.006500,-26.9,-9.5,3482b9b0091711ab,$.units[9].lessons[0].steps[1].items[0].example
+u10l1w2,audio/u10l1w2.ogg,hospital,female,af_heart|0.95|hospital.,5240,1.581500,-27.4,-10.4,43a9c80e45c9e8f7,$.units[9].lessons[0].steps[1].items[1]
+u10l1x2,audio/u10l1x2.ogg,My aunt works at the hospital.,female,af_heart|0.95|My aunt works at the hospital.,8500,2.381500,-26.7,-11.1,be1924de6c255585,$.units[9].lessons[0].steps[1].items[1].example
+u10l1w3,audio/u10l1w3.ogg,mosque,male,am_michael|0.95|mosque.,4805,1.456500,-26.8,-5.9,6af0bd9521105138,$.units[9].lessons[0].steps[1].items[2]
+u10l1x3,audio/u10l1x3.ogg,The mosque is near our house.,male,am_michael|0.95|The mosque is near our house.,9061,2.531500,-28.2,-9.6,f8f560284477e296,$.units[9].lessons[0].steps[1].items[2].example
+u10l1w4,audio/u10l1w4.ogg,restaurant,female,af_heart|0.95|restaurant.,5316,1.606500,-26.8,-6.9,463327a727dce5fd,$.units[9].lessons[0].steps[1].items[3]
+u10l1x4,audio/u10l1x4.ogg,This restaurant is good.,female,af_heart|0.95|This restaurant is good.,7226,2.056500,-26.9,-8.3,da8146880246a069,$.units[9].lessons[0].steps[1].items[3].example
+u10l1w5,audio/u10l1w5.ogg,library,female,af_heart|0.95|library.,5329,1.631500,-27.2,-10.3,ae7d5811d3a96757,$.units[9].lessons[0].steps[1].items[4]
+u10l1x5,audio/u10l1x5.ogg,I study at the library.,female,af_heart|0.95|I study at the library.,7826,2.206500,-27.3,-8.5,ca1518b901af7055,$.units[9].lessons[0].steps[1].items[4].example
+u10l1w6,audio/u10l1w6.ogg,street,male,am_michael|0.95|street.,4729,1.406500,-27.2,-7.5,225dc45b5cafccd8,$.units[9].lessons[0].steps[1].items[5]
+u10l1x6,audio/u10l1x6.ogg,The street is very long.,male,am_michael|0.95|The street is very long.,8658,2.431500,-28.0,-9.3,821be4c452347562,$.units[9].lessons[0].steps[1].items[5].example
+u10l1w7,audio/u10l1w7.ogg,next to,female,af_heart|0.95|next to,5498,1.681500,-26.6,-7.3,253d2b66d665874a,$.units[9].lessons[0].steps[1].items[6]
+u10l1x7,audio/u10l1x7.ogg,The bank is next to the cafe.,female,af_heart|0.95|The bank is next to the cafe.,8180,2.281500,-27.0,-10.0,eca16ea9647f118b,$.units[9].lessons[0].steps[1].items[6].example
+u10l1w8,audio/u10l1w8.ogg,between,female,af_heart|0.95|between.,5198,1.581500,-27.2,-7.7,a5505c307d324265,$.units[9].lessons[0].steps[1].items[7]
+u10l1x8,audio/u10l1x8.ogg,It is between the bank and the shop.,female,af_heart|0.95|It is between the bank and the shop.,8347,2.356500,-26.7,-11.6,26da4fe434cd187e,$.units[9].lessons[0].steps[1].items[7].example
+u10l1g1,audio/u10l1g1.ogg,Is there a hospital near here?,female,af_heart|0.95|Is there a hospital near here?,7922,2.231500,-26.2,-10.0,8575f4bd580ca72b,$.units[9].lessons[0].steps[2].examples[0]
+u10l1g2,audio/u10l1g2.ogg,The library is across from the park.,male,am_michael|0.95|The library is across from the park.,11743,3.181500,-28.1,-9.7,4f926e4b70b200a7,$.units[9].lessons[0].steps[2].examples[1]
+u10l1g3,audio/u10l1g3.ogg,The mosque is on King Street.,female,af_heart|0.95|The mosque is on King Street.,8063,2.281500,-26.2,-9.7,75ecbef660fffa7a,$.units[9].lessons[0].steps[2].examples[2]
+u10l1d1,audio/u10l1d1.ogg,"Excuse me, is there a bank near here?",male,"am_michael|0.95|Excuse me, is there a bank near here?",11749,3.206500,-27.8,-9.7,8e056bbf3cba60ec,$.units[9].lessons[0].steps[3].lines[0] ; $.units[9].lessons[0].steps[5].questions[3] ; $.exam.listening[114]
+u10l1d2,audio/u10l1d2.ogg,"Yes, there is one on Main Street.",female,"af_heart|0.95|Yes, there is one on Main Street.",9322,2.606500,-26.8,-9.7,52a75662b6293945,$.units[9].lessons[0].steps[3].lines[1] ; $.units[9].lessons[0].steps[4].questions[2] ; $.exam.listening[115]
+u10l1d3,audio/u10l1d3.ogg,Where on Main Street?,male,am_michael|0.95|Where on Main Street?,7798,2.206500,-27.4,-8.3,ff65b72f29170780,$.units[9].lessons[0].steps[3].lines[2] ; $.units[9].lessons[3].steps[2].questions[6] ; $.exam.listening[116]
+u10l1d4,audio/u10l1d4.ogg,It is next to the library.,female,af_heart|0.95|It is next to the library.,7629,2.156500,-26.6,-10.6,241a490303c57f83,$.units[9].lessons[0].steps[3].lines[3] ; $.exam.listening[117]
+u10l2w1,audio/u10l2w1.ogg,left,female,af_heart|0.95|left.,4280,1.356500,-26.7,-8.9,a0de1057db3d303c,$.units[9].lessons[1].steps[1].items[0]
+u10l2x1,audio/u10l2x1.ogg,Turn left here.,female,af_heart|0.95|Turn left here.,5817,1.731500,-26.1,-7.2,eaa887f5731a393e,$.units[9].lessons[1].steps[1].items[0].example
+u10l2w2,audio/u10l2w2.ogg,right,female,af_heart|0.95|right.,4452,1.406500,-26.9,-8.1,681076cf20f7a1c1,$.units[9].lessons[1].steps[1].items[1]
+u10l2x2,audio/u10l2x2.ogg,The shop is on your right.,female,af_heart|0.95|The shop is on your right.,6755,1.956500,-27.3,-10.5,9056adc116ae6a03,$.units[9].lessons[1].steps[1].items[1].example
+u10l2w3,audio/u10l2w3.ogg,straight,male,am_michael|0.95|straight.,4655,1.381500,-26.0,-4.9,9aff3cd736dbb7b5,$.units[9].lessons[1].steps[1].items[2]
+u10l2x3,audio/u10l2x3.ogg,Go straight ahead.,male,am_michael|0.95|Go straight ahead.,6940,1.981500,-27.4,-9.2,17801f0b9e4dec71,$.units[9].lessons[1].steps[1].items[2].example
+u10l2w4,audio/u10l2w4.ogg,turn,female,af_heart|0.95|turn.,4472,1.456500,-27.3,-9.8,2d848b293f8f4b22,$.units[9].lessons[1].steps[1].items[3]
+u10l2x4,audio/u10l2x4.ogg,Turn right at the bank.,female,af_heart|0.95|Turn right at the bank.,6405,1.856500,-26.8,-7.9,4da42e08fb400ea6,$.units[9].lessons[1].steps[1].items[3].example
+u10l2w5,audio/u10l2w5.ogg,corner,female,af_heart|0.95|corner.,4415,1.381500,-26.4,-9.1,e271cbd188c3ebd5,$.units[9].lessons[1].steps[1].items[4]
+u10l2x5,audio/u10l2x5.ogg,Wait at the corner.,female,af_heart|0.95|Wait at the corner.,5832,1.706500,-26.7,-8.9,edcf08fe5cd3a2af,$.units[9].lessons[1].steps[1].items[4].example
+u10l2w6,audio/u10l2w6.ogg,far,male,am_michael|0.95|far.,4674,1.431500,-26.9,-5.3,cbcef2747d3cb4e8,$.units[9].lessons[1].steps[1].items[5]
+u10l2x6,audio/u10l2x6.ogg,Is it far from here?,male,am_michael|0.95|Is it far from here?,7688,2.181500,-26.8,-7.4,cfdc26bf92693ce7,$.units[9].lessons[1].steps[1].items[5].example
+u10l2w7,audio/u10l2w7.ogg,near,female,af_heart|0.95|near.,4211,1.356500,-27.0,-11.2,d5deab93a727e5c4,$.units[9].lessons[1].steps[1].items[6]
+u10l2x7,audio/u10l2x7.ogg,The station is near.,female,af_heart|0.95|The station is near.,6795,1.981500,-27.4,-8.6,4230c53cc084fb38,$.units[9].lessons[1].steps[1].items[6].example
+u10l2w8,audio/u10l2w8.ogg,station,female,af_heart|0.95|station.,5078,1.581500,-27.5,-7.6,cc5ba99ff0b4e504,$.units[9].lessons[1].steps[1].items[7]
+u10l2x8,audio/u10l2x8.ogg,The bus station is over there.,female,af_heart|0.95|The bus station is over there.,8564,2.406500,-26.9,-8.0,1743ae722d5d9572,$.units[9].lessons[1].steps[1].items[7].example
+u10l2g1,audio/u10l2g1.ogg,Go straight and turn right.,female,af_heart|0.95|Go straight and turn right.,7523,2.131500,-26.9,-11.0,96fcb709057df215,$.units[9].lessons[1].steps[2].examples[0]
+u10l2g2,audio/u10l2g2.ogg,It is not far. You can walk.,male,am_michael|0.95|It is not far. You can walk.,9961,2.756500,-27.6,-8.0,a3e46c3473c3781b,$.units[9].lessons[1].steps[2].examples[1]
+u10l2g3,audio/u10l2g3.ogg,Stop at the corner.,female,af_heart|0.95|Stop at the corner.,5976,1.706500,-26.5,-9.3,6a0c183e1ff33a0a,$.units[9].lessons[1].steps[2].examples[2]
+u10l2d1,audio/u10l2d1.ogg,How do I get to the station?,female,af_heart|0.95|How do I get to the station?,7593,2.131500,-26.6,-10.2,e6381f0b2f28879d,$.units[9].lessons[1].steps[3].lines[0] ; $.exam.listening[118]
+u10l2d2,audio/u10l2d2.ogg,Go straight and turn left at the corner.,male,am_michael|0.95|Go straight and turn left at the corner.,11732,3.181500,-27.6,-10.2,8518b21c4f1a4c86,$.units[9].lessons[1].steps[3].lines[1] ; $.units[9].lessons[1].steps[4].questions[2] ; $.exam.listening[119]
+u10l2d3,audio/u10l2d3.ogg,Is it far?,female,af_heart|0.95|Is it far?,5300,1.606500,-26.3,-8.0,c644236151da6b7a,$.units[9].lessons[1].steps[3].lines[2] ; $.units[9].lessons[1].steps[5].questions[3] ; $.exam.listening[120]
+u10l2d4,audio/u10l2d4.ogg,"No, it is five minutes on foot.",male,"am_michael|0.95|No, it is five minutes on foot.",10521,2.906500,-28.1,-9.3,ac643b732ca2964a,$.units[9].lessons[1].steps[3].lines[3] ; $.exam.listening[121]
+u10l3w1,audio/u10l3w1.ogg,train,female,af_heart|0.95|train.,4633,1.481500,-27.4,-8.5,4cb5f1961a6a0631,$.units[9].lessons[2].steps[1].items[0]
+u10l3x1,audio/u10l3x1.ogg,The train is fast.,female,af_heart|0.95|The train is fast.,6276,1.831500,-26.5,-8.7,ffe4e2e223c38ff5,$.units[9].lessons[2].steps[1].items[0].example
+u10l3w2,audio/u10l3w2.ogg,taxi,female,af_heart|0.95|taxi.,4932,1.556500,-27.8,-8.6,73489f1ca33d3fa2,$.units[9].lessons[2].steps[1].items[1]
+u10l3x2,audio/u10l3x2.ogg,Let's take a taxi.,female,af_heart|0.95|Let's take a taxi.,7039,2.006500,-26.7,-8.5,5838d5d4204162cb,$.units[9].lessons[2].steps[1].items[1].example
+u10l3w3,audio/u10l3w3.ogg,airport,male,am_michael|0.95|airport.,5053,1.481500,-27.1,-7.6,02c78d27f6197fb3,$.units[9].lessons[2].steps[1].items[2]
+u10l3x3,audio/u10l3x3.ogg,The airport is far.,male,am_michael|0.95|The airport is far.,7684,2.181500,-27.4,-8.1,ca1f3c884317b5e0,$.units[9].lessons[2].steps[1].items[2].example
+u10l3w4,audio/u10l3w4.ogg,ticket,female,af_heart|0.95|ticket.,4759,1.506500,-27.7,-8.3,97fea6113d706686,$.units[9].lessons[2].steps[1].items[3]
+u10l3x4,audio/u10l3x4.ogg,I need a ticket.,female,af_heart|0.95|I need a ticket.,6033,1.781500,-26.1,-7.9,733e8ec675e75336,$.units[9].lessons[2].steps[1].items[3].example
+u10l3w5,audio/u10l3w5.ogg,map,female,af_heart|0.95|map.,4612,1.381500,-26.9,-10.9,934cc72664fb59f0,$.units[9].lessons[2].steps[1].items[4]
+u10l3x5,audio/u10l3x5.ogg,Look at the map.,female,af_heart|0.95|Look at the map.,5524,1.631500,-26.4,-8.9,53be423165032274,$.units[9].lessons[2].steps[1].items[4].example
+u10l3w6,audio/u10l3w6.ogg,fast,male,am_michael|0.95|fast.,4814,1.456500,-26.4,-5.0,0dcc03b8dfa351f9,$.units[9].lessons[2].steps[1].items[5]
+u10l3x6,audio/u10l3x6.ogg,This bus is not fast.,male,am_michael|0.95|This bus is not fast.,8686,2.456500,-27.0,-8.5,3d353a01163db040,$.units[9].lessons[2].steps[1].items[5].example
+u10l3w7,audio/u10l3w7.ogg,slow,female,af_heart|0.95|slow.,4453,1.431500,-27.7,-9.6,3b33055a0964f861,$.units[9].lessons[2].steps[1].items[6]
+u10l3x7,audio/u10l3x7.ogg,The old car is slow.,female,af_heart|0.95|The old car is slow.,6991,2.006500,-27.1,-8.9,b0562c984b8358af,$.units[9].lessons[2].steps[1].items[6].example
+u10l3w8,audio/u10l3w8.ogg,foot,female,af_heart|0.95|foot.,4228,1.356500,-27.3,-9.1,51c8de67592e46ab,$.units[9].lessons[2].steps[1].items[7]
+u10l3x8,audio/u10l3x8.ogg,I go to work on foot.,female,af_heart|0.95|I go to work on foot.,6792,1.931500,-27.1,-6.0,5d6449550463253c,$.units[9].lessons[2].steps[1].items[7].example
+u10l3g1,audio/u10l3g1.ogg,How do you go to work?,male,am_michael|0.95|How do you go to work?,7684,2.156500,-27.6,-7.5,1bed271b8338e3a9,$.units[9].lessons[2].steps[2].examples[0]
+u10l3g2,audio/u10l3g2.ogg,We go to the airport by taxi.,male,am_michael|0.95|We go to the airport by taxi.,10668,2.931500,-27.3,-7.9,93a67ae93a4608f3,$.units[9].lessons[2].steps[2].examples[1]
+u10l3g3,audio/u10l3g3.ogg,Where can I buy a ticket?,female,af_heart|0.95|Where can I buy a ticket?,7498,2.131500,-26.9,-9.5,f2208b9ff4506bbf,$.units[9].lessons[2].steps[2].examples[2]
+u10l3d1,audio/u10l3d1.ogg,How can I go to the airport?,male,am_michael|0.95|How can I go to the airport?,8819,2.456500,-27.6,-5.6,9432c5bc74c2c3f9,$.units[9].lessons[2].steps[3].lines[0] ; $.units[9].lessons[2].steps[5].questions[3] ; $.exam.listening[122]
+u10l3d2,audio/u10l3d2.ogg,You can go by train or by taxi.,male,am_michael|0.95|You can go by train or by taxi.,11007,3.031500,-27.9,-10.0,9b5e48eb15700af9,$.units[9].lessons[2].steps[3].lines[1] ; $.exam.listening[123]
+u10l3d3,audio/u10l3d3.ogg,Which is cheap?,male,am_michael|0.95|Which is cheap?,6279,1.831500,-26.4,-5.4,5a6b6fa2cfb6726f,$.units[9].lessons[2].steps[3].lines[2] ; $.exam.listening[124]
+u10l3d4,audio/u10l3d4.ogg,The train. The ticket is three dollars.,male,am_michael|0.95|The train. The ticket is three dollars.,12356,3.356500,-27.6,-8.2,c93e8b142a13a8af,$.units[9].lessons[2].steps[3].lines[3] ; $.units[9].lessons[2].steps[4].questions[2] ; $.exam.listening[125]
+u10s1,audio/u10s1.ogg,Omar is in a new part of the city.,female,af_heart|0.95|[Omar](/ˈOmˌɑɹ/) is in a new part of the city.,9736,2.731500,-26.4,-8.6,b3dbbd3b62412f6c,$.units[9].lessons[3].steps[0].sentences[0]
+u10s2,audio/u10s2.ogg,He can't find the library.,female,af_heart|0.95|He can't find the library.,7793,2.181500,-27.3,-9.2,6471d242da78ac25,$.units[9].lessons[3].steps[0].sentences[1]
+u10s3,audio/u10s3.ogg,His phone is off.,female,af_heart|0.95|His phone is off.,5967,1.756500,-26.3,-10.5,8f8168581507557d,$.units[9].lessons[3].steps[0].sentences[2]
+u10s4,audio/u10s4.ogg,He asks an old man.,female,af_heart|0.95|He asks an old man.,6939,1.981500,-27.1,-4.7,0ea720aeb3742b0c,$.units[9].lessons[3].steps[0].sentences[3]
+u10s5,audio/u10s5.ogg,"“Go straight and turn left,” the man says.",male,"am_michael|0.95|“Go straight and turn left,” the man says.",12183,3.306500,-27.5,-8.2,37742c99ad5207e4,$.units[9].lessons[3].steps[0].sentences[4]
+u10s6,audio/u10s6.ogg,“It is next to the mosque.”,female,af_heart|0.95|“It is next to the mosque.”,7081,2.006500,-26.5,-10.3,b31cb7850ddaaa27,$.units[9].lessons[3].steps[0].sentences[5]
+u10s7,audio/u10s7.ogg,Emma is waiting there.,female,af_heart|0.95|Emma is waiting there.,6721,1.956500,-26.9,-7.5,8dbd483dd3ff98e3,$.units[9].lessons[3].steps[0].sentences[6]
+u11l1w1,audio/u11l1w1.ogg,hobby,female,af_heart|0.95|hobby.,4438,1.406500,-27.4,-8.8,d582537ccbd5c93f,$.units[10].lessons[0].steps[1].items[0]
+u11l1x1,audio/u11l1x1.ogg,My hobby is reading.,female,af_heart|0.95|My hobby is reading.,6692,1.956500,-26.6,-9.5,7a0a066c338eafee,$.units[10].lessons[0].steps[1].items[0].example
+u11l1w2,audio/u11l1w2.ogg,reading,female,af_heart|0.95|reading.,4606,1.456500,-27.7,-9.9,adf528ec47c3646f,$.units[10].lessons[0].steps[1].items[1]
+u11l1x2,audio/u11l1x2.ogg,She likes reading.,female,af_heart|0.95|She likes reading.,6065,1.781500,-26.5,-6.9,5202be9a546746b6,$.units[10].lessons[0].steps[1].items[1].example
+u11l1w3,audio/u11l1w3.ogg,swimming,male,am_michael|0.95|swimming.,5054,1.506500,-26.4,-6.3,59df5eef9e089d59,$.units[10].lessons[0].steps[1].items[2]
+u11l1x3,audio/u11l1x3.ogg,Swimming is good for you.,male,am_michael|0.95|Swimming is good for you.,8534,2.406500,-27.3,-8.4,137f7584b5c2d43a,$.units[10].lessons[0].steps[1].items[2].example
+u11l1w4,audio/u11l1w4.ogg,cooking,female,af_heart|0.95|cooking.,4614,1.456500,-27.3,-6.8,0bf1aa803724d41f,$.units[10].lessons[0].steps[1].items[3]
+u11l1x4,audio/u11l1x4.ogg,He enjoys cooking.,female,af_heart|0.95|He enjoys cooking.,6784,1.981500,-26.2,-9.9,ca8943627ae0c01f,$.units[10].lessons[0].steps[1].items[3].example
+u11l1w5,audio/u11l1w5.ogg,drawing,female,af_heart|0.95|drawing.,4514,1.431500,-27.3,-9.0,20df50f2d1b65e83,$.units[10].lessons[0].steps[1].items[4]
+u11l1x5,audio/u11l1x5.ogg,I love drawing.,female,af_heart|0.95|I love drawing.,6032,1.781500,-27.1,-5.7,67cb1c48953f8ddd,$.units[10].lessons[0].steps[1].items[4].example
+u11l1w6,audio/u11l1w6.ogg,football,male,am_michael|0.95|football.,5377,1.581500,-26.4,-8.0,ffb7135b568e8fe6,$.units[10].lessons[0].steps[1].items[5]
+u11l1x6,audio/u11l1x6.ogg,We play football on Friday.,male,am_michael|0.95|We play football on Friday.,9695,2.681500,-28.2,-9.4,483a49c8975f7439,$.units[10].lessons[0].steps[1].items[5].example
+u11l1w7,audio/u11l1w7.ogg,enjoy,female,af_heart|0.95|enjoy.,4868,1.556500,-26.5,-10.9,ba0eac285697c4be,$.units[10].lessons[0].steps[1].items[6]
+u11l1x7,audio/u11l1x7.ogg,I enjoy walking.,female,af_heart|0.95|I enjoy walking.,6474,1.906500,-26.4,-8.0,788ea45e029e599d,$.units[10].lessons[0].steps[1].items[6].example
+u11l1w8,audio/u11l1w8.ogg,free time,male,am_michael|0.95|free time,5641,1.681500,-27.9,-9.3,88fd7b9a0cff98a0,$.units[10].lessons[0].steps[1].items[7]
+u11l1x8,audio/u11l1x8.ogg,What do you do in your free time?,male,am_michael|0.95|What do you do in your free time?,9954,2.756500,-27.6,-6.5,a732a9ab4b322e5a,$.units[10].lessons[0].steps[1].items[7].example
+u11l1g1,audio/u11l1g1.ogg,Do you like drawing?,male,am_michael|0.95|Do you like drawing?,6978,2.006500,-27.4,-7.7,f803c7dfe87a0a42,$.units[10].lessons[0].steps[2].examples[0]
+u11l1g2,audio/u11l1g2.ogg,My father doesn't like driving.,male,am_michael|0.95|My father doesn't like driving.,9958,2.756500,-27.9,-8.1,c1fe8d9cf4324f01,$.units[10].lessons[0].steps[2].examples[1]
+u11l1g3,audio/u11l1g3.ogg,I enjoy playing football.,female,af_heart|0.95|I enjoy playing football.,7447,2.131500,-26.7,-9.6,d0583ea0771d09b4,$.units[10].lessons[0].steps[2].examples[2]
+u11l1d1,audio/u11l1d1.ogg,What do you like doing in your free time?,male,am_michael|0.95|What do you like doing in your free time?,11138,2.956500,-27.9,-8.9,0c41f69580451b50,$.units[10].lessons[0].steps[3].lines[0] ; $.units[10].lessons[0].steps[5].questions[3] ; $.exam.listening[126]
+u11l1d2,audio/u11l1d2.ogg,I like playing football.,male,am_michael|0.95|I like playing football.,8272,2.306500,-27.7,-7.5,9f94fed6a3c5581b,$.units[10].lessons[0].steps[3].lines[1] ; $.units[10].lessons[0].steps[4].questions[2] ; $.exam.listening[127]
+u11l1d3,audio/u11l1d3.ogg,Do you like reading?,male,am_michael|0.95|Do you like reading?,6983,2.006500,-27.2,-5.3,371a9a3cea32bbe2,$.units[10].lessons[0].steps[3].lines[2] ; $.exam.listening[128]
+u11l1d4,audio/u11l1d4.ogg,Not really. I enjoy cooking.,male,am_michael|0.95|Not really. I enjoy cooking.,10306,2.831500,-27.3,-6.5,b4e1f73d366c9787,$.units[10].lessons[0].steps[3].lines[3] ; $.units[10].lessons[3].steps[2].questions[6] ; $.exam.listening[129]
+u11l2w1,audio/u11l2w1.ogg,tennis,female,af_heart|0.95|tennis.,4768,1.506500,-27.6,-8.0,be74906136e34ead,$.units[10].lessons[1].steps[1].items[0]
+u11l2x1,audio/u11l2x1.ogg,She plays tennis.,female,af_heart|0.95|She plays tennis.,6183,1.806500,-26.8,-9.8,1285b9ee67dec895,$.units[10].lessons[1].steps[1].items[0].example
+u11l2w2,audio/u11l2w2.ogg,guitar,female,af_heart|0.95|guitar.,4761,1.481500,-26.9,-8.1,2cfda2e5f50e770a,$.units[10].lessons[1].steps[1].items[1]
+u11l2x2,audio/u11l2x2.ogg,He can play the guitar.,female,af_heart|0.95|He can play the guitar.,7045,2.006500,-26.6,-11.1,162f63cd92d82c37,$.units[10].lessons[1].steps[1].items[1].example
+u11l2w3,audio/u11l2w3.ogg,sing,male,am_michael|0.95|sing.,4544,1.381500,-26.8,-7.2,de8fc508f6f4797f,$.units[10].lessons[1].steps[1].items[2]
+u11l2x3,audio/u11l2x3.ogg,The birds sing in the morning.,male,am_michael|0.95|The birds sing in the morning.,8522,2.381500,-27.1,-9.0,0f14c5f7918db5e6,$.units[10].lessons[1].steps[1].items[2].example
+u11l2w4,audio/u11l2w4.ogg,run,female,af_heart|0.95|run.,4229,1.356500,-27.2,-7.9,024f5f31ac0fce1b,$.units[10].lessons[1].steps[1].items[3]
+u11l2x4,audio/u11l2x4.ogg,I run in the park.,female,af_heart|0.95|I run in the park.,6282,1.806500,-26.5,-8.2,1b5256ace1bd549b,$.units[10].lessons[1].steps[1].items[3].example
+u11l2w5,audio/u11l2w5.ogg,team,female,af_heart|0.95|team.,4592,1.481500,-28.0,-10.8,8f49bac078c04516,$.units[10].lessons[1].steps[1].items[4]
+u11l2x5,audio/u11l2x5.ogg,Our team is good.,female,af_heart|0.95|Our team is good.,6246,1.831500,-26.3,-4.9,1a32dfdc906947f9,$.units[10].lessons[1].steps[1].items[4].example
+u11l2w6,audio/u11l2w6.ogg,game,male,am_michael|0.95|game.,4664,1.406500,-26.5,-7.5,e6c49e8826e4fae6,$.units[10].lessons[1].steps[1].items[5]
+u11l2x6,audio/u11l2x6.ogg,The game is on Saturday.,male,am_michael|0.95|The game is on Saturday.,9469,2.481500,-28.1,-11.3,7791ef0a1406ade2,$.units[10].lessons[1].steps[1].items[5].example
+u11l2w7,audio/u11l2w7.ogg,join,male,am_michael|0.95|join.,4431,1.356500,-26.2,-8.1,70bd14a36d41822d,$.units[10].lessons[1].steps[1].items[6]
+u11l2x7,audio/u11l2x7.ogg,Do you want to join us?,male,am_michael|0.95|Do you want to join us?,7865,2.231500,-27.6,-7.7,58e3bef5e9ee99a5,$.units[10].lessons[1].steps[1].items[6].example
+u11l2w8,audio/u11l2w8.ogg,together,female,af_heart|0.95|together.,4720,1.456500,-26.9,-9.5,121bafefc49b17d0,$.units[10].lessons[1].steps[1].items[7]
+u11l2x8,audio/u11l2x8.ogg,Let's play together.,female,af_heart|0.95|Let's play together.,6388,1.856500,-26.5,-8.3,678476a139293158,$.units[10].lessons[1].steps[1].items[7].example
+u11l2g1,audio/u11l2g1.ogg,Let's run in the park.,female,af_heart|0.95|Let's run in the park.,6496,1.856500,-26.3,-10.6,f09ada4e3697c839,$.units[10].lessons[1].steps[2].examples[0]
+u11l2g2,audio/u11l2g2.ogg,I want to sing.,male,am_michael|0.95|I want to sing.,6492,1.881500,-27.0,-5.6,9ba8e739bac2735d,$.units[10].lessons[1].steps[2].examples[1]
+u11l2g3,audio/u11l2g3.ogg,Do you want to watch the game?,male,am_michael|0.95|Do you want to watch the game?,8425,2.381500,-27.4,-7.7,d13eef1c9e2d8007,$.units[10].lessons[1].steps[2].examples[2]
+u11l2d1,audio/u11l2d1.ogg,We have a game on Saturday.,male,am_michael|0.95|We have a game on Saturday.,9473,2.631500,-28.2,-7.4,a01de5353781bc24,$.units[10].lessons[1].steps[3].lines[0] ; $.exam.listening[130]
+u11l2d2,audio/u11l2d2.ogg,Great. Who is in your team?,male,am_michael|0.95|Great. Who is in your team?,8702,2.456500,-26.5,-4.2,e71dfee24d429e5c,$.units[10].lessons[1].steps[3].lines[1] ; $.exam.listening[131]
+u11l2d3,audio/u11l2d3.ogg,Jack and Omar. Do you want to join?,male,am_michael|0.95|Jack and [Omar](/ˈOmˌɑɹ/). Do you want to join?,10557,2.881500,-27.8,-8.1,9fc66595319550e8,$.units[10].lessons[1].steps[3].lines[2] ; $.units[10].lessons[1].steps[5].questions[3] ; $.exam.listening[132]
+u11l2d4,audio/u11l2d4.ogg,Yes! Let's play together.,male,am_michael|0.95|Yes! Let's play together.,8877,2.481500,-27.0,-5.7,b87b826a082bcd33,$.units[10].lessons[1].steps[3].lines[3] ; $.units[10].lessons[1].steps[4].questions[2] ; $.exam.listening[133]
+u11l3w1,audio/u11l3w1.ogg,well,female,af_heart|0.95|well.,4531,1.356500,-27.3,-8.2,9fea95b43ccb3af7,$.units[10].lessons[2].steps[1].items[0]
+u11l3x1,audio/u11l3x1.ogg,She sings very well.,female,af_heart|0.95|She sings very well.,6697,1.956500,-27.2,-9.8,19e6420ed99e4ad9,$.units[10].lessons[2].steps[1].items[0].example
+u11l3w2,audio/u11l3w2.ogg,good at,female,af_heart|0.95|good at,4517,1.381500,-27.1,-10.5,d5d341ce49101af3,$.units[10].lessons[2].steps[1].items[1]
+u11l3x2,audio/u11l3x2.ogg,He is good at tennis.,female,af_heart|0.95|He is good at tennis.,6526,1.881500,-26.6,-10.6,d32fc57243d57369,$.units[10].lessons[2].steps[1].items[1].example
+u11l3w3,audio/u11l3w3.ogg,learn,male,am_michael|0.95|learn.,4753,1.431500,-27.0,-6.6,8ec541720a3ab93e,$.units[10].lessons[2].steps[1].items[2]
+u11l3x3,audio/u11l3x3.ogg,I want to learn English.,male,am_michael|0.95|I want to learn English.,8273,2.306500,-27.7,-6.8,7e67da1585758a14,$.units[10].lessons[2].steps[1].items[2].example
+u11l3w4,audio/u11l3w4.ogg,practice,female,af_heart|0.95|practice.,5269,1.631500,-27.1,-8.8,a07090ee180a3e63,$.units[10].lessons[2].steps[1].items[3]
+u11l3x4,audio/u11l3x4.ogg,We practice every day.,female,af_heart|0.95|We practice every day.,7492,2.106500,-26.8,-6.5,92ac9042ec9bcee1,$.units[10].lessons[2].steps[1].items[3].example
+u11l3w5,audio/u11l3w5.ogg,paint,female,af_heart|0.95|paint.,4447,1.431500,-28.0,-10.4,06b22d2ab6ab21bd,$.units[10].lessons[2].steps[1].items[4]
+u11l3x5,audio/u11l3x5.ogg,My sister can paint.,female,af_heart|0.95|My sister can paint.,6892,1.981500,-26.9,-7.3,2bd257e66c6c9dd0,$.units[10].lessons[2].steps[1].items[4].example
+u11l3w6,audio/u11l3w6.ogg,camera,male,am_michael|0.95|camera.,5033,1.506500,-27.9,-9.8,c5dc3c90fc000c7d,$.units[10].lessons[2].steps[1].items[5]
+u11l3x6,audio/u11l3x6.ogg,This camera is new.,male,am_michael|0.95|This camera is new.,7870,2.231500,-27.2,-7.1,feafd152d454eebc,$.units[10].lessons[2].steps[1].items[5].example
+u11l3w7,audio/u11l3w7.ogg,movie,female,af_heart|0.95|movie.,4447,1.431500,-26.8,-10.4,19b6e10bb4129742,$.units[10].lessons[2].steps[1].items[6]
+u11l3x7,audio/u11l3x7.ogg,Let's watch a movie.,female,af_heart|0.95|Let's watch a movie.,6659,1.931500,-26.4,-9.6,e45f547441204be6,$.units[10].lessons[2].steps[1].items[6].example
+u11l3w8,audio/u11l3w8.ogg,music,female,af_heart|0.95|music.,4817,1.506500,-26.2,-10.1,26c8983fbd7da83c,$.units[10].lessons[2].steps[1].items[7]
+u11l3x8,audio/u11l3x8.ogg,He listens to music.,female,af_heart|0.95|He listens to music.,6819,1.956500,-26.6,-11.1,c3a26a637322b9b1,$.units[10].lessons[2].steps[1].items[7].example
+u11l3g1,audio/u11l3g1.ogg,Can you play tennis well?,male,am_michael|0.95|Can you play tennis well?,8750,2.456500,-27.8,-9.3,8c2cda4777f9fc55,$.units[10].lessons[2].steps[2].examples[0]
+u11l3g2,audio/u11l3g2.ogg,I am not good at singing.,male,am_michael|0.95|I am not good at singing.,8502,2.381500,-27.6,-6.6,682a148bc34b061f,$.units[10].lessons[2].steps[2].examples[1]
+u11l3g3,audio/u11l3g3.ogg,You are very good!,male,am_michael|0.95|You are very good!,7432,2.131500,-27.9,-9.1,8ad0160d54e21232,$.units[10].lessons[2].steps[2].examples[2]
+u11l3d1,audio/u11l3d1.ogg,You paint very well!,male,am_michael|0.95|You paint very well!,7707,2.181500,-28.0,-9.8,9ef3829c8f284661,$.units[10].lessons[2].steps[3].lines[0] ; $.units[10].lessons[2].steps[4].questions[2] ; $.exam.listening[134]
+u11l3d2,audio/u11l3d2.ogg,Thank you. I practice every week.,male,am_michael|0.95|Thank you. I practice every week.,10752,2.931500,-27.9,-7.0,373c3dea33fee743,$.units[10].lessons[2].steps[3].lines[1] ; $.units[10].lessons[2].steps[5].questions[3] ; $.exam.listening[135]
+u11l3d3,audio/u11l3d3.ogg,I am not good at painting.,male,am_michael|0.95|I am not good at painting.,9194,2.506500,-27.6,-5.8,5342d7383cc75fbf,$.units[10].lessons[2].steps[3].lines[2] ; $.exam.listening[136]
+u11l3d4,audio/u11l3d4.ogg,You can learn. Let's practice together.,male,am_michael|0.95|You can learn. Let's practice together.,11631,3.156500,-27.6,-10.0,24fe1a2e8c87f2d8,$.units[10].lessons[2].steps[3].lines[3] ; $.exam.listening[137]
+u11s1,audio/u11s1.ogg,On Saturday Omar plays football with Adam and Jack.,female,af_heart|0.95|On Saturday [Omar](/ˈOmˌɑɹ/) plays football with Adam and Jack.,13094,3.556500,-26.8,-9.7,da3d5d8f1ac7dd08,$.units[10].lessons[3].steps[0].sentences[0]
+u11s2,audio/u11s2.ogg,The other team is very good.,female,af_heart|0.95|The other team is very good.,8301,2.331500,-27.0,-5.3,7903b0ee7f324e1e,$.units[10].lessons[3].steps[0].sentences[1]
+u11s3,audio/u11s3.ogg,Emma and Lina are watching.,female,af_heart|0.95|Emma and [Lina](/lˈinə/) are watching.,7752,2.181500,-27.2,-11.9,589981c07bcf1f0b,$.units[10].lessons[3].steps[0].sentences[2]
+u11s4,audio/u11s4.ogg,"At the end, the score is one to one.",female,"af_heart|0.95|At the end, the score is one to one.",9595,2.656500,-26.9,-4.1,020c76109efc7abb,$.units[10].lessons[3].steps[0].sentences[3]
+u11s5,audio/u11s5.ogg,Then Omar runs fast and kicks the ball.,female,af_heart|0.95|Then [Omar](/ˈOmˌɑɹ/) runs fast and kicks the ball.,10845,2.981500,-26.3,-10.3,b743b08c8cc938f4,$.units[10].lessons[3].steps[0].sentences[4]
+u11s6,audio/u11s6.ogg,“Goal!”,male,am_michael|0.95|“Goal!”,4958,1.481500,-26.3,-8.0,953fd932641d3ca3,$.units[10].lessons[3].steps[0].sentences[5]
+u11s7,audio/u11s7.ogg,Everyone shouts his name.,female,af_heart|0.95|Everyone shouts his name.,7568,2.156500,-27.2,-7.4,901aca6230a49f97,$.units[10].lessons[3].steps[0].sentences[6]
+u12l1w1,audio/u12l1w1.ogg,yesterday,female,af_heart|0.95|yesterday.,5442,1.656500,-26.7,-7.8,2372eafaf7c3baa9,$.units[11].lessons[0].steps[1].items[0]
+u12l1x1,audio/u12l1x1.ogg,I was busy yesterday.,female,af_heart|0.95|I was busy yesterday.,7703,2.181500,-27.0,-7.7,d3953493b84a1470,$.units[11].lessons[0].steps[1].items[0].example
+u12l1w2,audio/u12l1w2.ogg,was,female,af_heart|0.95|was.,4428,1.431500,-27.5,-11.0,a0316dddb119880b,$.units[11].lessons[0].steps[1].items[1]
+u12l1x2,audio/u12l1x2.ogg,He was at home.,female,af_heart|0.95|He was at home.,5799,1.731500,-26.6,-9.0,0aaf88c8eb5f526c,$.units[11].lessons[0].steps[1].items[1].example
+u12l1w3,audio/u12l1w3.ogg,were,male,am_michael|0.95|were.,4068,1.231500,-26.3,-8.8,c335fb2aa3632696,$.units[11].lessons[0].steps[1].items[2]
+u12l1x3,audio/u12l1x3.ogg,They were happy.,male,am_michael|0.95|They were happy.,6391,1.856500,-27.8,-9.7,1acc1e113665a4a2,$.units[11].lessons[0].steps[1].items[2].example
+u12l1w4,audio/u12l1w4.ogg,last,female,af_heart|0.95|last.,4716,1.481500,-27.2,-11.9,2a50e3d1f52fb698,$.units[11].lessons[0].steps[1].items[3]
+u12l1x4,audio/u12l1x4.ogg,Last week was long.,female,af_heart|0.95|Last week was long.,6685,1.931500,-27.0,-10.2,2a2b690f5d751237,$.units[11].lessons[0].steps[1].items[3].example
+u12l1w5,audio/u12l1w5.ogg,ago,male,am_michael|0.95|ago.,4727,1.431500,-27.0,-8.8,b5f016d1214c1e82,$.units[11].lessons[0].steps[1].items[4]
+u12l1x5,audio/u12l1x5.ogg,I was there two days ago.,male,am_michael|0.95|I was there two days ago.,9244,2.481500,-28.0,-5.5,b8f7716c4d4d7210,$.units[11].lessons[0].steps[1].items[4].example
+u12l1w6,audio/u12l1w6.ogg,tired,male,am_michael|0.95|tired.,4924,1.481500,-28.2,-7.8,7fb7ab19ec675145,$.units[11].lessons[0].steps[1].items[5]
+u12l1x6,audio/u12l1x6.ogg,She was very tired.,male,am_michael|0.95|She was very tired.,7723,2.206500,-27.7,-8.3,4096e62a9cdb26aa,$.units[11].lessons[0].steps[1].items[5].example
+u12l1w7,audio/u12l1w7.ogg,happy,male,am_michael|0.95|happy.,4668,1.406500,-27.5,-7.9,88f29cacc0757652,$.units[11].lessons[0].steps[1].items[6]
+u12l1x7,audio/u12l1x7.ogg,We were happy to see you.,male,am_michael|0.95|We were happy to see you.,7818,2.181500,-27.6,-7.5,38c49c97e197cc5a,$.units[11].lessons[0].steps[1].items[6].example
+u12l1w8,audio/u12l1w8.ogg,sick,female,af_heart|0.95|sick.,4439,1.406500,-27.6,-8.2,a23a9173bff9487b,$.units[11].lessons[0].steps[1].items[7]
+u12l1x8,audio/u12l1x8.ogg,My son was sick.,female,af_heart|0.95|My son was sick.,6178,1.831500,-26.4,-10.3,fc4f2f13e23daac2,$.units[11].lessons[0].steps[1].items[7].example
+u12l1g1,audio/u12l1g1.ogg,Where were you last night?,male,am_michael|0.95|Where were you last night?,7881,2.231500,-27.2,-8.0,eadceb2ead1739a1,$.units[11].lessons[0].steps[2].examples[0]
+u12l1g2,audio/u12l1g2.ogg,The test was easy.,male,am_michael|0.95|The test was easy.,7780,2.206500,-27.0,-7.2,5c165d06a4c41e63,$.units[11].lessons[0].steps[2].examples[1]
+u12l1g3,audio/u12l1g3.ogg,We were at the park two hours ago.,male,am_michael|0.95|We were at the park two hours ago.,10006,2.731500,-28.0,-7.8,34ad5455184b862f,$.units[11].lessons[0].steps[2].examples[2]
+u12l1d1,audio/u12l1d1.ogg,Where were you yesterday?,male,am_michael|0.95|Where were you yesterday?,8882,2.481500,-27.7,-9.0,20a3b45638a33bbd,$.units[11].lessons[0].steps[3].lines[0] ; $.exam.listening[138]
+u12l1d2,audio/u12l1d2.ogg,I was at home. I was sick.,male,am_michael|0.95|I was at home. I was sick.,8716,2.456500,-27.8,-7.1,272f7228757b9812,$.units[11].lessons[0].steps[3].lines[1] ; $.exam.listening[139]
+u12l1d3,audio/u12l1d3.ogg,Are you OK now?,male,am_michael|0.95|Are you OK now?,7331,2.081500,-27.2,-7.4,ad0776ea30d87d04,$.units[11].lessons[0].steps[3].lines[2] ; $.units[11].lessons[0].steps[5].questions[3] ; $.units[11].lessons[3].steps[2].questions[6] ; $.exam.listening[140]
+u12l1d4,audio/u12l1d4.ogg,"Yes, thanks. I was just tired.",male,"am_michael|0.95|Yes, thanks. I was just tired.",9933,2.756500,-27.6,-6.1,7c540a6ff4b60277,$.units[11].lessons[0].steps[3].lines[3] ; $.units[11].lessons[0].steps[4].questions[2] ; $.exam.listening[141]
+u12l2w1,audio/u12l2w1.ogg,party,female,af_heart|0.95|party.,4481,1.431500,-26.8,-6.5,4c165f74c4b43131,$.units[11].lessons[1].steps[1].items[0]
+u12l2x1,audio/u12l2x1.ogg,The party was fun.,female,af_heart|0.95|The party was fun.,6466,1.881500,-26.6,-7.6,69b30e9f1b3c3872,$.units[11].lessons[1].steps[1].items[0].example
+u12l2w2,audio/u12l2w2.ogg,fun,female,af_heart|0.95|fun.,4296,1.381500,-26.8,-6.5,21c258cc2cc970a6,$.units[11].lessons[1].steps[1].items[1]
+u12l2x2,audio/u12l2x2.ogg,Was it fun?,female,af_heart|0.95|Was it fun?,5620,1.681500,-26.7,-8.5,a9a6a54f28f67730,$.units[11].lessons[1].steps[1].items[1].example
+u12l2w3,audio/u12l2w3.ogg,boring,male,am_michael|0.95|boring.,5021,1.506500,-25.8,-6.5,5c700ef8a4c65388,$.units[11].lessons[1].steps[1].items[2]
+u12l2x3,audio/u12l2x3.ogg,The movie wasn't boring.,male,am_michael|0.95|The movie wasn't boring.,9174,2.456500,-27.4,-8.4,cf0aa6ce7e5861dc,$.units[11].lessons[1].steps[1].items[2].example
+u12l2w4,audio/u12l2w4.ogg,easy,female,af_heart|0.95|easy.,4613,1.481500,-28.1,-10.1,102c5077ce8639c2,$.units[11].lessons[1].steps[1].items[3]
+u12l2x4,audio/u12l2x4.ogg,The lesson was easy.,female,af_heart|0.95|The lesson was easy.,6787,1.981500,-26.4,-6.1,8e5544b34607aee1,$.units[11].lessons[1].steps[1].items[3].example
+u12l2w5,audio/u12l2w5.ogg,difficult,female,af_heart|0.95|difficult.,5248,1.581500,-27.0,-8.2,9bca400c1e08637c,$.units[11].lessons[1].steps[1].items[4]
+u12l2x5,audio/u12l2x5.ogg,The test wasn't difficult.,female,af_heart|0.95|The test wasn't difficult.,7436,2.081500,-27.3,-9.8,bf18caa9a05cdf62,$.units[11].lessons[1].steps[1].items[4].example
+u12l2w6,audio/u12l2w6.ogg,trip,male,am_michael|0.95|trip.,4385,1.331500,-26.0,-7.3,a156e5d727a62a7c,$.units[11].lessons[1].steps[1].items[5]
+u12l2x6,audio/u12l2x6.ogg,How was your trip?,male,am_michael|0.95|How was your trip?,7063,2.031500,-27.3,-7.1,d0d8a3db72ee91de,$.units[11].lessons[1].steps[1].items[5].example
+u12l2w7,audio/u12l2w7.ogg,born,female,af_heart|0.95|born.,4513,1.431500,-26.7,-7.5,ecd4577d4d7e1302,$.units[11].lessons[1].steps[1].items[6]
+u12l2x7,audio/u12l2x7.ogg,I was born in Jeddah.,female,af_heart|0.95|I was born in [Jeddah](/ʤˈɛdə/).,6601,1.906500,-26.9,-7.0,423f2cc2bd4ad022,$.units[11].lessons[1].steps[1].items[6].example
+u12l2w8,audio/u12l2w8.ogg,there,male,am_michael|0.95|there.,4381,1.331500,-26.4,-8.1,e6c0a7b22ed1997c,$.units[11].lessons[1].steps[1].items[7]
+u12l2x8,audio/u12l2x8.ogg,Were you there?,male,am_michael|0.95|Were you there?,6210,1.806500,-26.9,-7.8,a48a1553b2c30960,$.units[11].lessons[1].steps[1].items[7].example
+u12l2g1,audio/u12l2g1.ogg,How was the party?,female,af_heart|0.95|How was the party?,6316,1.856500,-26.5,-10.7,055751b03e112750,$.units[11].lessons[1].steps[2].examples[0]
+u12l2g2,audio/u12l2g2.ogg,I wasn't born in Riyadh.,male,am_michael|0.95|I wasn't born in [Riyadh](/ɹijˈɑd/).,9444,2.631500,-27.9,-10.6,1ee956f22b6e638f,$.units[11].lessons[1].steps[2].examples[1]
+u12l2g3,audio/u12l2g3.ogg,Were your friends there?,female,af_heart|0.95|Were your friends there?,6267,1.806500,-26.3,-9.0,7feef5e04be2fcc5,$.units[11].lessons[1].steps[2].examples[2]
+u12l2d1,audio/u12l2d1.ogg,How was your trip?,female,af_heart|0.95|How was your trip?,6125,1.806500,-26.4,-9.8,25017a46cca38131,$.units[11].lessons[1].steps[3].lines[0] ; $.units[11].lessons[1].steps[5].questions[3] ; $.exam.listening[142]
+u12l2d2,audio/u12l2d2.ogg,It was great. It wasn't expensive.,male,am_michael|0.95|It was great. It wasn't expensive.,11248,3.056500,-27.0,-6.4,90244c9a7d2e4078,$.units[11].lessons[1].steps[3].lines[1] ; $.units[11].lessons[1].steps[4].questions[2] ; $.exam.listening[143]
+u12l2d3,audio/u12l2d3.ogg,Was the weather good?,female,af_heart|0.95|Was the weather good?,6710,1.931500,-26.8,-10.2,245541bdeea3dc80,$.units[11].lessons[1].steps[3].lines[2] ; $.exam.listening[144]
+u12l2d4,audio/u12l2d4.ogg,"Yes, it was sunny every day.",male,"am_michael|0.95|Yes, it was sunny every day.",9790,2.706500,-27.2,-5.1,a9feca56fcc13b34,$.units[11].lessons[1].steps[3].lines[3] ; $.exam.listening[145]
+u12l3w1,audio/u12l3w1.ogg,went,female,af_heart|0.95|went.,4380,1.381500,-26.6,-7.0,3015d452918820e3,$.units[11].lessons[2].steps[1].items[0]
+u12l3x1,audio/u12l3x1.ogg,I went to the beach.,female,af_heart|0.95|I went to the beach.,5999,1.756500,-26.5,-7.6,19b756067b76c73d,$.units[11].lessons[2].steps[1].items[0].example
+u12l3w2,audio/u12l3w2.ogg,saw,female,af_heart|0.95|saw.,4143,1.356500,-27.9,-9.7,c254b1408ec3d272,$.units[11].lessons[2].steps[1].items[1]
+u12l3x2,audio/u12l3x2.ogg,We saw a good movie.,female,af_heart|0.95|We saw a good movie.,6546,1.906500,-26.4,-10.6,3a02e3e6bc6158cd,$.units[11].lessons[2].steps[1].items[1].example
+u12l3w3,audio/u12l3w3.ogg,ate,male,am_michael|0.95|ate.,4198,1.281500,-26.2,-7.9,fd67746f35ceb6fd,$.units[11].lessons[2].steps[1].items[2]
+u12l3x3,audio/u12l3x3.ogg,He ate two sandwiches.,male,am_michael|0.95|He ate two sandwiches.,8552,2.406500,-27.8,-9.1,c1016378778909db,$.units[11].lessons[2].steps[1].items[2].example
+u12l3w4,audio/u12l3w4.ogg,had,female,af_heart|0.95|had.,3976,1.281500,-28.3,-11.9,1baf82eba5e69a4f,$.units[11].lessons[2].steps[1].items[3]
+u12l3x4,audio/u12l3x4.ogg,I had a great day.,female,af_heart|0.95|I had a great day.,6358,1.856500,-27.3,-9.9,2b300b515b10d679,$.units[11].lessons[2].steps[1].items[3].example
+u12l3w5,audio/u12l3w5.ogg,visited,female,af_heart|0.95|visited.,5212,1.606500,-27.0,-9.0,8b2448fe6630c5c1,$.units[11].lessons[2].steps[1].items[4]
+u12l3x5,audio/u12l3x5.ogg,She visited her family.,female,af_heart|0.95|She visited her family.,7329,2.081500,-26.7,-9.1,cff769b78b1b4d4c,$.units[11].lessons[2].steps[1].items[4].example
+u12l3w6,audio/u12l3w6.ogg,played,male,am_michael|0.95|played.,4694,1.431500,-26.5,-7.4,3ad109431d5e759a,$.units[11].lessons[2].steps[1].items[5]
+u12l3x6,audio/u12l3x6.ogg,They played in the park.,male,am_michael|0.95|They played in the park.,7800,2.206500,-27.2,-6.2,d6d99c3e3126ce1d,$.units[11].lessons[2].steps[1].items[5].example
+u12l3w7,audio/u12l3w7.ogg,called,female,af_heart|0.95|called.,4460,1.431500,-27.6,-11.3,7399c15d8c74e92f,$.units[11].lessons[2].steps[1].items[6]
+u12l3x7,audio/u12l3x7.ogg,My mother called me.,female,af_heart|0.95|My mother called me.,6387,1.856500,-26.4,-11.6,729ab085c55c680c,$.units[11].lessons[2].steps[1].items[6].example
+u12l3w8,audio/u12l3w8.ogg,did,male,am_michael|0.95|did.,4273,1.306500,-27.3,-10.0,22d7eb2d7a6ac568,$.units[11].lessons[2].steps[1].items[7]
+u12l3x8,audio/u12l3x8.ogg,What did you do?,male,am_michael|0.95|What did you do?,6705,1.906500,-26.0,-2.7,90e0c33e8e1a25ce,$.units[11].lessons[2].steps[1].items[7].example
+u12l3g1,audio/u12l3g1.ogg,What did you eat yesterday?,male,am_michael|0.95|What did you eat yesterday?,9196,2.531500,-26.9,-4.0,5d3df0110ede5a51,$.units[11].lessons[2].steps[2].examples[0]
+u12l3g2,audio/u12l3g2.ogg,I visited my grandmother last week.,male,am_michael|0.95|I visited my grandmother last week.,11719,3.181500,-27.9,-4.9,7a074eef2419030b,$.units[11].lessons[2].steps[2].examples[1]
+u12l3g3,audio/u12l3g3.ogg,She didn't call me.,female,af_heart|0.95|She didn't call me.,5729,1.656500,-27.0,-10.7,2b162fb61fe02134,$.units[11].lessons[2].steps[2].examples[2]
+u12l3d1,audio/u12l3d1.ogg,What did you do on the weekend?,male,am_michael|0.95|What did you do on the weekend?,10201,2.756500,-27.1,-2.7,442edece1317d5e5,$.units[11].lessons[2].steps[3].lines[0] ; $.units[11].lessons[2].steps[5].questions[3] ; $.exam.listening[146]
+u12l3d2,audio/u12l3d2.ogg,I went to the park with Adam.,male,am_michael|0.95|I went to the park with Adam.,8884,2.456500,-28.1,-9.8,0efb736ddbb8a87b,$.units[11].lessons[2].steps[3].lines[1] ; $.exam.listening[147]
+u12l3d3,audio/u12l3d3.ogg,Did you play football?,male,am_michael|0.95|Did you play football?,7772,2.206500,-27.7,-9.2,80bab2d5095e26da,$.units[11].lessons[2].steps[3].lines[2] ; $.exam.listening[148]
+u12l3d4,audio/u12l3d4.ogg,"Yes, and then we ate pizza.",male,"am_michael|0.95|Yes, and then we ate pizza.",9173,2.556500,-26.5,-3.9,a4533c1d2902f288,$.units[11].lessons[2].steps[3].lines[3] ; $.units[11].lessons[2].steps[4].questions[2] ; $.exam.listening[149]
+u12s1,audio/u12s1.ogg,Yesterday was Omar's last day of class.,female,af_heart|0.95|Yesterday was [Omar](/ˈOmˌɑɹ/)'s last day of class.,11441,3.131500,-26.8,-8.7,6803cf85fa135dff,$.units[11].lessons[3].steps[0].sentences[0]
+u12s2,audio/u12s2.ogg,Emma gave him a book.,female,af_heart|0.95|Emma gave him a book.,6496,1.856500,-26.8,-9.7,fd7642f5c6aa4cb1,$.units[11].lessons[3].steps[0].sentences[1]
+u12s3,audio/u12s3.ogg,He remembered his first week in Boston.,female,af_heart|0.95|He remembered his first week in Boston.,9850,2.706500,-26.3,-11.0,83e04c14ddaf0273,$.units[11].lessons[3].steps[0].sentences[2]
+u12s4,audio/u12s4.ogg,Then everything was new and difficult.,female,af_heart|0.95|Then everything was new and difficult.,10140,2.806500,-26.7,-4.2,759bfbc693c4d6a9,$.units[11].lessons[3].steps[0].sentences[3]
+u12s5,audio/u12s5.ogg,"Now he has friends, a job and a home.",female,"af_heart|0.95|Now he has friends, a job and a home.",11212,3.106500,-27.1,-9.7,73ddc13c1f277a5d,$.units[11].lessons[3].steps[0].sentences[4]
+u12s6,audio/u12s6.ogg,"“You were very quiet,” Emma says.",male,"am_michael|0.95|“You were very quiet,” Emma says.",10596,2.906500,-27.5,-7.5,e3adccd665178996,$.units[11].lessons[3].steps[0].sentences[5]
+u12s7,audio/u12s7.ogg,“Now I am ready for the next level.”,male,am_michael|0.95|“Now I am ready for the next level.”,11376,3.081500,-28.1,-9.1,dbff85bd99be82ef,$.units[11].lessons[3].steps[0].sentences[6]
+exam_sp1,audio/exam_sp1.ogg,Hello! My name is Omar. Nice to meet you.,male,am_michael|0.95|Hello! My name is [Omar](/ˈOmˌɑɹ/). Nice to meet you.,13680,3.681500,-27.6,-8.3,7408608b63c701f0,$.exam.speaking[0]
+exam_sp2,audio/exam_sp2.ogg,I usually wake up at six.,female,af_heart|0.95|I usually wake up at six.,7976,2.231500,-26.7,-7.5,a92d8fef9cbb2f80,$.exam.speaking[1]
+exam_sp3,audio/exam_sp3.ogg,"Excuse me, how much is this jacket?",female,"af_heart|0.95|Excuse me, how much is this jacket?",10469,2.906500,-26.4,-7.6,026ad80b56c99213,$.exam.speaking[2]
