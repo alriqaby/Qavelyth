@@ -30,6 +30,9 @@ class ReportShots {
 
     @Test fun pictureEveryPart() {
         if (Build.VERSION.SDK_INT < 29) return
+        // A slow emulator launcher puts a "not responding" box over the app.
+        shell("settings put global hide_error_dialogs 1")
+        shell("am force-stop com.google.android.apps.nexuslauncher")
         reset()
         save("a1u1l1", Progress(completed = true, bestScore = 80))
         save("a1u1l2", Progress(step = 2))
@@ -136,7 +139,7 @@ class ReportShots {
 
     /** One failed picture must not lose the others. */
     private fun section(name: String, block: () -> Unit) {
-        runCatching(block).onFailure {
+        runCatching { home(); block() }.onFailure {
             Log.e("ReportShots", "section $name failed", it)
             println("ReportShots: section $name failed: ${it.message}")
             shot("failed_$name")
