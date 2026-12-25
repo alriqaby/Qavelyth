@@ -21,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import org.json.JSONObject
 
@@ -46,7 +47,8 @@ private fun Choice(
             text,
             Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
             textAlign = TextAlign.Center,
-            style = MaterialTheme.typography.titleMedium,
+            // English options keep their full stop at the end inside the right-to-left screen.
+            style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Content),
         )
     }
 }

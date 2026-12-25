@@ -42,6 +42,8 @@ class ReportShots {
             pages("units", 3)
             tag("unit_1")
             shot("lessons")
+            home()
+            shot("home_progress")
         }
         val types = listOf("intro", "words", "grammar", "dialogue", "practice", "quiz", "summary")
         types.forEachIndexed { step, type ->
@@ -165,7 +167,7 @@ class ReportShots {
     private fun openLesson(unit: Int, lesson: String) {
         tag("level_A1")
         tag("unit_$unit")
-        tag(lesson)
+        tag("lesson_$lesson")
     }
 
     private fun home() {
