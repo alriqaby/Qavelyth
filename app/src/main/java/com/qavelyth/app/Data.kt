@@ -52,6 +52,15 @@ class ProgressStore(context: Context) : SQLiteOpenHelper(context, "progress.db",
             else Progress(it.getInt(0), it.getInt(1) == 1, if (it.isNull(2)) null else it.getInt(2))
         }
 
+    fun all(): Map<String, Progress> =
+        readableDatabase.rawQuery("SELECT lesson_id, step, completed, best_score FROM lesson_progress", null).use {
+            buildMap {
+                while (it.moveToNext()) {
+                    put(it.getString(0), Progress(it.getInt(1), it.getInt(2) == 1, if (it.isNull(3)) null else it.getInt(3)))
+                }
+            }
+        }
+
     fun save(lessonId: String, progress: Progress) {
         val values = ContentValues().apply {
             put("lesson_id", lessonId)

@@ -65,6 +65,8 @@ class ReportShots {
                 home()
             }
         }
+        fun completeLessons(ids: List<String>) = ids.forEach { save(it, Progress(completed = true, bestScore = 80)) }
+        completeLessons(unit1.take(4).map { it.id })
         section("story") {
             save("a1u1l5", Progress())
             openLesson(1, "a1u1l5")
@@ -101,10 +103,11 @@ class ReportShots {
     }
 
     private fun exam() {
+        level.units.flatMap { it.lessons }.forEach { save(it.id, Progress(completed = true, bestScore = 80)) }
         val store = examStore(context)
         fun state(answers: String?, finished: Boolean = false) {
             val edit = store.edit().clear()
-            if (answers != null) edit.putLong("seed", 7).putString("answers", answers).putBoolean("finished", finished)
+            if (answers != null) edit.putInt("bank", level.exam.toString().hashCode()).putLong("seed", 7).putString("answers", answers).putBoolean("finished", finished)
             edit.commit()
         }
         fun open() {

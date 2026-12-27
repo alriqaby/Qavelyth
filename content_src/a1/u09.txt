@@ -65,7 +65,7 @@ goals: تطلب شيئاً في متجر; تستخدم Can I; تقبل أو تر
 w shop|متجر|اسم|The shop opens at nine.|يفتح المتجر التاسعة.
 w buy|يشتري|فعل|I want to buy a phone.|أريد شراء هاتف.
 w sell|يبيع|فعل|They sell fresh bread.|يبيعون خبزاً طازجاً.
-w open|مفتوح / يفتح|صفة|Is the shop open?|هل المتجر مفتوح؟
+w open|مفتوح|صفة|Is the shop open?|هل المتجر مفتوح؟
 w closed|مغلق|صفة|The bank is closed today.|البنك مغلق اليوم.
 w card|بطاقة|اسم|Here is my card.|تفضل بطاقتي.
 w change|الباقي (من المال)|اسم|Here is your change.|تفضل الباقي.

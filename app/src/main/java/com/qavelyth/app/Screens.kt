@@ -60,7 +60,12 @@ private fun LockBadge() = Badge(MaterialTheme.colorScheme.outlineVariant) {
 }
 
 @Composable
-fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit) = Page {
+fun HomeScreen(
+    units: List<CourseUnit>,
+    course: Course,
+    resume: (Int, String) -> Unit,
+    openA1: () -> Unit,
+) = Page {
     val context = LocalContext.current
     val passed = remember { examStore(context).getBoolean("passed", false) }
     Row(
@@ -78,17 +83,41 @@ fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit
             Text("الإنجليزية الأمريكية خطوة بخطوة", color = Color(0xFFD9CFFF))
         }
     }
+    val progress = remember { course.all() }
+    val completed = progress.filterValues { it.completed }.keys
+    val next = Progression.current(course.order, completed)
+    units.firstOrNull { unit -> unit.lessons.any { it.id == next } }?.let { unit ->
+        val lesson = unit.lessons.first { it.id == next }
+        val step = progress[lesson.id]?.step ?: 0
+        Panel(
+            Modifier.testTag("continue"),
+            color = MaterialTheme.colorScheme.primaryContainer,
+            onClick = { resume(unit.id, lesson.id) },
+        ) {
+            Text(
+                if (completed.isEmpty() && step == 0) "ابدأ التعلم" else "تابع التعلم",
+                style = MaterialTheme.typography.titleLarge,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onPrimaryContainer,
+            )
+            Text("الوحدة ${unit.id}: ${unit.title}", color = MaterialTheme.colorScheme.onPrimaryContainer)
+            Text(
+                lesson.title + if (step > 0) " · الخطوة ${step + 1} من ${lesson.steps.size}" else "",
+                color = MaterialTheme.colorScheme.onPrimaryContainer,
+            )
+        }
+    }
     Text("المستويات", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
 
     val lessons = units.flatMap { it.lessons }
-    val done = lessons.count { store.get(it.id).completed }
+    val done = lessons.count { it.id in completed }
     Panel(Modifier.testTag("level_A1"), border = MaterialTheme.colorScheme.primary, onClick = openA1) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             LabelBadge("A1", true)
             Column {
                 Text("مبتدئ", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Text(
-                    "أكملت $done من ${lessons.size} من الدروس المتاحة",
+                    "أكملت $done من ${lessons.size} درساً",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -109,35 +138,56 @@ fun HomeScreen(units: List<CourseUnit>, store: ProgressStore, openA1: () -> Unit
 }
 
 @Composable
-fun UnitsScreen(units: List<CourseUnit>, back: () -> Unit, exam: () -> Unit, open: (Int) -> Unit) = Page("وحدات A1", back) {
-    units.forEach { unit ->
-        val ready = unit.lessons.isNotEmpty()
-        Entry(
-            unit.title,
-            if (ready) "${unit.lessons.size} دروس" else "قريباً",
-            Modifier.testTag("unit_${unit.id}"),
-            if (ready) ({ open(unit.id) }) else null,
-        ) { LabelBadge("${unit.id}", ready) }
+fun UnitsScreen(units: List<CourseUnit>, course: Course, back: () -> Unit, exam: () -> Unit, open: (Int) -> Unit) =
+    Page("وحدات A1", back) {
+        val completed = remember { course.completed() }
+        val current = Progression.current(course.order, completed)
+        units.forEach { unit ->
+            val done = unit.lessons.count { it.id in completed }
+            val ready = unit.lessons.any { it.id in completed || it.id == current }
+            val title = unit.title
+            val modifier = Modifier.testTag("unit_${unit.id}")
+            if (ready) {
+                Entry(title, "أكملت $done من ${unit.lessons.size}", modifier, { open(unit.id) }) {
+                    if (done == unit.lessons.size) DoneBadge() else LabelBadge("${unit.id}", true)
+                }
+            } else {
+                Entry(title, "أكمل الوحدة السابقة أولاً", modifier, null) { LockBadge() }
+            }
+        }
+        val total = course.order.size
+        if (Progression.allDone(course.order, completed)) {
+            Entry("اختبار مستوى A1", "أكملت كل الدروس، تقدر تختبر الآن", Modifier.testTag("exam"), exam) {
+                LabelBadge("✓", true)
+            }
+        } else {
+            val note = "يُفتح بعد إكمال كل الدروس (${completed.count { it in course.order }} من $total)"
+            Entry("اختبار مستوى A1", note, Modifier.testTag("exam"), null) { LockBadge() }
+        }
     }
-    Entry("اختبار مستوى A1", "النجاح فيه يفتح المستوى التالي", Modifier.testTag("exam"), exam) { LabelBadge("✓", true) }
-}
 
 @Composable
-fun LessonsScreen(unit: CourseUnit, store: ProgressStore, back: () -> Unit, open: (String) -> Unit) =
+private fun DoneBadge() = Badge(GoodBg) { Icon(painterResource(R.drawable.ic_check), "مكتمل", tint = Good) }
+
+@Composable
+fun LessonsScreen(unit: CourseUnit, course: Course, back: () -> Unit, open: (String) -> Unit) =
     Page(unit.title, back) {
+        val progress = remember { course.all() }
+        val completed = progress.filterValues { it.completed }.keys
         unit.lessons.forEachIndexed { i, lesson ->
-            val p = store.get(lesson.id)
-            val note = when {
-                p.completed -> "مكتمل" + (p.bestScore?.let { " · أفضل نتيجة $it%" } ?: "")
-                p.step > 0 -> "تابع من الخطوة ${p.step + 1}"
-                else -> "${lesson.steps.size} خطوات"
-            }
-            Entry(lesson.title, note, Modifier.testTag("lesson_${lesson.id}"), { open(lesson.id) }) {
-                if (p.completed) {
-                    Badge(GoodBg) { Icon(painterResource(R.drawable.ic_check), "مكتمل", tint = Good) }
-                } else {
-                    LabelBadge("${i + 1}", true)
+            val p = progress[lesson.id] ?: Progress()
+            val modifier = Modifier.testTag("lesson_${lesson.id}")
+            if (Progression.isOpen(course.order, completed, lesson.id)) {
+                val note = when {
+                    p.completed -> "مكتمل" + (p.bestScore?.let { " · أفضل نتيجة $it%" } ?: "")
+                    p.step > 0 -> "تابع من الخطوة ${p.step + 1}"
+                    else -> "${lesson.steps.size} خطوات"
                 }
+                Entry(lesson.title, note, modifier, { open(lesson.id) }) {
+                    if (p.completed) DoneBadge() else LabelBadge("${i + 1}", true)
+                }
+            } else {
+                Entry(lesson.title, "أكمل الدرس السابق أولاً", modifier, null) { LockBadge() }
             }
         }
     }

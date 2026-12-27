@@ -57,7 +57,9 @@ fun examForm(bank: JSONObject, seed: Long): List<ExamItem> {
 fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
     val context = LocalContext.current
     val store = remember { examStore(context) }
-    var seed by remember { mutableStateOf(store.getLong("seed", 0L)) }
+    // Answers are matched to questions by position, so an attempt from an older question bank is dropped.
+    val bank = remember { level.exam.toString().hashCode() }
+    var seed by remember { mutableStateOf(if (store.getInt("bank", 0) == bank) store.getLong("seed", 0L) else 0L) }
     var answers by remember { mutableStateOf(store.getString("answers", "").orEmpty()) }
     var finished by remember { mutableStateOf(store.getBoolean("finished", false)) }
     val items = remember(seed) { if (seed == 0L) emptyList() else examForm(level.exam, seed) }
@@ -66,7 +68,7 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
         seed = System.currentTimeMillis()
         answers = ""
         finished = false
-        store.edit().putLong("seed", seed).putString("answers", "").putBoolean("finished", false).apply()
+        store.edit().putInt("bank", bank).putLong("seed", seed).putString("answers", "").putBoolean("finished", false).apply()
         context.getSharedPreferences("writing", Context.MODE_PRIVATE).edit().remove("a1_exam").apply()
     }
 

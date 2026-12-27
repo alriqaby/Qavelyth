@@ -39,13 +39,13 @@
          "audio": "w_name",
          "en": "name",
          "ar": "اسم",
-         "voice": "female",
+         "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "x_name",
           "en": "My name is Omar.",
           "ar": "اسمي عمر.",
-          "voice": "female"
+          "voice": "male"
          }
         },
         {
@@ -328,7 +328,7 @@
        "points": [
         "ست كلمات: hello, name, I, you, nice, goodbye",
         "القاعدة: I am و You are",
-        "تقدّم نفسك: Hello, my name is …"
+        "تقدّم نفسك: Hello, my name is …‎"
        ]
       }
      ]
@@ -11745,7 +11745,7 @@
         {
          "audio": "u9l3w4",
          "en": "open",
-         "ar": "مفتوح / يفتح",
+         "ar": "مفتوح",
          "voice": "female",
          "pos": "صفة",
          "example": {
@@ -11931,7 +11931,7 @@
          "options": [
           "بطاقة",
           "مغلق",
-          "مفتوح / يفتح"
+          "مفتوح"
          ],
          "answer": 1,
          "why": ""
@@ -11977,7 +11977,7 @@
          "type": "choice",
          "prompt": "ما معنى gift؟",
          "options": [
-          "مفتوح / يفتح",
+          "مفتوح",
           "هدية",
           "متجر"
          ],
@@ -12236,7 +12236,7 @@
          "prompt": "ما معنى sell؟",
          "options": [
           "متجر",
-          "مفتوح / يفتح",
+          "مفتوح",
           "يبيع"
          ],
          "answer": 2,
@@ -13226,7 +13226,7 @@
         },
         {
          "audio": "u10l3d3",
-         "en": "Which is cheap?",
+         "en": "Which is cheaper?",
          "ar": "أيهما أرخص؟",
          "voice": "male",
          "speaker": "Omar"
@@ -18849,7 +18849,7 @@
     "type": "choice",
     "prompt": "ما معنى open؟",
     "options": [
-     "مفتوح / يفتح",
+     "مفتوح",
      "متجر",
      "يشتري"
     ],
@@ -22669,7 +22669,7 @@
     "answer": 0,
     "why": "",
     "audio": "u10l3d3",
-    "en": "Which is cheap?",
+    "en": "Which is cheaper?",
     "voice": "male"
    },
    {

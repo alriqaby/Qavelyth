@@ -4,6 +4,8 @@ import android.graphics.Bitmap
 import android.media.MediaPlayer
 import android.os.Build
 import android.os.ParcelFileDescriptor
+import androidx.compose.ui.test.assertHasNoClickAction
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -13,6 +15,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.json.JSONArray
 import org.json.JSONObject
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -76,6 +79,7 @@ class AppTest {
     /** Walks a whole exam, answering the first option, and checks that a failed attempt is reported. */
     @Test fun examCanBeFinishedAndKeepsItsPlace() {
         clearProgress()
+        completeLessons(100)
         examStore(context).edit().clear().commit()
         app.onNodeWithTag("level_A1").performClick()
         app.onNodeWithTag("exam").performScrollTo().performClick()
@@ -89,6 +93,40 @@ class AppTest {
         app.onNodeWithTag("exam_next").performClick()
         app.activityRule.scenario.recreate()
         app.onNodeWithText("السؤال 2 من ${form.size}").assertExists()
+    }
+
+    @Test fun lockedLessonsCannotBeOpenedOrWritten() {
+        clearProgress()
+        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("unit_2").performScrollTo().assertHasNoClickAction()
+        app.onNodeWithTag("exam").performScrollTo().assertHasNoClickAction()
+        app.onNodeWithTag("unit_1").performScrollTo().performClick()
+        app.onNodeWithTag("lesson_a1u1l2").assertHasNoClickAction()
+
+        val store = ProgressStore(context)
+        val course = Course(store, loadA1(context).units)
+        assertFalse(course.save("a1u1l3", Progress(completed = true, bestScore = 100)))
+        assertFalse(store.get("a1u1l3").completed)
+        // Finishing without a passing quiz score does not count.
+        assertTrue(course.save("a1u1l1", Progress(completed = true, bestScore = 40)))
+        assertFalse(course.canOpen("a1u1l2"))
+        assertTrue(course.save("a1u1l1", Progress(completed = true, bestScore = 80)))
+        assertTrue(course.canOpen("a1u1l2"))
+        assertFalse(course.examOpen())
+        // A later, weaker visit takes nothing back.
+        course.save("a1u1l1", Progress(step = 1, bestScore = 20))
+        assertTrue(store.get("a1u1l1").completed && store.get("a1u1l1").bestScore == 80)
+        store.close()
+    }
+
+    @Test fun practiceMustBeAnsweredBeforeGoingOn() {
+        clearProgress()
+        val store = ProgressStore(context)
+        store.save("a1u1l1", Progress(step = 4))
+        store.close()
+        openLesson()
+        app.onNodeWithTag("next").assertIsNotEnabled()
+        app.onNodeWithTag("needed").assertExists()
     }
 
     @Test fun everyUnitHasItsLessons() {
@@ -113,9 +151,17 @@ class AppTest {
             app.onNodeWithTag("next").performClick()
             shot("night_3_grammar")
             app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            completeLessons(4)
+            app.onNodeWithTag("unit_1").performClick()
             app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_4_story")
-            app.onNodeWithTag("next").performClick()
+            // The story has questions, so seed the writing step instead of tapping past them.
+            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            val store = ProgressStore(context)
+            store.save("a1u1l5", Progress(step = 1))
+            store.close()
+            app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_5_writing")
         } finally {
             shell("cmd uimode night no")
@@ -134,6 +180,13 @@ class AppTest {
         val full = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return
         val small = Bitmap.createScaledBitmap(full, 540, full.height * 540 / full.width, true)
         File(dir, "shot_$name.jpg").outputStream().use { small.compress(Bitmap.CompressFormat.JPEG, 80, it) }
+    }
+
+    private fun completeLessons(count: Int) {
+        val store = ProgressStore(context)
+        loadA1(context).units.flatMap { it.lessons }.take(count)
+            .forEach { store.save(it.id, Progress(completed = true, bestScore = 80)) }
+        store.close()
     }
 
     // The home screen already holds the database open, so empty the table instead of deleting the file.

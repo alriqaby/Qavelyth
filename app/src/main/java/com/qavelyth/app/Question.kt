@@ -123,7 +123,7 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
                         }
                     }
                     if (result == null && picked.isNotEmpty()) {
-                        TextButton(onClick = { picked = emptyList() }) { Text("Clear") }
+                        TextButton(onClick = { picked = emptyList() }) { Text("مسح") }
                     }
                 }
             }

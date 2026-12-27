@@ -4,6 +4,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -51,8 +52,11 @@ private fun Steps(current: Int, total: Int) {
 }
 
 @Composable
-fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finish: () -> Unit) {
-    var progress by remember { mutableStateOf(store.get(lesson.id)) }
+fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, finish: () -> Unit) {
+    var progress by remember { mutableStateOf(course.get(lesson.id)) }
+    // Steps already passed stay free to move through; only new ones have to be earned.
+    var furthest by rememberSaveable { mutableStateOf(progress.step) }
+    var written by remember { mutableStateOf(false) }
     var translate by rememberSaveable { mutableStateOf(true) }
     var answered by rememberSaveable { mutableStateOf(0) }
     var correct by rememberSaveable { mutableStateOf(0) }
@@ -63,40 +67,70 @@ fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finis
 
     fun save(next: Progress) {
         progress = next
-        store.save(lesson.id, next)
+        course.save(lesson.id, next)
     }
 
     fun go(target: Int) {
         audio.release()
         answered = 0
         correct = 0
+        written = false
+        furthest = maxOf(furthest, target)
         save(progress.copy(step = target))
     }
 
     key(index, attempt) {
+        val questions = step.optJSONArray("questions")?.map { it }.orEmpty()
+        val earned = progress.completed || index < furthest
+        // What still has to be done on this step, or null when the learner may go on.
+        val needed = when {
+            type == "quiz" && (progress.bestScore ?: 0) < ExamRules.SKILL_MIN ->
+                "تحتاج ${ExamRules.SKILL_MIN}% على الأقل في الاختبار."
+            earned -> null
+            index == lesson.steps.lastIndex && (progress.bestScore ?: 0) < ExamRules.SKILL_MIN ->
+                "ارجع إلى اختبار الدرس وانجح فيه أولاً."
+            (type == "practice" || type == "story") && answered < questions.size -> "أجب عن كل الأسئلة للمتابعة."
+            type == "writing" && !written -> "اكتب ${step.getInt("minSentences")} جمل على الأقل للمتابعة."
+            else -> null
+        }
         Page(
             title = step.getString("title"),
             back = finish,
             action = { FilterChip(translate, { translate = !translate }, { Text("الترجمة") }) },
             below = { Steps(index, lesson.steps.size) },
             bottom = {
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    if (index > 0) {
-                        OutlinedButton(
-                            onClick = { go(index - 1) },
-                            Modifier.height(52.dp),
-                            border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary),
-                        ) { Text("السابق") }
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    needed?.let {
+                        Text(
+                            it,
+                            Modifier.testTag("needed"),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
                     }
-                    val main = Modifier.weight(1f).height(52.dp)
-                    if (index < lesson.steps.lastIndex) {
-                        val passed = type != "quiz" || (progress.bestScore ?: 0) >= ExamRules.SKILL_MIN
-                        Button(onClick = { go(index + 1) }, main.testTag("next"), enabled = passed) { Text("التالي") }
-                    } else {
-                        Button(onClick = {
-                            save(progress.copy(step = 0, completed = true))
-                            finish()
-                        }, main) { Text("إنهاء الدرس") }
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        if (index > 0) {
+                            OutlinedButton(
+                                onClick = { go(index - 1) },
+                                Modifier.height(52.dp),
+                                border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary),
+                            ) { Text("السابق") }
+                        }
+                        val main = Modifier.weight(1f).height(52.dp)
+                        if (index < lesson.steps.lastIndex) {
+                            Button(onClick = { go(index + 1) }, main.testTag("next"), enabled = needed == null) {
+                                Text("التالي")
+                            }
+                        } else {
+                            Button(
+                                onClick = {
+                                    save(progress.copy(step = 0, completed = true))
+                                    finish()
+                                },
+                                main.testTag("finish"),
+                                enabled = needed == null,
+                            ) { Text("إنهاء الدرس") }
+                        }
                     }
                 }
             },
@@ -127,8 +161,7 @@ fun LessonScreen(lesson: Lesson, store: ProgressStore, audio: AudioPlayer, finis
                 }
             }
             if (type == "story") Story(step, translate, audio)
-            if (type == "writing") WritingTask(lesson.id, step)
-            val questions = step.optJSONArray("questions")?.map { it }.orEmpty()
+            if (type == "writing") WritingTask(lesson.id, step) { written = it }
             questions.forEach { q ->
                 Question(q, audio) { ok ->
                     answered++

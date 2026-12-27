@@ -83,7 +83,7 @@ s Where can I buy a ticket?|أين أشتري تذكرة؟
 hl by on
 d Omar|m|How can I go to the airport?|كيف أروح المطار؟
 d Ben|m|You can go by train or by taxi.|تقدر تروح بالقطار أو الأجرة.
-d Omar|m|Which is cheap?|أيهما أرخص؟
+d Omar|m|Which is cheaper?|أيهما أرخص؟
 d Ben|m|The train. The ticket is three dollars.|القطار. التذكرة بثلاثة دولارات.
 c She goes to school ___ bus.|with;by;on|1|الوسيلة بـ by.
 c I go to the mosque ___ foot.|by;on;in|1|نقول on foot.

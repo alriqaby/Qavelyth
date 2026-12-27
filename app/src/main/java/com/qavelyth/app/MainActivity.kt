@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -29,6 +30,7 @@ class MainActivity : ComponentActivity() {
         audio = AudioPlayer(applicationContext)
         val level = loadA1(this)
         val units = level.units
+        val course = Course(store, units)
         setContent {
             AppTheme {
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
@@ -45,15 +47,24 @@ class MainActivity : ComponentActivity() {
                         }
                         BackHandler(route != "home") { goBack() }
                         val unit = parts.getOrNull(1)?.toInt()?.let { id -> units.first { it.id == id } }
-                        when (parts[0]) {
-                            "units" -> UnitsScreen(units, ::goBack, { route = "exam" }) { route = "unit/$it" }
+                        // A locked screen is never drawn, however the route was reached.
+                        val locked = when (parts[0]) {
+                            "lesson" -> remember(route) { !course.canOpen(parts[2]) }
+                            "exam" -> remember(route) { !course.examOpen() }
+                            else -> false
+                        }
+                        if (locked) LaunchedEffect(route) { route = "units" }
+                        else when (parts[0]) {
+                            "units" -> UnitsScreen(units, course, ::goBack, { route = "exam" }) { route = "unit/$it" }
                             "exam" -> ExamScreen(level, audio, ::goBack)
-                            "unit" -> LessonsScreen(unit!!, store, ::goBack) { route = "lesson/${unit.id}/$it" }
+                            "unit" -> LessonsScreen(unit!!, course, ::goBack) { route = "lesson/${unit.id}/$it" }
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
-                                LessonScreen(lesson, store, audio) { audio.release(); route = "unit/${parts[1]}" }
+                                LessonScreen(lesson, course, audio) { audio.release(); route = "unit/${parts[1]}" }
                             }
-                            else -> HomeScreen(units, store) { route = "units" }
+                            else -> HomeScreen(units, course, { unitId, lessonId -> route = "lesson/$unitId/$lessonId" }) {
+                                route = "units"
+                            }
                         }
                     }
                 }
