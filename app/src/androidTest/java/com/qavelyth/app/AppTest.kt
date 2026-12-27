@@ -150,14 +150,14 @@ class AppTest {
             app.onNodeWithTag("next").performClick()
             app.onNodeWithTag("next").performClick()
             shot("night_3_grammar")
-            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
-            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            back()
+            back()
             completeLessons(4)
             app.onNodeWithTag("unit_1").performClick()
             app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_4_story")
             // The story has questions, so seed the writing step instead of tapping past them.
-            app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            back()
             val store = ProgressStore(context)
             store.save("a1u1l5", Progress(step = 1))
             store.close()
@@ -166,6 +166,12 @@ class AppTest {
         } finally {
             shell("cmd uimode night no")
         }
+    }
+
+    // The screen must redraw before the next press, or the back handler still sees the old route.
+    private fun back() {
+        app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        app.waitForIdle()
     }
 
     private fun shell(command: String) {
