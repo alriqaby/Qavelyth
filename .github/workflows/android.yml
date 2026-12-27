@@ -106,7 +106,9 @@ jobs:
           fi
           echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
           SIGNING_KEYSTORE_PATH="$RUNNER_TEMP/release.jks" gradle :app:assembleRelease
-          "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs app/build/outputs/apk/release/app-release.apk
+          "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee cert.txt
+          # Any other key would make an APK that cannot update installed copies.
+          grep -q 'SHA-256 digest: d9fe221ae7825e336f558a686b3e59d46d3ad2ae3566e0fddcbe942527ab6f41' cert.txt
 
       - uses: actions/upload-artifact@v7
         with:
