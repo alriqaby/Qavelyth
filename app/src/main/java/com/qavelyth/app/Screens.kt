@@ -149,9 +149,9 @@ fun HomeScreen(
         }
     }
     Panel(Modifier.testTag("grammar"), onClick = grammar) {
-        Text("القواعد", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text("مراجعة القواعد", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
         Text(
-            "خريطة كل قاعدة واختبارها · أكملت $rules من ${topics.size}",
+            "ذاكر ما أخذته واختبر نفسك · أكملت $rules من ${topics.size}",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

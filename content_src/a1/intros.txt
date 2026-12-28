@@ -1,0 +1,51 @@
+# The whole rule, shown once before the first lesson that uses it.
+# I topic|idea   r subject|form|example|ar   later: what the next lessons add
+I be|فعل be معناه «يكون» ولا يظهر في العربية: «أنا طالب». في الإنجليزية لا بد منه، ويتغير حسب من تتكلم عنه.
+r I|am|I am Sara.|أنا سارة.
+r you|are|You are new.|أنت جديد.
+r he · she · it|is|He is a doctor.|هو طبيب.
+r we · they|are|We are friends.|نحن أصدقاء.
+later تتعلم بعد ذلك كيف تنفي (I am not) وكيف تسأل (Are you…?) بالفعل نفسه.
+I poss|لتقول لمن الشيء تضع كلمة الملكية قبل الاسم.
+r I|my|This is my bag.|هذه حقيبتي.
+r you|your|Is this your bag?|هل هذه حقيبتك؟
+r he|his|His name is Ali.|اسمه علي.
+r she|her|Her name is Lina.|اسمها لينا.
+later وتتعلم بعدها ‎'s مع الأسماء، مثل Ali's car (سيارة علي).
+I place|كلمات تحدد المكان وتأتي قبله.
+r داخل|in|The key is in the bag.|المفتاح في الحقيبة.
+r فوق سطح|on|The cup is on the table.|الكوب على الطاولة.
+r تحت|under|The cat is under the bed.|القط تحت السرير.
+r خلف|behind|He is behind the door.|هو خلف الباب.
+later وفي وحدة الأماكن: next to (بجانب) و between (بين) و across from (مقابل).
+I present|المضارع البسيط لعاداتك وما يتكرر وما تحبه. الفعل يبقى كما هو، إلا مع he و she و it فنضيف s.
+r I · you · we · they|work|I work in a shop.|أعمل في متجر.
+r he · she · it|works|She works in a school.|تعمل في مدرسة.
+later وتتعلم النفي بـ don't و doesn't، والسؤال بـ do و does، وكلمات مثل always و never.
+I articles|قبل المفرد نضع a أو an، وقبل الجمع أو ما لا يُعدّ نقول some.
+r صوت ساكن|a|I want a banana.|أريد موزة.
+r صوت متحرك|an|I want an egg.|أريد بيضة.
+r جمع أو لا يُعدّ|some|I want some rice.|أريد بعض الأرز.
+later وتتعلم لاحقاً السؤال عن السعر والكمية: How much و How many.
+I polite|عبارات مهذبة تطلب بها وتعرض وتقترح.
+r للطلب|I would like|I would like some tea.|أود بعض الشاي.
+r للعرض|Would you like|Would you like some tea?|هل تود بعض الشاي؟
+later وفي التسوق: Can I…? و I'll take، ومع الأصدقاء: Let's و Do you want to.
+I time|الجملة عن الوقت تبدأ بـ It is، وحرف الجر يختلف حسب الوقت.
+r الساعة|at|The class is at nine.|الدرس الساعة تاسعة.
+r اليوم|on|The test is on Monday.|الاختبار يوم الاثنين.
+r الشهر|in|We travel in June.|نسافر في يونيو.
+later وتتعلمها بالتفصيل في الدروس، ومعها الفصول والأمطار.
+I cont|المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل وفي آخره ing.
+r I|am + ing|I am reading.|أنا أقرأ الآن.
+r he · she · it|is + ing|He is sleeping.|هو نائم الآن.
+r you · we · they|are + ing|They are playing.|هم يلعبون الآن.
+later وبعدها السؤال (What are you doing?) والنفي (I am not working).
+I can|can للقدرة، ولا تتغير مع أي ضمير، وبعدها الفعل كما هو.
+r أستطيع|can|I can swim.|أستطيع السباحة.
+r لا أستطيع|can't|He can't drive.|لا يستطيع القيادة.
+later وتتعلم بعدها well و good at لتصف إتقانك.
+I pastbe|was و were هما الماضي من be: «كان».
+r I · he · she · it|was|I was at home.|كنت في البيت.
+r you · we · they|were|They were happy.|كانوا سعداء.
+later وبعدها النفي (wasn't, weren't) والسؤال (Were you…?).

@@ -66,9 +66,9 @@ class AppTest {
         clearProgress()
         openLesson()
         app.onNodeWithTag("next").performClick()
-        app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
+        app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 8")
         app.activityRule.scenario.recreate()
-        app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 7")
+        app.onNodeWithTag("step_label").assertTextEquals("الخطوة 2 من 8")
         // SQLiteOpenHelper is not AutoCloseable before Android 10, so close it by hand.
         val store = ProgressStore(context)
         val saved = store.get("a1u1l1")
@@ -84,7 +84,7 @@ class AppTest {
         shot("2_units")
         app.onNodeWithTag("unit_1").performClick()
         app.onNodeWithTag("lesson_a1u1l1").performClick()
-        listOf("3_intro", "4_words", "5_grammar", "6_dialogue", "7_practice").forEachIndexed { i, name ->
+        listOf("3_intro", "3_rule_first", "5_grammar", "4_words", "6_dialogue", "7_practice").forEachIndexed { i, name ->
             if (i > 0) app.onNodeWithTag("next").performClick()
             shot(name)
         }
@@ -136,7 +136,7 @@ class AppTest {
     @Test fun practiceMustBeAnsweredBeforeGoingOn() {
         clearProgress()
         val store = ProgressStore(context)
-        store.save("a1u1l1", Progress(step = 4))
+        store.save("a1u1l1", Progress(step = 5))
         store.close()
         openLesson()
         app.onNodeWithTag("next").assertIsNotEnabled()
@@ -207,6 +207,12 @@ class AppTest {
         clearProgress()
         app.onNodeWithTag("grammar").performScrollTo().performClick()
         shot("10_rules")
+        // Nothing to revise before a lesson has taught something.
+        app.onNodeWithTag("topic_be").assertDoesNotExist()
+        back()
+        completeLessons(1)
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("grammar").performScrollTo().performClick()
         app.onNodeWithTag("topic_be").performClick()
         app.onNodeWithTag("assess").assertIsNotEnabled()
         app.onNodeWithTag("open_a1u1l2").assertDoesNotExist()

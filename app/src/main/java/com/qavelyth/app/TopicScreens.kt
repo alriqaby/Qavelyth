@@ -35,15 +35,18 @@ private fun Course.statusOf(topic: Topic, completed: Set<String>, scores: Map<St
 
 @Composable
 fun TopicsScreen(topics: List<Topic>, course: Course, back: () -> Unit, open: (String) -> Unit) =
-    Page("قواعد A1", back) {
+    Page("مراجعة القواعد", back) {
         val completed = remember { course.completed() }
         val scores = remember { course.partScores() }
         val wrong = remember { course.mistakes().map { it.source }.toSet() }
+        // The lessons teach; this page is for going over what they taught.
+        val studied = topics.filter { topic -> topic.parts.any { Topics.learned(it, completed) } }
         Text(
-            "كل قاعدة موضوع واحد قد يمتد على عدة دروس. تكتمل بعد تعلم كل أجزائها واجتياز اختبارها.",
+            if (studied.isEmpty()) "تظهر القواعد هنا بعد ما تدرسها في الدروس."
+            else "القواعد التي أخذتها في دروسك. راجعها واختبر نفسك.",
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        topics.forEach { topic ->
+        studied.forEach { topic ->
             val status = course.statusOf(topic, completed, scores, wrong)
             Panel(Modifier.testTag("topic_${topic.id}"), onClick = { open(topic.id) }) {
                 Text(topic.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
@@ -72,7 +75,6 @@ fun TopicScreen(
     val scores = remember { course.partScores() }
     val wrong = remember { course.mistakes().map { it.source }.toSet() }
     val status = course.statusOf(topic, completed, scores, wrong)
-    val current = Progression.current(course.order, completed)
     val taught = topic.parts.all { Topics.learned(it, completed) }
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     Page(
@@ -104,45 +106,50 @@ fun TopicScreen(
             Text("قبلها: ${names.joinToString("، ")}", color = muted)
         }
 
-        SectionTitle("أجزاء القاعدة")
+        SectionTitle("ما أخذته من القاعدة")
         val lessons = units.flatMap { unit -> unit.lessons.map { it.id to (unit to it) } }.toMap()
         topic.parts.forEachIndexed { i, part ->
-            val learned = Topics.learned(part, completed)
-            val now = !learned && part.lessons.any { it == current }
+            if (!Topics.learned(part, completed)) return@forEachIndexed
             val score = scores[topic.key(i)]
-            Panel(border = if (now) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant) {
+            Panel {
                 Text("${i + 1}. ${part.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                Text(
-                    when {
-                        learned && score != null -> "تعلمته · نتيجة الاختبار $score%"
-                        learned -> "تعلمته"
-                        now -> "تتعلمه الآن"
-                        else -> "لاحقاً"
-                    },
-                    style = MaterialTheme.typography.bodySmall,
-                    color = if (learned && (score == null || score >= Topics.PASS)) Good else if (learned) Bad else muted,
-                )
+                if (score != null) {
+                    Text(
+                        "نتيجة الاختبار $score%",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (score >= Topics.PASS) Good else Bad,
+                    )
+                }
                 part.lessons.forEach { id ->
                     val (unit, lesson) = lessons.getValue(id)
-                    if (Progression.isOpen(course.order, completed, id)) {
-                        OutlinedButton({ openLesson(unit.id, id) }, Modifier.testTag("open_$id")) {
-                            Text("الدرس: ${lesson.title}")
+                    lesson.steps.filter { it.getString("type") == "grammar" }.forEach { step ->
+                        step.getJSONArray("explain").map { it }.forEach {
+                            Text(it.getString("title"), fontWeight = FontWeight.Bold)
+                            Text(it.getString("text"), color = muted)
                         }
-                    } else {
-                        Text("🔒 ${lesson.title} · الوحدة ${unit.id}", style = MaterialTheme.typography.bodySmall, color = muted)
+                        English {
+                            step.getJSONArray("rules").map { it }.forEach {
+                                Text(it.getString("example"), Modifier.fillMaxWidth())
+                                Translation(it.getString("ar"))
+                            }
+                        }
+                    }
+                    OutlinedButton({ openLesson(unit.id, id) }, Modifier.testTag("open_$id")) {
+                        Text("الدرس: ${lesson.title}")
                     }
                 }
             }
         }
+        val left = topic.parts.count { !Topics.learned(it, completed) }
+        if (left > 0) Text("باقي ${left} من ${topic.parts.size} أجزاء تأتي في دروسك القادمة.", color = muted)
 
         if (topic.canDo.isNotEmpty()) {
             SectionTitle("بعد إتقانها تقدر")
             Panel { topic.canDo.forEach { Text("• $it") } }
         }
 
-        // Only lessons already reached give up their content.
         val mistakes = topic.parts.flatMap { it.lessons }.distinct()
-            .filter { Progression.isOpen(course.order, completed, it) }
+            .filter { it in completed }
             .flatMap { lessons.getValue(it).second.steps }
             .filter { it.getString("type") == "grammar" }
             .flatMap { step -> step.getJSONArray("mistakes").map { it } }

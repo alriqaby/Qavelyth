@@ -318,6 +318,43 @@ def add_extra_lessons(unit, first_number, after):
     unit["lessons"] = lessons
 
 
+def place_rules_first(units, topics):
+    """A lesson teaches its rule before the words and talk that use it, and the first lesson of a
+    rule that runs over several lessons opens with all of it, so no form comes as a surprise."""
+    intros = []
+    for line in (SRC / "intros.txt").read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        key, rest = line.split(" ", 1)
+        if key == "I":
+            topic, idea = rest.split("|")
+            intros.append({"topic": topic, "text": idea, "rows": []})
+        elif key == "later":
+            intros[-1]["later"] = rest
+        else:
+            subject, form, example, ar = rest.split("|")
+            intros[-1]["rows"].append({"subject": subject, "form": form, "example": example, "ar": ar})
+    long = {t["id"]: t for t in topics if len(t["parts"]) > 1}
+    assert {i["topic"] for i in intros} == set(long), "every rule of several parts needs one introduction"
+    lessons = [les for u in units for les in u["lessons"]]
+    openers = {}
+    for intro in intros:
+        topic = long[intro["topic"]]
+        teaching = {i for p in topic["parts"] for i in p["lessons"]}
+        first = next(les["id"] for les in lessons if les["id"] in teaching)
+        openers.setdefault(first, []).append({**intro, "title": topic["title"]})
+    for lesson in lessons:
+        steps = [s for s in lesson["steps"] if s["type"] != "rule_intro"]
+        grammar = [s for s in steps if s["type"] == "grammar"]
+        if not grammar:
+            continue
+        rest = [s for s in steps if s["type"] != "grammar"]
+        opening = []
+        if lesson["id"] in openers:
+            opening = [{"type": "rule_intro", "title": "القاعدة قبل ما تبدأ", "rules": openers[lesson["id"]]}]
+        lesson["steps"] = rest[:1] + opening + grammar + rest[1:]
+
+
 def main():
     data = json.loads(JSON.read_text(encoding="utf-8"))
     first = data["units"][0]
@@ -368,6 +405,7 @@ def main():
     add_extra_lessons(five, [5, 6], ["a1u5l2", "a1u5l5"])
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
+    place_rules_first(units, data["topics"])
     assign_voices(data)
     explain(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

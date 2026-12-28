@@ -19,86 +19,40 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
         {
-         "audio": "w_hello",
-         "en": "hello",
-         "ar": "مرحباً",
-         "voice": "female",
-         "pos": "تحية",
-         "example": {
-          "audio": "x_hello",
-          "en": "Hello, Sara!",
-          "ar": "مرحباً يا سارة!",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "w_name",
-         "en": "name",
-         "ar": "اسم",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "x_name",
-          "en": "My name is Omar.",
-          "ar": "اسمي عمر.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "w_i",
-         "en": "I",
-         "ar": "أنا",
-         "voice": "female",
-         "pos": "ضمير",
-         "example": {
-          "audio": "x_i",
-          "en": "I am Sara.",
-          "ar": "أنا سارة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "w_you",
-         "en": "you",
-         "ar": "أنتَ / أنتِ",
-         "voice": "male",
-         "pos": "ضمير",
-         "example": {
-          "audio": "x_you",
-          "en": "You are Omar.",
-          "ar": "أنتَ عمر.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "w_nice",
-         "en": "nice",
-         "ar": "لطيف",
-         "voice": "male",
-         "pos": "صفة",
-         "example": {
-          "audio": "x_nice",
-          "en": "Nice to meet you.",
-          "ar": "تشرفت بمعرفتك.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "w_goodbye",
-         "en": "goodbye",
-         "ar": "مع السلامة",
-         "voice": "male",
-         "pos": "تحية",
-         "example": {
-          "audio": "x_goodbye",
-          "en": "Goodbye, Omar!",
-          "ar": "مع السلامة يا عمر!",
-          "voice": "male"
-         }
+         "topic": "be",
+         "text": "فعل be معناه «يكون» ولا يظهر في العربية: «أنا طالب». في الإنجليزية لا بد منه، ويتغير حسب من تتكلم عنه.",
+         "rows": [
+          {
+           "subject": "I",
+           "form": "am",
+           "example": "I am Sara.",
+           "ar": "أنا سارة."
+          },
+          {
+           "subject": "you",
+           "form": "are",
+           "example": "You are new.",
+           "ar": "أنت جديد."
+          },
+          {
+           "subject": "he · she · it",
+           "form": "is",
+           "example": "He is a doctor.",
+           "ar": "هو طبيب."
+          },
+          {
+           "subject": "we · they",
+           "form": "are",
+           "example": "We are friends.",
+           "ar": "نحن أصدقاء."
+          }
+         ],
+         "later": "تتعلم بعد ذلك كيف تنفي (I am not) وكيف تسأل (Are you…?) بالفعل نفسه.",
+         "title": "فعل be في الحاضر (am · is · are)"
         }
        ]
       },
@@ -181,6 +135,90 @@
          "wrong": "You am nice.",
          "right": "You are nice.",
          "note": "مع You نستخدم are دائماً."
+        }
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "w_hello",
+         "en": "hello",
+         "ar": "مرحباً",
+         "voice": "female",
+         "pos": "تحية",
+         "example": {
+          "audio": "x_hello",
+          "en": "Hello, Sara!",
+          "ar": "مرحباً يا سارة!",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_name",
+         "en": "name",
+         "ar": "اسم",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "x_name",
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "w_i",
+         "en": "I",
+         "ar": "أنا",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "x_i",
+          "en": "I am Sara.",
+          "ar": "أنا سارة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "w_you",
+         "en": "you",
+         "ar": "أنتَ / أنتِ",
+         "voice": "male",
+         "pos": "ضمير",
+         "example": {
+          "audio": "x_you",
+          "en": "You are Omar.",
+          "ar": "أنتَ عمر.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "w_nice",
+         "en": "nice",
+         "ar": "لطيف",
+         "voice": "male",
+         "pos": "صفة",
+         "example": {
+          "audio": "x_nice",
+          "en": "Nice to meet you.",
+          "ar": "تشرفت بمعرفتك.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "w_goodbye",
+         "en": "goodbye",
+         "ar": "مع السلامة",
+         "voice": "male",
+         "pos": "تحية",
+         "example": {
+          "audio": "x_goodbye",
+          "en": "Goodbye, Omar!",
+          "ar": "مع السلامة يا عمر!",
+          "voice": "male"
+         }
         }
        ]
       },
@@ -349,90 +387,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "l2w1",
-         "en": "from",
-         "ar": "من (للمكان)",
-         "voice": "female",
-         "pos": "حرف جر",
-         "example": {
-          "audio": "l2x1",
-          "en": "I am from Riyadh.",
-          "ar": "أنا من الرياض.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l2w2",
-         "en": "city",
-         "ar": "مدينة",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "l2x2",
-          "en": "Jeddah is a city.",
-          "ar": "جدة مدينة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l2w3",
-         "en": "country",
-         "ar": "دولة",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "l2x3",
-          "en": "Japan is a country.",
-          "ar": "اليابان دولة.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "l2w4",
-         "en": "he",
-         "ar": "هو",
-         "voice": "female",
-         "pos": "ضمير",
-         "example": {
-          "audio": "l2x4",
-          "en": "He is from Jeddah.",
-          "ar": "هو من جدة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l2w5",
-         "en": "she",
-         "ar": "هي",
-         "voice": "female",
-         "pos": "ضمير",
-         "example": {
-          "audio": "l2x5",
-          "en": "She is from Boston.",
-          "ar": "هي من بوسطن.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l2w6",
-         "en": "friend",
-         "ar": "صديق",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "l2x6",
-          "en": "Ali is my friend.",
-          "ar": "علي صديقي.",
-          "voice": "male"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "he / she / it + is",
        "intro": "عندما تتكلم عن شخص أو شيء غيرك وغير من تخاطبه، استخدم is.",
@@ -524,6 +478,90 @@
          "en": "He's from Riyadh.",
          "ar": "هو من الرياض.",
          "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l2w1",
+         "en": "from",
+         "ar": "من (للمكان)",
+         "voice": "female",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "l2x1",
+          "en": "I am from Riyadh.",
+          "ar": "أنا من الرياض.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w2",
+         "en": "city",
+         "ar": "مدينة",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x2",
+          "en": "Jeddah is a city.",
+          "ar": "جدة مدينة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w3",
+         "en": "country",
+         "ar": "دولة",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x3",
+          "en": "Japan is a country.",
+          "ar": "اليابان دولة.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "l2w4",
+         "en": "he",
+         "ar": "هو",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "l2x4",
+          "en": "He is from Jeddah.",
+          "ar": "هو من جدة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w5",
+         "en": "she",
+         "ar": "هي",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "l2x5",
+          "en": "She is from Boston.",
+          "ar": "هي من بوسطن.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l2w6",
+         "en": "friend",
+         "ar": "صديق",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "l2x6",
+          "en": "Ali is my friend.",
+          "ar": "علي صديقي.",
+          "voice": "male"
+         }
         }
        ]
       },
@@ -702,64 +740,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "u1l6w1",
-         "en": "we",
-         "ar": "نحن",
-         "voice": "female",
-         "pos": "ضمير",
-         "example": {
-          "audio": "u1l6x1",
-          "en": "We are classmates.",
-          "ar": "نحن زملاء في الصف.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u1l6w2",
-         "en": "they",
-         "ar": "هم",
-         "voice": "female",
-         "pos": "ضمير",
-         "example": {
-          "audio": "u1l6x2",
-          "en": "They are from Cairo.",
-          "ar": "هم من القاهرة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u1l6w3",
-         "en": "friends",
-         "ar": "أصدقاء",
-         "voice": "male",
-         "pos": "اسم جمع",
-         "example": {
-          "audio": "u1l6x3",
-          "en": "Adam and Jack are friends.",
-          "ar": "آدم وجاك صديقان.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u1l6w4",
-         "en": "happy",
-         "ar": "سعيد",
-         "voice": "female",
-         "pos": "صفة",
-         "example": {
-          "audio": "u1l6x4",
-          "en": "We are happy today.",
-          "ar": "نحن سعداء اليوم.",
-          "voice": "female"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "we · you · they + are",
        "intro": "مع أكثر من شخص نستخدم are دائماً: we و you و they.",
@@ -834,6 +814,64 @@
         "We",
         "They",
         "You"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u1l6w1",
+         "en": "we",
+         "ar": "نحن",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "u1l6x1",
+          "en": "We are classmates.",
+          "ar": "نحن زملاء في الصف.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l6w2",
+         "en": "they",
+         "ar": "هم",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "u1l6x2",
+          "en": "They are from Cairo.",
+          "ar": "هم من القاهرة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l6w3",
+         "en": "friends",
+         "ar": "أصدقاء",
+         "voice": "male",
+         "pos": "اسم جمع",
+         "example": {
+          "audio": "u1l6x3",
+          "en": "Adam and Jack are friends.",
+          "ar": "آدم وجاك صديقان.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l6w4",
+         "en": "happy",
+         "ar": "سعيد",
+         "voice": "female",
+         "pos": "صفة",
+         "example": {
+          "audio": "u1l6x4",
+          "en": "We are happy today.",
+          "ar": "نحن سعداء اليوم.",
+          "voice": "female"
+         }
+        }
        ]
       },
       {
@@ -1015,90 +1053,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "l3w1",
-         "en": "yes",
-         "ar": "نعم",
-         "voice": "female",
-         "pos": "رد",
-         "example": {
-          "audio": "l3x1",
-          "en": "Yes, I am.",
-          "ar": "نعم، أنا كذلك.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l3w2",
-         "en": "no",
-         "ar": "لا",
-         "voice": "female",
-         "pos": "رد",
-         "example": {
-          "audio": "l3x2",
-          "en": "No, he is not.",
-          "ar": "لا، ليس هو.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l3w3",
-         "en": "not",
-         "ar": "ليس",
-         "voice": "male",
-         "pos": "أداة نفي",
-         "example": {
-          "audio": "l3x3",
-          "en": "I am not from Boston.",
-          "ar": "أنا لست من بوسطن.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "l3w4",
-         "en": "student",
-         "ar": "طالب",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "l3x4",
-          "en": "She is a student.",
-          "ar": "هي طالبة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l3w5",
-         "en": "teacher",
-         "ar": "معلّم",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "l3x5",
-          "en": "He is a teacher.",
-          "ar": "هو معلّم.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l3w6",
-         "en": "new",
-         "ar": "جديد",
-         "voice": "male",
-         "pos": "صفة",
-         "example": {
-          "audio": "l3x6",
-          "en": "I am new here.",
-          "ar": "أنا جديد هنا.",
-          "voice": "male"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "السؤال والنفي",
        "intro": "فعل be سهل: للسؤال قدّمه على الضمير، وللنفي ضع not بعده.",
@@ -1196,6 +1150,90 @@
          "en": "No, I'm not. I am a teacher.",
          "ar": "لا. أنا معلّم.",
          "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l3w1",
+         "en": "yes",
+         "ar": "نعم",
+         "voice": "female",
+         "pos": "رد",
+         "example": {
+          "audio": "l3x1",
+          "en": "Yes, I am.",
+          "ar": "نعم، أنا كذلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w2",
+         "en": "no",
+         "ar": "لا",
+         "voice": "female",
+         "pos": "رد",
+         "example": {
+          "audio": "l3x2",
+          "en": "No, he is not.",
+          "ar": "لا، ليس هو.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w3",
+         "en": "not",
+         "ar": "ليس",
+         "voice": "male",
+         "pos": "أداة نفي",
+         "example": {
+          "audio": "l3x3",
+          "en": "I am not from Boston.",
+          "ar": "أنا لست من بوسطن.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "l3w4",
+         "en": "student",
+         "ar": "طالب",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l3x4",
+          "en": "She is a student.",
+          "ar": "هي طالبة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w5",
+         "en": "teacher",
+         "ar": "معلّم",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "l3x5",
+          "en": "He is a teacher.",
+          "ar": "هو معلّم.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l3w6",
+         "en": "new",
+         "ar": "جديد",
+         "voice": "male",
+         "pos": "صفة",
+         "example": {
+          "audio": "l3x6",
+          "en": "I am new here.",
+          "ar": "أنا جديد هنا.",
+          "voice": "male"
+         }
         }
        ]
       },
@@ -1369,86 +1407,40 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
         {
-         "audio": "l4w1",
-         "en": "this",
-         "ar": "هذا / هذه",
-         "voice": "female",
-         "pos": "اسم إشارة",
-         "example": {
-          "audio": "l4x1",
-          "en": "This is Ali.",
-          "ar": "هذا علي.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l4w2",
-         "en": "my",
-         "ar": "ـي (لي)",
-         "voice": "female",
-         "pos": "ملكية",
-         "example": {
-          "audio": "l4x2",
-          "en": "This is my friend.",
-          "ar": "هذا صديقي.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l4w3",
-         "en": "your",
-         "ar": "ـكَ / ـكِ",
-         "voice": "male",
-         "pos": "ملكية",
-         "example": {
-          "audio": "l4x3",
-          "en": "What is your name?",
-          "ar": "ما اسمك؟",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "l4w4",
-         "en": "his",
-         "ar": "ـه (له)",
-         "voice": "female",
-         "pos": "ملكية",
-         "example": {
-          "audio": "l4x4",
-          "en": "His name is Omar.",
-          "ar": "اسمه عمر.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l4w5",
-         "en": "her",
-         "ar": "ـها (لها)",
-         "voice": "female",
-         "pos": "ملكية",
-         "example": {
-          "audio": "l4x5",
-          "en": "Her name is Lina.",
-          "ar": "اسمها لينا.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "l4w6",
-         "en": "classmate",
-         "ar": "زميل الصف",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "l4x6",
-          "en": "She is my classmate.",
-          "ar": "هي زميلتي في الصف.",
-          "voice": "male"
-         }
+         "topic": "poss",
+         "text": "لتقول لمن الشيء تضع كلمة الملكية قبل الاسم.",
+         "rows": [
+          {
+           "subject": "I",
+           "form": "my",
+           "example": "This is my bag.",
+           "ar": "هذه حقيبتي."
+          },
+          {
+           "subject": "you",
+           "form": "your",
+           "example": "Is this your bag?",
+           "ar": "هل هذه حقيبتك؟"
+          },
+          {
+           "subject": "he",
+           "form": "his",
+           "example": "His name is Ali.",
+           "ar": "اسمه علي."
+          },
+          {
+           "subject": "she",
+           "form": "her",
+           "example": "Her name is Lina.",
+           "ar": "اسمها لينا."
+          }
+         ],
+         "later": "وتتعلم بعدها ‎'s مع الأسماء، مثل Ali's car (سيارة علي).",
+         "title": "الملكية: my و your و ‎'s"
         }
        ]
       },
@@ -1552,6 +1544,90 @@
          "en": "This is my classmate. Her name is Lina.",
          "ar": "هذه زميلتي. اسمها لينا.",
          "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "l4w1",
+         "en": "this",
+         "ar": "هذا / هذه",
+         "voice": "female",
+         "pos": "اسم إشارة",
+         "example": {
+          "audio": "l4x1",
+          "en": "This is Ali.",
+          "ar": "هذا علي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w2",
+         "en": "my",
+         "ar": "ـي (لي)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x2",
+          "en": "This is my friend.",
+          "ar": "هذا صديقي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w3",
+         "en": "your",
+         "ar": "ـكَ / ـكِ",
+         "voice": "male",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x3",
+          "en": "What is your name?",
+          "ar": "ما اسمك؟",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "l4w4",
+         "en": "his",
+         "ar": "ـه (له)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x4",
+          "en": "His name is Omar.",
+          "ar": "اسمه عمر.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w5",
+         "en": "her",
+         "ar": "ـها (لها)",
+         "voice": "female",
+         "pos": "ملكية",
+         "example": {
+          "audio": "l4x5",
+          "en": "Her name is Lina.",
+          "ar": "اسمها لينا.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "l4w6",
+         "en": "classmate",
+         "ar": "زميل الصف",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "l4x6",
+          "en": "She is my classmate.",
+          "ar": "هي زميلتي في الصف.",
+          "voice": "male"
+         }
         }
        ]
       },
@@ -1731,6 +1807,89 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "How are you?",
+       "intro": "للسؤال عن الحال نقول How are you? ونجيب بـ I am ثم الحال.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "How are you? معناها «كيف حالك؟». والجواب: I am fine أو I am good، ثم thanks."
+        },
+        {
+         "title": "ثم اسأل أنت",
+         "text": "بعد الجواب من التهذيب أن تقول: And you? أي «وأنت؟»."
+        },
+        {
+         "title": "التحية حسب الوقت",
+         "text": "Good morning صباحاً، و Good afternoon بعد الظهر، و Good evening مساءً. أما Good night فللوداع عند النوم."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "How",
+         "verb": "are you",
+         "example": "How are you today?",
+         "ar": "كيف حالك اليوم؟"
+        },
+        {
+         "subject": "I",
+         "verb": "am fine",
+         "example": "I am fine, thanks.",
+         "ar": "أنا بخير، شكراً."
+        },
+        {
+         "subject": "Good",
+         "verb": "morning",
+         "example": "Good morning!",
+         "ar": "صباح الخير!"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I fine.",
+         "right": "I am fine.",
+         "note": "لا بد من am."
+        },
+        {
+         "wrong": "How you are?",
+         "right": "How are you?",
+         "note": "في السؤال تأتي are قبل you."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u1l7g1",
+         "en": "Hi! How are you?",
+         "ar": "أهلاً! كيف حالك؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l7g2",
+         "en": "I am good, and you?",
+         "ar": "أنا بخير، وأنت؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l7g3",
+         "en": "Good afternoon, everyone.",
+         "ar": "مساء الخير جميعاً.",
+         "voice": "female"
+        },
+        {
+         "audio": "u1l7g4",
+         "en": "See you tomorrow.",
+         "ar": "أراك غداً.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "How",
+        "are",
+        "am",
+        "Good"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -1812,89 +1971,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "How are you?",
-       "intro": "للسؤال عن الحال نقول How are you? ونجيب بـ I am ثم الحال.",
-       "explain": [
-        {
-         "title": "السؤال",
-         "text": "How are you? معناها «كيف حالك؟». والجواب: I am fine أو I am good، ثم thanks."
-        },
-        {
-         "title": "ثم اسأل أنت",
-         "text": "بعد الجواب من التهذيب أن تقول: And you? أي «وأنت؟»."
-        },
-        {
-         "title": "التحية حسب الوقت",
-         "text": "Good morning صباحاً، و Good afternoon بعد الظهر، و Good evening مساءً. أما Good night فللوداع عند النوم."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "How",
-         "verb": "are you",
-         "example": "How are you today?",
-         "ar": "كيف حالك اليوم؟"
-        },
-        {
-         "subject": "I",
-         "verb": "am fine",
-         "example": "I am fine, thanks.",
-         "ar": "أنا بخير، شكراً."
-        },
-        {
-         "subject": "Good",
-         "verb": "morning",
-         "example": "Good morning!",
-         "ar": "صباح الخير!"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I fine.",
-         "right": "I am fine.",
-         "note": "لا بد من am."
-        },
-        {
-         "wrong": "How you are?",
-         "right": "How are you?",
-         "note": "في السؤال تأتي are قبل you."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u1l7g1",
-         "en": "Hi! How are you?",
-         "ar": "أهلاً! كيف حالك؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u1l7g2",
-         "en": "I am good, and you?",
-         "ar": "أنا بخير، وأنت؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u1l7g3",
-         "en": "Good afternoon, everyone.",
-         "ar": "مساء الخير جميعاً.",
-         "voice": "female"
-        },
-        {
-         "audio": "u1l7g4",
-         "en": "See you tomorrow.",
-         "ar": "أراك غداً.",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "How",
-        "are",
-        "am",
-        "Good"
        ]
       },
       {
@@ -2076,90 +2152,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "u1l8w1",
-         "en": "spell",
-         "ar": "يتهجّى",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u1l8x1",
-          "en": "Spell your name, please.",
-          "ar": "تهجَّ اسمك من فضلك.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u1l8w2",
-         "en": "letter",
-         "ar": "حرف",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "u1l8x2",
-          "en": "The first letter is M.",
-          "ar": "الحرف الأول M.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u1l8w3",
-         "en": "again",
-         "ar": "مرة أخرى",
-         "voice": "male",
-         "pos": "ظرف",
-         "example": {
-          "audio": "u1l8x3",
-          "en": "Say it again, please.",
-          "ar": "قلها مرة أخرى من فضلك.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u1l8w4",
-         "en": "slowly",
-         "ar": "ببطء",
-         "voice": "female",
-         "pos": "ظرف",
-         "example": {
-          "audio": "u1l8x4",
-          "en": "Speak slowly, please.",
-          "ar": "تكلّم ببطء من فضلك.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u1l8w5",
-         "en": "repeat",
-         "ar": "يكرر",
-         "voice": "male",
-         "pos": "فعل",
-         "example": {
-          "audio": "u1l8x5",
-          "en": "Can you repeat that?",
-          "ar": "هل تقدر تعيد ذلك؟",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u1l8w6",
-         "en": "understand",
-         "ar": "يفهم",
-         "voice": "male",
-         "pos": "فعل",
-         "example": {
-          "audio": "u1l8x6",
-          "en": "I don't understand.",
-          "ar": "لا أفهم.",
-          "voice": "male"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "الحروف وطلب الإعادة",
        "intro": "في أمريكا يسألونك كثيراً أن تتهجى اسمك، فاحفظ أسماء الحروف وهذه العبارات.",
@@ -2249,6 +2241,90 @@
         "spell",
         "repeat",
         "understand"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u1l8w1",
+         "en": "spell",
+         "ar": "يتهجّى",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x1",
+          "en": "Spell your name, please.",
+          "ar": "تهجَّ اسمك من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w2",
+         "en": "letter",
+         "ar": "حرف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u1l8x2",
+          "en": "The first letter is M.",
+          "ar": "الحرف الأول M.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w3",
+         "en": "again",
+         "ar": "مرة أخرى",
+         "voice": "male",
+         "pos": "ظرف",
+         "example": {
+          "audio": "u1l8x3",
+          "en": "Say it again, please.",
+          "ar": "قلها مرة أخرى من فضلك.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l8w4",
+         "en": "slowly",
+         "ar": "ببطء",
+         "voice": "female",
+         "pos": "ظرف",
+         "example": {
+          "audio": "u1l8x4",
+          "en": "Speak slowly, please.",
+          "ar": "تكلّم ببطء من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w5",
+         "en": "repeat",
+         "ar": "يكرر",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x5",
+          "en": "Can you repeat that?",
+          "ar": "هل تقدر تعيد ذلك؟",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l8w6",
+         "en": "understand",
+         "ar": "يفهم",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x6",
+          "en": "I don't understand.",
+          "ar": "لا أفهم.",
+          "voice": "male"
+         }
+        }
        ]
       },
       {
@@ -2722,6 +2798,81 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "have و has",
+       "intro": "للتعبير عن الملكية نقول have أو has، ومعناها «عندي».",
+       "explain": [
+        {
+         "title": "متى نستخدم has؟",
+         "text": "مع he و she و it ومع الاسم المفرد. ومع البقية نستخدم have."
+        },
+        {
+         "title": "ترتيب الجملة",
+         "text": "صاحب الشيء أولاً، ثم have أو has، ثم الشيء. لا نقول «عند» قبل الاسم."
+        },
+        {
+         "title": "النفي والسؤال",
+         "text": "للنفي نقول don't have، ومع he و she نقول doesn't have. وللسؤال: Do you have a car? والجواب: Yes, I do أو No, I don't. بعد do و does و don't و doesn't تبقى الكلمة have ولا تصير has."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "have",
+         "example": "I have a brother.",
+         "ar": "عندي أخ."
+        },
+        {
+         "subject": "she",
+         "verb": "has",
+         "example": "She has a sister.",
+         "ar": "عندها أخت."
+        },
+        {
+         "subject": "they",
+         "verb": "have",
+         "example": "They have a son.",
+         "ar": "عندهم ابن."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "She have a brother.",
+         "right": "She has a brother.",
+         "note": "مع she نقول has."
+        },
+        {
+         "wrong": "I has a sister.",
+         "right": "I have a sister.",
+         "note": "مع I نقول have."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l1g1",
+         "en": "We have a small family.",
+         "ar": "عندنا عائلة صغيرة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l1g2",
+         "en": "He has a big family.",
+         "ar": "عنده عائلة كبيرة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l1g3",
+         "en": "Do you have a brother?",
+         "ar": "هل عندك أخ؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "have",
+        "has"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -2829,81 +2980,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "have و has",
-       "intro": "للتعبير عن الملكية نقول have أو has، ومعناها «عندي».",
-       "explain": [
-        {
-         "title": "متى نستخدم has؟",
-         "text": "مع he و she و it ومع الاسم المفرد. ومع البقية نستخدم have."
-        },
-        {
-         "title": "ترتيب الجملة",
-         "text": "صاحب الشيء أولاً، ثم have أو has، ثم الشيء. لا نقول «عند» قبل الاسم."
-        },
-        {
-         "title": "النفي والسؤال",
-         "text": "للنفي نقول don't have، ومع he و she نقول doesn't have. وللسؤال: Do you have a car? والجواب: Yes, I do أو No, I don't. بعد do و does و don't و doesn't تبقى الكلمة have ولا تصير has."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "have",
-         "example": "I have a brother.",
-         "ar": "عندي أخ."
-        },
-        {
-         "subject": "she",
-         "verb": "has",
-         "example": "She has a sister.",
-         "ar": "عندها أخت."
-        },
-        {
-         "subject": "they",
-         "verb": "have",
-         "example": "They have a son.",
-         "ar": "عندهم ابن."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "She have a brother.",
-         "right": "She has a brother.",
-         "note": "مع she نقول has."
-        },
-        {
-         "wrong": "I has a sister.",
-         "right": "I have a sister.",
-         "note": "مع I نقول have."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u2l1g1",
-         "en": "We have a small family.",
-         "ar": "عندنا عائلة صغيرة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l1g2",
-         "en": "He has a big family.",
-         "ar": "عنده عائلة كبيرة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l1g3",
-         "en": "Do you have a brother?",
-         "ar": "هل عندك أخ؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "have",
-        "has"
        ]
       },
       {
@@ -3085,6 +3161,65 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "الملكية بـ 's",
+       "intro": "لنقول «أخو سارة» نضع 's بعد اسم المالك.",
+       "explain": [
+        {
+         "title": "الترتيب عكس العربية",
+         "text": "نقول المالك أولاً ثم الشيء: Ali's father أي أبو علي."
+        },
+        {
+         "title": "الجمع",
+         "text": "للمالك الجمع المنتهي بـ s نضع الفاصلة العليا فقط: my parents' house."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Ali",
+         "verb": "'s",
+         "example": "Ali's father is here.",
+         "ar": "أبو علي هنا."
+        },
+        {
+         "subject": "Sara",
+         "verb": "'s",
+         "example": "Sara's mother is a doctor.",
+         "ar": "أم سارة طبيبة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "The father of Ali.",
+         "right": "Ali's father.",
+         "note": "مع الأشخاص نستخدم 's."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l2g1",
+         "en": "This is Lina's daughter.",
+         "ar": "هذه ابنة لينا.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l2g2",
+         "en": "My brother's name is Adam.",
+         "ar": "اسم أخي آدم.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l2g3",
+         "en": "Omar's parents are in Jeddah.",
+         "ar": "والدا عمر في جدة.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "'s"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -3192,65 +3327,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "الملكية بـ 's",
-       "intro": "لنقول «أخو سارة» نضع 's بعد اسم المالك.",
-       "explain": [
-        {
-         "title": "الترتيب عكس العربية",
-         "text": "نقول المالك أولاً ثم الشيء: Ali's father أي أبو علي."
-        },
-        {
-         "title": "الجمع",
-         "text": "للمالك الجمع المنتهي بـ s نضع الفاصلة العليا فقط: my parents' house."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "Ali",
-         "verb": "'s",
-         "example": "Ali's father is here.",
-         "ar": "أبو علي هنا."
-        },
-        {
-         "subject": "Sara",
-         "verb": "'s",
-         "example": "Sara's mother is a doctor.",
-         "ar": "أم سارة طبيبة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "The father of Ali.",
-         "right": "Ali's father.",
-         "note": "مع الأشخاص نستخدم 's."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u2l2g1",
-         "en": "This is Lina's daughter.",
-         "ar": "هذه ابنة لينا.",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l2g2",
-         "en": "My brother's name is Adam.",
-         "ar": "اسم أخي آدم.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l2g3",
-         "en": "Omar's parents are in Jeddah.",
-         "ar": "والدا عمر في جدة.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "'s"
        ]
       },
       {
@@ -3432,6 +3508,79 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "How old are you?",
+       "intro": "العمر في الإنجليزية يُقال بفعل be لا بـ have.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "نقول How old ثم am أو is أو are ثم الشخص."
+        },
+        {
+         "title": "الجواب",
+         "text": "نقول العدد وحده، أو العدد ثم years old."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "am",
+         "example": "I am twenty.",
+         "ar": "عمري عشرون."
+        },
+        {
+         "subject": "he",
+         "verb": "is",
+         "example": "He is ten years old.",
+         "ar": "عمره عشر سنوات."
+        },
+        {
+         "subject": "they",
+         "verb": "are",
+         "example": "They are five.",
+         "ar": "أعمارهم خمس سنوات."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I have twenty years.",
+         "right": "I am twenty years old.",
+         "note": "العمر مع be."
+        },
+        {
+         "wrong": "How old you are?",
+         "right": "How old are you?",
+         "note": "الفعل قبل الضمير في السؤال."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l3g1",
+         "en": "How old is your sister?",
+         "ar": "كم عمر أختك؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l3g2",
+         "en": "She is three years old.",
+         "ar": "عمرها ثلاث سنوات.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l3g3",
+         "en": "How old are your parents?",
+         "ar": "كم عمر والديك؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "am",
+        "is",
+        "are",
+        "old"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -3539,79 +3688,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "How old are you?",
-       "intro": "العمر في الإنجليزية يُقال بفعل be لا بـ have.",
-       "explain": [
-        {
-         "title": "السؤال",
-         "text": "نقول How old ثم am أو is أو are ثم الشخص."
-        },
-        {
-         "title": "الجواب",
-         "text": "نقول العدد وحده، أو العدد ثم years old."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "am",
-         "example": "I am twenty.",
-         "ar": "عمري عشرون."
-        },
-        {
-         "subject": "he",
-         "verb": "is",
-         "example": "He is ten years old.",
-         "ar": "عمره عشر سنوات."
-        },
-        {
-         "subject": "they",
-         "verb": "are",
-         "example": "They are five.",
-         "ar": "أعمارهم خمس سنوات."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I have twenty years.",
-         "right": "I am twenty years old.",
-         "note": "العمر مع be."
-        },
-        {
-         "wrong": "How old you are?",
-         "right": "How old are you?",
-         "note": "الفعل قبل الضمير في السؤال."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u2l3g1",
-         "en": "How old is your sister?",
-         "ar": "كم عمر أختك؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l3g2",
-         "en": "She is three years old.",
-         "ar": "عمرها ثلاث سنوات.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l3g3",
-         "en": "How old are your parents?",
-         "ar": "كم عمر والديك؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "am",
-        "is",
-        "are",
-        "old"
        ]
       },
       {
@@ -3793,90 +3869,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "u2l5w1",
-         "en": "thirteen",
-         "ar": "ثلاثة عشر",
-         "voice": "female",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x1",
-          "en": "My cousin is thirteen.",
-          "ar": "ابن عمي عمره ثلاث عشرة سنة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u2l5w2",
-         "en": "thirty",
-         "ar": "ثلاثون",
-         "voice": "female",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x2",
-          "en": "My aunt is thirty.",
-          "ar": "خالتي عمرها ثلاثون سنة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u2l5w3",
-         "en": "forty",
-         "ar": "أربعون",
-         "voice": "male",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x3",
-          "en": "The room has forty chairs.",
-          "ar": "في القاعة أربعون كرسياً.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u2l5w4",
-         "en": "fifty",
-         "ar": "خمسون",
-         "voice": "female",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x4",
-          "en": "It is fifty dollars.",
-          "ar": "سعره خمسون دولاراً.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u2l5w5",
-         "en": "sixty",
-         "ar": "ستون",
-         "voice": "female",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x5",
-          "en": "My grandmother is sixty.",
-          "ar": "جدتي عمرها ستون.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u2l5w6",
-         "en": "hundred",
-         "ar": "مئة",
-         "voice": "male",
-         "pos": "عدد",
-         "example": {
-          "audio": "u2l5x6",
-          "en": "The book has one hundred pages.",
-          "ar": "في الكتاب مئة صفحة.",
-          "voice": "male"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "العشرات والآحاد",
        "intro": "نقول العشرة أولاً ثم الواحد بعدها: twenty-one و thirty-five.",
@@ -3958,6 +3950,90 @@
         "fifty",
         "sixty",
         "hundred"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u2l5w1",
+         "en": "thirteen",
+         "ar": "ثلاثة عشر",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x1",
+          "en": "My cousin is thirteen.",
+          "ar": "ابن عمي عمره ثلاث عشرة سنة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w2",
+         "en": "thirty",
+         "ar": "ثلاثون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x2",
+          "en": "My aunt is thirty.",
+          "ar": "خالتي عمرها ثلاثون سنة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w3",
+         "en": "forty",
+         "ar": "أربعون",
+         "voice": "male",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x3",
+          "en": "The room has forty chairs.",
+          "ar": "في القاعة أربعون كرسياً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u2l5w4",
+         "en": "fifty",
+         "ar": "خمسون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x4",
+          "en": "It is fifty dollars.",
+          "ar": "سعره خمسون دولاراً.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w5",
+         "en": "sixty",
+         "ar": "ستون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x5",
+          "en": "My grandmother is sixty.",
+          "ar": "جدتي عمرها ستون.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w6",
+         "en": "hundred",
+         "ar": "مئة",
+         "voice": "male",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x6",
+          "en": "The book has one hundred pages.",
+          "ar": "في الكتاب مئة صفحة.",
+          "voice": "male"
+         }
+        }
        ]
       },
       {
@@ -4139,6 +4215,89 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "What is your …?",
+       "intro": "للسؤال عن معلومة شخصية نقول What is your ثم الشيء.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "What is your phone number? و What is your address? ونجيب بـ It is."
+        },
+        {
+         "title": "رقم الهاتف",
+         "text": "يُقال رقماً رقماً: five five five. والصفر يُنطق oh أو zero."
+        },
+        {
+         "title": "الجنسية",
+         "text": "صفة الجنسية تبدأ بحرف كبير دائماً: I am Saudi. ولا نضع a قبلها هنا."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "What is",
+         "verb": "your address",
+         "example": "What is your address?",
+         "ar": "ما عنوانك؟"
+        },
+        {
+         "subject": "It is",
+         "verb": "ten King Street",
+         "example": "It is ten King Street.",
+         "ar": "عشرة، شارع الملك."
+        },
+        {
+         "subject": "I am",
+         "verb": "Saudi",
+         "example": "I am Saudi.",
+         "ar": "أنا سعودي."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "What your phone number?",
+         "right": "What is your phone number?",
+         "note": "لا بد من is."
+        },
+        {
+         "wrong": "I am saudi.",
+         "right": "I am Saudi.",
+         "note": "الجنسية بحرف كبير."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l6g1",
+         "en": "My phone number is five five five, one eight three four.",
+         "ar": "رقم هاتفي ٥٥٥-١٨٣٤.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l6g2",
+         "en": "I live on Park Street.",
+         "ar": "أسكن في شارع بارك.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l6g3",
+         "en": "Where are you from? I am from Saudi Arabia.",
+         "ar": "من أين أنت؟ أنا من السعودية.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l6g4",
+         "en": "Is your teacher American?",
+         "ar": "هل معلمك أمريكي؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "What",
+        "your",
+        "It",
+        "is"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -4220,89 +4379,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "What is your …?",
-       "intro": "للسؤال عن معلومة شخصية نقول What is your ثم الشيء.",
-       "explain": [
-        {
-         "title": "السؤال",
-         "text": "What is your phone number? و What is your address? ونجيب بـ It is."
-        },
-        {
-         "title": "رقم الهاتف",
-         "text": "يُقال رقماً رقماً: five five five. والصفر يُنطق oh أو zero."
-        },
-        {
-         "title": "الجنسية",
-         "text": "صفة الجنسية تبدأ بحرف كبير دائماً: I am Saudi. ولا نضع a قبلها هنا."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "What is",
-         "verb": "your address",
-         "example": "What is your address?",
-         "ar": "ما عنوانك؟"
-        },
-        {
-         "subject": "It is",
-         "verb": "ten King Street",
-         "example": "It is ten King Street.",
-         "ar": "عشرة، شارع الملك."
-        },
-        {
-         "subject": "I am",
-         "verb": "Saudi",
-         "example": "I am Saudi.",
-         "ar": "أنا سعودي."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "What your phone number?",
-         "right": "What is your phone number?",
-         "note": "لا بد من is."
-        },
-        {
-         "wrong": "I am saudi.",
-         "right": "I am Saudi.",
-         "note": "الجنسية بحرف كبير."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u2l6g1",
-         "en": "My phone number is five five five, one eight three four.",
-         "ar": "رقم هاتفي ٥٥٥-١٨٣٤.",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l6g2",
-         "en": "I live on Park Street.",
-         "ar": "أسكن في شارع بارك.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l6g3",
-         "en": "Where are you from? I am from Saudi Arabia.",
-         "ar": "من أين أنت؟ أنا من السعودية.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l6g4",
-         "en": "Is your teacher American?",
-         "ar": "هل معلمك أمريكي؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "What",
-        "your",
-        "It",
-        "is"
        ]
       },
       {
@@ -4484,6 +4560,88 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "أسماء الأيام والأشهر",
+       "intro": "أسماء الأيام والأشهر تبدأ بحرف كبير دائماً.",
+       "explain": [
+        {
+         "title": "أيام الأسبوع",
+         "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
+        },
+        {
+         "title": "الأشهر",
+         "text": "January, February, March, April, May, June, July, August, September, October, November, December."
+        },
+        {
+         "title": "on و in",
+         "text": "مع اليوم on، ومع الشهر in: on Monday و in June."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Today",
+         "verb": "is Monday",
+         "example": "Today is Monday.",
+         "ar": "اليوم الاثنين."
+        },
+        {
+         "subject": "on",
+         "verb": "Friday",
+         "example": "See you on Friday.",
+         "ar": "أراك يوم الجمعة."
+        },
+        {
+         "subject": "in",
+         "verb": "June",
+         "example": "The test is in June.",
+         "ar": "الاختبار في يونيو."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "today is monday.",
+         "right": "Today is Monday.",
+         "note": "أسماء الأيام بحرف كبير."
+        },
+        {
+         "wrong": "My birthday is on July.",
+         "right": "My birthday is in July.",
+         "note": "مع الشهر in."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l7g1",
+         "en": "Monday, Tuesday, Wednesday, Thursday.",
+         "ar": "الاثنين، الثلاثاء، الأربعاء، الخميس.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l7g2",
+         "en": "February, March, April, August.",
+         "ar": "فبراير، مارس، أبريل، أغسطس.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l7g3",
+         "en": "September, October, November, December.",
+         "ar": "سبتمبر، أكتوبر، نوفمبر، ديسمبر.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l7g4",
+         "en": "What day is it today?",
+         "ar": "ما اليوم؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "Monday",
+        "Friday",
+        "June"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -4565,88 +4723,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "أسماء الأيام والأشهر",
-       "intro": "أسماء الأيام والأشهر تبدأ بحرف كبير دائماً.",
-       "explain": [
-        {
-         "title": "أيام الأسبوع",
-         "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
-        },
-        {
-         "title": "الأشهر",
-         "text": "January, February, March, April, May, June, July, August, September, October, November, December."
-        },
-        {
-         "title": "on و in",
-         "text": "مع اليوم on، ومع الشهر in: on Monday و in June."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "Today",
-         "verb": "is Monday",
-         "example": "Today is Monday.",
-         "ar": "اليوم الاثنين."
-        },
-        {
-         "subject": "on",
-         "verb": "Friday",
-         "example": "See you on Friday.",
-         "ar": "أراك يوم الجمعة."
-        },
-        {
-         "subject": "in",
-         "verb": "June",
-         "example": "The test is in June.",
-         "ar": "الاختبار في يونيو."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "today is monday.",
-         "right": "Today is Monday.",
-         "note": "أسماء الأيام بحرف كبير."
-        },
-        {
-         "wrong": "My birthday is on July.",
-         "right": "My birthday is in July.",
-         "note": "مع الشهر in."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u2l7g1",
-         "en": "Monday, Tuesday, Wednesday, Thursday.",
-         "ar": "الاثنين، الثلاثاء، الأربعاء، الخميس.",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l7g2",
-         "en": "February, March, April, August.",
-         "ar": "فبراير، مارس، أبريل، أغسطس.",
-         "voice": "male"
-        },
-        {
-         "audio": "u2l7g3",
-         "en": "September, October, November, December.",
-         "ar": "سبتمبر، أكتوبر، نوفمبر، ديسمبر.",
-         "voice": "female"
-        },
-        {
-         "audio": "u2l7g4",
-         "en": "What day is it today?",
-         "ar": "ما اليوم؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "Monday",
-        "Friday",
-        "June"
        ]
       },
       {
@@ -5089,6 +5165,85 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "there is و there are",
+       "intro": "لنقول «يوجد» نستخدم there is للمفرد و there are للجمع.",
+       "explain": [
+        {
+         "title": "المفرد",
+         "text": "مع شيء واحد: There is ثم a ثم الاسم."
+        },
+        {
+         "title": "الجمع",
+         "text": "مع أكثر من شيء: There are ثم العدد أو some ثم الاسم مع s."
+        },
+        {
+         "title": "النفي",
+         "text": "There isn't a bed here. وللجمع: There aren't any chairs."
+        },
+        {
+         "title": "السؤال والجواب",
+         "text": "نقدّم الفعل: Is there a bank? والجواب: Yes, there is. وللجمع: Are there any shops? والجواب: No, there aren't."
+        },
+        {
+         "title": "جمع الأسماء",
+         "text": "أغلب الأسماء نضيف لها s مثل door و doors. وبعضها es مثل box و boxes. وقليل منها يتغير مثل man و men و child و children."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "there",
+         "verb": "is",
+         "example": "There is a window.",
+         "ar": "توجد نافذة."
+        },
+        {
+         "subject": "there",
+         "verb": "are",
+         "example": "There are two doors.",
+         "ar": "يوجد بابان."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "There is two rooms.",
+         "right": "There are two rooms.",
+         "note": "الجمع يأخذ are."
+        },
+        {
+         "wrong": "Have a kitchen in the house.",
+         "right": "There is a kitchen in the house.",
+         "note": "كلمة «يوجد» لا تترجم بـ have."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u3l1g1",
+         "en": "There is a bathroom here.",
+         "ar": "توجد دورة مياه هنا.",
+         "voice": "female"
+        },
+        {
+         "audio": "u3l1g2",
+         "en": "There are five rooms.",
+         "ar": "توجد خمس غرف.",
+         "voice": "male"
+        },
+        {
+         "audio": "u3l1g3",
+         "en": "Is there a window?",
+         "ar": "هل توجد نافذة؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "is",
+        "are",
+        "There",
+        "there"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -5196,85 +5351,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "there is و there are",
-       "intro": "لنقول «يوجد» نستخدم there is للمفرد و there are للجمع.",
-       "explain": [
-        {
-         "title": "المفرد",
-         "text": "مع شيء واحد: There is ثم a ثم الاسم."
-        },
-        {
-         "title": "الجمع",
-         "text": "مع أكثر من شيء: There are ثم العدد أو some ثم الاسم مع s."
-        },
-        {
-         "title": "النفي",
-         "text": "There isn't a bed here. وللجمع: There aren't any chairs."
-        },
-        {
-         "title": "السؤال والجواب",
-         "text": "نقدّم الفعل: Is there a bank? والجواب: Yes, there is. وللجمع: Are there any shops? والجواب: No, there aren't."
-        },
-        {
-         "title": "جمع الأسماء",
-         "text": "أغلب الأسماء نضيف لها s مثل door و doors. وبعضها es مثل box و boxes. وقليل منها يتغير مثل man و men و child و children."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "there",
-         "verb": "is",
-         "example": "There is a window.",
-         "ar": "توجد نافذة."
-        },
-        {
-         "subject": "there",
-         "verb": "are",
-         "example": "There are two doors.",
-         "ar": "يوجد بابان."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "There is two rooms.",
-         "right": "There are two rooms.",
-         "note": "الجمع يأخذ are."
-        },
-        {
-         "wrong": "Have a kitchen in the house.",
-         "right": "There is a kitchen in the house.",
-         "note": "كلمة «يوجد» لا تترجم بـ have."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u3l1g1",
-         "en": "There is a bathroom here.",
-         "ar": "توجد دورة مياه هنا.",
-         "voice": "female"
-        },
-        {
-         "audio": "u3l1g2",
-         "en": "There are five rooms.",
-         "ar": "توجد خمس غرف.",
-         "voice": "male"
-        },
-        {
-         "audio": "u3l1g3",
-         "en": "Is there a window?",
-         "ar": "هل توجد نافذة؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "is",
-        "are",
-        "There",
-        "there"
        ]
       },
       {
@@ -5456,6 +5532,121 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "place",
+         "text": "كلمات تحدد المكان وتأتي قبله.",
+         "rows": [
+          {
+           "subject": "داخل",
+           "form": "in",
+           "example": "The key is in the bag.",
+           "ar": "المفتاح في الحقيبة."
+          },
+          {
+           "subject": "فوق سطح",
+           "form": "on",
+           "example": "The cup is on the table.",
+           "ar": "الكوب على الطاولة."
+          },
+          {
+           "subject": "تحت",
+           "form": "under",
+           "example": "The cat is under the bed.",
+           "ar": "القط تحت السرير."
+          },
+          {
+           "subject": "خلف",
+           "form": "behind",
+           "example": "He is behind the door.",
+           "ar": "هو خلف الباب."
+          }
+         ],
+         "later": "وفي وحدة الأماكن: next to (بجانب) و between (بين) و across from (مقابل).",
+         "title": "حروف المكان"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "in · on · under · behind",
+       "intro": "هذه كلمات تحدد مكان الشيء.",
+       "explain": [
+        {
+         "title": "in و on",
+         "text": "in تعني «داخل»، و on تعني «فوق» سطح يلامسه."
+        },
+        {
+         "title": "السؤال",
+         "text": "نقول Where is للمفرد و Where are للجمع."
+        },
+        {
+         "title": "in front of و behind",
+         "text": "in front of معناها «أمام»، وعكسها behind أي «خلف»: The car is in front of the house."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "key",
+         "verb": "in",
+         "example": "The key is in the box.",
+         "ar": "المفتاح في الصندوق."
+        },
+        {
+         "subject": "key",
+         "verb": "on",
+         "example": "The key is on the table.",
+         "ar": "المفتاح على الطاولة."
+        },
+        {
+         "subject": "key",
+         "verb": "under",
+         "example": "The key is under the chair.",
+         "ar": "المفتاح تحت الكرسي."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "The book is in the table.",
+         "right": "The book is on the table.",
+         "note": "فوق السطح نقول on."
+        },
+        {
+         "wrong": "Where is my keys?",
+         "right": "Where are my keys?",
+         "note": "الجمع يأخذ are."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u3l2g1",
+         "en": "Where are the chairs?",
+         "ar": "أين الكراسي؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u3l2g2",
+         "en": "Your bag is behind the sofa.",
+         "ar": "حقيبتك خلف الأريكة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u3l2g3",
+         "en": "My phone is in my room.",
+         "ar": "هاتفي في غرفتي.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "in",
+        "on",
+        "under",
+        "behind"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -5563,83 +5754,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "in · on · under · behind",
-       "intro": "هذه كلمات تحدد مكان الشيء.",
-       "explain": [
-        {
-         "title": "in و on",
-         "text": "in تعني «داخل»، و on تعني «فوق» سطح يلامسه."
-        },
-        {
-         "title": "السؤال",
-         "text": "نقول Where is للمفرد و Where are للجمع."
-        },
-        {
-         "title": "in front of و behind",
-         "text": "in front of معناها «أمام»، وعكسها behind أي «خلف»: The car is in front of the house."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "key",
-         "verb": "in",
-         "example": "The key is in the box.",
-         "ar": "المفتاح في الصندوق."
-        },
-        {
-         "subject": "key",
-         "verb": "on",
-         "example": "The key is on the table.",
-         "ar": "المفتاح على الطاولة."
-        },
-        {
-         "subject": "key",
-         "verb": "under",
-         "example": "The key is under the chair.",
-         "ar": "المفتاح تحت الكرسي."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "The book is in the table.",
-         "right": "The book is on the table.",
-         "note": "فوق السطح نقول on."
-        },
-        {
-         "wrong": "Where is my keys?",
-         "right": "Where are my keys?",
-         "note": "الجمع يأخذ are."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u3l2g1",
-         "en": "Where are the chairs?",
-         "ar": "أين الكراسي؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u3l2g2",
-         "en": "Your bag is behind the sofa.",
-         "ar": "حقيبتك خلف الأريكة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u3l2g3",
-         "en": "My phone is in my room.",
-         "ar": "هاتفي في غرفتي.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "in",
-        "on",
-        "under",
-        "behind"
        ]
       },
       {
@@ -5821,6 +5935,89 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "this · that · these · those",
+       "intro": "نختار الكلمة حسب القرب والعدد.",
+       "explain": [
+        {
+         "title": "القريب",
+         "text": "this للمفرد، و these للجمع."
+        },
+        {
+         "title": "البعيد",
+         "text": "that للمفرد، و those للجمع."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "one",
+         "verb": "this",
+         "example": "This is a lamp.",
+         "ar": "هذا مصباح."
+        },
+        {
+         "subject": "two",
+         "verb": "these",
+         "example": "These are lamps.",
+         "ar": "هذه مصابيح."
+        },
+        {
+         "subject": "one",
+         "verb": "that",
+         "example": "That is a car.",
+         "ar": "تلك سيارة."
+        },
+        {
+         "subject": "two",
+         "verb": "those",
+         "example": "Those are cars.",
+         "ar": "تلك سيارات."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "This are my keys.",
+         "right": "These are my keys.",
+         "note": "الجمع القريب these."
+        },
+        {
+         "wrong": "Those is a garden.",
+         "right": "That is a garden.",
+         "note": "المفرد البعيد that."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u3l3g1",
+         "en": "Is that your car?",
+         "ar": "هل تلك سيارتك؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u3l3g2",
+         "en": "These chairs are new.",
+         "ar": "هذه الكراسي جديدة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u3l3g3",
+         "en": "Those windows are clean.",
+         "ar": "تلك النوافذ نظيفة.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "This",
+        "That",
+        "These",
+        "Those"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -5928,89 +6125,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "this · that · these · those",
-       "intro": "نختار الكلمة حسب القرب والعدد.",
-       "explain": [
-        {
-         "title": "القريب",
-         "text": "this للمفرد، و these للجمع."
-        },
-        {
-         "title": "البعيد",
-         "text": "that للمفرد، و those للجمع."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "one",
-         "verb": "this",
-         "example": "This is a lamp.",
-         "ar": "هذا مصباح."
-        },
-        {
-         "subject": "two",
-         "verb": "these",
-         "example": "These are lamps.",
-         "ar": "هذه مصابيح."
-        },
-        {
-         "subject": "one",
-         "verb": "that",
-         "example": "That is a car.",
-         "ar": "تلك سيارة."
-        },
-        {
-         "subject": "two",
-         "verb": "those",
-         "example": "Those are cars.",
-         "ar": "تلك سيارات."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "This are my keys.",
-         "right": "These are my keys.",
-         "note": "الجمع القريب these."
-        },
-        {
-         "wrong": "Those is a garden.",
-         "right": "That is a garden.",
-         "note": "المفرد البعيد that."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u3l3g1",
-         "en": "Is that your car?",
-         "ar": "هل تلك سيارتك؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u3l3g2",
-         "en": "These chairs are new.",
-         "ar": "هذه الكراسي جديدة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u3l3g3",
-         "en": "Those windows are clean.",
-         "ar": "تلك النوافذ نظيفة.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "this",
-        "that",
-        "these",
-        "those",
-        "This",
-        "That",
-        "These",
-        "Those"
        ]
       },
       {
@@ -6455,6 +6569,101 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "present",
+         "text": "المضارع البسيط لعاداتك وما يتكرر وما تحبه. الفعل يبقى كما هو، إلا مع he و she و it فنضيف s.",
+         "rows": [
+          {
+           "subject": "I · you · we · they",
+           "form": "work",
+           "example": "I work in a shop.",
+           "ar": "أعمل في متجر."
+          },
+          {
+           "subject": "he · she · it",
+           "form": "works",
+           "example": "She works in a school.",
+           "ar": "تعمل في مدرسة."
+          }
+         ],
+         "later": "وتتعلم النفي بـ don't و doesn't، والسؤال بـ do و does، وكلمات مثل always و never.",
+         "title": "المضارع البسيط"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "المضارع البسيط",
+       "intro": "نستخدمه للعادات والأشياء التي تتكرر.",
+       "explain": [
+        {
+         "title": "مع I و you و we و they",
+         "text": "نستخدم الفعل كما هو دون أي إضافة."
+        },
+        {
+         "title": "لا حاجة إلى am",
+         "text": "لا نضع am أو are قبل فعل آخر في هذا الزمن."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "wake up",
+         "example": "I wake up early.",
+         "ar": "أستيقظ مبكراً."
+        },
+        {
+         "subject": "we",
+         "verb": "eat",
+         "example": "We eat at home.",
+         "ar": "نأكل في البيت."
+        },
+        {
+         "subject": "they",
+         "verb": "drink",
+         "example": "They drink tea.",
+         "ar": "يشربون الشاي."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I am drink coffee every day.",
+         "right": "I drink coffee every day.",
+         "note": "لا تضع am قبل الفعل."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u4l1g1",
+         "en": "I wake up at six every day.",
+         "ar": "أستيقظ السادسة كل يوم.",
+         "voice": "female"
+        },
+        {
+         "audio": "u4l1g2",
+         "en": "We drink water in the morning.",
+         "ar": "نشرب الماء في الصباح.",
+         "voice": "male"
+        },
+        {
+         "audio": "u4l1g3",
+         "en": "They eat breakfast at seven.",
+         "ar": "يفطرون الساعة السابعة.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "wake",
+        "eat",
+        "drink",
+        "get",
+        "wash"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -6562,75 +6771,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "المضارع البسيط",
-       "intro": "نستخدمه للعادات والأشياء التي تتكرر.",
-       "explain": [
-        {
-         "title": "مع I و you و we و they",
-         "text": "نستخدم الفعل كما هو دون أي إضافة."
-        },
-        {
-         "title": "لا حاجة إلى am",
-         "text": "لا نضع am أو are قبل فعل آخر في هذا الزمن."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "wake up",
-         "example": "I wake up early.",
-         "ar": "أستيقظ مبكراً."
-        },
-        {
-         "subject": "we",
-         "verb": "eat",
-         "example": "We eat at home.",
-         "ar": "نأكل في البيت."
-        },
-        {
-         "subject": "they",
-         "verb": "drink",
-         "example": "They drink tea.",
-         "ar": "يشربون الشاي."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I am drink coffee every day.",
-         "right": "I drink coffee every day.",
-         "note": "لا تضع am قبل الفعل."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u4l1g1",
-         "en": "I wake up at six every day.",
-         "ar": "أستيقظ السادسة كل يوم.",
-         "voice": "female"
-        },
-        {
-         "audio": "u4l1g2",
-         "en": "We drink water in the morning.",
-         "ar": "نشرب الماء في الصباح.",
-         "voice": "male"
-        },
-        {
-         "audio": "u4l1g3",
-         "en": "They eat breakfast at seven.",
-         "ar": "يفطرون الساعة السابعة.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "wake",
-        "eat",
-        "drink",
-        "get",
-        "wash"
        ]
       },
       {
@@ -6812,6 +6952,80 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "الفعل مع he و she",
+       "intro": "مع he و she و it نضيف s إلى آخر الفعل.",
+       "explain": [
+        {
+         "title": "القاعدة العامة",
+         "text": "work تصير works."
+        },
+        {
+         "title": "أفعال تأخذ es",
+         "text": "go تصير goes، و finish تصير finishes، و study تصير studies."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "he",
+         "verb": "works",
+         "example": "He works here.",
+         "ar": "يعمل هنا."
+        },
+        {
+         "subject": "she",
+         "verb": "studies",
+         "example": "She studies at night.",
+         "ar": "تدرس ليلاً."
+        },
+        {
+         "subject": "he",
+         "verb": "goes",
+         "example": "He goes by bus.",
+         "ar": "يذهب بالحافلة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "She work in a school.",
+         "right": "She works in a school.",
+         "note": "لا تنسَ s."
+        },
+        {
+         "wrong": "He gos to work.",
+         "right": "He goes to work.",
+         "note": "go تأخذ es."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u4l2g1",
+         "en": "My sister studies at this school.",
+         "ar": "أختي تدرس في هذه المدرسة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u4l2g2",
+         "en": "My father works every day.",
+         "ar": "أبي يعمل كل يوم.",
+         "voice": "male"
+        },
+        {
+         "audio": "u4l2g3",
+         "en": "She finishes at three.",
+         "ar": "تنتهي الساعة الثالثة.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "works",
+        "studies",
+        "goes",
+        "finishes",
+        "takes"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -6919,80 +7133,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "الفعل مع he و she",
-       "intro": "مع he و she و it نضيف s إلى آخر الفعل.",
-       "explain": [
-        {
-         "title": "القاعدة العامة",
-         "text": "work تصير works."
-        },
-        {
-         "title": "أفعال تأخذ es",
-         "text": "go تصير goes، و finish تصير finishes، و study تصير studies."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "he",
-         "verb": "works",
-         "example": "He works here.",
-         "ar": "يعمل هنا."
-        },
-        {
-         "subject": "she",
-         "verb": "studies",
-         "example": "She studies at night.",
-         "ar": "تدرس ليلاً."
-        },
-        {
-         "subject": "he",
-         "verb": "goes",
-         "example": "He goes by bus.",
-         "ar": "يذهب بالحافلة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "She work in a school.",
-         "right": "She works in a school.",
-         "note": "لا تنسَ s."
-        },
-        {
-         "wrong": "He gos to work.",
-         "right": "He goes to work.",
-         "note": "go تأخذ es."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u4l2g1",
-         "en": "My sister studies at this school.",
-         "ar": "أختي تدرس في هذه المدرسة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u4l2g2",
-         "en": "My father works every day.",
-         "ar": "أبي يعمل كل يوم.",
-         "voice": "male"
-        },
-        {
-         "audio": "u4l2g3",
-         "en": "She finishes at three.",
-         "ar": "تنتهي الساعة الثالثة.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "works",
-        "studies",
-        "goes",
-        "finishes",
-        "takes"
        ]
       },
       {
@@ -7174,6 +7314,77 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "don't و doesn't و Do",
+       "intro": "للنفي والسؤال في المضارع البسيط نستعين بـ do أو does.",
+       "explain": [
+        {
+         "title": "النفي",
+         "text": "don't مع I و you و we و they، و doesn't مع he و she، ثم الفعل دون s."
+        },
+        {
+         "title": "السؤال",
+         "text": "نبدأ بـ Do أو Does ثم الفاعل ثم الفعل دون s."
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بـ do أو does ولا نكرر الفعل: Yes, I do. أو No, she doesn't."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "don't",
+         "example": "I don't watch TV.",
+         "ar": "لا أشاهد التلفاز."
+        },
+        {
+         "subject": "he",
+         "verb": "doesn't",
+         "example": "He doesn't cook.",
+         "ar": "لا يطبخ."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "She doesn't cooks.",
+         "right": "She doesn't cook.",
+         "note": "بعد doesn't الفعل دون s."
+        },
+        {
+         "wrong": "You like read?",
+         "right": "Do you like to read?",
+         "note": "السؤال يبدأ بـ Do."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u4l3g1",
+         "en": "I don't sleep late.",
+         "ar": "لا أنام متأخراً.",
+         "voice": "female"
+        },
+        {
+         "audio": "u4l3g2",
+         "en": "She doesn't drink coffee.",
+         "ar": "هي لا تشرب القهوة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u4l3g3",
+         "en": "Do you cook dinner?",
+         "ar": "هل تطبخ العشاء؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "don't",
+        "doesn't",
+        "Do",
+        "Does"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -7281,77 +7492,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "don't و doesn't و Do",
-       "intro": "للنفي والسؤال في المضارع البسيط نستعين بـ do أو does.",
-       "explain": [
-        {
-         "title": "النفي",
-         "text": "don't مع I و you و we و they، و doesn't مع he و she، ثم الفعل دون s."
-        },
-        {
-         "title": "السؤال",
-         "text": "نبدأ بـ Do أو Does ثم الفاعل ثم الفعل دون s."
-        },
-        {
-         "title": "الإجابة القصيرة",
-         "text": "نجيب بـ do أو does ولا نكرر الفعل: Yes, I do. أو No, she doesn't."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "don't",
-         "example": "I don't watch TV.",
-         "ar": "لا أشاهد التلفاز."
-        },
-        {
-         "subject": "he",
-         "verb": "doesn't",
-         "example": "He doesn't cook.",
-         "ar": "لا يطبخ."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "She doesn't cooks.",
-         "right": "She doesn't cook.",
-         "note": "بعد doesn't الفعل دون s."
-        },
-        {
-         "wrong": "You like read?",
-         "right": "Do you like to read?",
-         "note": "السؤال يبدأ بـ Do."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u4l3g1",
-         "en": "I don't sleep late.",
-         "ar": "لا أنام متأخراً.",
-         "voice": "female"
-        },
-        {
-         "audio": "u4l3g2",
-         "en": "She doesn't drink coffee.",
-         "ar": "هي لا تشرب القهوة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u4l3g3",
-         "en": "Do you cook dinner?",
-         "ar": "هل تطبخ العشاء؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "don't",
-        "doesn't",
-        "Do",
-        "Does"
        ]
       },
       {
@@ -7800,6 +7940,109 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "articles",
+         "text": "قبل المفرد نضع a أو an، وقبل الجمع أو ما لا يُعدّ نقول some.",
+         "rows": [
+          {
+           "subject": "صوت ساكن",
+           "form": "a",
+           "example": "I want a banana.",
+           "ar": "أريد موزة."
+          },
+          {
+           "subject": "صوت متحرك",
+           "form": "an",
+           "example": "I want an egg.",
+           "ar": "أريد بيضة."
+          },
+          {
+           "subject": "جمع أو لا يُعدّ",
+           "form": "some",
+           "example": "I want some rice.",
+           "ar": "أريد بعض الأرز."
+          }
+         ],
+         "later": "وتتعلم لاحقاً السؤال عن السعر والكمية: How much و How many.",
+         "title": "الأدوات والكميات"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "a · an · some",
+       "intro": "نختار الأداة حسب نوع الاسم.",
+       "explain": [
+        {
+         "title": "a و an",
+         "text": "للمفرد المعدود: an قبل صوت متحرك، و a قبل غيره."
+        },
+        {
+         "title": "some",
+         "text": "للجمع ولما لا يُعدّ مثل الماء والأرز والخبز."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "a",
+         "verb": "banana",
+         "example": "I want a banana.",
+         "ar": "أريد موزة."
+        },
+        {
+         "subject": "an",
+         "verb": "apple",
+         "example": "I want an apple.",
+         "ar": "أريد تفاحة."
+        },
+        {
+         "subject": "some",
+         "verb": "water",
+         "example": "I want some water.",
+         "ar": "أريد بعض الماء."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I want a water.",
+         "right": "I want some water.",
+         "note": "الماء لا يُعدّ."
+        },
+        {
+         "wrong": "She eats a egg.",
+         "right": "She eats an egg.",
+         "note": "قبل صوت متحرك نقول an."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l1g1",
+         "en": "There is an egg on the plate.",
+         "ar": "توجد بيضة في الطبق.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l1g2",
+         "en": "We have some rice and chicken.",
+         "ar": "عندنا أرز ودجاج.",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l1g3",
+         "en": "I would like some bread, please.",
+         "ar": "أريد بعض الخبز من فضلك.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "an",
+        "some"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -7907,77 +8150,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "a · an · some",
-       "intro": "نختار الأداة حسب نوع الاسم.",
-       "explain": [
-        {
-         "title": "a و an",
-         "text": "للمفرد المعدود: an قبل صوت متحرك، و a قبل غيره."
-        },
-        {
-         "title": "some",
-         "text": "للجمع ولما لا يُعدّ مثل الماء والأرز والخبز."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "a",
-         "verb": "banana",
-         "example": "I want a banana.",
-         "ar": "أريد موزة."
-        },
-        {
-         "subject": "an",
-         "verb": "apple",
-         "example": "I want an apple.",
-         "ar": "أريد تفاحة."
-        },
-        {
-         "subject": "some",
-         "verb": "water",
-         "example": "I want some water.",
-         "ar": "أريد بعض الماء."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I want a water.",
-         "right": "I want some water.",
-         "note": "الماء لا يُعدّ."
-        },
-        {
-         "wrong": "She eats a egg.",
-         "right": "She eats an egg.",
-         "note": "قبل صوت متحرك نقول an."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u5l1g1",
-         "en": "There is an egg on the plate.",
-         "ar": "توجد بيضة في الطبق.",
-         "voice": "female"
-        },
-        {
-         "audio": "u5l1g2",
-         "en": "We have some rice and chicken.",
-         "ar": "عندنا أرز ودجاج.",
-         "voice": "male"
-        },
-        {
-         "audio": "u5l1g3",
-         "en": "I would like some bread, please.",
-         "ar": "أريد بعض الخبز من فضلك.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "an",
-        "some"
        ]
       },
       {
@@ -8159,6 +8331,79 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "I like و I don't like",
+       "intro": "للتعبير عن الذوق نستخدم like ومعه الاسم.",
+       "explain": [
+        {
+         "title": "الكلام عن النوع عموماً",
+         "text": "نضع المعدود جمعاً: I like apples. وما لا يُعدّ كما هو: I like milk."
+        },
+        {
+         "title": "مع he و she",
+         "text": "نقول likes، وفي النفي doesn't like."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "like",
+         "example": "I like oranges.",
+         "ar": "أحب البرتقال."
+        },
+        {
+         "subject": "she",
+         "verb": "likes",
+         "example": "She likes salad.",
+         "ar": "تحب السلطة."
+        },
+        {
+         "subject": "he",
+         "verb": "doesn't like",
+         "example": "He doesn't like meat.",
+         "ar": "لا يحب اللحم."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I like apple.",
+         "right": "I like apples.",
+         "note": "للكلام عموماً نجمع المعدود."
+        },
+        {
+         "wrong": "Do she like fish?",
+         "right": "Does she like fish?",
+         "note": "مع she نقول Does."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l2g1",
+         "en": "Do you like rice?",
+         "ar": "هل تحب الأرز؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l2g2",
+         "en": "My sister loves bananas.",
+         "ar": "أختي تعشق الموز.",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l2g3",
+         "en": "I don't like sweet coffee.",
+         "ar": "لا أحب القهوة الحلوة.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "like",
+        "likes",
+        "love",
+        "loves"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -8266,79 +8511,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "I like و I don't like",
-       "intro": "للتعبير عن الذوق نستخدم like ومعه الاسم.",
-       "explain": [
-        {
-         "title": "الكلام عن النوع عموماً",
-         "text": "نضع المعدود جمعاً: I like apples. وما لا يُعدّ كما هو: I like milk."
-        },
-        {
-         "title": "مع he و she",
-         "text": "نقول likes، وفي النفي doesn't like."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "like",
-         "example": "I like oranges.",
-         "ar": "أحب البرتقال."
-        },
-        {
-         "subject": "she",
-         "verb": "likes",
-         "example": "She likes salad.",
-         "ar": "تحب السلطة."
-        },
-        {
-         "subject": "he",
-         "verb": "doesn't like",
-         "example": "He doesn't like meat.",
-         "ar": "لا يحب اللحم."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I like apple.",
-         "right": "I like apples.",
-         "note": "للكلام عموماً نجمع المعدود."
-        },
-        {
-         "wrong": "Do she like fish?",
-         "right": "Does she like fish?",
-         "note": "مع she نقول Does."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u5l2g1",
-         "en": "Do you like rice?",
-         "ar": "هل تحب الأرز؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u5l2g2",
-         "en": "My sister loves bananas.",
-         "ar": "أختي تعشق الموز.",
-         "voice": "male"
-        },
-        {
-         "audio": "u5l2g3",
-         "en": "I don't like sweet coffee.",
-         "ar": "لا أحب القهوة الحلوة.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "like",
-        "likes",
-        "love",
-        "loves"
        ]
       },
       {
@@ -8520,90 +8692,6 @@
        ]
       },
       {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "u5l5w1",
-         "en": "help",
-         "ar": "يساعد",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u5l5x1",
-          "en": "Please help me.",
-          "ar": "ساعدني من فضلك.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u5l5w2",
-         "en": "call",
-         "ar": "يتصل بـ",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u5l5x2",
-          "en": "I call him every day.",
-          "ar": "أتصل به كل يوم.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u5l5w3",
-         "en": "know",
-         "ar": "يعرف",
-         "voice": "male",
-         "pos": "فعل",
-         "example": {
-          "audio": "u5l5x3",
-          "en": "We know her well.",
-          "ar": "نعرفها جيداً.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u5l5w4",
-         "en": "see",
-         "ar": "يرى",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u5l5x4",
-          "en": "I see them at school.",
-          "ar": "أراهم في المدرسة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u5l5w5",
-         "en": "with",
-         "ar": "مع",
-         "voice": "female",
-         "pos": "حرف جر",
-         "example": {
-          "audio": "u5l5x5",
-          "en": "Come with us.",
-          "ar": "تعال معنا.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u5l5w6",
-         "en": "for",
-         "ar": "لأجل",
-         "voice": "male",
-         "pos": "حرف جر",
-         "example": {
-          "audio": "u5l5x6",
-          "en": "This cake is for them.",
-          "ar": "هذه الكعكة لهم.",
-          "voice": "male"
-         }
-        }
-       ]
-      },
-      {
        "type": "grammar",
        "title": "me · him · her · us · them · it",
        "intro": "ضمير المفعول يأتي بعد الفعل أو بعد حرف الجر، ويقع عليه الفعل.",
@@ -8698,6 +8786,90 @@
         "us",
         "them",
         "it"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u5l5w1",
+         "en": "help",
+         "ar": "يساعد",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x1",
+          "en": "Please help me.",
+          "ar": "ساعدني من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w2",
+         "en": "call",
+         "ar": "يتصل بـ",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x2",
+          "en": "I call him every day.",
+          "ar": "أتصل به كل يوم.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w3",
+         "en": "know",
+         "ar": "يعرف",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x3",
+          "en": "We know her well.",
+          "ar": "نعرفها جيداً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u5l5w4",
+         "en": "see",
+         "ar": "يرى",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x4",
+          "en": "I see them at school.",
+          "ar": "أراهم في المدرسة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w5",
+         "en": "with",
+         "ar": "مع",
+         "voice": "female",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "u5l5x5",
+          "en": "Come with us.",
+          "ar": "تعال معنا.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w6",
+         "en": "for",
+         "ar": "لأجل",
+         "voice": "male",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "u5l5x6",
+          "en": "This cake is for them.",
+          "ar": "هذه الكعكة لهم.",
+          "voice": "male"
+         }
+        }
        ]
       },
       {
@@ -8879,6 +9051,89 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "and · but · because",
+       "intro": "and تضيف، و but تأتي بعكس ما قبلها، و because تذكر السبب.",
+       "explain": [
+        {
+         "title": "and",
+         "text": "تجمع شيئين أو جملتين: I have a brother and a sister."
+        },
+        {
+         "title": "but",
+         "text": "لفكرة مخالفة: I like rice, but I don't like fish."
+        },
+        {
+         "title": "because",
+         "text": "بعدها جملة كاملة فيها فاعل وفعل: because I am hungry. وتجيب عن Why."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "and",
+         "verb": "إضافة",
+         "example": "I eat bread and cheese.",
+         "ar": "آكل الخبز والجبن."
+        },
+        {
+         "subject": "but",
+         "verb": "تعاكس",
+         "example": "He is young but tall.",
+         "ar": "هو صغير لكنه طويل."
+        },
+        {
+         "subject": "because",
+         "verb": "سبب",
+         "example": "I drink water because it is hot.",
+         "ar": "أشرب الماء لأن الجو حار."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I am happy because Friday.",
+         "right": "I am happy because it is Friday.",
+         "note": "بعد because جملة كاملة."
+        },
+        {
+         "wrong": "I like tea, because I don't like coffee.",
+         "right": "I like tea, but I don't like coffee.",
+         "note": "المعنى تعاكس، فنقول but."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l6g1",
+         "en": "My room is small and clean.",
+         "ar": "غرفتي صغيرة ونظيفة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l6g2",
+         "en": "The food is good, but it is cold.",
+         "ar": "الأكل لذيذ لكنه بارد.",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l6g3",
+         "en": "I am eating because I am hungry.",
+         "ar": "آكل لأني جائع.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l6g4",
+         "en": "Why is he at home? Because he is sick.",
+         "ar": "لماذا هو في البيت؟ لأنه مريض.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "and",
+        "but",
+        "because",
+        "Why"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -8960,89 +9215,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "and · but · because",
-       "intro": "and تضيف، و but تأتي بعكس ما قبلها، و because تذكر السبب.",
-       "explain": [
-        {
-         "title": "and",
-         "text": "تجمع شيئين أو جملتين: I have a brother and a sister."
-        },
-        {
-         "title": "but",
-         "text": "لفكرة مخالفة: I like rice, but I don't like fish."
-        },
-        {
-         "title": "because",
-         "text": "بعدها جملة كاملة فيها فاعل وفعل: because I am hungry. وتجيب عن Why."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "and",
-         "verb": "إضافة",
-         "example": "I eat bread and cheese.",
-         "ar": "آكل الخبز والجبن."
-        },
-        {
-         "subject": "but",
-         "verb": "تعاكس",
-         "example": "He is young but tall.",
-         "ar": "هو صغير لكنه طويل."
-        },
-        {
-         "subject": "because",
-         "verb": "سبب",
-         "example": "I drink water because it is hot.",
-         "ar": "أشرب الماء لأن الجو حار."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I am happy because Friday.",
-         "right": "I am happy because it is Friday.",
-         "note": "بعد because جملة كاملة."
-        },
-        {
-         "wrong": "I like tea, because I don't like coffee.",
-         "right": "I like tea, but I don't like coffee.",
-         "note": "المعنى تعاكس، فنقول but."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u5l6g1",
-         "en": "My room is small and clean.",
-         "ar": "غرفتي صغيرة ونظيفة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u5l6g2",
-         "en": "The food is good, but it is cold.",
-         "ar": "الأكل لذيذ لكنه بارد.",
-         "voice": "male"
-        },
-        {
-         "audio": "u5l6g3",
-         "en": "I am eating because I am hungry.",
-         "ar": "آكل لأني جائع.",
-         "voice": "female"
-        },
-        {
-         "audio": "u5l6g4",
-         "en": "Why is he at home? Because he is sick.",
-         "ar": "لماذا هو في البيت؟ لأنه مريض.",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "and",
-        "but",
-        "because",
-        "Why"
        ]
       },
       {
@@ -9224,6 +9396,98 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "polite",
+         "text": "عبارات مهذبة تطلب بها وتعرض وتقترح.",
+         "rows": [
+          {
+           "subject": "للطلب",
+           "form": "I would like",
+           "example": "I would like some tea.",
+           "ar": "أود بعض الشاي."
+          },
+          {
+           "subject": "للعرض",
+           "form": "Would you like",
+           "example": "Would you like some tea?",
+           "ar": "هل تود بعض الشاي؟"
+          }
+         ],
+         "later": "وفي التسوق: Can I…? و I'll take، ومع الأصدقاء: Let's و Do you want to.",
+         "title": "الطلب والعرض والدعوة"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "I would like",
+       "intro": "أسلوب مهذب للطلب، أرقّ من I want.",
+       "explain": [
+        {
+         "title": "الطلب",
+         "text": "I would like ثم الشيء، واختصارها I'd like."
+        },
+        {
+         "title": "العرض",
+         "text": "للعرض على غيرك قل Would you like."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "would like",
+         "example": "I would like some soup.",
+         "ar": "أريد بعض الشوربة."
+        },
+        {
+         "subject": "you",
+         "verb": "Would like",
+         "example": "Would you like some juice?",
+         "ar": "هل تريد عصيراً؟"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I would like drink tea.",
+         "right": "I would like to drink tea.",
+         "note": "قبل الفعل نضع to."
+        },
+        {
+         "wrong": "Give me menu.",
+         "right": "Can I see the menu, please?",
+         "note": "الأدب مهم في الطلب."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l3g1",
+         "en": "I'd like a chicken sandwich.",
+         "ar": "أريد شطيرة دجاج.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l3g2",
+         "en": "Would you like anything else?",
+         "ar": "هل تريد شيئاً آخر؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l3g3",
+         "en": "Can I have the bill, please?",
+         "ar": "ممكن الفاتورة من فضلك؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "would",
+        "Would",
+        "I'd"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -9331,72 +9595,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "I would like",
-       "intro": "أسلوب مهذب للطلب، أرقّ من I want.",
-       "explain": [
-        {
-         "title": "الطلب",
-         "text": "I would like ثم الشيء، واختصارها I'd like."
-        },
-        {
-         "title": "العرض",
-         "text": "للعرض على غيرك قل Would you like."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "would like",
-         "example": "I would like some soup.",
-         "ar": "أريد بعض الشوربة."
-        },
-        {
-         "subject": "you",
-         "verb": "Would like",
-         "example": "Would you like some juice?",
-         "ar": "هل تريد عصيراً؟"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I would like drink tea.",
-         "right": "I would like to drink tea.",
-         "note": "قبل الفعل نضع to."
-        },
-        {
-         "wrong": "Give me menu.",
-         "right": "Can I see the menu, please?",
-         "note": "الأدب مهم في الطلب."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u5l3g1",
-         "en": "I'd like a chicken sandwich.",
-         "ar": "أريد شطيرة دجاج.",
-         "voice": "female"
-        },
-        {
-         "audio": "u5l3g2",
-         "en": "Would you like anything else?",
-         "ar": "هل تريد شيئاً آخر؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u5l3g3",
-         "en": "Can I have the bill, please?",
-         "ar": "ممكن الفاتورة من فضلك؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "would",
-        "Would",
-        "I'd"
        ]
       },
       {
@@ -9839,6 +10037,102 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "time",
+         "text": "الجملة عن الوقت تبدأ بـ It is، وحرف الجر يختلف حسب الوقت.",
+         "rows": [
+          {
+           "subject": "الساعة",
+           "form": "at",
+           "example": "The class is at nine.",
+           "ar": "الدرس الساعة تاسعة."
+          },
+          {
+           "subject": "اليوم",
+           "form": "on",
+           "example": "The test is on Monday.",
+           "ar": "الاختبار يوم الاثنين."
+          },
+          {
+           "subject": "الشهر",
+           "form": "in",
+           "example": "We travel in June.",
+           "ar": "نسافر في يونيو."
+          }
+         ],
+         "later": "وتتعلمها بالتفصيل في الدروس، ومعها الفصول والأمطار.",
+         "title": "التعبير عن الوقت"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "It is و at",
+       "intro": "لقول الوقت نبدأ بـ It is، وللموعد نستخدم at.",
+       "explain": [
+        {
+         "title": "قول الساعة",
+         "text": "It is seven أو It is seven o'clock. والدقائق بعدها: seven thirty."
+        },
+        {
+         "title": "موعد الحدث",
+         "text": "at قبل الساعة: at nine."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "It",
+         "verb": "is",
+         "example": "It is ten o'clock.",
+         "ar": "الساعة العاشرة."
+        },
+        {
+         "subject": "class",
+         "verb": "at",
+         "example": "The class is at nine.",
+         "ar": "الدرس الساعة التاسعة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "It is in five o'clock.",
+         "right": "It is five o'clock.",
+         "note": "لا حرف جر عند قول الوقت."
+        },
+        {
+         "wrong": "I sleep in eleven.",
+         "right": "I sleep at eleven.",
+         "note": "قبل الساعة نقول at."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u6l1g1",
+         "en": "It is half past six.",
+         "ar": "الساعة السادسة والنصف.",
+         "voice": "female"
+        },
+        {
+         "audio": "u6l1g2",
+         "en": "The film starts at eight.",
+         "ar": "يبدأ الفيلم الساعة الثامنة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u6l1g3",
+         "en": "What time is the class?",
+         "ar": "متى الدرس؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "at"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -9946,70 +10240,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "It is و at",
-       "intro": "لقول الوقت نبدأ بـ It is، وللموعد نستخدم at.",
-       "explain": [
-        {
-         "title": "قول الساعة",
-         "text": "It is seven أو It is seven o'clock. والدقائق بعدها: seven thirty."
-        },
-        {
-         "title": "موعد الحدث",
-         "text": "at قبل الساعة: at nine."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "It",
-         "verb": "is",
-         "example": "It is ten o'clock.",
-         "ar": "الساعة العاشرة."
-        },
-        {
-         "subject": "class",
-         "verb": "at",
-         "example": "The class is at nine.",
-         "ar": "الدرس الساعة التاسعة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "It is in five o'clock.",
-         "right": "It is five o'clock.",
-         "note": "لا حرف جر عند قول الوقت."
-        },
-        {
-         "wrong": "I sleep in eleven.",
-         "right": "I sleep at eleven.",
-         "note": "قبل الساعة نقول at."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u6l1g1",
-         "en": "It is half past six.",
-         "ar": "الساعة السادسة والنصف.",
-         "voice": "female"
-        },
-        {
-         "audio": "u6l1g2",
-         "en": "The film starts at eight.",
-         "ar": "يبدأ الفيلم الساعة الثامنة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u6l1g3",
-         "en": "What time is the class?",
-         "ar": "متى الدرس؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "at"
        ]
       },
       {
@@ -10191,6 +10421,82 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "on · in · at",
+       "intro": "ثلاثة حروف للزمن، لكل منها موضع.",
+       "explain": [
+        {
+         "title": "on",
+         "text": "مع اليوم: on Monday."
+        },
+        {
+         "title": "in",
+         "text": "مع الشهر والسنة وأجزاء اليوم: in May و in the morning."
+        },
+        {
+         "title": "at",
+         "text": "مع الساعة و night: at six و at night."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "day",
+         "verb": "on",
+         "example": "I work on Sunday.",
+         "ar": "أعمل يوم الأحد."
+        },
+        {
+         "subject": "month",
+         "verb": "in",
+         "example": "My test is in May.",
+         "ar": "اختباري في مايو."
+        },
+        {
+         "subject": "clock",
+         "verb": "at",
+         "example": "I leave at six.",
+         "ar": "أغادر السادسة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I study in Monday.",
+         "right": "I study on Monday.",
+         "note": "مع اليوم on."
+        },
+        {
+         "wrong": "See you on the morning.",
+         "right": "See you in the morning.",
+         "note": "مع أجزاء اليوم in."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u6l2g1",
+         "en": "The shop is closed on Friday.",
+         "ar": "المتجر مغلق يوم الجمعة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u6l2g2",
+         "en": "I read in the evening.",
+         "ar": "أقرأ في المساء.",
+         "voice": "male"
+        },
+        {
+         "audio": "u6l2g3",
+         "en": "Are you free on Saturday?",
+         "ar": "هل أنت متفرغ يوم السبت؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "on",
+        "in",
+        "at"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -10298,82 +10604,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "on · in · at",
-       "intro": "ثلاثة حروف للزمن، لكل منها موضع.",
-       "explain": [
-        {
-         "title": "on",
-         "text": "مع اليوم: on Monday."
-        },
-        {
-         "title": "in",
-         "text": "مع الشهر والسنة وأجزاء اليوم: in May و in the morning."
-        },
-        {
-         "title": "at",
-         "text": "مع الساعة و night: at six و at night."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "day",
-         "verb": "on",
-         "example": "I work on Sunday.",
-         "ar": "أعمل يوم الأحد."
-        },
-        {
-         "subject": "month",
-         "verb": "in",
-         "example": "My test is in May.",
-         "ar": "اختباري في مايو."
-        },
-        {
-         "subject": "clock",
-         "verb": "at",
-         "example": "I leave at six.",
-         "ar": "أغادر السادسة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I study in Monday.",
-         "right": "I study on Monday.",
-         "note": "مع اليوم on."
-        },
-        {
-         "wrong": "See you on the morning.",
-         "right": "See you in the morning.",
-         "note": "مع أجزاء اليوم in."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u6l2g1",
-         "en": "The shop is closed on Friday.",
-         "ar": "المتجر مغلق يوم الجمعة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u6l2g2",
-         "en": "I read in the evening.",
-         "ar": "أقرأ في المساء.",
-         "voice": "male"
-        },
-        {
-         "audio": "u6l2g3",
-         "en": "Are you free on Saturday?",
-         "ar": "هل أنت متفرغ يوم السبت؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "on",
-        "in",
-        "at"
        ]
       },
       {
@@ -10555,6 +10785,74 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "مكان ظرف التكرار",
+       "intro": "هذه الكلمات لها مكان ثابت في الجملة.",
+       "explain": [
+        {
+         "title": "قبل الفعل الأساسي",
+         "text": "I always walk."
+        },
+        {
+         "title": "بعد فعل be",
+         "text": "He is always busy."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "always",
+         "example": "I always study.",
+         "ar": "أذاكر دائماً."
+        },
+        {
+         "subject": "is",
+         "verb": "never",
+         "example": "He is never late.",
+         "ar": "لا يتأخر أبداً."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I walk always to school.",
+         "right": "I always walk to school.",
+         "note": "الظرف قبل الفعل."
+        },
+        {
+         "wrong": "He never doesn't eat.",
+         "right": "He never eats.",
+         "note": "never وحدها تنفي."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u6l3g1",
+         "en": "She is usually free on Saturday.",
+         "ar": "عادة تكون متفرغة السبت.",
+         "voice": "female"
+        },
+        {
+         "audio": "u6l3g2",
+         "en": "I sometimes wake up late.",
+         "ar": "أستيقظ متأخراً أحياناً.",
+         "voice": "male"
+        },
+        {
+         "audio": "u6l3g3",
+         "en": "They never watch TV.",
+         "ar": "لا يشاهدون التلفاز أبداً.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "always",
+        "usually",
+        "sometimes",
+        "never",
+        "often"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -10662,74 +10960,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "مكان ظرف التكرار",
-       "intro": "هذه الكلمات لها مكان ثابت في الجملة.",
-       "explain": [
-        {
-         "title": "قبل الفعل الأساسي",
-         "text": "I always walk."
-        },
-        {
-         "title": "بعد فعل be",
-         "text": "He is always busy."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "always",
-         "example": "I always study.",
-         "ar": "أذاكر دائماً."
-        },
-        {
-         "subject": "is",
-         "verb": "never",
-         "example": "He is never late.",
-         "ar": "لا يتأخر أبداً."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I walk always to school.",
-         "right": "I always walk to school.",
-         "note": "الظرف قبل الفعل."
-        },
-        {
-         "wrong": "He never doesn't eat.",
-         "right": "He never eats.",
-         "note": "never وحدها تنفي."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u6l3g1",
-         "en": "She is usually free on Saturday.",
-         "ar": "عادة تكون متفرغة السبت.",
-         "voice": "female"
-        },
-        {
-         "audio": "u6l3g2",
-         "en": "I sometimes wake up late.",
-         "ar": "أستيقظ متأخراً أحياناً.",
-         "voice": "male"
-        },
-        {
-         "audio": "u6l3g3",
-         "en": "They never watch TV.",
-         "ar": "لا يشاهدون التلفاز أبداً.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "always",
-        "usually",
-        "sometimes",
-        "never",
-        "often"
        ]
       },
       {
@@ -11179,6 +11409,74 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "الصفة قبل الاسم",
+       "intro": "في الإنجليزية تأتي الصفة قبل الموصوف، عكس العربية.",
+       "explain": [
+        {
+         "title": "الترتيب",
+         "text": "a ثم الصفة ثم الاسم: a blue shirt."
+        },
+        {
+         "title": "لا تُجمع الصفة",
+         "text": "نقول blue shoes، والصفة كما هي مع المفرد والجمع."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "blue",
+         "verb": "shirt",
+         "example": "I want a blue shirt.",
+         "ar": "أريد قميصاً أزرق."
+        },
+        {
+         "subject": "black",
+         "verb": "shoes",
+         "example": "I want black shoes.",
+         "ar": "أريد حذاء أسود."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "a shirt blue",
+         "right": "a blue shirt",
+         "note": "الصفة قبل الاسم."
+        },
+        {
+         "wrong": "whites shoes",
+         "right": "white shoes",
+         "note": "الصفة لا تُجمع."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u7l1g1",
+         "en": "She has a black jacket.",
+         "ar": "عندها سترة سوداء.",
+         "voice": "female"
+        },
+        {
+         "audio": "u7l1g2",
+         "en": "These are new shoes.",
+         "ar": "هذا حذاء جديد.",
+         "voice": "male"
+        },
+        {
+         "audio": "u7l1g3",
+         "en": "What color is your dress?",
+         "ar": "ما لون فستانك؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "blue",
+        "black",
+        "white",
+        "red",
+        "new"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -11286,74 +11584,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "الصفة قبل الاسم",
-       "intro": "في الإنجليزية تأتي الصفة قبل الموصوف، عكس العربية.",
-       "explain": [
-        {
-         "title": "الترتيب",
-         "text": "a ثم الصفة ثم الاسم: a blue shirt."
-        },
-        {
-         "title": "لا تُجمع الصفة",
-         "text": "نقول blue shoes، والصفة كما هي مع المفرد والجمع."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "blue",
-         "verb": "shirt",
-         "example": "I want a blue shirt.",
-         "ar": "أريد قميصاً أزرق."
-        },
-        {
-         "subject": "black",
-         "verb": "shoes",
-         "example": "I want black shoes.",
-         "ar": "أريد حذاء أسود."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "a shirt blue",
-         "right": "a blue shirt",
-         "note": "الصفة قبل الاسم."
-        },
-        {
-         "wrong": "whites shoes",
-         "right": "white shoes",
-         "note": "الصفة لا تُجمع."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u7l1g1",
-         "en": "She has a black jacket.",
-         "ar": "عندها سترة سوداء.",
-         "voice": "female"
-        },
-        {
-         "audio": "u7l1g2",
-         "en": "These are new shoes.",
-         "ar": "هذا حذاء جديد.",
-         "voice": "male"
-        },
-        {
-         "audio": "u7l1g3",
-         "en": "What color is your dress?",
-         "ar": "ما لون فستانك؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "blue",
-        "black",
-        "white",
-        "red",
-        "new"
        ]
       },
       {
@@ -11535,6 +11765,116 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "cont",
+         "text": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل وفي آخره ing.",
+         "rows": [
+          {
+           "subject": "I",
+           "form": "am + ing",
+           "example": "I am reading.",
+           "ar": "أنا أقرأ الآن."
+          },
+          {
+           "subject": "he · she · it",
+           "form": "is + ing",
+           "example": "He is sleeping.",
+           "ar": "هو نائم الآن."
+          },
+          {
+           "subject": "you · we · they",
+           "form": "are + ing",
+           "example": "They are playing.",
+           "ar": "هم يلعبون الآن."
+          }
+         ],
+         "later": "وبعدها السؤال (What are you doing?) والنفي (I am not working).",
+         "title": "المضارع المستمر"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "المضارع المستمر",
+       "intro": "لما يحدث الآن: فعل be ثم الفعل مع ing.",
+       "explain": [
+        {
+         "title": "التكوين",
+         "text": "I am waiting. She is sitting. They are talking."
+        },
+        {
+         "title": "تغييرات الإملاء",
+         "text": "sit تصير sitting بتكرار الحرف الأخير."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "am wearing",
+         "example": "I am wearing a jacket.",
+         "ar": "أنا لابس سترة."
+        },
+        {
+         "subject": "she",
+         "verb": "is carrying",
+         "example": "She is carrying a box.",
+         "ar": "هي تحمل صندوقاً."
+        },
+        {
+         "subject": "they",
+         "verb": "are sitting",
+         "example": "They are sitting here.",
+         "ar": "هم جالسون هنا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "He wearing a hat.",
+         "right": "He is wearing a hat.",
+         "note": "لا تنسَ is."
+        },
+        {
+         "wrong": "She is wear a dress.",
+         "right": "She is wearing a dress.",
+         "note": "أضف ing."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u7l2g1",
+         "en": "I am talking to my mother.",
+         "ar": "أنا أتحدث مع أمي.",
+         "voice": "female"
+        },
+        {
+         "audio": "u7l2g2",
+         "en": "Who is standing at the door?",
+         "ar": "من الواقف عند الباب؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u7l2g3",
+         "en": "We are waiting for you.",
+         "ar": "نحن ننتظرك.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "am",
+        "is",
+        "are",
+        "wearing",
+        "waiting",
+        "sitting",
+        "standing",
+        "talking",
+        "carrying"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -11642,84 +11982,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "المضارع المستمر",
-       "intro": "لما يحدث الآن: فعل be ثم الفعل مع ing.",
-       "explain": [
-        {
-         "title": "التكوين",
-         "text": "I am waiting. She is sitting. They are talking."
-        },
-        {
-         "title": "تغييرات الإملاء",
-         "text": "sit تصير sitting بتكرار الحرف الأخير."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "am wearing",
-         "example": "I am wearing a jacket.",
-         "ar": "أنا لابس سترة."
-        },
-        {
-         "subject": "she",
-         "verb": "is carrying",
-         "example": "She is carrying a box.",
-         "ar": "هي تحمل صندوقاً."
-        },
-        {
-         "subject": "they",
-         "verb": "are sitting",
-         "example": "They are sitting here.",
-         "ar": "هم جالسون هنا."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "He wearing a hat.",
-         "right": "He is wearing a hat.",
-         "note": "لا تنسَ is."
-        },
-        {
-         "wrong": "She is wear a dress.",
-         "right": "She is wearing a dress.",
-         "note": "أضف ing."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u7l2g1",
-         "en": "I am talking to my mother.",
-         "ar": "أنا أتحدث مع أمي.",
-         "voice": "female"
-        },
-        {
-         "audio": "u7l2g2",
-         "en": "Who is standing at the door?",
-         "ar": "من الواقف عند الباب؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u7l2g3",
-         "en": "We are waiting for you.",
-         "ar": "نحن ننتظرك.",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "am",
-        "is",
-        "are",
-        "wearing",
-        "waiting",
-        "sitting",
-        "standing",
-        "talking",
-        "carrying"
        ]
       },
       {
@@ -11901,6 +12163,79 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "السؤال والنفي في المستمر",
+       "intro": "نقدّم am أو is أو are للسؤال، ونضع not بعدها للنفي.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "Are you working? وللسؤال عن الفعل: What are you doing?"
+        },
+        {
+         "title": "النفي",
+         "text": "I am not sleeping."
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بفعل be: Yes, I am. أو No, he isn't."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Are",
+         "verb": "you",
+         "example": "Are you waiting?",
+         "ar": "هل تنتظر؟"
+        },
+        {
+         "subject": "is",
+         "verb": "not",
+         "example": "He is not sleeping.",
+         "ar": "هو ليس نائماً."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "What you are doing?",
+         "right": "What are you doing?",
+         "note": "الفعل قبل الضمير."
+        },
+        {
+         "wrong": "I don't waiting.",
+         "right": "I am not waiting.",
+         "note": "النفي بـ be."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u7l3g1",
+         "en": "Is she buying a dress?",
+         "ar": "هل تشتري فستاناً؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u7l3g2",
+         "en": "I am not wearing socks.",
+         "ar": "لست لابساً جوارب.",
+         "voice": "male"
+        },
+        {
+         "audio": "u7l3g3",
+         "en": "What is he doing?",
+         "ar": "ماذا يفعل؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "Is",
+        "Are",
+        "not",
+        "doing",
+        "buying",
+        "wearing"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -12008,79 +12343,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "السؤال والنفي في المستمر",
-       "intro": "نقدّم am أو is أو are للسؤال، ونضع not بعدها للنفي.",
-       "explain": [
-        {
-         "title": "السؤال",
-         "text": "Are you working? وللسؤال عن الفعل: What are you doing?"
-        },
-        {
-         "title": "النفي",
-         "text": "I am not sleeping."
-        },
-        {
-         "title": "الإجابة القصيرة",
-         "text": "نجيب بفعل be: Yes, I am. أو No, he isn't."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "Are",
-         "verb": "you",
-         "example": "Are you waiting?",
-         "ar": "هل تنتظر؟"
-        },
-        {
-         "subject": "is",
-         "verb": "not",
-         "example": "He is not sleeping.",
-         "ar": "هو ليس نائماً."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "What you are doing?",
-         "right": "What are you doing?",
-         "note": "الفعل قبل الضمير."
-        },
-        {
-         "wrong": "I don't waiting.",
-         "right": "I am not waiting.",
-         "note": "النفي بـ be."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u7l3g1",
-         "en": "Is she buying a dress?",
-         "ar": "هل تشتري فستاناً؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u7l3g2",
-         "en": "I am not wearing socks.",
-         "ar": "لست لابساً جوارب.",
-         "voice": "male"
-        },
-        {
-         "audio": "u7l3g3",
-         "en": "What is he doing?",
-         "ar": "ماذا يفعل؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "Is",
-        "Are",
-        "not",
-        "doing",
-        "buying",
-        "wearing"
        ]
       },
       {
@@ -12528,6 +12790,73 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "It is مع الطقس",
+       "intro": "لا نقول «الجو» دائماً، يكفي It is ثم الصفة.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "How is the weather? أو What is the weather like?"
+        },
+        {
+         "title": "كلمة It",
+         "text": "كلمة شكلية لا تُترجم، لكن لا يجوز حذفها."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "It",
+         "verb": "is",
+         "example": "It is sunny.",
+         "ar": "الجو مشمس."
+        },
+        {
+         "subject": "It",
+         "verb": "is not",
+         "example": "It is not cold.",
+         "ar": "الجو ليس بارداً."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "Is hot today.",
+         "right": "It is hot today.",
+         "note": "لا تحذف It."
+        },
+        {
+         "wrong": "The weather is rain.",
+         "right": "The weather is rainy.",
+         "note": "نحتاج صفة."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u8l1g1",
+         "en": "How is the weather in Boston?",
+         "ar": "كيف الطقس في بوسطن؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u8l1g2",
+         "en": "It is cold and windy.",
+         "ar": "الجو بارد وعاصف.",
+         "voice": "male"
+        },
+        {
+         "audio": "u8l1g3",
+         "en": "It isn't warm today.",
+         "ar": "الجو ليس دافئاً اليوم.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "It",
+        "it",
+        "is",
+        "isn't"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -12635,73 +12964,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "It is مع الطقس",
-       "intro": "لا نقول «الجو» دائماً، يكفي It is ثم الصفة.",
-       "explain": [
-        {
-         "title": "السؤال",
-         "text": "How is the weather? أو What is the weather like?"
-        },
-        {
-         "title": "كلمة It",
-         "text": "كلمة شكلية لا تُترجم، لكن لا يجوز حذفها."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "It",
-         "verb": "is",
-         "example": "It is sunny.",
-         "ar": "الجو مشمس."
-        },
-        {
-         "subject": "It",
-         "verb": "is not",
-         "example": "It is not cold.",
-         "ar": "الجو ليس بارداً."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "Is hot today.",
-         "right": "It is hot today.",
-         "note": "لا تحذف It."
-        },
-        {
-         "wrong": "The weather is rain.",
-         "right": "The weather is rainy.",
-         "note": "نحتاج صفة."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u8l1g1",
-         "en": "How is the weather in Boston?",
-         "ar": "كيف الطقس في بوسطن؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u8l1g2",
-         "en": "It is cold and windy.",
-         "ar": "الجو بارد وعاصف.",
-         "voice": "male"
-        },
-        {
-         "audio": "u8l1g3",
-         "en": "It isn't warm today.",
-         "ar": "الجو ليس دافئاً اليوم.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "It",
-        "it",
-        "is",
-        "isn't"
        ]
       },
       {
@@ -12883,6 +13145,102 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "can",
+         "text": "can للقدرة، ولا تتغير مع أي ضمير، وبعدها الفعل كما هو.",
+         "rows": [
+          {
+           "subject": "أستطيع",
+           "form": "can",
+           "example": "I can swim.",
+           "ar": "أستطيع السباحة."
+          },
+          {
+           "subject": "لا أستطيع",
+           "form": "can't",
+           "example": "He can't drive.",
+           "ar": "لا يستطيع القيادة."
+          }
+         ],
+         "later": "وتتعلم بعدها well و good at لتصف إتقانك.",
+         "title": "can والإتقان"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "can و can't",
+       "intro": "للقدرة والإمكان، ولا يتغير مع أي ضمير.",
+       "explain": [
+        {
+         "title": "الفعل بعده",
+         "text": "يأتي كما هو: دون s ودون to."
+        },
+        {
+         "title": "السؤال",
+         "text": "نقدّم Can: Can you swim?"
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بـ can نفسها: Yes, I can. أو No, she can't."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "can",
+         "example": "I can swim.",
+         "ar": "أستطيع السباحة."
+        },
+        {
+         "subject": "she",
+         "verb": "can't",
+         "example": "She can't drive.",
+         "ar": "لا تستطيع القيادة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "He cans swim.",
+         "right": "He can swim.",
+         "note": "can لا تأخذ s."
+        },
+        {
+         "wrong": "I can to drive.",
+         "right": "I can drive.",
+         "note": "لا to بعد can."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u8l2g1",
+         "en": "Can we walk to the beach?",
+         "ar": "هل نستطيع المشي إلى الشاطئ؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u8l2g2",
+         "en": "We can't play outside today.",
+         "ar": "لا نستطيع اللعب في الخارج اليوم.",
+         "voice": "male"
+        },
+        {
+         "audio": "u8l2g3",
+         "en": "My brother can cook.",
+         "ar": "أخي يعرف يطبخ.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "can",
+        "can't",
+        "Can"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -12990,76 +13348,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "can و can't",
-       "intro": "للقدرة والإمكان، ولا يتغير مع أي ضمير.",
-       "explain": [
-        {
-         "title": "الفعل بعده",
-         "text": "يأتي كما هو: دون s ودون to."
-        },
-        {
-         "title": "السؤال",
-         "text": "نقدّم Can: Can you swim?"
-        },
-        {
-         "title": "الإجابة القصيرة",
-         "text": "نجيب بـ can نفسها: Yes, I can. أو No, she can't."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "can",
-         "example": "I can swim.",
-         "ar": "أستطيع السباحة."
-        },
-        {
-         "subject": "she",
-         "verb": "can't",
-         "example": "She can't drive.",
-         "ar": "لا تستطيع القيادة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "He cans swim.",
-         "right": "He can swim.",
-         "note": "can لا تأخذ s."
-        },
-        {
-         "wrong": "I can to drive.",
-         "right": "I can drive.",
-         "note": "لا to بعد can."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u8l2g1",
-         "en": "Can we walk to the beach?",
-         "ar": "هل نستطيع المشي إلى الشاطئ؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u8l2g2",
-         "en": "We can't play outside today.",
-         "ar": "لا نستطيع اللعب في الخارج اليوم.",
-         "voice": "male"
-        },
-        {
-         "audio": "u8l2g3",
-         "en": "My brother can cook.",
-         "ar": "أخي يعرف يطبخ.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "can",
-        "can't",
-        "Can"
        ]
       },
       {
@@ -13241,6 +13529,73 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "in مع الفصول",
+       "intro": "نقول in summer و in winter.",
+       "explain": [
+        {
+         "title": "الأمطار والثلج فعلان",
+         "text": "It rains و It snows، وتأخذ s لأنها مع It."
+        },
+        {
+         "title": "التفضيل",
+         "text": "my favorite ثم الاسم."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "It",
+         "verb": "rains",
+         "example": "It rains in fall.",
+         "ar": "تمطر في الخريف."
+        },
+        {
+         "subject": "It",
+         "verb": "snows",
+         "example": "It snows in winter.",
+         "ar": "تثلج في الشتاء."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "It rain a lot.",
+         "right": "It rains a lot.",
+         "note": "مع It نضيف s."
+        },
+        {
+         "wrong": "in the summer season is hot",
+         "right": "It is hot in summer.",
+         "note": "نبدأ بـ It."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u8l3g1",
+         "en": "What is your favorite season?",
+         "ar": "ما فصلك المفضل؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u8l3g2",
+         "en": "It doesn't snow in Jeddah.",
+         "ar": "لا تثلج في جدة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u8l3g3",
+         "en": "I don't like the rain.",
+         "ar": "لا أحب المطر.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "rains",
+        "snows",
+        "snow",
+        "in"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -13348,73 +13703,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "in مع الفصول",
-       "intro": "نقول in summer و in winter.",
-       "explain": [
-        {
-         "title": "الأمطار والثلج فعلان",
-         "text": "It rains و It snows، وتأخذ s لأنها مع It."
-        },
-        {
-         "title": "التفضيل",
-         "text": "my favorite ثم الاسم."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "It",
-         "verb": "rains",
-         "example": "It rains in fall.",
-         "ar": "تمطر في الخريف."
-        },
-        {
-         "subject": "It",
-         "verb": "snows",
-         "example": "It snows in winter.",
-         "ar": "تثلج في الشتاء."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "It rain a lot.",
-         "right": "It rains a lot.",
-         "note": "مع It نضيف s."
-        },
-        {
-         "wrong": "in the summer season is hot",
-         "right": "It is hot in summer.",
-         "note": "نبدأ بـ It."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u8l3g1",
-         "en": "What is your favorite season?",
-         "ar": "ما فصلك المفضل؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u8l3g2",
-         "en": "It doesn't snow in Jeddah.",
-         "ar": "لا تثلج في جدة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u8l3g3",
-         "en": "I don't like the rain.",
-         "ar": "لا أحب المطر.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "rains",
-        "snows",
-        "snow",
-        "in"
        ]
       },
       {
@@ -13861,6 +14149,72 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "How much",
+       "intro": "للسؤال عن السعر نقول How much.",
+       "explain": [
+        {
+         "title": "المفرد",
+         "text": "How much is this?"
+        },
+        {
+         "title": "الجمع",
+         "text": "How much are these?"
+        }
+       ],
+       "rules": [
+        {
+         "subject": "this",
+         "verb": "is",
+         "example": "How much is this bag?",
+         "ar": "بكم هذه الحقيبة؟"
+        },
+        {
+         "subject": "these",
+         "verb": "are",
+         "example": "How much are these shoes?",
+         "ar": "بكم هذا الحذاء؟"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "How much is these?",
+         "right": "How much are these?",
+         "note": "الجمع يأخذ are."
+        },
+        {
+         "wrong": "How many is this?",
+         "right": "How much is this?",
+         "note": "للسعر How much."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u9l1g1",
+         "en": "It is twenty dollars.",
+         "ar": "سعره عشرون دولاراً.",
+         "voice": "female"
+        },
+        {
+         "audio": "u9l1g2",
+         "en": "They are very expensive.",
+         "ar": "إنها غالية جداً.",
+         "voice": "male"
+        },
+        {
+         "audio": "u9l1g3",
+         "en": "Do you have a cheap one?",
+         "ar": "هل عندك واحد رخيص؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "much",
+        "is",
+        "are"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -13968,72 +14322,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "How much",
-       "intro": "للسؤال عن السعر نقول How much.",
-       "explain": [
-        {
-         "title": "المفرد",
-         "text": "How much is this?"
-        },
-        {
-         "title": "الجمع",
-         "text": "How much are these?"
-        }
-       ],
-       "rules": [
-        {
-         "subject": "this",
-         "verb": "is",
-         "example": "How much is this bag?",
-         "ar": "بكم هذه الحقيبة؟"
-        },
-        {
-         "subject": "these",
-         "verb": "are",
-         "example": "How much are these shoes?",
-         "ar": "بكم هذا الحذاء؟"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "How much is these?",
-         "right": "How much are these?",
-         "note": "الجمع يأخذ are."
-        },
-        {
-         "wrong": "How many is this?",
-         "right": "How much is this?",
-         "note": "للسعر How much."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u9l1g1",
-         "en": "It is twenty dollars.",
-         "ar": "سعره عشرون دولاراً.",
-         "voice": "female"
-        },
-        {
-         "audio": "u9l1g2",
-         "en": "They are very expensive.",
-         "ar": "إنها غالية جداً.",
-         "voice": "male"
-        },
-        {
-         "audio": "u9l1g3",
-         "en": "Do you have a cheap one?",
-         "ar": "هل عندك واحد رخيص؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "much",
-        "is",
-        "are"
        ]
       },
       {
@@ -14215,6 +14503,76 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "how many و how much · any",
+       "intro": "نختار حسب إمكان العد.",
+       "explain": [
+        {
+         "title": "how many",
+         "text": "للمعدود الجمع: How many eggs?"
+        },
+        {
+         "title": "how much",
+         "text": "لغير المعدود: How much milk?"
+        },
+        {
+         "title": "any",
+         "text": "في النفي والسؤال بدل some."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "many",
+         "verb": "eggs",
+         "example": "How many eggs do you want?",
+         "ar": "كم بيضة تريد؟"
+        },
+        {
+         "subject": "much",
+         "verb": "sugar",
+         "example": "How much sugar do you want?",
+         "ar": "كم من السكر تريد؟"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "How much apples?",
+         "right": "How many apples?",
+         "note": "التفاح يُعدّ."
+        },
+        {
+         "wrong": "I don't have some money.",
+         "right": "I don't have any money.",
+         "note": "في النفي any."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u9l2g1",
+         "en": "Are there any tomatoes?",
+         "ar": "هل توجد طماطم؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u9l2g2",
+         "en": "We need two bottles of water.",
+         "ar": "نحتاج قارورتي ماء.",
+         "voice": "male"
+        },
+        {
+         "audio": "u9l2g3",
+         "en": "There isn't any bread.",
+         "ar": "لا يوجد خبز.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "many",
+        "much",
+        "any"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -14322,76 +14680,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "how many و how much · any",
-       "intro": "نختار حسب إمكان العد.",
-       "explain": [
-        {
-         "title": "how many",
-         "text": "للمعدود الجمع: How many eggs?"
-        },
-        {
-         "title": "how much",
-         "text": "لغير المعدود: How much milk?"
-        },
-        {
-         "title": "any",
-         "text": "في النفي والسؤال بدل some."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "many",
-         "verb": "eggs",
-         "example": "How many eggs do you want?",
-         "ar": "كم بيضة تريد؟"
-        },
-        {
-         "subject": "much",
-         "verb": "sugar",
-         "example": "How much sugar do you want?",
-         "ar": "كم من السكر تريد؟"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "How much apples?",
-         "right": "How many apples?",
-         "note": "التفاح يُعدّ."
-        },
-        {
-         "wrong": "I don't have some money.",
-         "right": "I don't have any money.",
-         "note": "في النفي any."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u9l2g1",
-         "en": "Are there any tomatoes?",
-         "ar": "هل توجد طماطم؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u9l2g2",
-         "en": "We need two bottles of water.",
-         "ar": "نحتاج قارورتي ماء.",
-         "voice": "male"
-        },
-        {
-         "audio": "u9l2g3",
-         "en": "There isn't any bread.",
-         "ar": "لا يوجد خبز.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "many",
-        "much",
-        "any"
        ]
       },
       {
@@ -14573,6 +14861,72 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "Can I و I'll take",
+       "intro": "عبارات جاهزة للشراء.",
+       "explain": [
+        {
+         "title": "طلب الإذن",
+         "text": "Can I ثم الفعل."
+        },
+        {
+         "title": "قرار الشراء",
+         "text": "I'll take it أي سآخذه."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Can",
+         "verb": "I",
+         "example": "Can I see that phone?",
+         "ar": "ممكن أرى ذلك الهاتف؟"
+        },
+        {
+         "subject": "I'll",
+         "verb": "take",
+         "example": "I'll take this one.",
+         "ar": "سآخذ هذا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "Can I to pay here?",
+         "right": "Can I pay here?",
+         "note": "لا to بعد Can."
+        },
+        {
+         "wrong": "I take it now please.",
+         "right": "I'll take it, please.",
+         "note": "للقرار نقول I'll."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u9l3g1",
+         "en": "Can I try these?",
+         "ar": "ممكن أجرب هذه؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u9l3g2",
+         "en": "I'm just looking, thanks.",
+         "ar": "أتفرج فقط، شكراً.",
+         "voice": "male"
+        },
+        {
+         "audio": "u9l3g3",
+         "en": "I'll take two, please.",
+         "ar": "سآخذ اثنين من فضلك.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "Can",
+        "can",
+        "I'll"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -14680,72 +15034,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "Can I و I'll take",
-       "intro": "عبارات جاهزة للشراء.",
-       "explain": [
-        {
-         "title": "طلب الإذن",
-         "text": "Can I ثم الفعل."
-        },
-        {
-         "title": "قرار الشراء",
-         "text": "I'll take it أي سآخذه."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "Can",
-         "verb": "I",
-         "example": "Can I see that phone?",
-         "ar": "ممكن أرى ذلك الهاتف؟"
-        },
-        {
-         "subject": "I'll",
-         "verb": "take",
-         "example": "I'll take this one.",
-         "ar": "سآخذ هذا."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "Can I to pay here?",
-         "right": "Can I pay here?",
-         "note": "لا to بعد Can."
-        },
-        {
-         "wrong": "I take it now please.",
-         "right": "I'll take it, please.",
-         "note": "للقرار نقول I'll."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u9l3g1",
-         "en": "Can I try these?",
-         "ar": "ممكن أجرب هذه؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u9l3g2",
-         "en": "I'm just looking, thanks.",
-         "ar": "أتفرج فقط، شكراً.",
-         "voice": "male"
-        },
-        {
-         "audio": "u9l3g3",
-         "en": "I'll take two, please.",
-         "ar": "سآخذ اثنين من فضلك.",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "Can",
-        "can",
-        "I'll"
        ]
       },
       {
@@ -15194,6 +15482,74 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "تحديد موقع المكان",
+       "intro": "كلمات تقول أين المكان بالنسبة لغيره.",
+       "explain": [
+        {
+         "title": "next to و near",
+         "text": "next to ملاصق، و near قريب فقط."
+        },
+        {
+         "title": "between و across from",
+         "text": "between بين شيئين، و across from مقابل."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "bank",
+         "verb": "next to",
+         "example": "The bank is next to the school.",
+         "ar": "البنك بجانب المدرسة."
+        },
+        {
+         "subject": "park",
+         "verb": "between",
+         "example": "The park is between two streets.",
+         "ar": "الحديقة بين شارعين."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "The shop is next the bank.",
+         "right": "The shop is next to the bank.",
+         "note": "لا تنسَ to."
+        },
+        {
+         "wrong": "between the bank with the shop",
+         "right": "between the bank and the shop",
+         "note": "بعد between نقول and."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u10l1g1",
+         "en": "Is there a hospital near here?",
+         "ar": "هل يوجد مستشفى قريب؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u10l1g2",
+         "en": "The library is across from the park.",
+         "ar": "المكتبة مقابل الحديقة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u10l1g3",
+         "en": "The mosque is on King Street.",
+         "ar": "المسجد في شارع الملك.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "next",
+        "to",
+        "between",
+        "near",
+        "across"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -15301,74 +15657,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "تحديد موقع المكان",
-       "intro": "كلمات تقول أين المكان بالنسبة لغيره.",
-       "explain": [
-        {
-         "title": "next to و near",
-         "text": "next to ملاصق، و near قريب فقط."
-        },
-        {
-         "title": "between و across from",
-         "text": "between بين شيئين، و across from مقابل."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "bank",
-         "verb": "next to",
-         "example": "The bank is next to the school.",
-         "ar": "البنك بجانب المدرسة."
-        },
-        {
-         "subject": "park",
-         "verb": "between",
-         "example": "The park is between two streets.",
-         "ar": "الحديقة بين شارعين."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "The shop is next the bank.",
-         "right": "The shop is next to the bank.",
-         "note": "لا تنسَ to."
-        },
-        {
-         "wrong": "between the bank with the shop",
-         "right": "between the bank and the shop",
-         "note": "بعد between نقول and."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u10l1g1",
-         "en": "Is there a hospital near here?",
-         "ar": "هل يوجد مستشفى قريب؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u10l1g2",
-         "en": "The library is across from the park.",
-         "ar": "المكتبة مقابل الحديقة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u10l1g3",
-         "en": "The mosque is on King Street.",
-         "ar": "المسجد في شارع الملك.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "next",
-        "to",
-        "between",
-        "near",
-        "across"
        ]
       },
       {
@@ -15550,6 +15838,80 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "فعل الأمر",
+       "intro": "للتوجيه نبدأ بالفعل مباشرة دون ضمير.",
+       "explain": [
+        {
+         "title": "الإثبات",
+         "text": "Go و Turn و Stop."
+        },
+        {
+         "title": "النفي",
+         "text": "Don't ثم الفعل."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "you",
+         "verb": "Go",
+         "example": "Go straight.",
+         "ar": "امشِ على طول."
+        },
+        {
+         "subject": "you",
+         "verb": "Turn",
+         "example": "Turn left.",
+         "ar": "انعطف يساراً."
+        },
+        {
+         "subject": "you",
+         "verb": "Don't turn",
+         "example": "Don't turn here.",
+         "ar": "لا تنعطف هنا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "You turn to the left you.",
+         "right": "Turn left.",
+         "note": "الأمر دون ضمير."
+        },
+        {
+         "wrong": "No go straight.",
+         "right": "Don't go straight.",
+         "note": "النفي بـ Don't."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u10l2g1",
+         "en": "Go straight and turn right.",
+         "ar": "امشِ على طول ثم انعطف يميناً.",
+         "voice": "female"
+        },
+        {
+         "audio": "u10l2g2",
+         "en": "It is not far. You can walk.",
+         "ar": "ليس بعيداً. تقدر تمشي.",
+         "voice": "male"
+        },
+        {
+         "audio": "u10l2g3",
+         "en": "Stop at the corner.",
+         "ar": "قف عند الزاوية.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "Go",
+        "Turn",
+        "turn",
+        "Stop",
+        "Don't"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -15657,80 +16019,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "فعل الأمر",
-       "intro": "للتوجيه نبدأ بالفعل مباشرة دون ضمير.",
-       "explain": [
-        {
-         "title": "الإثبات",
-         "text": "Go و Turn و Stop."
-        },
-        {
-         "title": "النفي",
-         "text": "Don't ثم الفعل."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "you",
-         "verb": "Go",
-         "example": "Go straight.",
-         "ar": "امشِ على طول."
-        },
-        {
-         "subject": "you",
-         "verb": "Turn",
-         "example": "Turn left.",
-         "ar": "انعطف يساراً."
-        },
-        {
-         "subject": "you",
-         "verb": "Don't turn",
-         "example": "Don't turn here.",
-         "ar": "لا تنعطف هنا."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "You turn to the left you.",
-         "right": "Turn left.",
-         "note": "الأمر دون ضمير."
-        },
-        {
-         "wrong": "No go straight.",
-         "right": "Don't go straight.",
-         "note": "النفي بـ Don't."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u10l2g1",
-         "en": "Go straight and turn right.",
-         "ar": "امشِ على طول ثم انعطف يميناً.",
-         "voice": "female"
-        },
-        {
-         "audio": "u10l2g2",
-         "en": "It is not far. You can walk.",
-         "ar": "ليس بعيداً. تقدر تمشي.",
-         "voice": "male"
-        },
-        {
-         "audio": "u10l2g3",
-         "en": "Stop at the corner.",
-         "ar": "قف عند الزاوية.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "Go",
-        "Turn",
-        "turn",
-        "Stop",
-        "Don't"
        ]
       },
       {
@@ -15912,6 +16200,71 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "by و on foot",
+       "intro": "للوسيلة نقول by دون أداة.",
+       "explain": [
+        {
+         "title": "الوسائل",
+         "text": "by bus و by car و by train."
+        },
+        {
+         "title": "المشي",
+         "text": "on foot."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "go",
+         "verb": "by",
+         "example": "I go by train.",
+         "ar": "أذهب بالقطار."
+        },
+        {
+         "subject": "go",
+         "verb": "on",
+         "example": "I go on foot.",
+         "ar": "أذهب مشياً."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I go by the bus.",
+         "right": "I go by bus.",
+         "note": "لا the بعد by."
+        },
+        {
+         "wrong": "I go by foot.",
+         "right": "I go on foot.",
+         "note": "المشي on foot."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u10l3g1",
+         "en": "How do you go to work?",
+         "ar": "كيف تذهب إلى العمل؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u10l3g2",
+         "en": "We go to the airport by taxi.",
+         "ar": "نذهب إلى المطار بالأجرة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u10l3g3",
+         "en": "Where can I buy a ticket?",
+         "ar": "أين أشتري تذكرة؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "by",
+        "on"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -16019,71 +16372,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "by و on foot",
-       "intro": "للوسيلة نقول by دون أداة.",
-       "explain": [
-        {
-         "title": "الوسائل",
-         "text": "by bus و by car و by train."
-        },
-        {
-         "title": "المشي",
-         "text": "on foot."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "go",
-         "verb": "by",
-         "example": "I go by train.",
-         "ar": "أذهب بالقطار."
-        },
-        {
-         "subject": "go",
-         "verb": "on",
-         "example": "I go on foot.",
-         "ar": "أذهب مشياً."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I go by the bus.",
-         "right": "I go by bus.",
-         "note": "لا the بعد by."
-        },
-        {
-         "wrong": "I go by foot.",
-         "right": "I go on foot.",
-         "note": "المشي on foot."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u10l3g1",
-         "en": "How do you go to work?",
-         "ar": "كيف تذهب إلى العمل؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u10l3g2",
-         "en": "We go to the airport by taxi.",
-         "ar": "نذهب إلى المطار بالأجرة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u10l3g3",
-         "en": "Where can I buy a ticket?",
-         "ar": "أين أشتري تذكرة؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "by",
-        "on"
        ]
       },
       {
@@ -16529,6 +16817,81 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "like + ing",
+       "intro": "بعد like و love و enjoy نضيف ing للفعل.",
+       "explain": [
+        {
+         "title": "المعنى",
+         "text": "I like reading أي أحب القراءة."
+        },
+        {
+         "title": "الإملاء",
+         "text": "swim تصير swimming، و drive تصير driving بحذف e."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "like",
+         "verb": "reading",
+         "example": "I like reading.",
+         "ar": "أحب القراءة."
+        },
+        {
+         "subject": "love",
+         "verb": "cooking",
+         "example": "She loves cooking.",
+         "ar": "تعشق الطبخ."
+        },
+        {
+         "subject": "enjoy",
+         "verb": "swimming",
+         "example": "They enjoy swimming.",
+         "ar": "يستمتعون بالسباحة."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I like read.",
+         "right": "I like reading.",
+         "note": "أضف ing."
+        },
+        {
+         "wrong": "He enjoys to cook.",
+         "right": "He enjoys cooking.",
+         "note": "بعد enjoy نقول ing."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u11l1g1",
+         "en": "Do you like drawing?",
+         "ar": "هل تحب الرسم؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u11l1g2",
+         "en": "My father doesn't like driving.",
+         "ar": "أبي لا يحب القيادة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u11l1g3",
+         "en": "I enjoy playing football.",
+         "ar": "أستمتع بلعب كرة القدم.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "reading",
+        "cooking",
+        "swimming",
+        "drawing",
+        "driving",
+        "playing"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -16636,81 +16999,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "like + ing",
-       "intro": "بعد like و love و enjoy نضيف ing للفعل.",
-       "explain": [
-        {
-         "title": "المعنى",
-         "text": "I like reading أي أحب القراءة."
-        },
-        {
-         "title": "الإملاء",
-         "text": "swim تصير swimming، و drive تصير driving بحذف e."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "like",
-         "verb": "reading",
-         "example": "I like reading.",
-         "ar": "أحب القراءة."
-        },
-        {
-         "subject": "love",
-         "verb": "cooking",
-         "example": "She loves cooking.",
-         "ar": "تعشق الطبخ."
-        },
-        {
-         "subject": "enjoy",
-         "verb": "swimming",
-         "example": "They enjoy swimming.",
-         "ar": "يستمتعون بالسباحة."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I like read.",
-         "right": "I like reading.",
-         "note": "أضف ing."
-        },
-        {
-         "wrong": "He enjoys to cook.",
-         "right": "He enjoys cooking.",
-         "note": "بعد enjoy نقول ing."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u11l1g1",
-         "en": "Do you like drawing?",
-         "ar": "هل تحب الرسم؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u11l1g2",
-         "en": "My father doesn't like driving.",
-         "ar": "أبي لا يحب القيادة.",
-         "voice": "male"
-        },
-        {
-         "audio": "u11l1g3",
-         "en": "I enjoy playing football.",
-         "ar": "أستمتع بلعب كرة القدم.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "reading",
-        "cooking",
-        "swimming",
-        "drawing",
-        "driving",
-        "playing"
        ]
       },
       {
@@ -16892,6 +17180,72 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "Let's و Do you want to",
+       "intro": "طريقتان للدعوة.",
+       "explain": [
+        {
+         "title": "الاقتراح",
+         "text": "Let's ثم الفعل، أي هيا بنا."
+        },
+        {
+         "title": "السؤال",
+         "text": "Do you want to ثم الفعل."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Let's",
+         "verb": "play",
+         "example": "Let's play tennis.",
+         "ar": "هيا نلعب التنس."
+        },
+        {
+         "subject": "want",
+         "verb": "to join",
+         "example": "Do you want to join?",
+         "ar": "تبغى تنضم؟"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "Let's to play.",
+         "right": "Let's play.",
+         "note": "لا to بعد Let's."
+        },
+        {
+         "wrong": "Do you want join us?",
+         "right": "Do you want to join us?",
+         "note": "بعد want نضع to."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u11l2g1",
+         "en": "Let's run in the park.",
+         "ar": "هيا نركض في الحديقة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u11l2g2",
+         "en": "I want to sing.",
+         "ar": "أريد أن أغني.",
+         "voice": "male"
+        },
+        {
+         "audio": "u11l2g3",
+         "en": "Do you want to watch the game?",
+         "ar": "تبغى تشوف المباراة؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "Let's",
+        "want",
+        "to"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -16999,72 +17353,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "Let's و Do you want to",
-       "intro": "طريقتان للدعوة.",
-       "explain": [
-        {
-         "title": "الاقتراح",
-         "text": "Let's ثم الفعل، أي هيا بنا."
-        },
-        {
-         "title": "السؤال",
-         "text": "Do you want to ثم الفعل."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "Let's",
-         "verb": "play",
-         "example": "Let's play tennis.",
-         "ar": "هيا نلعب التنس."
-        },
-        {
-         "subject": "want",
-         "verb": "to join",
-         "example": "Do you want to join?",
-         "ar": "تبغى تنضم؟"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "Let's to play.",
-         "right": "Let's play.",
-         "note": "لا to بعد Let's."
-        },
-        {
-         "wrong": "Do you want join us?",
-         "right": "Do you want to join us?",
-         "note": "بعد want نضع to."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u11l2g1",
-         "en": "Let's run in the park.",
-         "ar": "هيا نركض في الحديقة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u11l2g2",
-         "en": "I want to sing.",
-         "ar": "أريد أن أغني.",
-         "voice": "male"
-        },
-        {
-         "audio": "u11l2g3",
-         "en": "Do you want to watch the game?",
-         "ar": "تبغى تشوف المباراة؟",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "Let's",
-        "want",
-        "to"
        ]
       },
       {
@@ -17246,6 +17534,72 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "well و good at",
+       "intro": "للتعبير عن الإتقان.",
+       "explain": [
+        {
+         "title": "well",
+         "text": "تأتي بعد الفعل: You cook well."
+        },
+        {
+         "title": "good at",
+         "text": "بعدها اسم أو فعل مع ing: good at drawing."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "cook",
+         "verb": "well",
+         "example": "You cook well.",
+         "ar": "طبخك جيد."
+        },
+        {
+         "subject": "good at",
+         "verb": "drawing",
+         "example": "I am good at drawing.",
+         "ar": "أنا ماهر في الرسم."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "She sings good.",
+         "right": "She sings well.",
+         "note": "بعد الفعل نقول well."
+        },
+        {
+         "wrong": "He is good in run.",
+         "right": "He is good at running.",
+         "note": "good at ثم ing."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u11l3g1",
+         "en": "Can you play tennis well?",
+         "ar": "هل تجيد التنس؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u11l3g2",
+         "en": "I am not good at singing.",
+         "ar": "لست ماهراً في الغناء.",
+         "voice": "male"
+        },
+        {
+         "audio": "u11l3g3",
+         "en": "You are very good!",
+         "ar": "أنت ممتاز!",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "well",
+        "good",
+        "at"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -17353,72 +17707,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "well و good at",
-       "intro": "للتعبير عن الإتقان.",
-       "explain": [
-        {
-         "title": "well",
-         "text": "تأتي بعد الفعل: You cook well."
-        },
-        {
-         "title": "good at",
-         "text": "بعدها اسم أو فعل مع ing: good at drawing."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "cook",
-         "verb": "well",
-         "example": "You cook well.",
-         "ar": "طبخك جيد."
-        },
-        {
-         "subject": "good at",
-         "verb": "drawing",
-         "example": "I am good at drawing.",
-         "ar": "أنا ماهر في الرسم."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "She sings good.",
-         "right": "She sings well.",
-         "note": "بعد الفعل نقول well."
-        },
-        {
-         "wrong": "He is good in run.",
-         "right": "He is good at running.",
-         "note": "good at ثم ing."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u11l3g1",
-         "en": "Can you play tennis well?",
-         "ar": "هل تجيد التنس؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u11l3g2",
-         "en": "I am not good at singing.",
-         "ar": "لست ماهراً في الغناء.",
-         "voice": "male"
-        },
-        {
-         "audio": "u11l3g3",
-         "en": "You are very good!",
-         "ar": "أنت ممتاز!",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "well",
-        "good",
-        "at"
        ]
       },
       {
@@ -17865,6 +18153,103 @@
        ]
       },
       {
+       "type": "rule_intro",
+       "title": "القاعدة قبل ما تبدأ",
+       "rules": [
+        {
+         "topic": "pastbe",
+         "text": "was و were هما الماضي من be: «كان».",
+         "rows": [
+          {
+           "subject": "I · he · she · it",
+           "form": "was",
+           "example": "I was at home.",
+           "ar": "كنت في البيت."
+          },
+          {
+           "subject": "you · we · they",
+           "form": "were",
+           "example": "They were happy.",
+           "ar": "كانوا سعداء."
+          }
+         ],
+         "later": "وبعدها النفي (wasn't, weren't) والسؤال (Were you…?).",
+         "title": "was و were"
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "was و were",
+       "intro": "ماضي am و is و are.",
+       "explain": [
+        {
+         "title": "was",
+         "text": "مع I و he و she و it."
+        },
+        {
+         "title": "were",
+         "text": "مع you و we و they."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "was",
+         "example": "I was at work.",
+         "ar": "كنت في العمل."
+        },
+        {
+         "subject": "you",
+         "verb": "were",
+         "example": "You were late.",
+         "ar": "تأخرت."
+        },
+        {
+         "subject": "she",
+         "verb": "was",
+         "example": "She was here.",
+         "ar": "كانت هنا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "They was at home.",
+         "right": "They were at home.",
+         "note": "الجمع يأخذ were."
+        },
+        {
+         "wrong": "I am tired yesterday.",
+         "right": "I was tired yesterday.",
+         "note": "أمس ماضٍ."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u12l1g1",
+         "en": "Where were you last night?",
+         "ar": "أين كنت البارحة ليلاً؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u12l1g2",
+         "en": "The test was easy.",
+         "ar": "كان الاختبار سهلاً.",
+         "voice": "male"
+        },
+        {
+         "audio": "u12l1g3",
+         "en": "We were at the park two hours ago.",
+         "ar": "كنا في الحديقة قبل ساعتين.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "was",
+        "were"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -17972,77 +18357,6 @@
           "voice": "female"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "was و were",
-       "intro": "ماضي am و is و are.",
-       "explain": [
-        {
-         "title": "was",
-         "text": "مع I و he و she و it."
-        },
-        {
-         "title": "were",
-         "text": "مع you و we و they."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "I",
-         "verb": "was",
-         "example": "I was at work.",
-         "ar": "كنت في العمل."
-        },
-        {
-         "subject": "you",
-         "verb": "were",
-         "example": "You were late.",
-         "ar": "تأخرت."
-        },
-        {
-         "subject": "she",
-         "verb": "was",
-         "example": "She was here.",
-         "ar": "كانت هنا."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "They was at home.",
-         "right": "They were at home.",
-         "note": "الجمع يأخذ were."
-        },
-        {
-         "wrong": "I am tired yesterday.",
-         "right": "I was tired yesterday.",
-         "note": "أمس ماضٍ."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u12l1g1",
-         "en": "Where were you last night?",
-         "ar": "أين كنت البارحة ليلاً؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u12l1g2",
-         "en": "The test was easy.",
-         "ar": "كان الاختبار سهلاً.",
-         "voice": "male"
-        },
-        {
-         "audio": "u12l1g3",
-         "en": "We were at the park two hours ago.",
-         "ar": "كنا في الحديقة قبل ساعتين.",
-         "voice": "male"
-        }
-       ],
-       "highlight": [
-        "was",
-        "were"
        ]
       },
       {
@@ -18224,6 +18538,79 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "wasn't · weren't · Was?",
+       "intro": "النفي بإضافة not، والسؤال بتقديم الفعل.",
+       "explain": [
+        {
+         "title": "النفي",
+         "text": "was not تختصر wasn't، و were not تختصر weren't."
+        },
+        {
+         "title": "السؤال",
+         "text": "Was he there? و Were you there?"
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بالفعل نفسه: Yes, I was. أو No, they weren't."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "he",
+         "verb": "wasn't",
+         "example": "He wasn't there.",
+         "ar": "لم يكن هناك."
+        },
+        {
+         "subject": "they",
+         "verb": "weren't",
+         "example": "They weren't busy.",
+         "ar": "لم يكونوا مشغولين."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "He didn't was there.",
+         "right": "He wasn't there.",
+         "note": "لا نستخدم did مع be."
+        },
+        {
+         "wrong": "You were at the party?",
+         "right": "Were you at the party?",
+         "note": "السؤال يبدأ بالفعل."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u12l2g1",
+         "en": "How was the party?",
+         "ar": "كيف كانت الحفلة؟",
+         "voice": "female"
+        },
+        {
+         "audio": "u12l2g2",
+         "en": "I wasn't born in Riyadh.",
+         "ar": "لم أولد في الرياض.",
+         "voice": "male"
+        },
+        {
+         "audio": "u12l2g3",
+         "en": "Were your friends there?",
+         "ar": "هل كان أصدقاؤك هناك؟",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "was",
+        "wasn't",
+        "were",
+        "weren't",
+        "Was",
+        "Were"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -18331,79 +18718,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "wasn't · weren't · Was?",
-       "intro": "النفي بإضافة not، والسؤال بتقديم الفعل.",
-       "explain": [
-        {
-         "title": "النفي",
-         "text": "was not تختصر wasn't، و were not تختصر weren't."
-        },
-        {
-         "title": "السؤال",
-         "text": "Was he there? و Were you there?"
-        },
-        {
-         "title": "الإجابة القصيرة",
-         "text": "نجيب بالفعل نفسه: Yes, I was. أو No, they weren't."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "he",
-         "verb": "wasn't",
-         "example": "He wasn't there.",
-         "ar": "لم يكن هناك."
-        },
-        {
-         "subject": "they",
-         "verb": "weren't",
-         "example": "They weren't busy.",
-         "ar": "لم يكونوا مشغولين."
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "He didn't was there.",
-         "right": "He wasn't there.",
-         "note": "لا نستخدم did مع be."
-        },
-        {
-         "wrong": "You were at the party?",
-         "right": "Were you at the party?",
-         "note": "السؤال يبدأ بالفعل."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u12l2g1",
-         "en": "How was the party?",
-         "ar": "كيف كانت الحفلة؟",
-         "voice": "female"
-        },
-        {
-         "audio": "u12l2g2",
-         "en": "I wasn't born in Riyadh.",
-         "ar": "لم أولد في الرياض.",
-         "voice": "male"
-        },
-        {
-         "audio": "u12l2g3",
-         "en": "Were your friends there?",
-         "ar": "هل كان أصدقاؤك هناك؟",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "was",
-        "wasn't",
-        "were",
-        "weren't",
-        "Was",
-        "Were"
        ]
       },
       {
@@ -18585,6 +18899,93 @@
        ]
       },
       {
+       "type": "grammar",
+       "title": "مدخل إلى الماضي البسيط",
+       "intro": "للأفعال العادية نضيف ed، وبعضها يتغير شكله.",
+       "explain": [
+        {
+         "title": "منتظمة",
+         "text": "play تصير played، و visit تصير visited."
+        },
+        {
+         "title": "غير منتظمة",
+         "text": "go تصير went، و see تصير saw، و eat تصير ate."
+        },
+        {
+         "title": "السؤال",
+         "text": "Did ثم الفاعل ثم الفعل بصيغته الأصلية."
+        },
+        {
+         "title": "النفي",
+         "text": "نقول didn't ثم الفعل بصيغته الأصلية: I didn't go. ولا نقول I didn't went."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "go",
+         "verb": "went",
+         "example": "I went home.",
+         "ar": "ذهبت إلى البيت."
+        },
+        {
+         "subject": "play",
+         "verb": "played",
+         "example": "We played football.",
+         "ar": "لعبنا كرة القدم."
+        },
+        {
+         "subject": "Did",
+         "verb": "go",
+         "example": "Did you go?",
+         "ar": "هل ذهبت؟"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I goed to work.",
+         "right": "I went to work.",
+         "note": "go فعل غير منتظم."
+        },
+        {
+         "wrong": "Did you saw it?",
+         "right": "Did you see it?",
+         "note": "بعد Did الفعل الأصلي."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u12l3g1",
+         "en": "What did you eat yesterday?",
+         "ar": "ماذا أكلت أمس؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u12l3g2",
+         "en": "I visited my grandmother last week.",
+         "ar": "زرت جدتي الأسبوع الماضي.",
+         "voice": "male"
+        },
+        {
+         "audio": "u12l3g3",
+         "en": "She didn't call me.",
+         "ar": "لم تتصل بي.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "went",
+        "saw",
+        "ate",
+        "had",
+        "visited",
+        "played",
+        "called",
+        "Did",
+        "did",
+        "didn't"
+       ]
+      },
+      {
        "type": "vocab",
        "title": "كلمات الدرس",
        "items": [
@@ -18692,93 +19093,6 @@
           "voice": "male"
          }
         }
-       ]
-      },
-      {
-       "type": "grammar",
-       "title": "مدخل إلى الماضي البسيط",
-       "intro": "للأفعال العادية نضيف ed، وبعضها يتغير شكله.",
-       "explain": [
-        {
-         "title": "منتظمة",
-         "text": "play تصير played، و visit تصير visited."
-        },
-        {
-         "title": "غير منتظمة",
-         "text": "go تصير went، و see تصير saw، و eat تصير ate."
-        },
-        {
-         "title": "السؤال",
-         "text": "Did ثم الفاعل ثم الفعل بصيغته الأصلية."
-        },
-        {
-         "title": "النفي",
-         "text": "نقول didn't ثم الفعل بصيغته الأصلية: I didn't go. ولا نقول I didn't went."
-        }
-       ],
-       "rules": [
-        {
-         "subject": "go",
-         "verb": "went",
-         "example": "I went home.",
-         "ar": "ذهبت إلى البيت."
-        },
-        {
-         "subject": "play",
-         "verb": "played",
-         "example": "We played football.",
-         "ar": "لعبنا كرة القدم."
-        },
-        {
-         "subject": "Did",
-         "verb": "go",
-         "example": "Did you go?",
-         "ar": "هل ذهبت؟"
-        }
-       ],
-       "mistakes": [
-        {
-         "wrong": "I goed to work.",
-         "right": "I went to work.",
-         "note": "go فعل غير منتظم."
-        },
-        {
-         "wrong": "Did you saw it?",
-         "right": "Did you see it?",
-         "note": "بعد Did الفعل الأصلي."
-        }
-       ],
-       "examples": [
-        {
-         "audio": "u12l3g1",
-         "en": "What did you eat yesterday?",
-         "ar": "ماذا أكلت أمس؟",
-         "voice": "male"
-        },
-        {
-         "audio": "u12l3g2",
-         "en": "I visited my grandmother last week.",
-         "ar": "زرت جدتي الأسبوع الماضي.",
-         "voice": "male"
-        },
-        {
-         "audio": "u12l3g3",
-         "en": "She didn't call me.",
-         "ar": "لم تتصل بي.",
-         "voice": "female"
-        }
-       ],
-       "highlight": [
-        "went",
-        "saw",
-        "ate",
-        "had",
-        "visited",
-        "played",
-        "called",
-        "Did",
-        "did",
-        "didn't"
        ]
       },
       {

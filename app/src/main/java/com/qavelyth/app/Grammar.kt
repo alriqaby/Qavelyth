@@ -131,3 +131,26 @@ fun GrammarRule(step: JSONObject, translate: Boolean, examples: @Composable () -
 
     if (tab == 3) examples()
 }
+
+/** The whole of a rule on one card: every form, before the lessons take them one at a time. */
+@Composable
+fun RuleOverview(rule: JSONObject, translate: Boolean) {
+    val colors = MaterialTheme.colorScheme
+    Panel(Modifier.testTag("rule_overview"), border = colors.primary) {
+        Text(rule.getString("title"), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+        Text(rule.getString("text"))
+    }
+    rule.getJSONArray("rows").map { it }.forEach { row ->
+        Panel {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Text(row.getString("subject"), fontWeight = FontWeight.Bold)
+                Text(row.getString("form"), color = colors.primary, fontWeight = FontWeight.Bold)
+            }
+            English {
+                Text(row.getString("example"), style = MaterialTheme.typography.titleMedium)
+                if (translate) Translation(row.getString("ar"))
+            }
+        }
+    }
+    Text(rule.getString("later"), color = colors.onSurfaceVariant)
+}

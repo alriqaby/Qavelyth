@@ -45,7 +45,7 @@ class ReportShots {
             home()
             shot("home_progress")
         }
-        val types = listOf("intro", "words", "grammar", "dialogue", "practice", "quiz", "summary")
+        val types = listOf("intro", "rule", "grammar", "words", "dialogue", "practice", "quiz", "summary")
         types.forEachIndexed { step, type ->
             section(type) {
                 save("a1u1l1", Progress(step = step, bestScore = 80))
@@ -91,10 +91,10 @@ class ReportShots {
             reset()
             shell("cmd uimode night yes")
             Thread.sleep(2000)
-            save("a1u1l1", Progress(step = 1))
+            save("a1u1l1", Progress(step = 3))
             openLesson(1, "a1u1l1")
             shot("night_words")
-            save("a1u1l1", Progress(step = 3))
+            save("a1u1l1", Progress(step = 4))
             home()
             openLesson(1, "a1u1l1")
             shot("night_dialogue")

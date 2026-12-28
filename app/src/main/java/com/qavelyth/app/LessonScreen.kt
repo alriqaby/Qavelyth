@@ -146,6 +146,7 @@ fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: Aud
                     }
                 }
             }
+            if (type == "rule_intro") step.getJSONArray("rules").map { it }.forEach { RuleOverview(it, translate) }
             val mark = step.optJSONArray("highlight")?.strings().orEmpty()
             val cards: @Composable () -> Unit = {
                 listOf("items", "examples").forEach { field ->
