@@ -55,3 +55,10 @@ I am not new.|I am not new.|not تنفي الجملة: أنا لست جديدا�
 Are you a student?|هل أنت طالب؟|بدأ الكلام بـ Are فهو سؤال.
 His name is Ali.|His name is Ali.|His تعني «ـه» للمذكر: اسمه علي.
 This is my friend.|هذا صديقي.|my تعني «ـي»، وfriend صديق.
+Are they students?|Yes, they are.|سؤال Are they يُجاب بـ they are.
+How are you?|I am fine, thanks.|سؤال عن الحال، فنجيب بـ I am fine.
+ما معنى morning؟|صباح|morning تعني «صباح»، ومنها Good morning.
+Can you repeat that, please?|Sure. My name is Ali.|طلب منك الإعادة، فتوافق وتعيد الجملة.
+How old is your aunt?|She is forty.|العمر بفعل is لا has.
+What is your address?|It is nine Hill Street.|سؤال عن العنوان، فنجيب بـ It is ثم العنوان.
+When is your birthday?|It is in March.|سؤال When يُجاب بالوقت: in March.

@@ -254,7 +254,7 @@ class AppTest {
             shot("night_3_grammar")
             back()
             back()
-            completeLessons(5)
+            completeLessons(7)
             app.onNodeWithTag("unit_1").performClick()
             app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_4_story")

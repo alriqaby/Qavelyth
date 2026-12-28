@@ -27,3 +27,69 @@ c Ali and Omar ___ friends.|are;is;am|0|اسمان معاً = they، ومعهم�
 o نحن في البيت|We are at home
 o هم ليسوا من هنا|They are not from here
 rp Are they students?|Yes, they are.|Yes, we is.|No, he is.
+
+= كيف حالك؟
+goals: تسأل عن الحال وتجيب; تحيّي حسب وقت اليوم; تودّع
+w fine|بخير|صفة|I am fine, thank you.|أنا بخير، شكراً.
+w morning|صباح|اسم|Good morning, Sara.|صباح الخير يا سارة.
+w evening|مساء|اسم|Good evening, Ali.|مساء الخير يا علي.
+w night|ليل|اسم|Good night, Mom.|تصبحين على خير يا أمي.
+w thanks|شكراً|كلمة تهذيب|I am good, thanks.|أنا بخير، شكراً.
+w tired|متعب|صفة|I am a little tired.|أنا متعب قليلاً.
+g How are you?|للسؤال عن الحال نقول How are you? ونجيب بـ I am ثم الحال.
+e السؤال|How are you? معناها «كيف حالك؟». والجواب: I am fine أو I am good، ثم thanks.
+e ثم اسأل أنت|بعد الجواب من التهذيب أن تقول: And you? أي «وأنت؟».
+e التحية حسب الوقت|Good morning صباحاً، و Good afternoon بعد الظهر، و Good evening مساءً. أما Good night فللوداع عند النوم.
+r How|are you|How are you today?|كيف حالك اليوم؟
+r I|am fine|I am fine, thanks.|أنا بخير، شكراً.
+r Good|morning|Good morning!|صباح الخير!
+x I fine.|I am fine.|لا بد من am.
+x How you are?|How are you?|في السؤال تأتي are قبل you.
+s Hi! How are you?|أهلاً! كيف حالك؟
+s I am good, and you?|أنا بخير، وأنت؟
+s Good afternoon, everyone.|مساء الخير جميعاً.
+s See you tomorrow.|أراك غداً.
+hl How are am Good
+d Omar|m|Good morning! How are you?|صباح الخير! كيف حالك؟
+d Jack|m|I am good, thanks. And you?|أنا بخير، شكراً. وأنت؟
+d Omar|m|I am fine, but a little tired.|أنا بخير، لكني متعب قليلاً.
+d Jack|m|Okay. See you later.|حسناً. أراك لاحقاً.
+c How ___ you today?|is;am;are|2|مع you نقول are.
+c Good ___! It is nine at night, and I am going to bed.|morning;night;afternoon|1|عند النوم نقول Good night.
+o أنا بخير شكراً|I am fine thank you
+o أنت كيف حالك|How are you
+rp How are you?|I am fine, thanks.|I am from Riyadh.|Yes, I am.
+= تهجّى اسمك
+goals: تتهجى اسمك; تعرف نطق الحروف; تطلب الإعادة والإبطاء
+w spell|يتهجّى|فعل|Spell your name, please.|تهجَّ اسمك من فضلك.
+w letter|حرف|اسم|The first letter is M.|الحرف الأول M.
+w again|مرة أخرى|ظرف|Say it again, please.|قلها مرة أخرى من فضلك.
+w slowly|ببطء|ظرف|Speak slowly, please.|تكلّم ببطء من فضلك.
+w repeat|يكرر|فعل|Can you repeat that?|هل تقدر تعيد ذلك؟
+w understand|يفهم|فعل|I don't understand.|لا أفهم.
+g الحروف وطلب الإعادة|في أمريكا يسألونك كثيراً أن تتهجى اسمك، فاحفظ أسماء الحروف وهذه العبارات.
+e أسماء الحروف|للحرف اسم غير صوته. استمع إلى الحروف في «أمثلة» وكررها.
+e حروف تختلط على العربي|P و B: في P يخرج هواء. V و F: في V تهتز الحنجرة. E تُنطق «إي»، و I تُنطق «آي». G تُنطق «جي»، و J تُنطق «جَيْ».
+e إذا لم تفهم|قل: I don't understand. أو: Can you repeat that, please? أو: Slowly, please.
+e كيف تسأل|How do you spell it? أي «كيف تتهجاها؟».
+r How|do you spell|How do you spell your name?|كيف تتهجى اسمك؟
+r Can you|repeat|Can you repeat that, please?|هل تعيد من فضلك؟
+r I|don't understand|I don't understand the question.|لا أفهم السؤال.
+x How you spell it?|How do you spell it?|نحتاج do في السؤال.
+x I no understand.|I don't understand.|للنفي نقول don't.
+s A, B, C, D, E, F, G.|الحروف من A إلى G.
+s H, I, J, K, L, M, N.|الحروف من H إلى N.
+s O, P, Q, R, S, T, U.|الحروف من O إلى U.
+s V, W, X, Y, Z.|الحروف من V إلى Z.
+s My name is Sara: S, A, R, A.|اسمي سارة: S, A, R, A.
+hl spell repeat understand
+d Emma|f|What is the name, please?|ما الاسم من فضلك؟
+d Ali|m|My name is Ali. A, L, I.|اسمي علي: A, L, I.
+d Emma|f|Sorry, one more time?|عفواً، مرة ثانية؟
+d Ali|m|Sure. A, L, I.|أكيد: A, L, I.
+d Emma|f|Great. Thank them at the desk.|ممتاز. اشكرهم عند المكتب.
+c How do you ___ your name?|spell;repeat;letter|0|spell تعني يتهجّى.
+c I don't ___. Can you say it again?|spell;understand;slowly|1|understand تعني يفهم.
+o تكلم ببطء من فضلك|Please speak slowly
+o كيف تتهجاها أنت|How do you spell it
+rp Can you repeat that, please?|Sure. My name is Ali.|I am fine.|I am twenty.

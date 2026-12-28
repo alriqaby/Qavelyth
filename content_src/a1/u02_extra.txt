@@ -1,0 +1,94 @@
+# العائلة
+= الأعداد حتى المئة
+goals: تعدّ من عشرين إلى مئة; تميز بين thirteen و thirty; تقول عمر كبار السن
+w thirteen|ثلاثة عشر|عدد|My cousin is thirteen.|ابن عمي عمره ثلاث عشرة سنة.
+w thirty|ثلاثون|عدد|My aunt is thirty.|خالتي عمرها ثلاثون سنة.
+w forty|أربعون|عدد|The room has forty chairs.|في القاعة أربعون كرسياً.
+w fifty|خمسون|عدد|It is fifty dollars.|سعره خمسون دولاراً.
+w sixty|ستون|عدد|My grandmother is sixty.|جدتي عمرها ستون.
+w hundred|مئة|عدد|The book has one hundred pages.|في الكتاب مئة صفحة.
+g العشرات والآحاد|نقول العشرة أولاً ثم الواحد بعدها: twenty-one و thirty-five.
+e التركيب عكس العربية|العربية تقول «خمسة وثلاثون»، والإنجليزية تقول thirty-five: العشرات أولاً.
+e teen أو ty؟|thirteen النبرة في آخرها، و thirty النبرة في أولها. وكذلك fifteen و fifty.
+e العشرات|twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, then one hundred. انتبه: forty بدون u.
+r thirty|five|He is thirty-five years old.|عمره خمس وثلاثون سنة.
+r sixty|eight|My grandfather is sixty-eight.|جدي عمره ثمان وستون.
+r one|hundred|One hundred people are here.|هنا مئة شخص.
+x five and thirty|thirty-five|العشرات أولاً دون and.
+x fourty|forty|تُكتب forty دون u.
+s Seventy, eighty, ninety.|سبعون، ثمانون، تسعون.
+s She is forty-one years old.|عمرها إحدى وأربعون سنة.
+s Thirteen, not thirty.|ثلاثة عشر، لا ثلاثون.
+s There are fifty-six names.|يوجد ستة وخمسون اسماً.
+hl thirty forty fifty sixty hundred
+d Ali|m|How old is your grandfather?|كم عمر جدك؟
+d Adam|m|He is seventy-two years old.|عمره اثنتان وسبعون سنة.
+d Ali|m|And your grandmother?|وجدتك؟
+d Adam|m|She is sixty-nine.|عمرها تسع وستون.
+c Twenty and ten is ___.|thirteen;thirty;forty|1|عشرون وعشرة ثلاثون.
+c Fifty and fifty is one ___.|hundred;ninety;sixty|0|خمسون وخمسون مئة.
+o عمر أبي خمسون سنة|My father is fifty years old
+o عندي ثلاثون دولاراً|I have thirty dollars
+rp How old is your aunt?|She is forty.|She has forty.|It is forty dollars.
+= رقمك وعنوانك
+goals: تقول رقم هاتفك; تقول عنوانك; تقول جنسيتك
+w phone number|رقم الهاتف|اسم|What is your phone number?|ما رقم هاتفك؟
+w address|العنوان|اسم|My address is on the card.|عنواني على البطاقة.
+w street|شارع|اسم|I live on King Street.|أسكن في شارع الملك.
+w country|دولة|اسم|Saudi Arabia is my country.|السعودية بلدي.
+w Saudi|سعودي|جنسية|My family is Saudi.|عائلتي سعودية.
+w American|أمريكي|جنسية|My teacher is American.|معلمي أمريكي.
+g What is your …?|للسؤال عن معلومة شخصية نقول What is your ثم الشيء.
+e السؤال|What is your phone number? و What is your address? ونجيب بـ It is.
+e رقم الهاتف|يُقال رقماً رقماً: five five five. والصفر يُنطق oh أو zero.
+e الجنسية|صفة الجنسية تبدأ بحرف كبير دائماً: I am Saudi. ولا نضع a قبلها هنا.
+r What is|your address|What is your address?|ما عنوانك؟
+r It is|ten King Street|It is ten King Street.|عشرة، شارع الملك.
+r I am|Saudi|I am Saudi.|أنا سعودي.
+x What your phone number?|What is your phone number?|لا بد من is.
+x I am saudi.|I am Saudi.|الجنسية بحرف كبير.
+s My phone number is five five five, one eight three four.|رقم هاتفي ٥٥٥-١٨٣٤.
+s I live on Park Street.|أسكن في شارع بارك.
+s Where are you from? I am from Saudi Arabia.|من أين أنت؟ أنا من السعودية.
+s Is your teacher American?|هل معلمك أمريكي؟
+hl What your It is
+d Emma|f|What is the address, please?|ما العنوان من فضلك؟
+d Omar|m|It is twenty Lake Street.|عشرون، شارع البحيرة.
+d Emma|f|And the phone number?|ورقم الهاتف؟
+d Omar|m|Five five five, seven one nine oh.|٥٥٥-٧١٩٠.
+c What ___ your address?|are;is;am|1|address مفرد فنقول is.
+c Huda is from Riyadh. She is ___.|Saudi;saudi;a Saudi Arabia|0|الجنسية Saudi بحرف كبير.
+o ما رقم هاتفك|What is your phone number
+o أنا أسكن في هذا الشارع|I live on this street
+rp What is your address?|It is nine Hill Street.|I am nine.|Yes, it is.
+= الأيام والأشهر
+goals: تسمي أيام الأسبوع; تسمي الأشهر; تقول متى عيد ميلادك
+w week|أسبوع|اسم|A week has seven days.|الأسبوع سبعة أيام.
+w Sunday|الأحد|يوم|Sunday is the first school day here.|الأحد أول أيام الدراسة هنا.
+w Friday|الجمعة|يوم|Friday is a holiday.|الجمعة إجازة.
+w month|شهر|اسم|This month is very busy.|هذا الشهر مزدحم جداً.
+w January|يناير|شهر|January is the first month.|يناير أول شهر.
+w birthday|عيد الميلاد|اسم|My birthday is in May.|عيد ميلادي في مايو.
+g أسماء الأيام والأشهر|أسماء الأيام والأشهر تبدأ بحرف كبير دائماً.
+e أيام الأسبوع|Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.
+e الأشهر|January, February, March, April, May, June, July, August, September, October, November, December.
+e on و in|مع اليوم on، ومع الشهر in: on Monday و in June.
+r Today|is Monday|Today is Monday.|اليوم الاثنين.
+r on|Friday|See you on Friday.|أراك يوم الجمعة.
+r in|June|The test is in June.|الاختبار في يونيو.
+x today is monday.|Today is Monday.|أسماء الأيام بحرف كبير.
+x My birthday is on July.|My birthday is in July.|مع الشهر in.
+s Monday, Tuesday, Wednesday, Thursday.|الاثنين، الثلاثاء، الأربعاء، الخميس.
+s February, March, April, August.|فبراير، مارس، أبريل، أغسطس.
+s September, October, November, December.|سبتمبر، أكتوبر، نوفمبر، ديسمبر.
+s What day is it today?|ما اليوم؟
+hl Monday Friday June
+d Tom|m|When is your birthday?|متى عيد ميلادك؟
+d Adam|m|It is in October.|في أكتوبر.
+d Tom|m|What day is it today?|ما اليوم؟
+d Adam|m|It is Saturday.|السبت.
+c The day after Sunday is ___.|Monday;Friday;Saturday|0|بعد الأحد الاثنين.
+c The last month of the year is ___.|January;December;June|1|آخر شهر ديسمبر.
+o اليوم يوم الخميس|Today is Thursday
+o عيد ميلادي في أبريل|My birthday is in April
+rp When is your birthday?|It is in March.|It is ten dollars.|I am from Riyadh.

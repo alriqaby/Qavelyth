@@ -207,7 +207,7 @@ def review(rng, unit, block, banks, glossary):
         writing,
         {"type": "quiz", "title": "اختبار الوحدة", "questions": test},
         {"type": "summary", "title": "ملخص الوحدة", "points": [
-            "أنهيت دروس الوحدة الثلاثة", "قرأت جزءاً من قصة عمر", "تدربت على الكتابة"]},
+            "أنهيت دروس الوحدة", "قرأت جزءاً من قصة عمر", "تدربت على الكتابة"]},
     ]}
     return result, {"passage": [s["en"] for s in sentences], "questions": questions}
 
@@ -264,12 +264,14 @@ def grammar_topics(units):
     lessons = [les for u in units for les in u["lessons"]]
     with_grammar = {les["id"] for les in lessons if any(s["type"] == "grammar" for s in les["steps"])}
     taught = {normal(n[k]) for n in nodes(units) for k in ("en", "show", "answer") if isinstance(n.get(k), str)}
-    topics, repeated = [], []
+    topics, repeated, phrases = [], [], set()
     for line in (SRC / "topics.txt").read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         key, rest = line.split(" ", 1)
-        if key == "T":
+        if key == "N":  # lessons of useful phrases, which belong to no rule
+            phrases = set(rest.split())
+        elif key == "T":
             tid, title, goal, needs = rest.split("|")
             topics.append({"id": tid, "title": title, "level": "A1", "goal": goal, "needs": needs.split(), "parts": []})
         elif key == "can":
@@ -296,23 +298,27 @@ def grammar_topics(units):
         assert set(topic["needs"]) <= set(ids), topic["id"]
         assert all(len(p["questions"]) == 4 for p in topic["parts"]), f"{topic['id']}: four questions a part"
     covered = {i for t in topics for p in t["parts"] for i in p["lessons"]}
-    assert covered == with_grammar, f"grammar lessons outside every topic: {with_grammar - covered}"
+    assert covered == with_grammar - phrases, f"grammar lessons outside every topic: {with_grammar - covered}"
     return topics
 
 
-def add_unit_one_lessons(unit):
-    """Lessons added to the hand-written first unit, after the one about he and she."""
-    _, blocks = parse(SRC / "u01_extra.txt")
-    extra, _ = lesson(random.Random(101), 1, 6, blocks[0])
-    lessons = [les for les in unit["lessons"] if les["id"] != extra["id"]]
-    at = next(i for i, les in enumerate(lessons) if les["id"] == "a1u1l2") + 1
-    unit["lessons"] = lessons[:at] + [extra] + lessons[at:]
+def add_extra_lessons(unit, first_number, after):
+    """Lessons added later, from uNN_extra.txt. They take new numbers so no saved lesson changes its id."""
+    number = unit["id"]
+    _, blocks = parse(SRC / f"u{number:02}_extra.txt")
+    extra = [lesson(random.Random(100 + 10 * number + i), number, n, block)[0]
+             for i, (n, block) in enumerate(zip(first_number, blocks, strict=True))]
+    lessons = [les for les in unit["lessons"] if les["id"] not in {x["id"] for x in extra}]
+    for new, previous in zip(extra, after, strict=True):
+        at = next(i for i, les in enumerate(lessons) if les["id"] == previous) + 1
+        lessons.insert(at, new)
+    unit["lessons"] = lessons
 
 
 def main():
     data = json.loads(JSON.read_text(encoding="utf-8"))
     first = data["units"][0]
-    add_unit_one_lessons(first)
+    add_extra_lessons(first, [6, 7, 8], ["a1u1l2", "a1u1l4", "a1u1l7"])
     rng = random.Random(1)
     exam = {"reading": [{"unit": 1, **story_of_unit_one(first)}]}
 
@@ -354,6 +360,7 @@ def main():
     speaking = ["Hello! My name is Omar. Nice to meet you.", "I usually wake up at six.",
                 "Excuse me, how much is this jacket?"]
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
+    add_extra_lessons(units[1], [5, 6, 7], ["a1u2l3", "a1u2l5", "a1u2l6"])
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     assign_voices(data)

@@ -12,6 +12,10 @@ from content import load
 NAMES = {"Sara": "sˈɛɹə", "Omar": "ˈOmˌɑɹ", "Jeddah": "ʤˈɛdə", "Riyadh": "ɹijˈɑd",
          "Lina": "lˈinə", "Ali": "ˈɑli"}
 SPEED = 0.95
+# Names of the letters, so that a spelled word is never read as a word ("A" as the article).
+LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", (
+    "ˈA bˈi sˈi dˈi ˈi ˈɛf ʤˈi ˈAʧ ˈI ʤˈA kˈA ˈɛl ˈɛm ˈɛn ˈO pˈi kjˈu ˈɑɹ ˈɛs tˈi jˈu vˈi "
+    "dˈʌbᵊljˌu ˈɛks wˈI zˈi").split()))
 # Single words whose vowel came out wrong with the usual voice. With af_heart "you" ended in an open
 # "a" sound; these versions were chosen by measuring the formants of many candidates.
 OVERRIDES = {"you": ("am_michael", "you!"), "two": ("am_michael", "two!")}
@@ -28,6 +32,8 @@ def spoken(text):
     # A single word without punctuation is read with a trailing glide ("you-a"), so end it like a sentence.
     if " " not in text and text[-1].isalnum():
         text += "."
+    text = re.sub(r"(?:\b[A-Z][,.] ?){2,}",
+                  lambda run: re.sub("[A-Z]", lambda c: f"[{c[0]}](/{LETTERS[c[0]]}/)", run[0]), text)
     for name, phonemes in NAMES.items():
         text = re.sub(rf"\b{name}\b", f"[{name}](/{phonemes}/)", text)
     return text

@@ -878,9 +878,9 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "am",
+          "is",
           "are",
-          "is"
+          "am"
          ],
          "answer": 1,
          "why": "مع we نقول are.",
@@ -888,28 +888,28 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى they؟",
+         "prompt": "ما معنى we؟",
          "options": [
-          "أصدقاء",
           "هم",
+          "سعيد",
           "نحن"
          ],
-         "answer": 1,
-         "why": "they تعني «هم». مثال: They are from Cairo."
+         "answer": 2,
+         "why": "we تعني «نحن». مثال: We are classmates."
         },
         {
          "type": "choice",
          "prompt": "استمع، ماذا سمعت؟",
          "options": [
-          "No, they are not new. They are my friends.",
           "Are Adam and Jack new here?",
-          "Yes, and we are happy."
+          "Yes, and we are happy.",
+          "No, they are not new. They are my friends."
          ],
-         "answer": 2,
-         "why": "سمعت: Yes, and we are happy. ومعناها: نعم، ونحن سعداء.",
-         "audio": "u1l6d4",
-         "en": "Yes, and we are happy.",
-         "voice": "male"
+         "answer": 0,
+         "why": "سمعت: Are Adam and Jack new here? ومعناها: هل آدم وجاك جديدان هنا؟",
+         "audio": "u1l6d1",
+         "en": "Are Adam and Jack new here?",
+         "voice": "female"
         },
         {
          "type": "order",
@@ -921,12 +921,12 @@
          "type": "choice",
          "prompt": "اختر الرد المناسب",
          "options": [
-          "No, he is.",
           "Yes, they are.",
-          "Yes, we is."
+          "Yes, we is.",
+          "No, he is."
          ],
-         "answer": 1,
-         "why": "",
+         "answer": 0,
+         "why": "سؤال Are they يُجاب بـ they are.",
          "show": "Are they students?"
         }
        ]
@@ -939,31 +939,31 @@
          "type": "choice",
          "prompt": "ما معنى friends؟",
          "options": [
-          "سعيد",
-          "هم",
-          "أصدقاء"
+          "أصدقاء",
+          "نحن",
+          "سعيد"
          ],
-         "answer": 2,
+         "answer": 0,
          "why": "friends تعني «أصدقاء». مثال: Adam and Jack are friends."
         },
         {
          "type": "choice",
-         "prompt": "ما معنى we؟",
+         "prompt": "ما معنى they؟",
          "options": [
-          "نحن",
           "أصدقاء",
-          "هم"
+          "هم",
+          "سعيد"
          ],
-         "answer": 0,
-         "why": "we تعني «نحن». مثال: We are classmates."
+         "answer": 1,
+         "why": "they تعني «هم». مثال: They are from Cairo."
         },
         {
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
           "are",
-          "is",
-          "am"
+          "am",
+          "is"
          ],
          "answer": 0,
          "why": "اسمان معاً = they، ومعهما are.",
@@ -973,15 +973,15 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل آدم وجاك جديدان هنا؟",
-          "لا، ليسا جديدين. هما صديقاي.",
-          "رائع. كلنا في صف واحد."
+          "رائع. كلنا في صف واحد.",
+          "نعم، ونحن سعداء.",
+          "لا، ليسا جديدين. هما صديقاي."
          ],
-         "answer": 2,
-         "why": "سمعت: Great. We are all in one class. ومعناها: رائع. كلنا في صف واحد.",
-         "audio": "u1l6d3",
-         "en": "Great. We are all in one class.",
-         "voice": "female"
+         "answer": 1,
+         "why": "سمعت: Yes, and we are happy. ومعناها: نعم، ونحن سعداء.",
+         "audio": "u1l6d4",
+         "en": "Yes, and we are happy.",
+         "voice": "male"
         },
         {
          "type": "order",
@@ -1713,6 +1713,712 @@
         "ست كلمات: this, my, your, his, her, classmate",
         "الملكية كلمة قبل الاسم",
         "التقديم: This is my friend."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l7",
+     "title": "كيف حالك؟",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تسأل عن الحال وتجيب",
+        "تحيّي حسب وقت اليوم",
+        "تودّع"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u1l7w1",
+         "en": "fine",
+         "ar": "بخير",
+         "voice": "male",
+         "pos": "صفة",
+         "example": {
+          "audio": "u1l7x1",
+          "en": "I am fine, thank you.",
+          "ar": "أنا بخير، شكراً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l7w2",
+         "en": "morning",
+         "ar": "صباح",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u1l7x2",
+          "en": "Good morning, Sara.",
+          "ar": "صباح الخير يا سارة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l7w3",
+         "en": "evening",
+         "ar": "مساء",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u1l7x3",
+          "en": "Good evening, Ali.",
+          "ar": "مساء الخير يا علي.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l7w4",
+         "en": "night",
+         "ar": "ليل",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u1l7x4",
+          "en": "Good night, Mom.",
+          "ar": "تصبحين على خير يا أمي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l7w5",
+         "en": "thanks",
+         "ar": "شكراً",
+         "voice": "female",
+         "pos": "كلمة تهذيب",
+         "example": {
+          "audio": "u1l7x5",
+          "en": "I am good, thanks.",
+          "ar": "أنا بخير، شكراً.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l7w6",
+         "en": "tired",
+         "ar": "متعب",
+         "voice": "male",
+         "pos": "صفة",
+         "example": {
+          "audio": "u1l7x6",
+          "en": "I am a little tired.",
+          "ar": "أنا متعب قليلاً.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "How are you?",
+       "intro": "للسؤال عن الحال نقول How are you? ونجيب بـ I am ثم الحال.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "How are you? معناها «كيف حالك؟». والجواب: I am fine أو I am good، ثم thanks."
+        },
+        {
+         "title": "ثم اسأل أنت",
+         "text": "بعد الجواب من التهذيب أن تقول: And you? أي «وأنت؟»."
+        },
+        {
+         "title": "التحية حسب الوقت",
+         "text": "Good morning صباحاً، و Good afternoon بعد الظهر، و Good evening مساءً. أما Good night فللوداع عند النوم."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "How",
+         "verb": "are you",
+         "example": "How are you today?",
+         "ar": "كيف حالك اليوم؟"
+        },
+        {
+         "subject": "I",
+         "verb": "am fine",
+         "example": "I am fine, thanks.",
+         "ar": "أنا بخير، شكراً."
+        },
+        {
+         "subject": "Good",
+         "verb": "morning",
+         "example": "Good morning!",
+         "ar": "صباح الخير!"
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I fine.",
+         "right": "I am fine.",
+         "note": "لا بد من am."
+        },
+        {
+         "wrong": "How you are?",
+         "right": "How are you?",
+         "note": "في السؤال تأتي are قبل you."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u1l7g1",
+         "en": "Hi! How are you?",
+         "ar": "أهلاً! كيف حالك؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l7g2",
+         "en": "I am good, and you?",
+         "ar": "أنا بخير، وأنت؟",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l7g3",
+         "en": "Good afternoon, everyone.",
+         "ar": "مساء الخير جميعاً.",
+         "voice": "female"
+        },
+        {
+         "audio": "u1l7g4",
+         "en": "See you tomorrow.",
+         "ar": "أراك غداً.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "How",
+        "are",
+        "am",
+        "Good"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: كيف حالك",
+       "lines": [
+        {
+         "audio": "u1l7d1",
+         "en": "Good morning! How are you?",
+         "ar": "صباح الخير! كيف حالك؟",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "u1l7d2",
+         "en": "I am good, thanks. And you?",
+         "ar": "أنا بخير، شكراً. وأنت؟",
+         "voice": "male",
+         "speaker": "Jack"
+        },
+        {
+         "audio": "u1l7d3",
+         "en": "I am fine, but a little tired.",
+         "ar": "أنا بخير، لكني متعب قليلاً.",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "u1l7d4",
+         "en": "Okay. See you later.",
+         "ar": "حسناً. أراك لاحقاً.",
+         "voice": "male",
+         "speaker": "Jack"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "is",
+          "are"
+         ],
+         "answer": 2,
+         "why": "مع you نقول are.",
+         "show": "How ___ you today?"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى thanks؟",
+         "options": [
+          "شكراً",
+          "صباح",
+          "متعب"
+         ],
+         "answer": 0,
+         "why": "thanks تعني «شكراً». مثال: No, thanks."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "Okay. See you later.",
+          "I am good, thanks. And you?",
+          "I am fine, but a little tired."
+         ],
+         "answer": 0,
+         "why": "سمعت: Okay. See you later. ومعناها: حسناً. أراك لاحقاً.",
+         "audio": "u1l7d4",
+         "en": "Okay. See you later.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا بخير شكراً",
+         "answer": "I am fine thank you",
+         "why": "معنى الجملة: أنا بخير شكراً"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "I am fine, thanks.",
+          "Yes, I am.",
+          "I am from Riyadh."
+         ],
+         "answer": 0,
+         "why": "سؤال عن الحال، فنجيب بـ I am fine.",
+         "show": "How are you?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى morning؟",
+         "options": [
+          "صباح",
+          "شكراً",
+          "مساء"
+         ],
+         "answer": 0,
+         "why": "morning تعني «صباح»، ومنها Good morning."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى tired؟",
+         "options": [
+          "بخير",
+          "متعب",
+          "ليل"
+         ],
+         "answer": 1,
+         "why": "tired تعني «متعب». مثال: She was very tired."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "afternoon",
+          "night",
+          "morning"
+         ],
+         "answer": 1,
+         "why": "عند النوم نقول Good night.",
+         "show": "Good ___! It is nine at night, and I am going to bed."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "أنا بخير، شكراً. وأنت؟",
+          "أنا بخير، لكني متعب قليلاً.",
+          "حسناً. أراك لاحقاً."
+         ],
+         "answer": 1,
+         "why": "سمعت: I am fine, but a little tired. ومعناها: أنا بخير، لكني متعب قليلاً.",
+         "audio": "u1l7d3",
+         "en": "I am fine, but a little tired.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنت كيف حالك",
+         "answer": "How are you",
+         "why": "معنى الجملة: أنت كيف حالك"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: fine، morning، evening، night، thanks، tired",
+        "القاعدة: How are you?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u1l8",
+     "title": "تهجّى اسمك",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تتهجى اسمك",
+        "تعرف نطق الحروف",
+        "تطلب الإعادة والإبطاء"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u1l8w1",
+         "en": "spell",
+         "ar": "يتهجّى",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x1",
+          "en": "Spell your name, please.",
+          "ar": "تهجَّ اسمك من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w2",
+         "en": "letter",
+         "ar": "حرف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u1l8x2",
+          "en": "The first letter is M.",
+          "ar": "الحرف الأول M.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w3",
+         "en": "again",
+         "ar": "مرة أخرى",
+         "voice": "male",
+         "pos": "ظرف",
+         "example": {
+          "audio": "u1l8x3",
+          "en": "Say it again, please.",
+          "ar": "قلها مرة أخرى من فضلك.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l8w4",
+         "en": "slowly",
+         "ar": "ببطء",
+         "voice": "female",
+         "pos": "ظرف",
+         "example": {
+          "audio": "u1l8x4",
+          "en": "Speak slowly, please.",
+          "ar": "تكلّم ببطء من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l8w5",
+         "en": "repeat",
+         "ar": "يكرر",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x5",
+          "en": "Can you repeat that?",
+          "ar": "هل تقدر تعيد ذلك؟",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l8w6",
+         "en": "understand",
+         "ar": "يفهم",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u1l8x6",
+          "en": "I don't understand.",
+          "ar": "لا أفهم.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "الحروف وطلب الإعادة",
+       "intro": "في أمريكا يسألونك كثيراً أن تتهجى اسمك، فاحفظ أسماء الحروف وهذه العبارات.",
+       "explain": [
+        {
+         "title": "أسماء الحروف",
+         "text": "للحرف اسم غير صوته. استمع إلى الحروف في «أمثلة» وكررها."
+        },
+        {
+         "title": "حروف تختلط على العربي",
+         "text": "P و B: في P يخرج هواء. V و F: في V تهتز الحنجرة. E تُنطق «إي»، و I تُنطق «آي». G تُنطق «جي»، و J تُنطق «جَيْ»."
+        },
+        {
+         "title": "إذا لم تفهم",
+         "text": "قل: I don't understand. أو: Can you repeat that, please? أو: Slowly, please."
+        },
+        {
+         "title": "كيف تسأل",
+         "text": "How do you spell it? أي «كيف تتهجاها؟»."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "How",
+         "verb": "do you spell",
+         "example": "How do you spell your name?",
+         "ar": "كيف تتهجى اسمك؟"
+        },
+        {
+         "subject": "Can you",
+         "verb": "repeat",
+         "example": "Can you repeat that, please?",
+         "ar": "هل تعيد من فضلك؟"
+        },
+        {
+         "subject": "I",
+         "verb": "don't understand",
+         "example": "I don't understand the question.",
+         "ar": "لا أفهم السؤال."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "How you spell it?",
+         "right": "How do you spell it?",
+         "note": "نحتاج do في السؤال."
+        },
+        {
+         "wrong": "I no understand.",
+         "right": "I don't understand.",
+         "note": "للنفي نقول don't."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u1l8g1",
+         "en": "A, B, C, D, E, F, G.",
+         "ar": "الحروف من A إلى G.",
+         "voice": "female"
+        },
+        {
+         "audio": "u1l8g2",
+         "en": "H, I, J, K, L, M, N.",
+         "ar": "الحروف من H إلى N.",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l8g3",
+         "en": "O, P, Q, R, S, T, U.",
+         "ar": "الحروف من O إلى U.",
+         "voice": "female"
+        },
+        {
+         "audio": "u1l8g4",
+         "en": "V, W, X, Y, Z.",
+         "ar": "الحروف من V إلى Z.",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l8g5",
+         "en": "My name is Sara: S, A, R, A.",
+         "ar": "اسمي سارة: S, A, R, A.",
+         "voice": "female"
+        }
+       ],
+       "highlight": [
+        "spell",
+        "repeat",
+        "understand"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: تهجّى اسمك",
+       "lines": [
+        {
+         "audio": "u1l8d1",
+         "en": "What is the name, please?",
+         "ar": "ما الاسم من فضلك؟",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u1l8d2",
+         "en": "My name is Ali. A, L, I.",
+         "ar": "اسمي علي: A, L, I.",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "u1l8d3",
+         "en": "Sorry, one more time?",
+         "ar": "عفواً، مرة ثانية؟",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u1l8d4",
+         "en": "Sure. A, L, I.",
+         "ar": "أكيد: A, L, I.",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "u1l8d5",
+         "en": "Great. Thank them at the desk.",
+         "ar": "ممتاز. اشكرهم عند المكتب.",
+         "voice": "female",
+         "speaker": "Emma"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "spell",
+          "letter",
+          "repeat"
+         ],
+         "answer": 0,
+         "why": "spell تعني يتهجّى.",
+         "show": "How do you ___ your name?"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى again؟",
+         "options": [
+          "مرة أخرى",
+          "يفهم",
+          "يكرر"
+         ],
+         "answer": 0,
+         "why": "again تعني «مرة أخرى». مثال: Say that again, please."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "My name is Ali. A, L, I.",
+          "Sure. A, L, I.",
+          "What is the name, please?"
+         ],
+         "answer": 1,
+         "why": "سمعت: Sure. A, L, I. ومعناها: أكيد: A, L, I.",
+         "audio": "u1l8d4",
+         "en": "Sure. A, L, I.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: تكلم ببطء من فضلك",
+         "answer": "Please speak slowly",
+         "why": "معنى الجملة: تكلم ببطء من فضلك"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "I am twenty.",
+          "Sure. My name is Ali.",
+          "I am fine."
+         ],
+         "answer": 1,
+         "why": "طلب منك الإعادة، فتوافق وتعيد الجملة.",
+         "show": "Can you repeat that, please?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى letter؟",
+         "options": [
+          "حرف",
+          "ببطء",
+          "يكرر"
+         ],
+         "answer": 0,
+         "why": "letter تعني «حرف». مثال: The first letter is M."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى slowly؟",
+         "options": [
+          "مرة أخرى",
+          "يتهجّى",
+          "ببطء"
+         ],
+         "answer": 2,
+         "why": "slowly تعني «ببطء». مثال: Speak slowly, please."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "understand",
+          "spell",
+          "slowly"
+         ],
+         "answer": 0,
+         "why": "understand تعني يفهم.",
+         "show": "I don't ___. Can you say it again?"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "ممتاز. اشكرهم عند المكتب.",
+          "اسمي علي: A, L, I.",
+          "عفواً، مرة ثانية؟"
+         ],
+         "answer": 1,
+         "why": "سمعت: My name is Ali. A, L, I. ومعناها: اسمي علي: A, L, I.",
+         "audio": "u1l8d2",
+         "en": "My name is Ali. A, L, I.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: كيف تتهجاها أنت",
+         "answer": "How do you spell it",
+         "why": "معنى الجملة: كيف تتهجاها أنت"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: spell، letter، again، slowly، repeat، understand",
+        "القاعدة: الحروف وطلب الإعادة"
        ]
       }
      ]
@@ -3074,6 +3780,1041 @@
      ]
     },
     {
+     "id": "a1u2l5",
+     "title": "الأعداد حتى المئة",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تعدّ من عشرين إلى مئة",
+        "تميز بين thirteen و thirty",
+        "تقول عمر كبار السن"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u2l5w1",
+         "en": "thirteen",
+         "ar": "ثلاثة عشر",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x1",
+          "en": "My cousin is thirteen.",
+          "ar": "ابن عمي عمره ثلاث عشرة سنة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w2",
+         "en": "thirty",
+         "ar": "ثلاثون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x2",
+          "en": "My aunt is thirty.",
+          "ar": "خالتي عمرها ثلاثون سنة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w3",
+         "en": "forty",
+         "ar": "أربعون",
+         "voice": "male",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x3",
+          "en": "The room has forty chairs.",
+          "ar": "في القاعة أربعون كرسياً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u2l5w4",
+         "en": "fifty",
+         "ar": "خمسون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x4",
+          "en": "It is fifty dollars.",
+          "ar": "سعره خمسون دولاراً.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w5",
+         "en": "sixty",
+         "ar": "ستون",
+         "voice": "female",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x5",
+          "en": "My grandmother is sixty.",
+          "ar": "جدتي عمرها ستون.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l5w6",
+         "en": "hundred",
+         "ar": "مئة",
+         "voice": "male",
+         "pos": "عدد",
+         "example": {
+          "audio": "u2l5x6",
+          "en": "The book has one hundred pages.",
+          "ar": "في الكتاب مئة صفحة.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "العشرات والآحاد",
+       "intro": "نقول العشرة أولاً ثم الواحد بعدها: twenty-one و thirty-five.",
+       "explain": [
+        {
+         "title": "التركيب عكس العربية",
+         "text": "العربية تقول «خمسة وثلاثون»، والإنجليزية تقول thirty-five: العشرات أولاً."
+        },
+        {
+         "title": "teen أو ty؟",
+         "text": "thirteen النبرة في آخرها، و thirty النبرة في أولها. وكذلك fifteen و fifty."
+        },
+        {
+         "title": "العشرات",
+         "text": "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, then one hundred. انتبه: forty بدون u."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "thirty",
+         "verb": "five",
+         "example": "He is thirty-five years old.",
+         "ar": "عمره خمس وثلاثون سنة."
+        },
+        {
+         "subject": "sixty",
+         "verb": "eight",
+         "example": "My grandfather is sixty-eight.",
+         "ar": "جدي عمره ثمان وستون."
+        },
+        {
+         "subject": "one",
+         "verb": "hundred",
+         "example": "One hundred people are here.",
+         "ar": "هنا مئة شخص."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "five and thirty",
+         "right": "thirty-five",
+         "note": "العشرات أولاً دون and."
+        },
+        {
+         "wrong": "fourty",
+         "right": "forty",
+         "note": "تُكتب forty دون u."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l5g1",
+         "en": "Seventy, eighty, ninety.",
+         "ar": "سبعون، ثمانون، تسعون.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l5g2",
+         "en": "She is forty-one years old.",
+         "ar": "عمرها إحدى وأربعون سنة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l5g3",
+         "en": "Thirteen, not thirty.",
+         "ar": "ثلاثة عشر، لا ثلاثون.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l5g4",
+         "en": "There are fifty-six names.",
+         "ar": "يوجد ستة وخمسون اسماً.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "thirty",
+        "forty",
+        "fifty",
+        "sixty",
+        "hundred"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: الأعداد حتى المئة",
+       "lines": [
+        {
+         "audio": "u2l5d1",
+         "en": "How old is your grandfather?",
+         "ar": "كم عمر جدك؟",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "u2l5d2",
+         "en": "He is seventy-two years old.",
+         "ar": "عمره اثنتان وسبعون سنة.",
+         "voice": "male",
+         "speaker": "Adam"
+        },
+        {
+         "audio": "u2l5d3",
+         "en": "And your grandmother?",
+         "ar": "وجدتك؟",
+         "voice": "male",
+         "speaker": "Ali"
+        },
+        {
+         "audio": "u2l5d4",
+         "en": "She is sixty-nine.",
+         "ar": "عمرها تسع وستون.",
+         "voice": "male",
+         "speaker": "Adam"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "thirteen",
+          "thirty",
+          "forty"
+         ],
+         "answer": 1,
+         "why": "عشرون وعشرة ثلاثون.",
+         "show": "Twenty and ten is ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى thirty؟",
+         "options": [
+          "ثلاثون",
+          "أربعون",
+          "ثلاثة عشر"
+         ],
+         "answer": 0,
+         "why": "thirty تعني «ثلاثون». مثال: My aunt is thirty."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "And your grandmother?",
+          "How old is your grandfather?",
+          "He is seventy-two years old."
+         ],
+         "answer": 0,
+         "why": "سمعت: And your grandmother? ومعناها: وجدتك؟",
+         "audio": "u2l5d3",
+         "en": "And your grandmother?",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: عمر أبي خمسون سنة",
+         "answer": "My father is fifty years old",
+         "why": "معنى الجملة: عمر أبي خمسون سنة"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "It is forty dollars.",
+          "She has forty.",
+          "She is forty."
+         ],
+         "answer": 2,
+         "why": "العمر بفعل is لا has.",
+         "show": "How old is your aunt?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى hundred؟",
+         "options": [
+          "أربعون",
+          "ثلاثون",
+          "مئة"
+         ],
+         "answer": 2,
+         "why": "hundred تعني «مئة». مثال: The book has one hundred pages."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى forty؟",
+         "options": [
+          "ستون",
+          "ثلاثون",
+          "أربعون"
+         ],
+         "answer": 2,
+         "why": "forty تعني «أربعون». مثال: The room has forty chairs."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "sixty",
+          "ninety",
+          "hundred"
+         ],
+         "answer": 2,
+         "why": "خمسون وخمسون مئة.",
+         "show": "Fifty and fifty is one ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "عمره اثنتان وسبعون سنة.",
+          "عمرها تسع وستون.",
+          "كم عمر جدك؟"
+         ],
+         "answer": 0,
+         "why": "سمعت: He is seventy-two years old. ومعناها: عمره اثنتان وسبعون سنة.",
+         "audio": "u2l5d2",
+         "en": "He is seventy-two years old.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: عندي ثلاثون دولاراً",
+         "answer": "I have thirty dollars",
+         "why": "معنى الجملة: عندي ثلاثون دولاراً"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: thirteen، thirty، forty، fifty، sixty، hundred",
+        "القاعدة: العشرات والآحاد"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u2l6",
+     "title": "رقمك وعنوانك",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تقول رقم هاتفك",
+        "تقول عنوانك",
+        "تقول جنسيتك"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u2l6w1",
+         "en": "phone number",
+         "ar": "رقم الهاتف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l6x1",
+          "en": "What is your phone number?",
+          "ar": "ما رقم هاتفك؟",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l6w2",
+         "en": "address",
+         "ar": "العنوان",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l6x2",
+          "en": "My address is on the card.",
+          "ar": "عنواني على البطاقة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l6w3",
+         "en": "street",
+         "ar": "شارع",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l6x3",
+          "en": "I live on King Street.",
+          "ar": "أسكن في شارع الملك.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u2l6w4",
+         "en": "country",
+         "ar": "دولة",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l6x4",
+          "en": "Saudi Arabia is my country.",
+          "ar": "السعودية بلدي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l6w5",
+         "en": "Saudi",
+         "ar": "سعودي",
+         "voice": "female",
+         "pos": "جنسية",
+         "example": {
+          "audio": "u2l6x5",
+          "en": "My family is Saudi.",
+          "ar": "عائلتي سعودية.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l6w6",
+         "en": "American",
+         "ar": "أمريكي",
+         "voice": "male",
+         "pos": "جنسية",
+         "example": {
+          "audio": "u2l6x6",
+          "en": "My teacher is American.",
+          "ar": "معلمي أمريكي.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "What is your …?",
+       "intro": "للسؤال عن معلومة شخصية نقول What is your ثم الشيء.",
+       "explain": [
+        {
+         "title": "السؤال",
+         "text": "What is your phone number? و What is your address? ونجيب بـ It is."
+        },
+        {
+         "title": "رقم الهاتف",
+         "text": "يُقال رقماً رقماً: five five five. والصفر يُنطق oh أو zero."
+        },
+        {
+         "title": "الجنسية",
+         "text": "صفة الجنسية تبدأ بحرف كبير دائماً: I am Saudi. ولا نضع a قبلها هنا."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "What is",
+         "verb": "your address",
+         "example": "What is your address?",
+         "ar": "ما عنوانك؟"
+        },
+        {
+         "subject": "It is",
+         "verb": "ten King Street",
+         "example": "It is ten King Street.",
+         "ar": "عشرة، شارع الملك."
+        },
+        {
+         "subject": "I am",
+         "verb": "Saudi",
+         "example": "I am Saudi.",
+         "ar": "أنا سعودي."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "What your phone number?",
+         "right": "What is your phone number?",
+         "note": "لا بد من is."
+        },
+        {
+         "wrong": "I am saudi.",
+         "right": "I am Saudi.",
+         "note": "الجنسية بحرف كبير."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l6g1",
+         "en": "My phone number is five five five, one eight three four.",
+         "ar": "رقم هاتفي ٥٥٥-١٨٣٤.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l6g2",
+         "en": "I live on Park Street.",
+         "ar": "أسكن في شارع بارك.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l6g3",
+         "en": "Where are you from? I am from Saudi Arabia.",
+         "ar": "من أين أنت؟ أنا من السعودية.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l6g4",
+         "en": "Is your teacher American?",
+         "ar": "هل معلمك أمريكي؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "What",
+        "your",
+        "It",
+        "is"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: رقمك وعنوانك",
+       "lines": [
+        {
+         "audio": "u2l6d1",
+         "en": "What is the address, please?",
+         "ar": "ما العنوان من فضلك؟",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u2l6d2",
+         "en": "It is twenty Lake Street.",
+         "ar": "عشرون، شارع البحيرة.",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "u2l6d3",
+         "en": "And the phone number?",
+         "ar": "ورقم الهاتف؟",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u2l6d4",
+         "en": "Five five five, seven one nine oh.",
+         "ar": "٥٥٥-٧١٩٠.",
+         "voice": "male",
+         "speaker": "Omar"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "are",
+          "am",
+          "is"
+         ],
+         "answer": 2,
+         "why": "address مفرد فنقول is.",
+         "show": "What ___ your address?"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى Saudi؟",
+         "options": [
+          "سعودي",
+          "دولة",
+          "رقم الهاتف"
+         ],
+         "answer": 0,
+         "why": "Saudi تعني «سعودي». مثال: My family is Saudi."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "And the phone number?",
+          "Five five five, seven one nine oh.",
+          "What is the address, please?"
+         ],
+         "answer": 0,
+         "why": "سمعت: And the phone number? ومعناها: ورقم الهاتف؟",
+         "audio": "u2l6d3",
+         "en": "And the phone number?",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: ما رقم هاتفك",
+         "answer": "What is your phone number",
+         "why": "معنى الجملة: ما رقم هاتفك"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "I am nine.",
+          "It is nine Hill Street.",
+          "Yes, it is."
+         ],
+         "answer": 1,
+         "why": "سؤال عن العنوان، فنجيب بـ It is ثم العنوان.",
+         "show": "What is your address?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى American؟",
+         "options": [
+          "شارع",
+          "أمريكي",
+          "دولة"
+         ],
+         "answer": 1,
+         "why": "American تعني «أمريكي». مثال: My teacher is American."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى address؟",
+         "options": [
+          "دولة",
+          "شارع",
+          "العنوان"
+         ],
+         "answer": 2,
+         "why": "address تعني «العنوان». مثال: My address is on the card."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "Saudi",
+          "saudi",
+          "a Saudi Arabia"
+         ],
+         "answer": 0,
+         "why": "الجنسية Saudi بحرف كبير.",
+         "show": "Huda is from Riyadh. She is ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "ورقم الهاتف؟",
+          "عشرون، شارع البحيرة.",
+          "ما العنوان من فضلك؟"
+         ],
+         "answer": 2,
+         "why": "سمعت: What is the address, please? ومعناها: ما العنوان من فضلك؟",
+         "audio": "u2l6d1",
+         "en": "What is the address, please?",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا أسكن في هذا الشارع",
+         "answer": "I live on this street",
+         "why": "معنى الجملة: أنا أسكن في هذا الشارع"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: phone number، address، street، country، Saudi، American",
+        "القاعدة: What is your …?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u2l7",
+     "title": "الأيام والأشهر",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تسمي أيام الأسبوع",
+        "تسمي الأشهر",
+        "تقول متى عيد ميلادك"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u2l7w1",
+         "en": "week",
+         "ar": "أسبوع",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l7x1",
+          "en": "A week has seven days.",
+          "ar": "الأسبوع سبعة أيام.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l7w2",
+         "en": "Sunday",
+         "ar": "الأحد",
+         "voice": "female",
+         "pos": "يوم",
+         "example": {
+          "audio": "u2l7x2",
+          "en": "Sunday is the first school day here.",
+          "ar": "الأحد أول أيام الدراسة هنا.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l7w3",
+         "en": "Friday",
+         "ar": "الجمعة",
+         "voice": "male",
+         "pos": "يوم",
+         "example": {
+          "audio": "u2l7x3",
+          "en": "Friday is a holiday.",
+          "ar": "الجمعة إجازة.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u2l7w4",
+         "en": "month",
+         "ar": "شهر",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l7x4",
+          "en": "This month is very busy.",
+          "ar": "هذا الشهر مزدحم جداً.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l7w5",
+         "en": "January",
+         "ar": "يناير",
+         "voice": "female",
+         "pos": "شهر",
+         "example": {
+          "audio": "u2l7x5",
+          "en": "January is the first month.",
+          "ar": "يناير أول شهر.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u2l7w6",
+         "en": "birthday",
+         "ar": "عيد الميلاد",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u2l7x6",
+          "en": "My birthday is in May.",
+          "ar": "عيد ميلادي في مايو.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "أسماء الأيام والأشهر",
+       "intro": "أسماء الأيام والأشهر تبدأ بحرف كبير دائماً.",
+       "explain": [
+        {
+         "title": "أيام الأسبوع",
+         "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
+        },
+        {
+         "title": "الأشهر",
+         "text": "January, February, March, April, May, June, July, August, September, October, November, December."
+        },
+        {
+         "title": "on و in",
+         "text": "مع اليوم on، ومع الشهر in: on Monday و in June."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "Today",
+         "verb": "is Monday",
+         "example": "Today is Monday.",
+         "ar": "اليوم الاثنين."
+        },
+        {
+         "subject": "on",
+         "verb": "Friday",
+         "example": "See you on Friday.",
+         "ar": "أراك يوم الجمعة."
+        },
+        {
+         "subject": "in",
+         "verb": "June",
+         "example": "The test is in June.",
+         "ar": "الاختبار في يونيو."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "today is monday.",
+         "right": "Today is Monday.",
+         "note": "أسماء الأيام بحرف كبير."
+        },
+        {
+         "wrong": "My birthday is on July.",
+         "right": "My birthday is in July.",
+         "note": "مع الشهر in."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u2l7g1",
+         "en": "Monday, Tuesday, Wednesday, Thursday.",
+         "ar": "الاثنين، الثلاثاء، الأربعاء، الخميس.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l7g2",
+         "en": "February, March, April, August.",
+         "ar": "فبراير، مارس، أبريل، أغسطس.",
+         "voice": "male"
+        },
+        {
+         "audio": "u2l7g3",
+         "en": "September, October, November, December.",
+         "ar": "سبتمبر، أكتوبر، نوفمبر، ديسمبر.",
+         "voice": "female"
+        },
+        {
+         "audio": "u2l7g4",
+         "en": "What day is it today?",
+         "ar": "ما اليوم؟",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "Monday",
+        "Friday",
+        "June"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: الأيام والأشهر",
+       "lines": [
+        {
+         "audio": "u2l7d1",
+         "en": "When is your birthday?",
+         "ar": "متى عيد ميلادك؟",
+         "voice": "male",
+         "speaker": "Tom"
+        },
+        {
+         "audio": "u2l7d2",
+         "en": "It is in October.",
+         "ar": "في أكتوبر.",
+         "voice": "male",
+         "speaker": "Adam"
+        },
+        {
+         "audio": "u2l7d3",
+         "en": "What day is it today?",
+         "ar": "ما اليوم؟",
+         "voice": "male",
+         "speaker": "Tom"
+        },
+        {
+         "audio": "u2l7d4",
+         "en": "It is Saturday.",
+         "ar": "السبت.",
+         "voice": "male",
+         "speaker": "Adam"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "Friday",
+          "Monday",
+          "Saturday"
+         ],
+         "answer": 1,
+         "why": "بعد الأحد الاثنين.",
+         "show": "The day after Sunday is ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى Sunday؟",
+         "options": [
+          "يناير",
+          "الأحد",
+          "الجمعة"
+         ],
+         "answer": 1,
+         "why": "Sunday تعني «الأحد». مثال: Sunday is the first day here."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "It is Saturday.",
+          "What day is it today?",
+          "It is in October."
+         ],
+         "answer": 1,
+         "why": "سمعت: What day is it today? ومعناها: ما اليوم؟",
+         "audio": "u2l7d3",
+         "en": "What day is it today?",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: اليوم يوم الخميس",
+         "answer": "Today is Thursday",
+         "why": "معنى الجملة: اليوم يوم الخميس"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "I am from Riyadh.",
+          "It is ten dollars.",
+          "It is in March."
+         ],
+         "answer": 2,
+         "why": "سؤال When يُجاب بالوقت: in March.",
+         "show": "When is your birthday?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى month؟",
+         "options": [
+          "شهر",
+          "يناير",
+          "أسبوع"
+         ],
+         "answer": 0,
+         "why": "month تعني «شهر». مثال: This month is very busy."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى birthday؟",
+         "options": [
+          "عيد الميلاد",
+          "يناير",
+          "أسبوع"
+         ],
+         "answer": 0,
+         "why": "birthday تعني «عيد الميلاد». مثال: My birthday is in May."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "December",
+          "January",
+          "June"
+         ],
+         "answer": 0,
+         "why": "آخر شهر ديسمبر.",
+         "show": "The last month of the year is ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "ما اليوم؟",
+          "في أكتوبر.",
+          "السبت."
+         ],
+         "answer": 1,
+         "why": "سمعت: It is in October. ومعناها: في أكتوبر.",
+         "audio": "u2l7d2",
+         "en": "It is in October.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: عيد ميلادي في أبريل",
+         "answer": "My birthday is in April",
+         "why": "معنى الجملة: عيد ميلادي في أبريل"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: week، Sunday، Friday، month، January، birthday",
+        "القاعدة: أسماء الأيام والأشهر"
+       ]
+      }
+     ]
+    },
+    {
      "id": "a1u2l4",
      "title": "قصة ومراجعة الوحدة",
      "steps": [
@@ -3321,7 +5062,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -4687,7 +6428,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -6032,7 +7773,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -7367,7 +9108,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -8707,7 +10448,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -10056,7 +11797,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -11389,7 +13130,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -12722,7 +14463,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -14057,7 +15798,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -15393,7 +17134,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -16760,7 +18501,7 @@
        "type": "summary",
        "title": "ملخص الوحدة",
        "points": [
-        "أنهيت دروس الوحدة الثلاثة",
+        "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
         "تدربت على الكتابة"
        ]
@@ -20090,9 +21831,9 @@
       },
       {
        "type": "order",
-       "prompt": "رتّب: كم عمر جدك؟",
-       "answer": "How old is your grandfather",
-       "why": "معنى الجملة: كم عمر جدك؟"
+       "prompt": "رتّب: كم عمر خالك؟",
+       "answer": "How old is your mom's brother",
+       "why": "معنى الجملة: كم عمر خالك؟"
       }
      ]
     }

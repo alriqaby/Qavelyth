@@ -1,6 +1,9 @@
 # A grammar topic: T id|title|goal|needs (ids)   can: things the learner can do after it
 # P part title|lesson ids   then four assessment questions that appear nowhere else.
+# N lesson ids that teach phrases rather than a rule
 # c/x/r: shown|right|wrong|wrong|reason   (x shows a wrong sentence to fix)   s: right|wrong|wrong|reason   o: meaning|english
+N a1u1l7 a1u1l8 a1u2l5 a1u2l6 a1u2l7
+
 T be|فعل be في الحاضر (am · is · are)|تعرّف بنفسك وبغيرك، وتنفي، وتسأل وتجيب.|
 can أعرّف بنفسي وبالآخرين; أنفي المعلومة; أسأل بنعم أو لا وأجيب باختصار
 P am و are مع I و you|a1u1l1
@@ -56,7 +59,7 @@ P How old|a1u2l3
 s How old is your uncle?|How old has your uncle?|How many years your uncle?|العمر بفعل be.
 c I ___ fifteen years old.|am|have|has|نقول I am لا I have.
 x She has six years.|She is six years old.|She have six years.|She is six years.|العمر بـ is ثم years old.
-o كم عمر جدك؟|How old is your grandfather
+o كم عمر خالك؟|How old is your mom's brother
 
 T there|there is و there are|تقول ما يوجد في المكان.|be
 can أصف غرفة أو بيتاً
