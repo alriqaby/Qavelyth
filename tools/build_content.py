@@ -228,6 +228,7 @@ def exam_bank(units):
               if isinstance(n.get(k), str)}
     bank = {k: [] for k in ("vocabulary", "grammar", "listening", "communication", "writing")}
     text = (SRC / "exam.txt").read_text(encoding="utf-8")
+    repeated = []
     blocks = re.split(r"^= (\d+)\n", text, flags=re.M)[1:]
     assert [int(n) for n in blocks[::2]] == list(range(1, len(units) + 1)), "a unit has no exam block"
     for number, body in zip(map(int, blocks[::2]), blocks[1::2]):
@@ -235,8 +236,9 @@ def exam_bank(units):
         for line in body.splitlines():
             if line:
                 key, rest = line.split(" ", 1)
-                found[key].append(rest.split("|"))
-        assert [len(found[k]) for k in "vcrlo"] == [3, 3, 3, 3, 2], f"unit {number} is incomplete"
+                key, _, at = key.partition("@")
+                found[key].append((rest.split("|"), int(at) if at else None))
+        assert all(len(found[k]) >= n for k, n in zip("vcrlo", (3, 3, 3, 3, 2))), f"unit {number} is incomplete"
 
         def add(kind, question, sentence, lesson=None):
             if normal(sentence) in taught:
@@ -245,16 +247,17 @@ def exam_bank(units):
             bank[kind].append({"unit": number, **extra, **question})
 
         for key, kind, prompt in (("v", "vocabulary", "اختر الكلمة المناسبة"), ("c", "grammar", "أكمل الجملة")):
-            for i, (show, right, w1, w2, why) in enumerate(found[key], 1):
-                add(kind, choice(rng, prompt, right, [w1, w2], why, show), show, i)
-        for said, right, w1, w2, why in found["r"]:
+            for i, ((show, right, w1, w2, why), at) in enumerate(found[key], 1):
+                add(kind, choice(rng, prompt, right, [w1, w2], why, show), show, at or i)
+        for (said, right, w1, w2, why), _ in found["r"]:
             add("communication", choice(rng, "اختر الرد المناسب", right, [w1, w2], why, said), said)
-        for i, (en, ar, w1, w2) in enumerate(found["l"], 1):
+        for i, ((en, ar, w1, w2), _) in enumerate(found["l"], 1):
             heard = clip(f"e{number}l{i}", en, ar, "male" if (number + i) % 2 else "female")
             why = f"سمعت: {en} ومعناها: {ar}"
             add("listening", choice(rng, "استمع واختر المعنى.", ar, [w1, w2], why, heard=heard), en)
-        for parts in found["o"]:
+        for parts, _ in found["o"]:
             add("writing", {**order(parts), "why": f"معنى الجملة: {parts[0]}"}, parts[1])
+    assert not repeated, f"already in a lesson: {repeated}"
     return bank
 
 
@@ -361,6 +364,8 @@ def main():
                 "Excuse me, how much is this jacket?"]
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
     add_extra_lessons(units[1], [5, 6, 7], ["a1u2l3", "a1u2l5", "a1u2l6"])
+    five = next(u for u in units if u["id"] == 5)
+    add_extra_lessons(five, [5, 6], ["a1u5l2", "a1u5l5"])
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     assign_voices(data)

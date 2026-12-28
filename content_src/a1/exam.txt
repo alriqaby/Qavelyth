@@ -15,6 +15,15 @@ l Her city is Riyadh.|مدينتها الرياض.|مدينته الرياض.|ا
 l Are they your friends?|هل هم أصدقاؤك؟|هل هم زملاؤه؟|هم ليسوا أصدقاءك.
 o هو من الرياض|He is from Riyadh
 o هل هي صديقتك؟|Is she your friend
+v@7 Good ___! I am going to bed.|night|morning|afternoon|عند النوم نقول Good night.
+v@8 Sorry, I don't ___. Please speak slowly.|understand|spell|repeat|understand تعني يفهم.
+c@6 My brothers and I ___ at home.|are|am|is|my brothers and I تعني we.
+c@7 How ___ your parents?|are|is|am|parents جمع، فنقول are.
+r@7 How are you, Adam?|I am fine, thank you.|I am Adam, thank you.|Yes, you are.|سؤال عن الحال.
+r@8 How do you spell your name?|It is A, D, A, M.|I am fine.|It is on Monday.|طلب منك تهجئة الاسم.
+l See you in the evening.|أراك في المساء.|أراك في الصباح.|رأيتك أمس.
+l Please say the letter again.|من فضلك قل الحرف مرة أخرى.|من فضلك اكتب الرسالة غداً.|من فضلك لا تقل الحرف.
+o هل تقدر تتهجى هذا|Can you spell this
 = 2
 v My mother and father are my ___.|parents|brothers|sons|parents تعني الوالدين.
 v My father's father is my ___.|grandfather|husband|son|أبو الأب هو الجد.
@@ -30,6 +39,15 @@ l We are a small family.|نحن عائلة صغيرة.|نحن عائلة كبي�
 l Her husband is a young teacher.|زوجها معلّم شاب.|ابنها معلّم شاب.|زوجته معلّمة شابة.
 o جدي عنده ابنان|My grandfather has two sons
 o هذا أخو سارة|This is Sara's brother
+v@5 Ten times ten is one ___.|hundred|thousand|twenty|عشرة في عشرة مئة.
+v@7 The day before Friday is ___.|Thursday|Saturday|Monday|قبل الجمعة الخميس.
+c@6 What ___ your phone number?|is|are|am|number مفرد.
+c@7 The school starts ___ September.|in|on|at|مع الشهر in.
+r@5 How old is your grandmother?|She is seventy.|She has seventy.|It is seventy dollars.|العمر بـ is.
+r@6 Which country are you from?|I am from Saudi Arabia.|I am Saudi Arabia.|It is on King Street.|السؤال عن البلد.
+l My address is twelve Green Street.|عنواني 12 شارع قرين.|رقمي 20 شارع قرين.|عنوانه 12 شارع قرين.
+l Her birthday is on Tuesday.|عيد ميلادها يوم الثلاثاء.|عيد ميلاده يوم الخميس.|عيد ميلادها في يوليو.
+o اليوم هو يوم السبت|It is Saturday today
 = 3
 v I cook food in the ___.|kitchen|bedroom|bathroom|kitchen تعني المطبخ.
 v The door is locked. Where is the ___?|key|sofa|bed|key تعني مفتاح.
@@ -75,6 +93,14 @@ l The soup is delicious.|الحساء لذيذ.|الحساء حار جداً.|ا
 l She doesn't eat meat.|هي لا تأكل اللحم.|هو لا يأكل الخبز.|هي تحب اللحم.
 o أنا أحب الأرز والدجاج|I like rice and chicken
 o أود عصير تفاح من فضلك|I would like apple juice please
+c@5 My mother is at work. I call ___ at noon.|her|she|hers|بعد الفعل نقول her.
+c@5 We are lost. Please help ___.|us|we|our|بعد الفعل نقول us.
+c@6 I want to go, ___ I am very busy.|but|because|and|فكرة مخالفة.
+c@6 She drinks milk ___ it is good for her.|because|but|or|ذكر السبب.
+r@5 Where is your phone? Do you have it?|Yes, I have it here.|Yes, I have him here.|Yes, I am it.|للشيء نقول it.
+r@6 Why are you at home today?|Because I am sick.|But I am sick.|And I am sick.|Why يُجاب بـ because.
+l Wait for me, please.|انتظرني من فضلك.|انتظره من فضلك.|أنا أنتظرك.
+l He is rich but not happy.|هو غني لكنه ليس سعيداً.|هو غني وسعيد.|هو ليس غنياً لكنه سعيد.
 = 6
 v Sixty minutes make one ___.|hour|week|noon|الساعة ستون دقيقة.
 v The day after Saturday is ___.|Sunday|Friday|Monday|بعد السبت الأحد.

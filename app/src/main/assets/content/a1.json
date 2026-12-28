@@ -8507,6 +8507,710 @@
      ]
     },
     {
+     "id": "a1u5l5",
+     "title": "أحبه وأحبها",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تستخدم me و him و her و us و them و it",
+        "تضع ضمير المفعول بعد الفعل",
+        "تتجنب تكرار الأسماء"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u5l5w1",
+         "en": "help",
+         "ar": "يساعد",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x1",
+          "en": "Please help me.",
+          "ar": "ساعدني من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w2",
+         "en": "call",
+         "ar": "يتصل بـ",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x2",
+          "en": "I call him every day.",
+          "ar": "أتصل به كل يوم.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w3",
+         "en": "know",
+         "ar": "يعرف",
+         "voice": "male",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x3",
+          "en": "We know her well.",
+          "ar": "نعرفها جيداً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u5l5w4",
+         "en": "see",
+         "ar": "يرى",
+         "voice": "female",
+         "pos": "فعل",
+         "example": {
+          "audio": "u5l5x4",
+          "en": "I see them at school.",
+          "ar": "أراهم في المدرسة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w5",
+         "en": "with",
+         "ar": "مع",
+         "voice": "female",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "u5l5x5",
+          "en": "Come with us.",
+          "ar": "تعال معنا.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l5w6",
+         "en": "for",
+         "ar": "لأجل",
+         "voice": "male",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "u5l5x6",
+          "en": "This cake is for them.",
+          "ar": "هذه الكعكة لهم.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "me · him · her · us · them · it",
+       "intro": "ضمير المفعول يأتي بعد الفعل أو بعد حرف الجر، ويقع عليه الفعل.",
+       "explain": [
+        {
+         "title": "الفاعل والمفعول",
+         "text": "قبل الفعل: I و he و she و we و they. وبعده: me و him و her و us و them."
+        },
+        {
+         "title": "it و you لا يتغيران",
+         "text": "نقول it و you قبل الفعل وبعده: You know it. و I know you."
+        },
+        {
+         "title": "بعد حرف الجر",
+         "text": "with me و for her و to them، ولا نقول with I."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "I",
+         "verb": "me",
+         "example": "Can you help me?",
+         "ar": "هل تساعدني؟"
+        },
+        {
+         "subject": "he",
+         "verb": "him",
+         "example": "I like him.",
+         "ar": "أحبه."
+        },
+        {
+         "subject": "she",
+         "verb": "her",
+         "example": "Ali calls her.",
+         "ar": "علي يتصل بها."
+        },
+        {
+         "subject": "we",
+         "verb": "us",
+         "example": "Come with us.",
+         "ar": "تعال معنا."
+        },
+        {
+         "subject": "they",
+         "verb": "them",
+         "example": "I don't know them.",
+         "ar": "لا أعرفهم."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I like she.",
+         "right": "I like her.",
+         "note": "بعد الفعل نقول her."
+        },
+        {
+         "wrong": "Come with we.",
+         "right": "Come with us.",
+         "note": "بعد حرف الجر نقول us."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l5g1",
+         "en": "My brother helps me.",
+         "ar": "أخي يساعدني.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l5g2",
+         "en": "I see him on Friday.",
+         "ar": "أراه يوم الجمعة.",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l5g3",
+         "en": "This soup is good. I love it.",
+         "ar": "هذه الشوربة لذيذة، أنا أحبها.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l5g4",
+         "en": "The teacher knows us.",
+         "ar": "المعلم يعرفنا.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "me",
+        "him",
+        "her",
+        "us",
+        "them",
+        "it"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: أحبه وأحبها",
+       "lines": [
+        {
+         "audio": "u5l5d1",
+         "en": "Do Adam and Jack like fish?",
+         "ar": "هل يحب آدم وجاك السمك؟",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "u5l5d2",
+         "en": "Yes, they love it.",
+         "ar": "نعم، يحبانه كثيراً.",
+         "voice": "male",
+         "speaker": "Tom"
+        },
+        {
+         "audio": "u5l5d3",
+         "en": "And Lina? I don't see her.",
+         "ar": "ولينا؟ لا أراها.",
+         "voice": "female",
+         "speaker": "Sara"
+        },
+        {
+         "audio": "u5l5d4",
+         "en": "She is with them.",
+         "ar": "هي معهما.",
+         "voice": "male",
+         "speaker": "Tom"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "him",
+          "his",
+          "he"
+         ],
+         "answer": 0,
+         "why": "بعد الفعل نقول him.",
+         "show": "Ali is my friend. I call ___ every day."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى call؟",
+         "options": [
+          "مع",
+          "يتصل بـ",
+          "يرى"
+         ],
+         "answer": 1,
+         "why": "call تعني «يتصل بـ». مثال: I call him every day."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "And Lina? I don't see her.",
+          "She is with them.",
+          "Do Adam and Jack like fish?"
+         ],
+         "answer": 0,
+         "why": "سمعت: And Lina? I don't see her. ومعناها: ولينا؟ لا أراها.",
+         "audio": "u5l5d3",
+         "en": "And Lina? I don't see her.",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هل يمكنك مساعدتنا",
+         "answer": "Can you help us",
+         "why": "معنى الجملة: هل يمكنك مساعدتنا"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "Yes, I like it.",
+          "Yes, it likes me.",
+          "Yes, I like she."
+         ],
+         "answer": 0,
+         "why": "للمفرد غير العاقل نقول it بعد الفعل.",
+         "show": "Do you like this salad?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى for؟",
+         "options": [
+          "لأجل",
+          "يعرف",
+          "يساعد"
+         ],
+         "answer": 0,
+         "why": "for تعني «لأجل». مثال: This cake is for them."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى see؟",
+         "options": [
+          "يتصل بـ",
+          "يساعد",
+          "يرى"
+         ],
+         "answer": 2,
+         "why": "see تعني «يرى». مثال: I see them at school."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "they",
+          "their",
+          "them"
+         ],
+         "answer": 2,
+         "why": "apples جمع، فنقول them.",
+         "show": "These apples are good. I like ___."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "نعم، يحبانه كثيراً.",
+          "هي معهما.",
+          "هل يحب آدم وجاك السمك؟"
+         ],
+         "answer": 0,
+         "why": "سمعت: Yes, they love it. ومعناها: نعم، يحبانه كثيراً.",
+         "audio": "u5l5d2",
+         "en": "Yes, they love it.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا لا أعرفها",
+         "answer": "I don't know her",
+         "why": "معنى الجملة: أنا لا أعرفها"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: help، call، know، see، with، for",
+        "القاعدة: me · him · her · us · them · it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u5l6",
+     "title": "و · لكن · لأن",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تربط جملتين بـ and",
+        "تقارن بـ but",
+        "تذكر السبب بـ because"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u5l6w1",
+         "en": "and",
+         "ar": "و",
+         "voice": "female",
+         "pos": "أداة ربط",
+         "example": {
+          "audio": "u5l6x1",
+          "en": "I like tea and coffee.",
+          "ar": "أحب الشاي والقهوة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l6w2",
+         "en": "but",
+         "ar": "لكن",
+         "voice": "female",
+         "pos": "أداة ربط",
+         "example": {
+          "audio": "u5l6x2",
+          "en": "It is small but nice.",
+          "ar": "هو صغير لكنه جميل.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l6w3",
+         "en": "because",
+         "ar": "لأن",
+         "voice": "male",
+         "pos": "أداة ربط",
+         "example": {
+          "audio": "u5l6x3",
+          "en": "I sleep because I am tired.",
+          "ar": "أنام لأني متعب.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u5l6w4",
+         "en": "why",
+         "ar": "لماذا",
+         "voice": "male",
+         "pos": "أداة سؤال",
+         "example": {
+          "audio": "u5l6x4",
+          "en": "Why are you happy?",
+          "ar": "لماذا أنت سعيد؟",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u5l6w5",
+         "en": "hungry",
+         "ar": "جائع",
+         "voice": "female",
+         "pos": "صفة",
+         "example": {
+          "audio": "u5l6x5",
+          "en": "I am very hungry.",
+          "ar": "أنا جائع جداً.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u5l6w6",
+         "en": "busy",
+         "ar": "مشغول",
+         "voice": "male",
+         "pos": "صفة",
+         "example": {
+          "audio": "u5l6x6",
+          "en": "She is busy today.",
+          "ar": "هي مشغولة اليوم.",
+          "voice": "male"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "and · but · because",
+       "intro": "and تضيف، و but تأتي بعكس ما قبلها، و because تذكر السبب.",
+       "explain": [
+        {
+         "title": "and",
+         "text": "تجمع شيئين أو جملتين: I have a brother and a sister."
+        },
+        {
+         "title": "but",
+         "text": "لفكرة مخالفة: I like rice, but I don't like fish."
+        },
+        {
+         "title": "because",
+         "text": "بعدها جملة كاملة فيها فاعل وفعل: because I am hungry. وتجيب عن Why."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "and",
+         "verb": "إضافة",
+         "example": "I eat bread and cheese.",
+         "ar": "آكل الخبز والجبن."
+        },
+        {
+         "subject": "but",
+         "verb": "تعاكس",
+         "example": "He is young but tall.",
+         "ar": "هو صغير لكنه طويل."
+        },
+        {
+         "subject": "because",
+         "verb": "سبب",
+         "example": "I drink water because it is hot.",
+         "ar": "أشرب الماء لأن الجو حار."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "I am happy because Friday.",
+         "right": "I am happy because it is Friday.",
+         "note": "بعد because جملة كاملة."
+        },
+        {
+         "wrong": "I like tea, because I don't like coffee.",
+         "right": "I like tea, but I don't like coffee.",
+         "note": "المعنى تعاكس، فنقول but."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u5l6g1",
+         "en": "My room is small and clean.",
+         "ar": "غرفتي صغيرة ونظيفة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l6g2",
+         "en": "The food is good, but it is cold.",
+         "ar": "الأكل لذيذ لكنه بارد.",
+         "voice": "male"
+        },
+        {
+         "audio": "u5l6g3",
+         "en": "I am eating because I am hungry.",
+         "ar": "آكل لأني جائع.",
+         "voice": "female"
+        },
+        {
+         "audio": "u5l6g4",
+         "en": "Why is he at home? Because he is sick.",
+         "ar": "لماذا هو في البيت؟ لأنه مريض.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "and",
+        "but",
+        "because",
+        "Why"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: و · لكن · لأن",
+       "lines": [
+        {
+         "audio": "u5l6d1",
+         "en": "Why don't you eat meat?",
+         "ar": "لماذا لا تأكل اللحم؟",
+         "voice": "male",
+         "speaker": "Adam"
+        },
+        {
+         "audio": "u5l6d2",
+         "en": "Because I don't like it.",
+         "ar": "لأني لا أحبه.",
+         "voice": "male",
+         "speaker": "Jack"
+        },
+        {
+         "audio": "u5l6d3",
+         "en": "Do you eat chicken?",
+         "ar": "هل تأكل الدجاج؟",
+         "voice": "male",
+         "speaker": "Adam"
+        },
+        {
+         "audio": "u5l6d4",
+         "en": "Yes, I do, but not every day.",
+         "ar": "نعم، لكن ليس كل يوم.",
+         "voice": "male",
+         "speaker": "Jack"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "and",
+          "but",
+          "because"
+         ],
+         "answer": 0,
+         "why": "إضافة شيء إلى شيء: and.",
+         "show": "I like apples ___ bananas."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى why؟",
+         "options": [
+          "لماذا",
+          "لأن",
+          "لكن"
+         ],
+         "answer": 0,
+         "why": "why تعني «لماذا». مثال: Why are you happy?"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "Yes, I do, but not every day.",
+          "Because I don't like it.",
+          "Why don't you eat meat?"
+         ],
+         "answer": 2,
+         "why": "سمعت: Why don't you eat meat? ومعناها: لماذا لا تأكل اللحم؟",
+         "audio": "u5l6d1",
+         "en": "Why don't you eat meat?",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: أنا سعيد لأنك هنا",
+         "answer": "I am happy because you are here",
+         "why": "معنى الجملة: أنا سعيد لأنك هنا"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "At the table.",
+          "Because I am hungry.",
+          "Yes, I am."
+         ],
+         "answer": 1,
+         "why": "سؤال Why يُجاب بـ because.",
+         "show": "Why are you eating now?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى busy؟",
+         "options": [
+          "لأن",
+          "مشغول",
+          "لكن"
+         ],
+         "answer": 1,
+         "why": "busy تعني «مشغول». مثال: I am busy today."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى and؟",
+         "options": [
+          "لماذا",
+          "و",
+          "لأن"
+         ],
+         "answer": 1,
+         "why": "and تعني «و». مثال: I like tea and coffee."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "because",
+          "but",
+          "and"
+         ],
+         "answer": 1,
+         "why": "فكرة مخالفة: but.",
+         "show": "The bag is nice, ___ it is very small."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "نعم، لكن ليس كل يوم.",
+          "هل تأكل الدجاج؟",
+          "لأني لا أحبه."
+         ],
+         "answer": 2,
+         "why": "سمعت: Because I don't like it. ومعناها: لأني لا أحبه.",
+         "audio": "u5l6d2",
+         "en": "Because I don't like it.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هو طويل لكنه ليس قوياً",
+         "answer": "He is tall but he is not strong",
+         "why": "معنى الجملة: هو طويل لكنه ليس قوياً"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: and، but، because، why، hungry، busy",
+        "القاعدة: and · but · because"
+       ]
+      }
+     ]
+    },
+    {
      "id": "a1u5l3",
      "title": "في المطعم",
      "steps": [
@@ -19125,13 +19829,41 @@
     "show": "Sami is in my class. He is my ___."
    },
    {
+    "unit": 1,
+    "lesson": "a1u1l7",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "night",
+     "morning",
+     "afternoon"
+    ],
+    "answer": 0,
+    "why": "عند النوم نقول Good night.",
+    "show": "Good ___! I am going to bed."
+   },
+   {
+    "unit": 1,
+    "lesson": "a1u1l8",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "repeat",
+     "understand",
+     "spell"
+    ],
+    "answer": 1,
+    "why": "understand تعني يفهم.",
+    "show": "Sorry, I don't ___. Please speak slowly."
+   },
+   {
     "unit": 2,
     "lesson": "a1u2l1",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "sons",
      "brothers",
+     "sons",
      "parents"
     ],
     "answer": 2,
@@ -19144,11 +19876,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "grandfather",
+     "husband",
      "son",
-     "husband"
+     "grandfather"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "أبو الأب هو الجد.",
     "show": "My father's father is my ___."
    },
@@ -19158,8 +19890,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "ten",
      "twenty",
+     "ten",
      "twelve"
     ],
     "answer": 2,
@@ -19167,16 +19899,44 @@
     "show": "Six and six is ___."
    },
    {
+    "unit": 2,
+    "lesson": "a1u2l5",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "hundred",
+     "twenty",
+     "thousand"
+    ],
+    "answer": 0,
+    "why": "عشرة في عشرة مئة.",
+    "show": "Ten times ten is one ___."
+   },
+   {
+    "unit": 2,
+    "lesson": "a1u2l7",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "Saturday",
+     "Monday",
+     "Thursday"
+    ],
+    "answer": 2,
+    "why": "قبل الجمعة الخميس.",
+    "show": "The day before Friday is ___."
+   },
+   {
     "unit": 3,
     "lesson": "a1u3l1",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "bedroom",
      "bathroom",
-     "kitchen"
+     "kitchen",
+     "bedroom"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "kitchen تعني المطبخ.",
     "show": "I cook food in the ___."
    },
@@ -19200,11 +19960,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "garden",
      "lamp",
+     "garden",
      "chair"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "garden تعني الحديقة.",
     "show": "Look at the flowers in our ___."
    },
@@ -19214,11 +19974,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "sleep",
      "wash",
-     "drink",
-     "sleep"
+     "drink"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "wash تعني يغسل.",
     "show": "I ___ my face in the morning."
    },
@@ -19228,11 +19988,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "school",
      "dinner",
-     "night",
-     "school"
+     "night"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "school تعني المدرسة.",
     "show": "Students go to ___ every morning."
    },
@@ -19242,11 +20002,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "sleep",
      "cook",
+     "sleep",
      "read"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "sleep تعني ينام.",
     "show": "At night, I ___ for eight hours."
    },
@@ -19256,11 +20016,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "rice",
      "bread",
-     "milk",
-     "rice"
+     "milk"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "milk تعني حليب.",
     "show": "Cows give us ___."
    },
@@ -19270,11 +20030,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "meat",
      "sweet",
-     "salad"
+     "salad",
+     "meat"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "sweet تعني حلو.",
     "show": "This cake is very ___. It has a lot of sugar."
    },
@@ -19284,11 +20044,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "bill",
      "soup",
-     "menu",
-     "bill"
+     "menu"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "bill تعني الفاتورة.",
     "show": "We finished eating. Can we have the ___, please?"
    },
@@ -19298,8 +20058,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "week",
      "noon",
+     "week",
      "hour"
     ],
     "answer": 2,
@@ -19312,11 +20072,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "Friday",
+     "Sunday",
      "Monday",
-     "Sunday"
+     "Friday"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "بعد السبت الأحد.",
     "show": "The day after Saturday is ___."
    },
@@ -19326,8 +20086,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "again",
      "never",
+     "again",
      "always"
     ],
     "answer": 2,
@@ -19340,11 +20100,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "shoes",
+     "hats",
      "glasses",
-     "hats"
+     "shoes"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "shoes تعني حذاء.",
     "show": "I wear ___ on my feet."
    },
@@ -19354,11 +20114,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "pants",
      "socks",
-     "glasses",
-     "pants"
+     "glasses"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "glasses تعني نظارة.",
     "show": "I can't see well without my ___."
    },
@@ -19368,8 +20128,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "hat",
      "bag",
+     "hat",
      "size"
     ],
     "answer": 2,
@@ -19396,11 +20156,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "cloudy",
      "swim",
+     "cloudy",
      "sunny"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "cloudy تعني غائم.",
     "show": "The sky is grey and ___ today."
    },
@@ -19411,10 +20171,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "winter",
-     "snow",
-     "summer"
+     "summer",
+     "snow"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "summer تعني الصيف.",
     "show": "The hottest season is ___."
    },
@@ -19424,11 +20184,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "expensive",
      "closed",
-     "cheap"
+     "cheap",
+     "expensive"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "cheap تعني رخيص.",
     "show": "It costs only two dollars. It is very ___."
    },
@@ -19438,11 +20198,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "money",
+     "bottle",
      "kilo",
-     "bottle"
+     "money"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "bottle تعني قارورة.",
     "show": "A ___ of water, please."
    },
@@ -19453,10 +20213,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "change",
-     "open",
-     "closed"
+     "closed",
+     "open"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "closed تعني مغلق.",
     "show": "The shop is ___ on Friday morning, so we can't go in."
    },
@@ -19481,10 +20241,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "station",
-     "straight",
-     "corner"
+     "corner",
+     "straight"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "straight تعني إلى الأمام مباشرة.",
     "show": "Don't turn. Go ___ on."
    },
@@ -19495,10 +20255,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "mosque",
-     "airport",
-     "street"
+     "street",
+     "airport"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "airport تعني المطار.",
     "show": "Planes leave from the ___."
    },
@@ -19522,11 +20282,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "team",
+     "movie",
      "game",
-     "movie"
+     "team"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "team تعني فريق.",
     "show": "Eleven players make a football ___."
    },
@@ -19536,9 +20296,9 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "run",
+     "paint",
      "practice",
-     "paint"
+     "run"
     ],
     "answer": 1,
     "why": "practice تعني يتدرب.",
@@ -19551,10 +20311,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "ago",
-     "tomorrow",
-     "yesterday"
+     "yesterday",
+     "tomorrow"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "yesterday تعني أمس.",
     "show": "Today is Monday, so ___ was Sunday."
    },
@@ -19578,8 +20338,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "party",
      "week",
+     "party",
      "trip"
     ],
     "answer": 2,
@@ -19594,11 +20354,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "am",
      "is",
+     "am",
      "are"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "مع I نستخدم am.",
     "show": "We are not late, but I ___ tired."
    },
@@ -19609,10 +20369,10 @@
     "prompt": "أكمل الجملة",
     "options": [
      "It",
-     "She",
-     "He"
+     "He",
+     "She"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "Maha مؤنث، فنقول She.",
     "show": "Maha is here. ___ is from Dammam."
    },
@@ -19622,13 +20382,41 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "Her",
+     "Your",
      "His",
-     "Your"
+     "Her"
     ],
     "answer": 1,
     "why": "الأخت أخت Ali، وهو مذكر: His.",
     "show": "Ali has a sister. ___ name is Reem."
+   },
+   {
+    "unit": 1,
+    "lesson": "a1u1l6",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "am",
+     "are",
+     "is"
+    ],
+    "answer": 1,
+    "why": "my brothers and I تعني we.",
+    "show": "My brothers and I ___ at home."
+   },
+   {
+    "unit": 1,
+    "lesson": "a1u1l7",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "am",
+     "are",
+     "is"
+    ],
+    "answer": 1,
+    "why": "parents جمع، فنقول are.",
+    "show": "How ___ your parents?"
    },
    {
     "unit": 2,
@@ -19636,11 +20424,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "have",
      "has",
-     "is",
-     "have"
+     "is"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "مع he وshe نستخدم has.",
     "show": "Nora ___ two brothers."
    },
@@ -19650,11 +20438,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "the Huda",
      "Huda's",
-     "Huda is"
+     "Huda is",
+     "the Huda"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "الملكية بإضافة ‎'s‎ إلى الاسم.",
     "show": "That is ___ phone."
    },
@@ -19664,13 +20452,41 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "What",
      "How",
+     "What",
      "Where"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "السؤال عن العمر: How old.",
     "show": "___ old is your son?"
+   },
+   {
+    "unit": 2,
+    "lesson": "a1u2l6",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "is",
+     "are",
+     "am"
+    ],
+    "answer": 0,
+    "why": "number مفرد.",
+    "show": "What ___ your phone number?"
+   },
+   {
+    "unit": 2,
+    "lesson": "a1u2l7",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0,
+    "why": "مع الشهر in.",
+    "show": "The school starts ___ September."
    },
    {
     "unit": 3,
@@ -19678,11 +20494,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "It is",
      "There are",
-     "There is",
-     "It is"
+     "There is"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "مع الجمع نقول There are.",
     "show": "___ two windows in my room."
    },
@@ -19707,8 +20523,8 @@
     "prompt": "أكمل الجملة",
     "options": [
      "These",
-     "This",
-     "That"
+     "That",
+     "This"
     ],
     "answer": 0,
     "why": "books جمع قريب: These.",
@@ -19720,11 +20536,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "drink",
      "drinks",
-     "drinking",
-     "drink"
+     "drinking"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "مع they يبقى الفعل دون s.",
     "show": "They ___ coffee every day."
    },
@@ -19734,11 +20550,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "work",
      "working",
-     "works",
-     "work"
+     "works"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "مع he نضيف s للفعل.",
     "show": "My father ___ in a bank."
    },
@@ -19748,9 +20564,9 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "don't",
+     "isn't",
      "doesn't",
-     "isn't"
+     "don't"
     ],
     "answer": 1,
     "why": "نفي الفعل مع she بـ doesn't.",
@@ -19776,11 +20592,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "isn't",
      "doesn't",
-     "don't"
+     "don't",
+     "isn't"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "مع he نقول doesn't like.",
     "show": "My son ___ like fish."
    },
@@ -19790,13 +20606,69 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "do",
      "would",
-     "am",
-     "do"
+     "am"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "I would like طلب مهذب.",
     "show": "I ___ like a salad, please."
+   },
+   {
+    "unit": 5,
+    "lesson": "a1u5l5",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "hers",
+     "she",
+     "her"
+    ],
+    "answer": 2,
+    "why": "بعد الفعل نقول her.",
+    "show": "My mother is at work. I call ___ at noon."
+   },
+   {
+    "unit": 5,
+    "lesson": "a1u5l5",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "our",
+     "we",
+     "us"
+    ],
+    "answer": 2,
+    "why": "بعد الفعل نقول us.",
+    "show": "We are lost. Please help ___."
+   },
+   {
+    "unit": 5,
+    "lesson": "a1u5l6",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "but",
+     "and",
+     "because"
+    ],
+    "answer": 0,
+    "why": "فكرة مخالفة.",
+    "show": "I want to go, ___ I am very busy."
+   },
+   {
+    "unit": 5,
+    "lesson": "a1u5l6",
+    "type": "choice",
+    "prompt": "أكمل الجملة",
+    "options": [
+     "but",
+     "because",
+     "or"
+    ],
+    "answer": 1,
+    "why": "ذكر السبب.",
+    "show": "She drinks milk ___ it is good for her."
    },
    {
     "unit": 6,
@@ -19804,8 +20676,8 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "in",
      "on",
+     "in",
      "at"
     ],
     "answer": 2,
@@ -19818,11 +20690,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "in",
+     "on",
      "at",
-     "on"
+     "in"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "مع اليوم نستخدم on.",
     "show": "We visit my grandmother ___ Friday."
    },
@@ -19832,11 +20704,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "usual",
      "usually",
-     "am usually",
-     "usual"
+     "am usually"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الظرف يأتي قبل الفعل العادي.",
     "show": "I ___ drink tea in the morning."
    },
@@ -19846,11 +20718,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "blues",
      "dress blue",
-     "blue"
+     "blue",
+     "blues"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "الصفة قبل الاسم ولا تُجمع.",
     "show": "She has a ___ dress."
    },
@@ -19875,8 +20747,8 @@
     "prompt": "أكمل الجملة",
     "options": [
      "waiting",
-     "waits",
-     "wait"
+     "wait",
+     "waits"
     ],
     "answer": 0,
     "why": "في المستمر يأتي الفعل بـ ing.",
@@ -19888,11 +20760,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "There",
      "He",
-     "It"
+     "It",
+     "There"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "نصف الطقس بـ It is.",
     "show": "___ is very windy today."
    },
@@ -19902,11 +20774,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "walk",
      "walks",
+     "walk",
      "walking"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "بعد can يأتي الفعل مجرداً.",
     "show": "My baby brother can't ___ yet."
    },
@@ -19916,9 +20788,9 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "on",
+     "at",
      "in",
-     "at"
+     "on"
     ],
     "answer": 1,
     "why": "مع الفصول نستخدم in.",
@@ -19930,11 +20802,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "many",
      "much",
+     "many",
      "old"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "السؤال عن السعر: How much.",
     "show": "How ___ is this bag?"
    },
@@ -19944,11 +20816,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "much",
      "long",
-     "many",
-     "much"
+     "many"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "الأشياء المعدودة: How many.",
     "show": "How ___ tomatoes do you want?"
    },
@@ -19958,11 +20830,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "will",
      "am",
-     "do"
+     "do",
+     "will"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "عند قرار الشراء: I'll take it.",
     "show": "It is nice. I ___ take it."
    },
@@ -19972,9 +20844,9 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "behind of",
+     "next",
      "between",
-     "next"
+     "behind of"
     ],
     "answer": 1,
     "why": "between … and تعني «بين».",
@@ -19987,10 +20859,10 @@
     "prompt": "أكمل الجملة",
     "options": [
      "Turning",
-     "Turn",
-     "You turning"
+     "You turning",
+     "Turn"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "الأمر يبدأ بالفعل المجرد.",
     "show": "___ right at the station."
    },
@@ -20014,11 +20886,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "drawing",
+     "draws",
      "draw",
-     "draws"
+     "drawing"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "بعد enjoy يأتي الفعل بـ ing.",
     "show": "My sister enjoys ___."
    },
@@ -20042,11 +20914,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "in",
      "on",
-     "at"
+     "at",
+     "in"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "good at تعني «ماهر في».",
     "show": "He is very good ___ singing."
    },
@@ -20056,9 +20928,9 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "was",
+     "are",
      "were",
-     "are"
+     "was"
     ],
     "answer": 1,
     "why": "مع الجمع في الماضي: were.",
@@ -20070,8 +20942,8 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "weren't",
      "didn't",
+     "weren't",
      "wasn't"
     ],
     "answer": 2,
@@ -20084,11 +20956,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "visit",
      "visiting",
-     "visited",
-     "visit"
+     "visited"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "ago تدل على الماضي.",
     "show": "We ___ our uncle two days ago."
    }
@@ -20099,11 +20971,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "أنا لست طالباً هنا.",
      "أنا طالب جديد هنا.",
+     "أنا لست طالباً هنا.",
      "هو معلّم جديد هنا."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: I am a new student here. ومعناها: أنا طالب جديد هنا.",
     "audio": "e1l1",
     "en": "I am a new student here.",
@@ -20130,13 +21002,43 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "هل هم زملاؤه؟",
-     "هم ليسوا أصدقاءك.",
-     "هل هم أصدقاؤك؟"
+     "هل هم أصدقاؤك؟",
+     "هم ليسوا أصدقاءك."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: Are they your friends? ومعناها: هل هم أصدقاؤك؟",
     "audio": "e1l3",
     "en": "Are they your friends?",
+    "voice": "female"
+   },
+   {
+    "unit": 1,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "أراك في الصباح.",
+     "رأيتك أمس.",
+     "أراك في المساء."
+    ],
+    "answer": 2,
+    "why": "سمعت: See you in the evening. ومعناها: أراك في المساء.",
+    "audio": "e1l4",
+    "en": "See you in the evening.",
+    "voice": "male"
+   },
+   {
+    "unit": 1,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "من فضلك قل الحرف مرة أخرى.",
+     "من فضلك اكتب الرسالة غداً.",
+     "من فضلك لا تقل الحرف."
+    ],
+    "answer": 0,
+    "why": "سمعت: Please say the letter again. ومعناها: من فضلك قل الحرف مرة أخرى.",
+    "audio": "e1l5",
+    "en": "Please say the letter again.",
     "voice": "female"
    },
    {
@@ -20144,11 +21046,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "عمر أخي ثلاث سنوات.",
      "عندي ثلاثة إخوة.",
-     "عمر أختي ثلاث سنوات.",
-     "عمر أخي ثلاث سنوات."
+     "عمر أختي ثلاث سنوات."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: My brother is three years old. ومعناها: عمر أخي ثلاث سنوات.",
     "audio": "e2l1",
     "en": "My brother is three years old.",
@@ -20159,11 +21061,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "نحن عائلة صغيرة.",
      "نحن عائلة كبيرة.",
-     "بيتنا صغير.",
-     "نحن عائلة صغيرة."
+     "بيتنا صغير."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: We are a small family. ومعناها: نحن عائلة صغيرة.",
     "audio": "e2l2",
     "en": "We are a small family.",
@@ -20174,14 +21076,44 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "زوجها معلّم شاب.",
+     "ابنها معلّم شاب.",
      "زوجته معلّمة شابة.",
-     "ابنها معلّم شاب."
+     "زوجها معلّم شاب."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: Her husband is a young teacher. ومعناها: زوجها معلّم شاب.",
     "audio": "e2l3",
     "en": "Her husband is a young teacher.",
+    "voice": "male"
+   },
+   {
+    "unit": 2,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "عنواني 12 شارع قرين.",
+     "رقمي 20 شارع قرين.",
+     "عنوانه 12 شارع قرين."
+    ],
+    "answer": 0,
+    "why": "سمعت: My address is twelve Green Street. ومعناها: عنواني 12 شارع قرين.",
+    "audio": "e2l4",
+    "en": "My address is twelve Green Street.",
+    "voice": "female"
+   },
+   {
+    "unit": 2,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "عيد ميلاده يوم الخميس.",
+     "عيد ميلادها في يوليو.",
+     "عيد ميلادها يوم الثلاثاء."
+    ],
+    "answer": 2,
+    "why": "سمعت: Her birthday is on Tuesday. ومعناها: عيد ميلادها يوم الثلاثاء.",
+    "audio": "e2l5",
+    "en": "Her birthday is on Tuesday.",
     "voice": "male"
    },
    {
@@ -20189,9 +21121,9 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الكرسي في الصندوق.",
+     "الصندوق تحت الكرسي.",
      "الصندوق خلف الكرسي.",
-     "الصندوق تحت الكرسي."
+     "الكرسي في الصندوق."
     ],
     "answer": 1,
     "why": "سمعت: The box is behind the chair. ومعناها: الصندوق خلف الكرسي.",
@@ -20204,11 +21136,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "يوجد حمام بجانب المطبخ.",
+     "لا يوجد حمام في البيت.",
      "يوجد مطبخ داخل الحمام.",
-     "لا يوجد حمام في البيت."
+     "يوجد حمام بجانب المطبخ."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: There is a bathroom next to the kitchen. ومعناها: يوجد حمام بجانب المطبخ.",
     "audio": "e3l2",
     "en": "There is a bathroom next to the kitchen.",
@@ -20219,11 +21151,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "تلك السيارات نظيفة جداً.",
      "هذه السيارة نظيفة.",
+     "تلك السيارات نظيفة جداً.",
      "تلك البيوت كبيرة."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: Those cars are very clean. ومعناها: تلك السيارات نظيفة جداً.",
     "audio": "e3l3",
     "en": "Those cars are very clean.",
@@ -20234,11 +21166,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "يذهب إلى العمل بالحافلة.",
+     "يذهب إلى المدرسة مشياً.",
      "ينتظر الحافلة في المدرسة.",
-     "يذهب إلى المدرسة مشياً."
+     "يذهب إلى العمل بالحافلة."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: He takes the bus to work. ومعناها: يذهب إلى العمل بالحافلة.",
     "audio": "e4l1",
     "en": "He takes the bus to work.",
@@ -20249,8 +21181,8 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "لا ننام متأخرين.",
      "نأكل مبكرين جداً.",
+     "لا ننام متأخرين.",
      "لا نأكل متأخرين."
     ],
     "answer": 2,
@@ -20265,10 +21197,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "ينهي أخي الدراسة الساعة الرابعة.",
-     "تنهي أختي العمل الساعة الرابعة.",
-     "تبدأ أختي العمل الساعة الرابعة."
+     "تبدأ أختي العمل الساعة الرابعة.",
+     "تنهي أختي العمل الساعة الرابعة."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: My sister finishes work at four. ومعناها: تنهي أختي العمل الساعة الرابعة.",
     "audio": "e4l3",
     "en": "My sister finishes work at four.",
@@ -20279,11 +21211,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "عندي ماء كثير.",
      "أريد بعض الماء.",
-     "أنا لا أحب الماء."
+     "أنا لا أحب الماء.",
+     "عندي ماء كثير."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: I would like some water. ومعناها: أريد بعض الماء.",
     "audio": "e5l1",
     "en": "I would like some water.",
@@ -20294,8 +21226,8 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الحساء حار جداً.",
      "السمك لذيذ.",
+     "الحساء حار جداً.",
      "الحساء لذيذ."
     ],
     "answer": 2,
@@ -20320,15 +21252,45 @@
     "voice": "female"
    },
    {
+    "unit": 5,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "أنا أنتظرك.",
+     "انتظره من فضلك.",
+     "انتظرني من فضلك."
+    ],
+    "answer": 2,
+    "why": "سمعت: Wait for me, please. ومعناها: انتظرني من فضلك.",
+    "audio": "e5l4",
+    "en": "Wait for me, please.",
+    "voice": "male"
+   },
+   {
+    "unit": 5,
+    "type": "choice",
+    "prompt": "استمع واختر المعنى.",
+    "options": [
+     "هو غني وسعيد.",
+     "هو غني لكنه ليس سعيداً.",
+     "هو ليس غنياً لكنه سعيد."
+    ],
+    "answer": 1,
+    "why": "سمعت: He is rich but not happy. ومعناها: هو غني لكنه ليس سعيداً.",
+    "audio": "e5l5",
+    "en": "He is rich but not happy.",
+    "voice": "female"
+   },
+   {
     "unit": 6,
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الساعة الرابعة إلا ربعاً.",
      "الساعة السابعة والربع.",
-     "الساعة السابعة والنصف."
+     "الساعة السابعة والنصف.",
+     "الساعة الرابعة إلا ربعاً."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: It is a quarter past seven. ومعناها: الساعة السابعة والربع.",
     "audio": "e6l1",
     "en": "It is a quarter past seven.",
@@ -20354,11 +21316,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "أراك غداً مرة أخرى.",
      "أراك الأسبوع القادم.",
-     "رأيتك أمس.",
-     "أراك غداً مرة أخرى."
+     "رأيتك أمس."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: See you again tomorrow. ومعناها: أراك غداً مرة أخرى.",
     "audio": "e6l3",
     "en": "See you again tomorrow.",
@@ -20369,11 +21331,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "هو يلبس قبعة كبيرة.",
+     "هو يحمل حقيبة كبيرة.",
      "هي تحمل حقيبة صغيرة.",
-     "هو يحمل حقيبة كبيرة."
+     "هو يلبس قبعة كبيرة."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: He is carrying a big bag. ومعناها: هو يحمل حقيبة كبيرة.",
     "audio": "e7l1",
     "en": "He is carrying a big bag.",
@@ -20384,11 +21346,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "هذه الجوارب قصيرة.",
+     "هذا البنطال قصير جداً.",
      "هذا البنطال طويل جداً.",
-     "هذا البنطال قصير جداً."
+     "هذه الجوارب قصيرة."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: These pants are too short. ومعناها: هذا البنطال قصير جداً.",
     "audio": "e7l2",
     "en": "These pants are too short.",
@@ -20400,10 +21362,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "أحتاج حذاء أسود.",
-     "أحتاج جوارب سوداء.",
-     "عندي جوارب بيضاء."
+     "عندي جوارب بيضاء.",
+     "أحتاج جوارب سوداء."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: I need black socks. ومعناها: أحتاج جوارب سوداء.",
     "audio": "e7l3",
     "en": "I need black socks.",
@@ -20429,11 +21391,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الشتاء دافئ في مدينتي.",
      "الصيف حار جداً في مدينتي.",
-     "الشتاء بارد جداً في مدينتي."
+     "الشتاء بارد جداً في مدينتي.",
+     "الشتاء دافئ في مدينتي."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: Winter is very cold in my city. ومعناها: الشتاء بارد جداً في مدينتي.",
     "audio": "e8l2",
     "en": "Winter is very cold in my city.",
@@ -20445,8 +21407,8 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "يوجد ثلج كثير في الخارج.",
-     "لا يوجد ثلج هذا العام.",
-     "يوجد مطر كثير في الخارج."
+     "يوجد مطر كثير في الخارج.",
+     "لا يوجد ثلج هذا العام."
     ],
     "answer": 0,
     "why": "سمعت: There is a lot of snow outside. ومعناها: يوجد ثلج كثير في الخارج.",
@@ -20459,11 +21421,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "الساعة رخيصة جداً.",
      "الساعة غالية جداً.",
-     "الحقيبة غالية جداً.",
-     "الساعة رخيصة جداً."
+     "الحقيبة غالية جداً."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: The watch is too expensive. ومعناها: الساعة غالية جداً.",
     "audio": "e9l1",
     "en": "The watch is too expensive.",
@@ -20489,11 +21451,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "يشترون الطماطم هنا.",
+     "يبيعون بطاطس طازجة هنا.",
      "لا يبيعون البطاطس هنا.",
-     "يبيعون بطاطس طازجة هنا."
+     "يشترون الطماطم هنا."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: They sell fresh potatoes here. ومعناها: يبيعون بطاطس طازجة هنا.",
     "audio": "e9l3",
     "en": "They sell fresh potatoes here.",
@@ -20504,11 +21466,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "المطعم بجانب البنك.",
+     "البنك داخل المطعم.",
      "المطعم مقابل البنك.",
-     "البنك داخل المطعم."
+     "المطعم بجانب البنك."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: The restaurant is next to the bank. ومعناها: المطعم بجانب البنك.",
     "audio": "e10l1",
     "en": "The restaurant is next to the bank.",
@@ -20519,11 +21481,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "انعطف يميناً وستراه.",
      "انعطف يساراً وستراه.",
-     "امش مباشرة وستراه."
+     "امش مباشرة وستراه.",
+     "انعطف يميناً وستراه."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: Turn left and you will see it. ومعناها: انعطف يساراً وستراه.",
     "audio": "e10l2",
     "en": "Turn left and you will see it.",
@@ -20534,11 +21496,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الحافلة بطيئة لكن القطار سريع.",
      "الحافلة سريعة والقطار بطيء.",
+     "الحافلة بطيئة لكن القطار سريع.",
      "القطار بعيد والحافلة قريبة."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: The bus is slow but the train is fast. ومعناها: الحافلة بطيئة لكن القطار سريع.",
     "audio": "e10l3",
     "en": "The bus is slow but the train is fast.",
@@ -20550,10 +21512,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "أنا أحب الأكل.",
-     "أنا أتعلم الطبخ.",
-     "أنا أتعلم الرسم."
+     "أنا أتعلم الرسم.",
+     "أنا أتعلم الطبخ."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: I am learning to cook. ومعناها: أنا أتعلم الطبخ.",
     "audio": "e11l1",
     "en": "I am learning to cook.",
@@ -20564,11 +21526,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "يغني وحده كل أسبوع.",
      "يغنون معاً كل أسبوع.",
-     "يركضون معاً كل يوم.",
-     "يغني وحده كل أسبوع."
+     "يركضون معاً كل يوم."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: They sing together every week. ومعناها: يغنون معاً كل أسبوع.",
     "audio": "e11l2",
     "en": "They sing together every week.",
@@ -20580,8 +21542,8 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "تلتقط صوراً جميلة بكاميرتها.",
-     "تشاهد أفلاماً جميلة.",
-     "ترسم لوحات جميلة في بيتها."
+     "ترسم لوحات جميلة في بيتها.",
+     "تشاهد أفلاماً جميلة."
     ],
     "answer": 0,
     "why": "سمعت: She takes beautiful photos with her camera. ومعناها: تلتقط صوراً جميلة بكاميرتها.",
@@ -20594,11 +21556,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "شاهدت فيلماً جيداً الأسبوع الماضي.",
      "قرأت كتاباً جيداً أمس.",
-     "سأشاهد فيلماً الأسبوع القادم.",
-     "شاهدت فيلماً جيداً الأسبوع الماضي."
+     "سأشاهد فيلماً الأسبوع القادم."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: I saw a good movie last week. ومعناها: شاهدت فيلماً جيداً الأسبوع الماضي.",
     "audio": "e12l1",
     "en": "I saw a good movie last week.",
@@ -20609,11 +21571,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "اتصلت بصديقتها قبل ساعة.",
      "زارت صديقتها قبل يوم.",
-     "تتصل بصديقتها كل ساعة."
+     "تتصل بصديقتها كل ساعة.",
+     "اتصلت بصديقتها قبل ساعة."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: She called her friend an hour ago. ومعناها: اتصلت بصديقتها قبل ساعة.",
     "audio": "e12l2",
     "en": "She called her friend an hour ago.",
@@ -20625,10 +21587,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "كنا سعداء جداً قبل المباراة.",
-     "كنا متعبين جداً بعد المباراة.",
-     "هم متعبون من العمل."
+     "هم متعبون من العمل.",
+     "كنا متعبين جداً بعد المباراة."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: We were very tired after the game. ومعناها: كنا متعبين جداً بعد المباراة.",
     "audio": "e12l3",
     "en": "We were very tired after the game.",
@@ -20642,10 +21604,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "My name is Adam.",
-     "She is from Cairo.",
-     "No, I am a nurse."
+     "No, I am a nurse.",
+     "She is from Cairo."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سؤال Are you يُجاب عن النفس بـ I am.",
     "show": "Are you a doctor?"
    },
@@ -20654,11 +21616,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "Yes, I do.",
      "He is my name.",
-     "Yes, he is.",
-     "Yes, I do."
+     "Yes, he is."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سؤال Is he يُجاب بـ he is.",
     "show": "Is he from Egypt?"
    },
@@ -20667,24 +21629,50 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "Yes, she is.",
      "I am twenty.",
-     "See you tomorrow.",
-     "Yes, she is."
+     "See you tomorrow."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "عند الوداع نقول See you.",
     "show": "Goodbye, Sara!"
+   },
+   {
+    "unit": 1,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "I am fine, thank you.",
+     "Yes, you are.",
+     "I am Adam, thank you."
+    ],
+    "answer": 0,
+    "why": "سؤال عن الحال.",
+    "show": "How are you, Adam?"
+   },
+   {
+    "unit": 1,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "It is on Monday.",
+     "I am fine.",
+     "It is A, D, A, M."
+    ],
+    "answer": 2,
+    "why": "طلب منك تهجئة الاسم.",
+    "show": "How do you spell your name?"
    },
    {
     "unit": 2,
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "He is very old.",
+     "Yes, I have two.",
      "I am from Jeddah.",
-     "Yes, I have two."
+     "He is very old."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال عن وجود أخوات.",
     "show": "Do you have any sisters?"
    },
@@ -20693,11 +21681,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "She is five.",
      "She has five.",
-     "I am fine."
+     "I am fine.",
+     "She is five."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "العمر نقوله بفعل is لا has.",
     "show": "How old is your daughter?"
    },
@@ -20706,24 +21694,50 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "It is a big house.",
+     "She is my grandmother.",
      "Yes, I am.",
-     "She is my grandmother."
+     "It is a big house."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "Who تسأل عن الشخص.",
     "show": "Who is that woman?"
+   },
+   {
+    "unit": 2,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "It is seventy dollars.",
+     "She is seventy.",
+     "She has seventy."
+    ],
+    "answer": 1,
+    "why": "العمر بـ is.",
+    "show": "How old is your grandmother?"
+   },
+   {
+    "unit": 2,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "I am from Saudi Arabia.",
+     "I am Saudi Arabia.",
+     "It is on King Street."
+    ],
+    "answer": 0,
+    "why": "السؤال عن البلد.",
+    "show": "Which country are you from?"
    },
    {
     "unit": 3,
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, there isn't.",
+     "Yes, it does.",
      "It is under the bed.",
-     "Yes, it does."
+     "No, there isn't."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سؤال Is there يُجاب بـ there is أو there isn't.",
     "show": "Is there a sofa in your room?"
    },
@@ -20732,11 +21746,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, it is.",
      "That is a pen.",
-     "It is under the chair."
+     "It is under the chair.",
+     "Yes, it is."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "Where تسأل عن المكان.",
     "show": "Where is my blue pen?"
    },
@@ -20745,11 +21759,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "Yes, there is.",
      "That is my new lamp.",
-     "I am in the kitchen.",
-     "Yes, there is."
+     "I am in the kitchen."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "What تسأل عن الشيء.",
     "show": "What is that over there?"
    },
@@ -20759,10 +21773,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "He wakes up early.",
-     "I wake up at five.",
-     "Yes, I do."
+     "Yes, I do.",
+     "I wake up at five."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "السؤال لك، فالجواب I wake up.",
     "show": "What time do you wake up?"
    },
@@ -20771,11 +21785,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "Yes, he is.",
      "Yes, I do.",
-     "Yes, he does.",
-     "Yes, he is."
+     "Yes, he does."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سؤال Does يُجاب بـ does.",
     "show": "Does your brother study English?"
    },
@@ -20784,11 +21798,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, I don't.",
      "No, I'm not.",
-     "No, she doesn't."
+     "No, she doesn't.",
+     "No, I don't."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سؤال Do you يُجاب بـ do أو don't.",
     "show": "Do you read at night?"
    },
@@ -20798,10 +21812,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "Yes, I like it.",
-     "A chicken sandwich, please.",
-     "I am hungry yesterday."
+     "I am hungry yesterday.",
+     "A chicken sandwich, please."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "السؤال عما تريد أن تأكل.",
     "show": "What would you like to eat?"
    },
@@ -20810,11 +21824,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, I love them.",
+     "It is a banana.",
      "Yes, I would.",
-     "It is a banana."
+     "Yes, I love them."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الجمع يعود عليه them.",
     "show": "Do you like bananas?"
    },
@@ -20823,24 +21837,50 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, I don't.",
      "What is the bill?",
-     "Thank you very much."
+     "Thank you very much.",
+     "No, I don't."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "عند تقديم الطلب نشكر.",
     "show": "Here is your juice."
+   },
+   {
+    "unit": 5,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "Yes, I have it here.",
+     "Yes, I am it.",
+     "Yes, I have him here."
+    ],
+    "answer": 0,
+    "why": "للشيء نقول it.",
+    "show": "Where is your phone? Do you have it?"
+   },
+   {
+    "unit": 5,
+    "type": "choice",
+    "prompt": "اختر الرد المناسب",
+    "options": [
+     "But I am sick.",
+     "And I am sick.",
+     "Because I am sick."
+    ],
+    "answer": 2,
+    "why": "Why يُجاب بـ because.",
+    "show": "Why are you at home today?"
    },
    {
     "unit": 6,
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "At half past twelve.",
+     "On Monday.",
      "At the weekend.",
-     "On Monday."
+     "At half past twelve."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "What time تسأل عن الساعة.",
     "show": "What time is your lunch?"
    },
@@ -20888,11 +21928,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, it is fine.",
      "Yes, I do.",
+     "No, it is fine.",
      "It is a jacket black."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سؤال Is it يُجاب بـ it is أو it is fine.",
     "show": "Is the jacket too long?"
    },
@@ -20915,10 +21955,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "I like summer.",
-     "Yes, I can.",
-     "It is warm and sunny."
+     "It is warm and sunny.",
+     "Yes, I can."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "السؤال عن حالة الجو.",
     "show": "What is the weather like today?"
    },
@@ -20928,10 +21968,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "No, she doesn't.",
-     "No, she can't.",
-     "No, she isn't."
+     "No, she isn't.",
+     "No, she can't."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سؤال Can يُجاب بـ can أو can't.",
     "show": "Can your sister drive?"
    },
@@ -20940,11 +21980,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, it is too cold.",
+     "I can a park.",
      "Yes, it is rain.",
-     "I can a park."
+     "No, it is too cold."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الرد يذكر سبباً من الطقس.",
     "show": "Do you want to play outside?"
    },
@@ -20954,10 +21994,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "It is fifty dollars.",
-     "Yes, I buy.",
-     "Sorry, only cash."
+     "Sorry, only cash.",
+     "Yes, I buy."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "السؤال عن طريقة الدفع.",
     "show": "Can I pay with a card here?"
    },
@@ -20993,10 +22033,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "Yes, I am.",
-     "No, it is very near.",
-     "By taxi."
+     "By taxi.",
+     "No, it is very near."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "السؤال عن البعد.",
     "show": "Excuse me, is the mosque far?"
    },
@@ -21005,11 +22045,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "It is a station.",
+     "Take a taxi.",
      "Yes, you can't.",
-     "Take a taxi."
+     "It is a station."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال عن طريقة الوصول.",
     "show": "How can I get to the station?"
    },
@@ -21031,11 +22071,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, I watched.",
      "Sorry, I am busy.",
-     "It is a movie good."
+     "It is a movie good.",
+     "Yes, I watched."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "اعتذار مهذب عن دعوة.",
     "show": "Do you want to watch a movie?"
    },
@@ -21045,10 +22085,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "I am free.",
-     "I enjoy painting.",
-     "It is five o'clock."
+     "It is five o'clock.",
+     "I enjoy painting."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "السؤال عن الهواية.",
     "show": "What do you like doing on weekends?"
    },
@@ -21058,10 +22098,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "No, I am not.",
-     "Yes, I like guitar is.",
-     "Yes, but not very well."
+     "Yes, but not very well.",
+     "Yes, I like guitar is."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سؤال Can يُجاب بـ can.",
     "show": "Can you play the guitar?"
    },
@@ -21070,11 +22110,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, I wasn't go.",
+     "No, I was sick.",
      "Yes, I am.",
-     "No, I was sick."
+     "No, I wasn't go."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال في الماضي وجوابه I was.",
     "show": "Were you at school yesterday?"
    },
@@ -21083,11 +22123,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "I was born in Makkah.",
      "Yes, I was.",
-     "I am born at home."
+     "I am born at home.",
+     "I was born in Makkah."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "نقول I was born للولادة.",
     "show": "Where were you born?"
    },
@@ -21096,11 +22136,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "I had rice and fish.",
      "Yes, I did.",
-     "I eat rice now.",
-     "I had rice and fish."
+     "I eat rice now."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال في الماضي، وماضي have هو had.",
     "show": "What did you eat last night?"
    }
@@ -21121,6 +22161,13 @@
     "why": "معنى الجملة: هل هي صديقتك؟"
    },
    {
+    "unit": 1,
+    "type": "order",
+    "prompt": "رتّب: هل تقدر تتهجى هذا",
+    "answer": "Can you spell this",
+    "why": "معنى الجملة: هل تقدر تتهجى هذا"
+   },
+   {
     "unit": 2,
     "type": "order",
     "prompt": "رتّب: جدي عنده ابنان",
@@ -21133,6 +22180,13 @@
     "prompt": "رتّب: هذا أخو سارة",
     "answer": "This is Sara's brother",
     "why": "معنى الجملة: هذا أخو سارة"
+   },
+   {
+    "unit": 2,
+    "type": "order",
+    "prompt": "رتّب: اليوم هو يوم السبت",
+    "answer": "It is Saturday today",
+    "why": "معنى الجملة: اليوم هو يوم السبت"
    },
    {
     "unit": 3,
@@ -22350,6 +23404,141 @@
    ]
   },
   {
+   "id": "objpron",
+   "title": "ضمائر المفعول: me و him و her",
+   "level": "A1",
+   "goal": "تشير إلى من يقع عليه الفعل دون تكرار اسمه.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "me · him · her · us · them · it",
+     "lessons": [
+      "a1u5l5"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "her",
+        "hers",
+        "she"
+       ],
+       "answer": 0,
+       "why": "بعد الفعل نقول her.",
+       "show": "This is my sister. I love ___."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "My friends I visit on Friday.",
+        "My friends visit my on Friday.",
+        "My friends visit me on Friday."
+       ],
+       "answer": 2,
+       "why": "بعد الفعل نقول me.",
+       "show": "My friends visit I on Friday."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "This present is for he.",
+        "This present is for him.",
+        "This present is for his."
+       ],
+       "answer": 1,
+       "why": "بعد حرف الجر him."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: نحن نراهم كل أسبوع",
+       "answer": "We see them every week",
+       "why": "معنى الجملة: نحن نراهم كل أسبوع"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أستخدم الضمير بعد الفعل",
+    "أستخدمه بعد حرف الجر"
+   ]
+  },
+  {
+   "id": "link",
+   "title": "الربط: and و but و because",
+   "level": "A1",
+   "goal": "تصل فكرتين وتذكر السبب.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "and · but · because",
+     "lessons": [
+      "a1u5l6"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "but",
+        "because",
+        "and"
+       ],
+       "answer": 2,
+       "why": "إضافة.",
+       "show": "Huda speaks Arabic ___ English."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "and",
+        "because",
+        "but"
+       ],
+       "answer": 2,
+       "why": "فكرة مخالفة.",
+       "show": "My car is old, ___ it is fast."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "I wear a coat because is cold.",
+        "I wear a coat because it is cold.",
+        "I wear a coat because cold."
+       ],
+       "answer": 1,
+       "why": "بعد because جملة كاملة."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, he is.",
+        "Because he is hungry.",
+        "But he is hungry."
+       ],
+       "answer": 1,
+       "why": "Why يُجاب بـ because.",
+       "show": "Why is the baby crying?"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أضيف فكرة",
+    "أذكر فكرة مخالفة",
+    "أعلل"
+   ]
+  },
+  {
    "id": "articles",
    "title": "الأدوات والكميات",
    "level": "A1",
@@ -22368,11 +23557,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "a",
         "an",
-        "some",
-        "a"
+        "some"
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "قبل صوت متحرك an.",
        "show": "She has ___ egg for breakfast."
       },
@@ -22380,11 +23569,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "an",
         "a",
-        "some"
+        "some",
+        "an"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "الماء لا يُعدّ.",
        "show": "I want ___ water."
       },
@@ -22393,10 +23582,10 @@
        "prompt": "أكمل الجملة",
        "options": [
         "an",
-        "a",
-        "some"
+        "some",
+        "a"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "قبل صوت ساكن a.",
        "show": "He eats ___ banana a day."
       },
@@ -22404,11 +23593,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "I would like an rice.",
+        "I would like some rice.",
         "I would like rices.",
-        "I would like some rice."
+        "I would like an rice."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "الأرز لا يُعدّ.",
        "show": "I would like a rice."
       }
@@ -22424,8 +23613,8 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "How much are this hat?",
         "How many is this hat?",
+        "How much are this hat?",
         "How much is this hat?"
        ],
        "answer": 2,
@@ -22435,9 +23624,9 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "am",
+        "is",
         "are",
-        "is"
+        "am"
        ],
        "answer": 1,
        "why": "مع الجمع are.",
@@ -22485,9 +23674,9 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "many",
+        "any",
         "much",
-        "any"
+        "many"
        ],
        "answer": 1,
        "why": "الحليب لا يُعدّ.",
@@ -22497,11 +23686,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "some",
         "a",
-        "any"
+        "any",
+        "some"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "في النفي any.",
        "show": "We don't have ___ bread."
       },
@@ -22510,8 +23699,8 @@
        "prompt": "صحّح الخطأ",
        "options": [
         "How many brothers do you have?",
-        "How any brothers do you have?",
-        "How much brother do you have?"
+        "How much brother do you have?",
+        "How any brothers do you have?"
        ],
        "answer": 0,
        "why": "brothers معدود.",
@@ -22545,20 +23734,20 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "I would like drink a glass of milk.",
         "I like would a glass of milk.",
-        "I would like a glass of milk."
+        "I would like a glass of milk.",
+        "I would like drink a glass of milk."
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "would like ثم الشيء."
       },
       {
        "type": "choice",
        "prompt": "اختر الرد المناسب",
        "options": [
-        "Yes, I do would.",
+        "I am liking.",
         "Yes, please.",
-        "I am liking."
+        "Yes, I do would."
        ],
        "answer": 1,
        "why": "قبول العرض: Yes, please.",
@@ -22569,10 +23758,10 @@
        "prompt": "صحّح الخطأ",
        "options": [
         "Do you would like juice?",
-        "Would you like some juice?",
-        "Would you liking juice?"
+        "Would you liking juice?",
+        "Would you like some juice?"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "بعد would الفعل مجرد.",
        "show": "Would you likes some juice?"
       },
@@ -22594,20 +23783,20 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "Can I to see that bag?",
         "Can I see that bag?",
+        "Can I to see that bag?",
         "I can see that bag to?"
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "بعد can دون to."
       },
       {
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "to take",
+        "took",
         "take",
-        "took"
+        "to take"
        ],
        "answer": 1,
        "why": "I'll take it.",
@@ -22617,11 +23806,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
+        "Can I to pay here?",
         "Can I pays here?",
-        "Can I pay here?",
-        "Can I to pay here?"
+        "Can I pay here?"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "بعد can الفعل مجرد.",
        "show": "Can I paying here?"
       },
@@ -22643,11 +23832,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "We",
         "Let's",
-        "Let",
-        "We"
+        "Let"
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "Let's للاقتراح.",
        "show": "___ go to the park!"
       },
@@ -22666,11 +23855,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
+        "Let's singing.",
         "Lets we sing to.",
-        "Let's sing.",
-        "Let's singing."
+        "Let's sing."
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "بعد Let's الفعل مجرد.",
        "show": "Let's to sing."
       },
@@ -22678,11 +23867,11 @@
        "type": "choice",
        "prompt": "اختر الرد المناسب",
        "options": [
-        "Yes, I am.",
+        "Good idea!",
         "No, it isn't.",
-        "Good idea!"
+        "Yes, I am."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "الرد على الاقتراح.",
        "show": "Let's make a cake."
       }
@@ -22714,22 +23903,22 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "It is eight o'clock.",
         "It has eight o'clock.",
+        "It is eight o'clock.",
         "Is eight o'clock."
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "الوقت يبدأ بـ It is."
       },
       {
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "in",
         "on",
-        "at",
-        "in"
+        "at"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "مع الساعة at.",
        "show": "The movie starts ___ six thirty."
       },
@@ -22737,11 +23926,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "The lesson is on four o'clock.",
+        "The lesson is at four o'clock.",
         "The lesson is four at o'clock.",
-        "The lesson is at four o'clock."
+        "The lesson is on four o'clock."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "مع الساعة at.",
        "show": "The lesson is in four o'clock."
       },
@@ -22763,11 +23952,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "in",
         "at",
-        "on",
-        "in"
+        "on"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "مع اليوم on.",
        "show": "My test is ___ Sunday."
       },
@@ -22787,11 +23976,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "in",
         "on",
-        "at"
+        "at",
+        "in"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "نقول at night.",
        "show": "I sleep early ___ night."
       },
@@ -22799,11 +23988,11 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "I drink milk in the morning.",
         "I drink milk at the morning.",
-        "I drink milk on the morning."
+        "I drink milk on the morning.",
+        "I drink milk in the morning."
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "in the morning."
       }
      ]
@@ -22818,11 +24007,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "raining",
         "rain",
-        "rains",
-        "raining"
+        "rains"
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "مع it نضيف s.",
        "show": "It ___ a lot in winter."
       },
@@ -22830,11 +24019,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "at",
         "on",
-        "in"
+        "in",
+        "at"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "مع الفصول in.",
        "show": "The flowers come out ___ spring."
       },
@@ -22842,11 +24031,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "It snows in my city.",
         "Snows in my city.",
-        "It is snow in my city."
+        "It is snow in my city.",
+        "It snows in my city."
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "It ثم الفعل بـ s.",
        "show": "It snow in my city."
       },
@@ -22884,11 +24073,11 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
+        "It is very cold today.",
         "Today is have cold.",
-        "Is very cold today.",
-        "It is very cold today."
+        "Is very cold today."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "لا تُحذف It."
       },
       {
@@ -22896,10 +24085,10 @@
        "prompt": "اختر الرد المناسب",
        "options": [
         "Yes, it does.",
-        "It is cool and cloudy.",
-        "I am fine."
+        "I am fine.",
+        "It is cool and cloudy."
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "السؤال عن الطقس.",
        "show": "How is the weather in Abha?"
       },
@@ -22907,11 +24096,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "It windy.",
         "The weather is windy.",
+        "It windy.",
         "The weather has wind is."
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "نحتاج الصفة windy.",
        "show": "The weather is wind."
       },
@@ -22947,11 +24136,11 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "She has red a car.",
+        "She has a red car.",
         "She has a car red.",
-        "She has a red car."
+        "She has red a car."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "الصفة قبل الاسم."
       },
       {
@@ -22969,11 +24158,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "I wear white a hat.",
         "I wear a white hat.",
-        "I wear a whites hat."
+        "I wear a whites hat.",
+        "I wear white a hat."
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "a ثم الصفة ثم الاسم.",
        "show": "I wear a hat white."
       },
@@ -23010,11 +24199,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "are reading",
+        "is reading",
         "reads now is",
-        "is reading"
+        "are reading"
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "is ثم الفعل بـ ing.",
        "show": "Huda ___ now."
       },
@@ -23022,11 +24211,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "are playing",
+        "playing",
         "is playing",
-        "playing"
+        "are playing"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "الجمع: are.",
        "show": "The children ___ in the garden."
       },
@@ -23034,11 +24223,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
+        "He is sitting on the chair.",
         "He is siting on the chair.",
-        "He sitting on the chair.",
-        "He is sitting on the chair."
+        "He sitting on the chair."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "sit تصير sitting.",
        "show": "He is sit on the chair."
       },
@@ -23060,11 +24249,11 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "What is your dad doing?",
+        "What your dad is doing?",
         "What does your dad doing?",
-        "What your dad is doing?"
+        "What is your dad doing?"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "is قبل الفاعل."
       },
       {
@@ -23072,8 +24261,8 @@
        "prompt": "اختر الرد المناسب",
        "options": [
         "No, I am not.",
-        "No, I don't.",
-        "No, I not."
+        "No, I not.",
+        "No, I don't."
        ],
        "answer": 0,
        "why": "سؤال Are you يُجاب بـ am.",
@@ -23083,8 +24272,8 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "not",
         "doesn't",
+        "not",
         "isn't"
        ],
        "answer": 2,
@@ -23124,11 +24313,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "ride",
+        "rides",
         "to ride",
-        "rides"
+        "ride"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "بعد can الفعل مجرد.",
        "show": "My brother can ___ a bike."
       },
@@ -23136,22 +24325,22 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "Can she cook?",
+        "Can she to cook?",
         "Does she can cook?",
-        "Can she to cook?"
+        "Can she cook?"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "نقدّم can للسؤال."
       },
       {
        "type": "choice",
        "prompt": "اختر الرد المناسب",
        "options": [
-        "No, I am not.",
+        "No, I can't.",
         "No, I don't.",
-        "No, I can't."
+        "No, I am not."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "سؤال Can يُجاب بـ can.",
        "show": "Can you ride a horse?"
       },
@@ -23174,8 +24363,8 @@
        "prompt": "أكمل الجملة",
        "options": [
         "well",
-        "goods",
-        "good"
+        "good",
+        "goods"
        ],
        "answer": 0,
        "why": "بعد الفعل well.",
@@ -23186,10 +24375,10 @@
        "prompt": "أكمل الجملة",
        "options": [
         "in",
-        "on",
-        "at"
+        "at",
+        "on"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "good at.",
        "show": "I am good ___ football."
       },
@@ -23197,11 +24386,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "cooking",
         "cooks",
+        "cooking",
         "cook"
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "بعد at الفعل بـ ing.",
        "show": "He is good at ___."
       },
@@ -23238,22 +24427,22 @@
        "type": "choice",
        "prompt": "أي جملة صحيحة؟",
        "options": [
-        "You close window the to.",
+        "Close the window.",
         "Closing the window.",
-        "Close the window."
+        "You close window the to."
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "نبدأ بالفعل."
       },
       {
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "Not",
+        "Don't",
         "No",
-        "Don't"
+        "Not"
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "النهي: Don't ثم الفعل.",
        "show": "___ run in the street."
       },
@@ -23301,11 +24490,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "by",
         "on",
-        "with"
+        "with",
+        "by"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "by ثم الوسيلة دون أداة.",
        "show": "She goes to work ___ car."
       },
@@ -23314,8 +24503,8 @@
        "prompt": "أكمل الجملة",
        "options": [
         "on",
-        "by",
-        "in"
+        "in",
+        "by"
        ],
        "answer": 0,
        "why": "on foot.",
@@ -23326,10 +24515,10 @@
        "prompt": "صحّح الخطأ",
        "options": [
         "He travels on plane by.",
-        "He travels by plane.",
-        "He travels by the plane."
+        "He travels by the plane.",
+        "He travels by plane."
        ],
-       "answer": 1,
+       "answer": 2,
        "why": "دون أداة بعد by.",
        "show": "He travels by a plane."
       },
@@ -23365,11 +24554,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "swims",
         "swimming",
+        "swims",
         "swim"
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "بعد love نضيف ing.",
        "show": "We love ___ in the sea."
       },
@@ -23378,8 +24567,8 @@
        "prompt": "أكمل الجملة",
        "options": [
         "reading",
-        "to reads",
-        "read"
+        "read",
+        "to reads"
        ],
        "answer": 0,
        "why": "بعد enjoy نضيف ing.",
@@ -23389,11 +24578,11 @@
        "type": "choice",
        "prompt": "صحّح الخطأ",
        "options": [
-        "She likes painting.",
+        "She likes paints.",
         "She like painting.",
-        "She likes paints."
+        "She likes painting."
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "like ثم الفعل بـ ing.",
        "show": "She likes paint."
       },
@@ -23429,11 +24618,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "was",
         "am",
-        "were",
-        "was"
+        "were"
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "مع I في الماضي was.",
        "show": "I ___ at the library yesterday."
       },
@@ -23441,11 +24630,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "were",
         "was",
-        "are",
-        "were"
+        "are"
        ],
-       "answer": 2,
+       "answer": 0,
        "why": "مع we نقول were.",
        "show": "We ___ very happy last week."
       },
@@ -23479,11 +24668,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
-        "wasn't",
         "didn't",
-        "weren't"
+        "weren't",
+        "wasn't"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "مع they نقول weren't.",
        "show": "They ___ at the party."
       },
@@ -23492,8 +24681,8 @@
        "prompt": "أي جملة صحيحة؟",
        "options": [
         "Was your father at home?",
-        "Your father was at home?",
-        "Did your father at home?"
+        "Did your father at home?",
+        "Your father was at home?"
        ],
        "answer": 0,
        "why": "نقدّم was للسؤال."
@@ -23502,11 +24691,11 @@
        "type": "choice",
        "prompt": "اختر الرد المناسب",
        "options": [
-        "Yes, I was.",
+        "Yes, I did.",
         "Yes, I were.",
-        "Yes, I did."
+        "Yes, I was."
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "مع I في الجواب was.",
        "show": "Were you tired?"
       },
@@ -23555,11 +24744,11 @@
        "type": "choice",
        "prompt": "أكمل الجملة",
        "options": [
+        "goed",
         "went",
-        "go",
-        "goed"
+        "go"
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "ماضي go هو went.",
        "show": "She ___ to Riyadh last week."
       },

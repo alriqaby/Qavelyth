@@ -1,0 +1,66 @@
+# الطعام
+= أحبه وأحبها
+goals: تستخدم me و him و her و us و them و it; تضع ضمير المفعول بعد الفعل; تتجنب تكرار الأسماء
+w help|يساعد|فعل|Please help me.|ساعدني من فضلك.
+w call|يتصل بـ|فعل|I call him every day.|أتصل به كل يوم.
+w know|يعرف|فعل|We know her well.|نعرفها جيداً.
+w see|يرى|فعل|I see them at school.|أراهم في المدرسة.
+w with|مع|حرف جر|Come with us.|تعال معنا.
+w for|لأجل|حرف جر|This cake is for them.|هذه الكعكة لهم.
+g me · him · her · us · them · it|ضمير المفعول يأتي بعد الفعل أو بعد حرف الجر، ويقع عليه الفعل.
+e الفاعل والمفعول|قبل الفعل: I و he و she و we و they. وبعده: me و him و her و us و them.
+e it و you لا يتغيران|نقول it و you قبل الفعل وبعده: You know it. و I know you.
+e بعد حرف الجر|with me و for her و to them، ولا نقول with I.
+r I|me|Can you help me?|هل تساعدني؟
+r he|him|I like him.|أحبه.
+r she|her|Ali calls her.|علي يتصل بها.
+r we|us|Come with us.|تعال معنا.
+r they|them|I don't know them.|لا أعرفهم.
+x I like she.|I like her.|بعد الفعل نقول her.
+x Come with we.|Come with us.|بعد حرف الجر نقول us.
+s My brother helps me.|أخي يساعدني.
+s I see him on Friday.|أراه يوم الجمعة.
+s This soup is good. I love it.|هذه الشوربة لذيذة، أنا أحبها.
+s The teacher knows us.|المعلم يعرفنا.
+hl me him her us them it
+d Sara|f|Do Adam and Jack like fish?|هل يحب آدم وجاك السمك؟
+d Tom|m|Yes, they love it.|نعم، يحبانه كثيراً.
+d Sara|f|And Lina? I don't see her.|ولينا؟ لا أراها.
+d Tom|m|She is with them.|هي معهما.
+c Ali is my friend. I call ___ every day.|him;he;his|0|بعد الفعل نقول him.
+c These apples are good. I like ___.|them;they;their|0|apples جمع، فنقول them.
+o هل يمكنك مساعدتنا|Can you help us
+o أنا لا أعرفها|I don't know her
+rp Do you like this salad?|Yes, I like it.|Yes, I like she.|Yes, it likes me.
+= و · لكن · لأن
+goals: تربط جملتين بـ and; تقارن بـ but; تذكر السبب بـ because
+w and|و|أداة ربط|I like tea and coffee.|أحب الشاي والقهوة.
+w but|لكن|أداة ربط|It is small but nice.|هو صغير لكنه جميل.
+w because|لأن|أداة ربط|I sleep because I am tired.|أنام لأني متعب.
+w why|لماذا|أداة سؤال|Why are you happy?|لماذا أنت سعيد؟
+w hungry|جائع|صفة|I am very hungry.|أنا جائع جداً.
+w busy|مشغول|صفة|She is busy today.|هي مشغولة اليوم.
+g and · but · because|and تضيف، و but تأتي بعكس ما قبلها، و because تذكر السبب.
+e and|تجمع شيئين أو جملتين: I have a brother and a sister.
+e but|لفكرة مخالفة: I like rice, but I don't like fish.
+e because|بعدها جملة كاملة فيها فاعل وفعل: because I am hungry. وتجيب عن Why.
+r and|إضافة|I eat bread and cheese.|آكل الخبز والجبن.
+r but|تعاكس|He is young but tall.|هو صغير لكنه طويل.
+r because|سبب|I drink water because it is hot.|أشرب الماء لأن الجو حار.
+x I am happy because Friday.|I am happy because it is Friday.|بعد because جملة كاملة.
+x I like tea, because I don't like coffee.|I like tea, but I don't like coffee.|المعنى تعاكس، فنقول but.
+s My room is small and clean.|غرفتي صغيرة ونظيفة.
+s The food is good, but it is cold.|الأكل لذيذ لكنه بارد.
+s I am eating because I am hungry.|آكل لأني جائع.
+s Why is he at home? Because he is sick.|لماذا هو في البيت؟ لأنه مريض.
+hl and but because Why
+d Adam|m|Why don't you eat meat?|لماذا لا تأكل اللحم؟
+d Jack|m|Because I don't like it.|لأني لا أحبه.
+d Adam|m|Do you eat chicken?|هل تأكل الدجاج؟
+d Jack|m|Yes, I do, but not every day.|نعم، لكن ليس كل يوم.
+c I like apples ___ bananas.|and;but;because|0|إضافة شيء إلى شيء: and.
+c The bag is nice, ___ it is very small.|but;because;and|0|فكرة مخالفة: but.
+c He is tired ___ he works at night.|because;but;and|0|ذكر السبب: because.
+o أنا سعيد لأنك هنا|I am happy because you are here
+o هو طويل لكنه ليس قوياً|He is tall but he is not strong
+rp Why are you eating now?|Because I am hungry.|Yes, I am.|At the table.

@@ -62,3 +62,5 @@ Can you repeat that, please?|Sure. My name is Ali.|طلب منك الإعادة�
 How old is your aunt?|She is forty.|العمر بفعل is لا has.
 What is your address?|It is nine Hill Street.|سؤال عن العنوان، فنجيب بـ It is ثم العنوان.
 When is your birthday?|It is in March.|سؤال When يُجاب بالوقت: in March.
+Do you like this salad?|Yes, I like it.|للمفرد غير العاقل نقول it بعد الفعل.
+Why are you eating now?|Because I am hungry.|سؤال Why يُجاب بـ because.

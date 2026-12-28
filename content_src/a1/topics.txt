@@ -118,6 +118,22 @@ s I often walk to work.|I walk often to work.|Often I to work walk.|قبل ال�
 x He goes always by car.|He always goes by car.|He goes by car always to.|Always goes he by car.|الظرف قبل الفعل.
 o نحن أحياناً نطبخ معاً|We sometimes cook together
 
+T objpron|ضمائر المفعول: me و him و her|تشير إلى من يقع عليه الفعل دون تكرار اسمه.|present
+can أستخدم الضمير بعد الفعل; أستخدمه بعد حرف الجر
+P me · him · her · us · them · it|a1u5l5
+c This is my sister. I love ___.|her|she|hers|بعد الفعل نقول her.
+x My friends visit I on Friday.|My friends visit me on Friday.|My friends visit my on Friday.|My friends I visit on Friday.|بعد الفعل نقول me.
+s This present is for him.|This present is for he.|This present is for his.|بعد حرف الجر him.
+o نحن نراهم كل أسبوع|We see them every week
+
+T link|الربط: and و but و because|تصل فكرتين وتذكر السبب.|present
+can أضيف فكرة; أذكر فكرة مخالفة; أعلل
+P and · but · because|a1u5l6
+c Huda speaks Arabic ___ English.|and|but|because|إضافة.
+c My car is old, ___ it is fast.|but|because|and|فكرة مخالفة.
+s I wear a coat because it is cold.|I wear a coat because cold.|I wear a coat because is cold.|بعد because جملة كاملة.
+r Why is the baby crying?|Because he is hungry.|Yes, he is.|But he is hungry.|Why يُجاب بـ because.
+
 T articles|الأدوات والكميات|تذكر الأشياء وعددها وسعرها.|there
 can أستخدم a و an و some; أسأل عن السعر; أسأل عن الكمية
 P a · an · some|a1u5l1
