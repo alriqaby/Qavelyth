@@ -18000,14 +18000,14 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "اسمها أبها.",
-     "مدينتها أبها.",
-     "مدينته أبها."
+     "اسمها رياض.",
+     "مدينتها الرياض.",
+     "مدينته الرياض."
     ],
     "answer": 1,
-    "why": "سمعت: Her city is Abha. ومعناها: مدينتها أبها.",
+    "why": "سمعت: Her city is Riyadh. ومعناها: مدينتها الرياض.",
     "audio": "e1l2",
-    "en": "Her city is Abha.",
+    "en": "Her city is Riyadh.",
     "voice": "male"
    },
    {

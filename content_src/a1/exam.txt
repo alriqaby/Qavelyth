@@ -11,7 +11,7 @@ r Are you a doctor?|No, I am a nurse.|She is from Cairo.|My name is Adam.|سؤا
 r Is he from Egypt?|Yes, he is.|Yes, I do.|He is my name.|سؤال Is he يُجاب بـ he is.
 r Goodbye, Sara!|See you tomorrow.|I am twenty.|Yes, she is.|عند الوداع نقول See you.
 l I am a new student here.|أنا طالب جديد هنا.|هو معلّم جديد هنا.|أنا لست طالباً هنا.
-l Her city is Abha.|مدينتها أبها.|مدينته أبها.|اسمها أبها.
+l Her city is Riyadh.|مدينتها الرياض.|مدينته الرياض.|اسمها رياض.
 l Are they your friends?|هل هم أصدقاؤك؟|هل هم زملاؤه؟|هم ليسوا أصدقاءك.
 o هو من الرياض|He is from Riyadh
 o هل هي صديقتك؟|Is she your friend
