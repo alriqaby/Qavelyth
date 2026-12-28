@@ -80,6 +80,38 @@ def assign_voices(data):
             n["voice"] = "male"
 
 
+# The story sentence that answers each comprehension question, by unit and question order.
+EVIDENCE = {1: (0, 5, 7), 2: (2, 3, 5), 3: (1, 3, 5), 4: (0, 3, 1), 5: (1, 2, 4), 6: (1, 7, 6),
+            7: (1, 5, 6), 8: (0, 4, 5), 9: (3, 5, 0), 10: (1, 2, 5), 11: (0, 2, 4), 12: (1, 3, 4)}
+
+
+def explain(data):
+    """Gives every question without a reason one that is taken from the lesson's own material."""
+    words = {w["en"]: w for w in nodes(data) if "pos" in w}
+    heard = {n["audio"]: n for n in nodes(data) if "audio" in n and "ar" in n}
+    written = {}
+    for line in (SRC / "why.txt").read_text(encoding="utf-8").splitlines():
+        if line:
+            key, right, why = line.split("|")
+            written[key, right] = why
+    for unit in data["units"]:
+        for step in (s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story"):
+            for q, i in zip(step["questions"], EVIDENCE[unit["id"]], strict=True):
+                q["why"] = f"من القصة: {step['sentences'][i]['en']}"
+    for q in [n for n in nodes(data) if "prompt" in n and not n.get("why")]:
+        if q["type"] == "order":
+            q["why"] = f"معنى الجملة: {q['prompt'].removeprefix('رتّب: ').rstrip('.')}"
+            continue
+        right = q["options"][q["answer"]]
+        word = words.get(q["prompt"].removeprefix("ما معنى ").removesuffix("؟"))
+        if word and right == word["ar"]:
+            q["why"] = f"{word['en']} تعني «{right}». مثال: {word['example']['en']}"
+        elif q.get("audio") in heard and (right == heard[q["audio"]]["ar"] or right == heard[q["audio"]]["en"]):
+            q["why"] = f"سمعت: {q['en']} ومعناها: {heard[q['audio']]['ar']}"
+        else:
+            q["why"] = written.get((q.get("show") or q.get("en") or q["prompt"], right), "")
+
+
 def parse(path):
     title, blocks = None, []
     for line in path.read_text(encoding="utf-8").splitlines():
@@ -253,6 +285,7 @@ def main():
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
     data["units"], data["exam"] = units, exam
     assign_voices(data)
+    explain(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(units), "units,", sum(len(u["lessons"]) for u in units), "lessons,",
           sum(len(exam[k]) for k in bank1), "exam questions")
