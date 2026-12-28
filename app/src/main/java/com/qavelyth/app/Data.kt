@@ -33,15 +33,60 @@ fun loadA1(context: Context): Level {
 data class Progress(val step: Int = 0, val completed: Boolean = false, val bestScore: Int? = null)
 
 /** User data lives apart from lesson content, so app updates never overwrite it. */
-class ProgressStore(context: Context) : SQLiteOpenHelper(context, "progress.db", null, 1) {
+class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpenHelper(context, name, null, 2) {
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL(
             "CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, step INTEGER NOT NULL, " +
                 "completed INTEGER NOT NULL, best_score INTEGER)",
         )
+        createMistakes(db)
     }
 
-    override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) = Unit
+    /** Each version only adds to what is there; nothing the learner saved is rewritten. */
+    override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
+        if (oldVersion < 2) createMistakes(db)
+    }
+
+    private fun createMistakes(db: SQLiteDatabase) = db.execSQL(
+        "CREATE TABLE mistakes (question_key TEXT PRIMARY KEY, question TEXT NOT NULL, source TEXT NOT NULL, " +
+            "category TEXT NOT NULL, given TEXT NOT NULL, times INTEGER NOT NULL, solved INTEGER NOT NULL, " +
+            "last_at INTEGER NOT NULL)",
+    )
+
+    /** A wrong answer opens or reopens the mistake; a right one closes it. */
+    fun answered(q: JSONObject, source: String, category: String, correct: Boolean, given: String) {
+        val key = questionKey(q)
+        if (correct) {
+            writableDatabase.execSQL("UPDATE mistakes SET solved = 1 WHERE question_key = ?", arrayOf(key))
+            return
+        }
+        val times = readableDatabase.rawQuery("SELECT times FROM mistakes WHERE question_key = ?", arrayOf(key))
+            .use { if (it.moveToFirst()) it.getInt(0) else 0 }
+        val values = ContentValues().apply {
+            put("question_key", key)
+            put("question", q.toString())
+            put("source", source)
+            put("category", category)
+            put("given", given)
+            put("times", times + 1)
+            put("solved", 0)
+            put("last_at", System.currentTimeMillis())
+        }
+        writableDatabase.insertWithOnConflict("mistakes", null, values, SQLiteDatabase.CONFLICT_REPLACE)
+    }
+
+    /** Mistakes still to be fixed, the most repeated first. */
+    fun mistakes(): List<Mistake> = readableDatabase.rawQuery(
+        "SELECT question_key, question, source, category, given, times FROM mistakes " +
+            "WHERE solved = 0 ORDER BY times DESC, last_at DESC",
+        null,
+    ).use {
+        buildList {
+            while (it.moveToNext()) {
+                add(Mistake(it.getString(0), JSONObject(it.getString(1)), it.getString(2), it.getString(3), it.getString(4), it.getInt(5)))
+            }
+        }
+    }
 
     fun get(lessonId: String): Progress =
         readableDatabase.rawQuery(

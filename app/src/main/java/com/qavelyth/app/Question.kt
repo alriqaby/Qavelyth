@@ -56,14 +56,14 @@ private fun Choice(
 /** One question. [onAnswer] is called once, with whether the first answer was right. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer: (Boolean) -> Unit) {
+fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer: (Boolean, String) -> Unit) {
     var result by rememberSaveable { mutableStateOf<Boolean?>(null) }
     var chosen by rememberSaveable { mutableStateOf(-1) }
     var picked by rememberSaveable { mutableStateOf(listOf<Int>()) }
     val colors = MaterialTheme.colorScheme
-    fun answer(correct: Boolean) {
+    fun answer(correct: Boolean, given: String) {
         result = correct
-        onAnswer(correct)
+        onAnswer(correct, given)
     }
     Panel {
         Text(q.getString("prompt"), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
@@ -90,7 +90,7 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
                 }
                 Choice(option, !answered, background, color, Modifier.fillMaxWidth()) {
                     chosen = i
-                    answer(i == correct)
+                    answer(i == correct, option)
                 }
             }
         } else {
@@ -118,7 +118,10 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
                                 if (free) colors.onPrimaryContainer else colors.outline,
                             ) {
                                 picked = picked + i
-                                if (picked.size == words.size) answer(picked.map { words[it] } == words)
+                                if (picked.size == words.size) {
+                                    val built = picked.map { words[it] }
+                                    answer(built == words, built.joinToString(" "))
+                                }
                             }
                         }
                     }

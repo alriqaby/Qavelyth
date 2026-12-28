@@ -10,6 +10,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -108,7 +109,7 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
                     if (item.passage.isNotEmpty()) {
                         English { Panel { Text(item.passage.joinToString(" "), style = MaterialTheme.typography.titleMedium) } }
                     }
-                    Question(item.question, audio, exam = true) { answer = it }
+                    Question(item.question, audio, exam = true) { ok, _ -> answer = ok }
                 }
             }
         }
@@ -173,6 +174,19 @@ private fun Results(level: Level, items: List<ExamItem>, answers: String, back: 
         if (mine.isEmpty()) 0 else mine.count { answers[it] == '1' } * 100 / mine.size
     }
     val result = ExamRules.evaluate(scores)
+    LaunchedEffect(answers) {
+        val prefs = examStore(context)
+        val mark = "${prefs.getLong("seed", 0)}"
+        if (prefs.getString("noted", "") != mark) {
+            val store = ProgressStore(context)
+            items.indices.filter { answers[it] == '0' }.forEach {
+                val item = items[it]
+                store.answered(item.question, "exam", skillNames.getValue(item.skill), false, "")
+            }
+            store.close()
+            prefs.edit().putString("noted", mark).apply()
+        }
+    }
     // A pass is remembered for good; a later failed attempt never takes it away.
     if (result.passed) examStore(context).edit().putBoolean("passed", true).apply()
     val weakUnits = items.indices.filter { answers[it] == '0' }.map { items[it].unit }

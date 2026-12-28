@@ -76,6 +76,7 @@ class MainActivity : ComponentActivity() {
                             "exam" -> ExamScreen(level, audio, ::goBack)
                             "unit" -> LessonsScreen(unit!!, course, ::goBack) { route = "lesson/${unit.id}/$it" }
                             "settings" -> SettingsScreen(settings, ::goBack)
+                            "mistakes" -> MistakesScreen(units, course, audio, ::goBack)
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
                                 LessonScreen(lesson, course, audio, settings.translate) { audio.release(); route = "unit/${parts[1]}" }
@@ -84,6 +85,7 @@ class MainActivity : ComponentActivity() {
                                 units, course,
                                 resume = { unitId, lessonId -> route = "lesson/$unitId/$lessonId" },
                                 settings = { route = "settings" },
+                                mistakes = { route = "mistakes" },
                             ) { route = "units" }
                         }
                     }

@@ -162,7 +162,8 @@ fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, showTransla
             if (type == "story") Story(step, translate, audio)
             if (type == "writing") WritingTask(lesson.id, step) { written = it }
             questions.forEach { q ->
-                Question(q, audio) { ok ->
+                Question(q, audio) { ok, given ->
+                    course.answered(q, lesson.id, categoryOf(q, type), ok, given)
                     answered++
                     if (ok) correct++
                     if (type == "quiz" && answered == questions.size) {

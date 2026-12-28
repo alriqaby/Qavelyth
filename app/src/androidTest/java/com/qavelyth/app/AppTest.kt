@@ -140,6 +140,42 @@ class AppTest {
         app.onNodeWithTag("theme_SYSTEM").performClick()
     }
 
+    @Test fun updatingFromTheFirstDatabaseKeepsProgress() {
+        context.deleteDatabase("migration_test.db")
+        context.openOrCreateDatabase("migration_test.db", 0, null).use { db ->
+            db.execSQL(
+                "CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, step INTEGER NOT NULL, " +
+                    "completed INTEGER NOT NULL, best_score INTEGER)",
+            )
+            db.execSQL("INSERT INTO lesson_progress VALUES ('a1u1l1', 3, 1, 90)")
+            db.version = 1
+        }
+        val store = ProgressStore(context, "migration_test.db")
+        assertTrue(store.get("a1u1l1") == Progress(3, true, 90))
+        assertTrue(store.mistakes().isEmpty())
+        store.close()
+        context.deleteDatabase("migration_test.db")
+    }
+
+    @Test fun aWrongAnswerIsNotedUntilAnsweredRight() {
+        clearProgress()
+        val store = ProgressStore(context)
+        val q = loadA1(context).units[0].lessons[0].steps[4].getJSONArray("questions").getJSONObject(0)
+        store.answered(q, "a1u1l1", "x", false, "are")
+        store.answered(q, "a1u1l1", "x", false, "are")
+        assertTrue(store.mistakes().single().times == 2)
+        store.close()
+        app.onNodeWithTag("mistakes").performScrollTo().performClick()
+        shot("9_mistakes")
+        app.onNodeWithTag("mistakes_start").performClick()
+        app.onNodeWithTag("mistake_next").assertIsNotEnabled()
+        app.onNodeWithText("am").performClick()
+        app.onNodeWithTag("mistake_next").performClick()
+        val after = ProgressStore(context)
+        assertTrue(after.mistakes().isEmpty())
+        after.close()
+    }
+
     @Test fun everyUnitHasItsLessons() {
         val level = loadA1(context)
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
@@ -210,6 +246,7 @@ class AppTest {
     private fun clearProgress() {
         val store = ProgressStore(context)
         store.writableDatabase.delete("lesson_progress", null, null)
+        store.writableDatabase.delete("mistakes", null, null)
         store.close()
     }
 

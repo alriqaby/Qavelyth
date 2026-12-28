@@ -194,6 +194,7 @@ class ReportShots {
     private fun reset() {
         val store = ProgressStore(context)
         store.writableDatabase.delete("lesson_progress", null, null)
+        store.writableDatabase.delete("mistakes", null, null)
         store.close()
         examStore(context).edit().clear().commit()
         context.getSharedPreferences("writing", android.content.Context.MODE_PRIVATE).edit().clear().commit()

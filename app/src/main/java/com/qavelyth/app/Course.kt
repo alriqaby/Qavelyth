@@ -11,6 +11,10 @@ class Course(private val store: ProgressStore, units: List<CourseUnit>) {
     fun current(): String? = Progression.current(order, completed())
     fun examOpen(): Boolean = Progression.allDone(order, completed())
 
+    fun answered(q: org.json.JSONObject, source: String, category: String, correct: Boolean, given: String) =
+        store.answered(q, source, category, correct, given)
+    fun mistakes(): List<Mistake> = store.mistakes()
+
     /**
      * Refuses locked lessons. A lesson counts as finished only with a passing quiz score,
      * stays finished once it is, and never loses its best score.

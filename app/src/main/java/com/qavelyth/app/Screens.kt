@@ -65,6 +65,7 @@ fun HomeScreen(
     course: Course,
     resume: (Int, String) -> Unit,
     settings: () -> Unit,
+    mistakes: () -> Unit,
     openA1: () -> Unit,
 ) = Page {
     val context = LocalContext.current
@@ -110,6 +111,16 @@ fun HomeScreen(
             Text("الوحدة ${unit.id}: ${unit.title} · $inUnit من ${unit.lessons.size} دروس", color = on)
             Meter(inUnit, unit.lessons.size)
         }
+    }
+
+    val wrong = remember { course.mistakes().size }
+    Panel(Modifier.testTag("mistakes"), onClick = mistakes) {
+        Text("أخطائي", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text(
+            if (wrong == 0) "لا توجد أخطاء للمراجعة" else "أسئلة تحتاج مراجعة: $wrong",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 
     SectionTitle("المستويات")
