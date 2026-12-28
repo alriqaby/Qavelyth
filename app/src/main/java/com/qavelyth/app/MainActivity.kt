@@ -54,37 +54,55 @@ class MainActivity : ComponentActivity() {
                     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                         var route by rememberSaveable { mutableStateOf("home") }
                         val parts = route.split("/")
+                        // Where a lesson was opened from, so that going back returns there.
+                        var from by rememberSaveable { mutableStateOf("") }
                         fun goBack() {
                             audio.release()
                             route = when (parts[0]) {
-                                "lesson" -> "unit/${parts[1]}"
+                                "lesson" -> from.ifEmpty { "unit/${parts[1]}" }
+                                "test" -> "topic/${parts[1]}"
+                                "topic" -> "grammar"
                                 "unit" -> "units"
                                 else -> "home"
                             }
                         }
                         BackHandler(route != "home") { goBack() }
-                        val unit = parts.getOrNull(1)?.toInt()?.let { id -> units.first { it.id == id } }
+                        val unit = if (parts[0] in listOf("unit", "lesson")) units.first { it.id == parts[1].toInt() } else null
+                        val topic = if (parts[0] in listOf("topic", "test")) level.topics.first { it.id == parts[1] } else null
                         // A locked screen is never drawn, however the route was reached.
                         val locked = when (parts[0]) {
                             "lesson" -> remember(route) { !course.canOpen(parts[2]) }
                             "exam" -> remember(route) { !course.examOpen() }
+                            "test" -> remember(route) {
+                                val done = course.completed()
+                                !topic!!.parts.all { Topics.learned(it, done) }
+                            }
                             else -> false
                         }
-                        if (locked) LaunchedEffect(route) { route = "units" }
+                        if (locked) LaunchedEffect(route) { route = if (topic == null) "units" else "topic/${topic.id}" }
                         else when (parts[0]) {
                             "units" -> UnitsScreen(units, course, ::goBack, { route = "exam" }) { route = "unit/$it" }
                             "exam" -> ExamScreen(level, audio, ::goBack)
-                            "unit" -> LessonsScreen(unit!!, course, ::goBack) { route = "lesson/${unit.id}/$it" }
+                            "unit" -> LessonsScreen(unit!!, course, ::goBack) { from = ""; route = "lesson/${unit.id}/$it" }
                             "settings" -> SettingsScreen(settings, ::goBack)
-                            "mistakes" -> MistakesScreen(units, course, audio, ::goBack)
+                            "mistakes" -> MistakesScreen(units, level.topics, course, audio, ::goBack)
+                            "grammar" -> TopicsScreen(level.topics, course, ::goBack) { route = "topic/$it" }
+                            "topic" -> TopicScreen(
+                                topic!!, level.topics, units, course, ::goBack,
+                                openLesson = { unitId, lessonId -> from = route; route = "lesson/$unitId/$lessonId" },
+                                assess = { route = "test/${topic.id}" },
+                            )
+                            "test" -> TopicTestScreen(topic!!, course, audio, ::goBack)
                             "review" -> ReviewScreen(units, course, audio, ::goBack)
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
-                                LessonScreen(lesson, course, audio, settings.translate) { audio.release(); route = "unit/${parts[1]}" }
+                                LessonScreen(lesson, level.topics, course, audio, settings.translate, ::goBack)
                             }
                             else -> HomeScreen(
                                 units, course,
-                                resume = { unitId, lessonId -> route = "lesson/$unitId/$lessonId" },
+                                resume = { unitId, lessonId -> from = ""; route = "lesson/$unitId/$lessonId" },
+                                grammar = { route = "grammar" },
+                                topics = level.topics,
                                 settings = { route = "settings" },
                                 mistakes = { route = "mistakes" },
                                 review = { route = "review" },

@@ -16,6 +16,8 @@ class Course(private val store: ProgressStore, units: List<CourseUnit>) {
     fun mistakes(): List<Mistake> = store.mistakes()
     fun cards(): Map<String, Card> = store.cards()
     fun grade(id: String, card: Card) = store.saveCard(id, card)
+    fun partScores(): Map<String, Int> = store.partScores()
+    fun savePartScore(key: String, score: Int) = store.savePartScore(key, score)
 
     /**
      * Refuses locked lessons. A lesson counts as finished only with a passing quiz score,

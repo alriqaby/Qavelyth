@@ -13,7 +13,7 @@ fun JSONArray.strings(): List<String> = List(length()) { getString(it) }
 data class CourseUnit(val id: Int, val title: String, val lessons: List<Lesson>)
 data class Lesson(val id: String, val title: String, val steps: List<JSONObject>)
 
-class Level(val units: List<CourseUnit>, val exam: JSONObject)
+class Level(val units: List<CourseUnit>, val exam: JSONObject, val topics: List<Topic>)
 
 fun loadA1(context: Context): Level {
     val text = context.assets.open("content/a1.json").bufferedReader().use { it.readText() }
@@ -27,13 +27,29 @@ fun loadA1(context: Context): Level {
             },
         )
     }
-    return Level(units, root.getJSONObject("exam"))
+    val topics = root.getJSONArray("topics").map { topic ->
+        Topic(
+            topic.getString("id"),
+            topic.getString("title"),
+            topic.getString("goal"),
+            topic.getJSONArray("needs").strings(),
+            topic.optJSONArray("canDo")?.strings().orEmpty(),
+            topic.getJSONArray("parts").map { part ->
+                TopicPart(
+                    part.getString("title"),
+                    part.getJSONArray("lessons").strings(),
+                    part.getJSONArray("questions").map { it },
+                )
+            },
+        )
+    }
+    return Level(units, root.getJSONObject("exam"), topics)
 }
 
 data class Progress(val step: Int = 0, val completed: Boolean = false, val bestScore: Int? = null)
 
 /** User data lives apart from lesson content, so app updates never overwrite it. */
-class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpenHelper(context, name, null, 3) {
+class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpenHelper(context, name, null, 4) {
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL(
             "CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, step INTEGER NOT NULL, " +
@@ -41,12 +57,31 @@ class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpen
         )
         createMistakes(db)
         createCards(db)
+        createPartScores(db)
     }
 
     /** Each version only adds to what is there; nothing the learner saved is rewritten. */
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
         if (oldVersion < 2) createMistakes(db)
         if (oldVersion < 3) createCards(db)
+        if (oldVersion < 4) createPartScores(db)
+    }
+
+    private fun createPartScores(db: SQLiteDatabase) =
+        db.execSQL("CREATE TABLE grammar_parts (part_key TEXT PRIMARY KEY, best INTEGER NOT NULL)")
+
+    fun partScores(): Map<String, Int> =
+        readableDatabase.rawQuery("SELECT part_key, best FROM grammar_parts", null).use {
+            buildMap { while (it.moveToNext()) put(it.getString(0), it.getInt(1)) }
+        }
+
+    /** A weaker attempt never lowers what was already shown. */
+    fun savePartScore(key: String, score: Int) {
+        val values = ContentValues().apply {
+            put("part_key", key)
+            put("best", maxOf(score, partScores()[key] ?: 0))
+        }
+        writableDatabase.insertWithOnConflict("grammar_parts", null, values, SQLiteDatabase.CONFLICT_REPLACE)
     }
 
     private fun createCards(db: SQLiteDatabase) = db.execSQL(

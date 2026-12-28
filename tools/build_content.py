@@ -239,7 +239,8 @@ def exam_bank(units):
         assert [len(found[k]) for k in "vcrlo"] == [3, 3, 3, 3, 2], f"unit {number} is incomplete"
 
         def add(kind, question, sentence, lesson=None):
-            assert normal(sentence) not in taught, f"already in a lesson: {sentence}"
+            if normal(sentence) in taught:
+                repeated.append(sentence)
             extra = {"lesson": f"a1u{number}l{lesson}"} if lesson else {}
             bank[kind].append({"unit": number, **extra, **question})
 
@@ -257,9 +258,61 @@ def exam_bank(units):
     return bank
 
 
+def grammar_topics(units):
+    """The map of grammar topics from topics.txt, with each topic's own assessment."""
+    rng = random.Random(200)
+    lessons = [les for u in units for les in u["lessons"]]
+    with_grammar = {les["id"] for les in lessons if any(s["type"] == "grammar" for s in les["steps"])}
+    taught = {normal(n[k]) for n in nodes(units) for k in ("en", "show", "answer") if isinstance(n.get(k), str)}
+    topics, repeated = [], []
+    for line in (SRC / "topics.txt").read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        key, rest = line.split(" ", 1)
+        if key == "T":
+            tid, title, goal, needs = rest.split("|")
+            topics.append({"id": tid, "title": title, "level": "A1", "goal": goal, "needs": needs.split(), "parts": []})
+        elif key == "can":
+            topics[-1]["canDo"] = rest.split("; ")
+        elif key == "P":
+            title, ids = rest.split("|")
+            assert set(ids.split()) <= with_grammar, f"no grammar lesson: {ids}"
+            topics[-1]["parts"].append({"title": title, "lessons": ids.split(), "questions": []})
+        else:
+            f = rest.split("|")
+            if key == "o":
+                q, sentence = {**order(f), "why": f"معنى الجملة: {f[0]}"}, f[1]
+            elif key == "s":
+                q, sentence = choice(rng, "أي جملة صحيحة؟", f[0], f[1:3], f[3]), f[0]
+            else:
+                prompt = {"c": "أكمل الجملة", "x": "صحّح الخطأ", "r": "اختر الرد المناسب"}[key]
+                q, sentence = choice(rng, prompt, f[1], f[2:4], f[4], f[0]), f[0]
+            if normal(sentence) in taught:
+                repeated.append(sentence)
+            topics[-1]["parts"][-1]["questions"].append(q)
+    assert not repeated, f"already in a lesson: {repeated}"
+    ids = [t["id"] for t in topics]
+    for topic in topics:
+        assert set(topic["needs"]) <= set(ids), topic["id"]
+        assert all(len(p["questions"]) == 4 for p in topic["parts"]), f"{topic['id']}: four questions a part"
+    covered = {i for t in topics for p in t["parts"] for i in p["lessons"]}
+    assert covered == with_grammar, f"grammar lessons outside every topic: {with_grammar - covered}"
+    return topics
+
+
+def add_unit_one_lessons(unit):
+    """Lessons added to the hand-written first unit, after the one about he and she."""
+    _, blocks = parse(SRC / "u01_extra.txt")
+    extra, _ = lesson(random.Random(101), 1, 6, blocks[0])
+    lessons = [les for les in unit["lessons"] if les["id"] != extra["id"]]
+    at = next(i for i, les in enumerate(lessons) if les["id"] == "a1u1l2") + 1
+    unit["lessons"] = lessons[:at] + [extra] + lessons[at:]
+
+
 def main():
     data = json.loads(JSON.read_text(encoding="utf-8"))
     first = data["units"][0]
+    add_unit_one_lessons(first)
     rng = random.Random(1)
     exam = {"reading": [{"unit": 1, **story_of_unit_one(first)}]}
 
@@ -268,7 +321,7 @@ def main():
         for step in les["steps"]:
             glossary.update(step.get("glossary", {}))
     stories, units = [], [first]
-    for path in sorted(SRC.glob("u*.txt")):
+    for path in sorted(SRC.glob("u??.txt")):
         number = int(path.stem[1:])
         rng = random.Random(number)
         title, blocks = parse(path)
@@ -302,6 +355,7 @@ def main():
                 "Excuse me, how much is this jacket?"]
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]
     data["units"], data["exam"] = units, exam
+    data["topics"] = grammar_topics(units)
     assign_voices(data)
     explain(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

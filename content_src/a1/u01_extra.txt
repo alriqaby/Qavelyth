@@ -1,0 +1,29 @@
+# التعارف
+= نحن وأنتم وهم
+goals: تتكلم عن نفسك مع غيرك (we); تتكلم عن أكثر من شخص (they); تعرف متى تكون are
+w we|نحن|ضمير|We are classmates.|نحن زملاء في الصف.
+w they|هم|ضمير|They are from Cairo.|هم من القاهرة.
+w friends|أصدقاء|اسم جمع|Adam and Jack are friends.|آدم وجاك صديقان.
+w happy|سعيد|صفة|We are happy today.|نحن سعداء اليوم.
+g we · you · they + are|مع أكثر من شخص نستخدم are دائماً: we و you و they.
+e متى نستخدم are؟|مع we (أنا ومعي غيري)، ومع they (هم)، ومع you سواء كنت تخاطب شخصاً واحداً أو أكثر.
+e خريطة الفعل|I مع am. ثم he و she و it مع is. ثم we و you و they مع are.
+e اسمان معاً|إذا ذكرت اسمين مثل Sara and Lina فهما they، ونقول are.
+r we|are|We are students.|نحن طلاب.
+r you|are|You are friends.|أنتم أصدقاء.
+r they|are|They are here.|هم هنا.
+x We is friends.|We are friends.|مع we نقول are.
+x Sara and Lina is here.|Sara and Lina are here.|اسمان معاً يعنيان they.
+s We are from Jeddah.|نحن من جدة.
+s They are new students.|هم طلاب جدد.
+s You are good friends.|أنتم أصدقاء جيدون.
+hl are We They You
+d Emma|f|Are Adam and Jack new here?|هل آدم وجاك جديدان هنا؟
+d Omar|m|No, they are not new. They are my friends.|لا، ليسا جديدين. هما صديقاي.
+d Emma|f|Great. We are all in one class.|رائع. كلنا في صف واحد.
+d Omar|m|Yes, and we are happy.|نعم، ونحن سعداء.
+c We ___ in the same class.|am;is;are|2|مع we نقول are.
+c Ali and Omar ___ friends.|are;is;am|0|اسمان معاً = they، ومعهما are.
+o نحن في البيت|We are at home
+o هم ليسوا من هنا|They are not from here
+rp Are they students?|Yes, they are.|Yes, we is.|No, he is.

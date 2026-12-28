@@ -15,7 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 
 /** The notebook: every open mistake, and a run through them one question at a time. */
 @Composable
-fun MistakesScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, back: () -> Unit) {
+fun MistakesScreen(units: List<CourseUnit>, topics: List<Topic>, course: Course, audio: AudioPlayer, back: () -> Unit) {
     var round by remember { mutableStateOf(0) }
     var queue by remember { mutableStateOf(emptyList<Mistake>()) }
     var index by remember { mutableStateOf(0) }
@@ -50,7 +50,10 @@ fun MistakesScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, 
     }
 
     val open = remember(round, index) { course.mistakes() }
-    val names = remember { units.flatMap { it.lessons }.associate { it.id to it.title } }
+    val names = remember {
+        units.flatMap { it.lessons }.associate { it.id to it.title } +
+            topics.associate { it.source to "اختبار القاعدة: ${it.title}" }
+    }
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     Page(
         title = "أخطائي",

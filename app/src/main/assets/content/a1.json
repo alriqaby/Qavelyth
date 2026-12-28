@@ -689,6 +689,319 @@
      ]
     },
     {
+     "id": "a1u1l6",
+     "title": "نحن وأنتم وهم",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "تتكلم عن نفسك مع غيرك (we)",
+        "تتكلم عن أكثر من شخص (they)",
+        "تعرف متى تكون are"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u1l6w1",
+         "en": "we",
+         "ar": "نحن",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "u1l6x1",
+          "en": "We are classmates.",
+          "ar": "نحن زملاء في الصف.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l6w2",
+         "en": "they",
+         "ar": "هم",
+         "voice": "female",
+         "pos": "ضمير",
+         "example": {
+          "audio": "u1l6x2",
+          "en": "They are from Cairo.",
+          "ar": "هم من القاهرة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u1l6w3",
+         "en": "friends",
+         "ar": "أصدقاء",
+         "voice": "male",
+         "pos": "اسم جمع",
+         "example": {
+          "audio": "u1l6x3",
+          "en": "Adam and Jack are friends.",
+          "ar": "آدم وجاك صديقان.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u1l6w4",
+         "en": "happy",
+         "ar": "سعيد",
+         "voice": "female",
+         "pos": "صفة",
+         "example": {
+          "audio": "u1l6x4",
+          "en": "We are happy today.",
+          "ar": "نحن سعداء اليوم.",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "grammar",
+       "title": "we · you · they + are",
+       "intro": "مع أكثر من شخص نستخدم are دائماً: we و you و they.",
+       "explain": [
+        {
+         "title": "متى نستخدم are؟",
+         "text": "مع we (أنا ومعي غيري)، ومع they (هم)، ومع you سواء كنت تخاطب شخصاً واحداً أو أكثر."
+        },
+        {
+         "title": "خريطة الفعل",
+         "text": "I مع am. ثم he و she و it مع is. ثم we و you و they مع are."
+        },
+        {
+         "title": "اسمان معاً",
+         "text": "إذا ذكرت اسمين مثل Sara and Lina فهما they، ونقول are."
+        }
+       ],
+       "rules": [
+        {
+         "subject": "we",
+         "verb": "are",
+         "example": "We are students.",
+         "ar": "نحن طلاب."
+        },
+        {
+         "subject": "you",
+         "verb": "are",
+         "example": "You are friends.",
+         "ar": "أنتم أصدقاء."
+        },
+        {
+         "subject": "they",
+         "verb": "are",
+         "example": "They are here.",
+         "ar": "هم هنا."
+        }
+       ],
+       "mistakes": [
+        {
+         "wrong": "We is friends.",
+         "right": "We are friends.",
+         "note": "مع we نقول are."
+        },
+        {
+         "wrong": "Sara and Lina is here.",
+         "right": "Sara and Lina are here.",
+         "note": "اسمان معاً يعنيان they."
+        }
+       ],
+       "examples": [
+        {
+         "audio": "u1l6g1",
+         "en": "We are from Jeddah.",
+         "ar": "نحن من جدة.",
+         "voice": "female"
+        },
+        {
+         "audio": "u1l6g2",
+         "en": "They are new students.",
+         "ar": "هم طلاب جدد.",
+         "voice": "male"
+        },
+        {
+         "audio": "u1l6g3",
+         "en": "You are good friends.",
+         "ar": "أنتم أصدقاء جيدون.",
+         "voice": "male"
+        }
+       ],
+       "highlight": [
+        "are",
+        "We",
+        "They",
+        "You"
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: نحن وأنتم وهم",
+       "lines": [
+        {
+         "audio": "u1l6d1",
+         "en": "Are Adam and Jack new here?",
+         "ar": "هل آدم وجاك جديدان هنا؟",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u1l6d2",
+         "en": "No, they are not new. They are my friends.",
+         "ar": "لا، ليسا جديدين. هما صديقاي.",
+         "voice": "male",
+         "speaker": "Omar"
+        },
+        {
+         "audio": "u1l6d3",
+         "en": "Great. We are all in one class.",
+         "ar": "رائع. كلنا في صف واحد.",
+         "voice": "female",
+         "speaker": "Emma"
+        },
+        {
+         "audio": "u1l6d4",
+         "en": "Yes, and we are happy.",
+         "ar": "نعم، ونحن سعداء.",
+         "voice": "male",
+         "speaker": "Omar"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "am",
+          "are",
+          "is"
+         ],
+         "answer": 1,
+         "why": "مع we نقول are.",
+         "show": "We ___ in the same class."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى they؟",
+         "options": [
+          "أصدقاء",
+          "هم",
+          "نحن"
+         ],
+         "answer": 1,
+         "why": "they تعني «هم». مثال: They are from Cairo."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع، ماذا سمعت؟",
+         "options": [
+          "No, they are not new. They are my friends.",
+          "Are Adam and Jack new here?",
+          "Yes, and we are happy."
+         ],
+         "answer": 2,
+         "why": "سمعت: Yes, and we are happy. ومعناها: نعم، ونحن سعداء.",
+         "audio": "u1l6d4",
+         "en": "Yes, and we are happy.",
+         "voice": "male"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: نحن في البيت",
+         "answer": "We are at home",
+         "why": "معنى الجملة: نحن في البيت"
+        },
+        {
+         "type": "choice",
+         "prompt": "اختر الرد المناسب",
+         "options": [
+          "No, he is.",
+          "Yes, they are.",
+          "Yes, we is."
+         ],
+         "answer": 1,
+         "why": "",
+         "show": "Are they students?"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى friends؟",
+         "options": [
+          "سعيد",
+          "هم",
+          "أصدقاء"
+         ],
+         "answer": 2,
+         "why": "friends تعني «أصدقاء». مثال: Adam and Jack are friends."
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى we؟",
+         "options": [
+          "نحن",
+          "أصدقاء",
+          "هم"
+         ],
+         "answer": 0,
+         "why": "we تعني «نحن». مثال: We are classmates."
+        },
+        {
+         "type": "choice",
+         "prompt": "أكمل الجملة",
+         "options": [
+          "are",
+          "is",
+          "am"
+         ],
+         "answer": 0,
+         "why": "اسمان معاً = they، ومعهما are.",
+         "show": "Ali and Omar ___ friends."
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "هل آدم وجاك جديدان هنا؟",
+          "لا، ليسا جديدين. هما صديقاي.",
+          "رائع. كلنا في صف واحد."
+         ],
+         "answer": 2,
+         "why": "سمعت: Great. We are all in one class. ومعناها: رائع. كلنا في صف واحد.",
+         "audio": "u1l6d3",
+         "en": "Great. We are all in one class.",
+         "voice": "female"
+        },
+        {
+         "type": "order",
+         "prompt": "رتّب: هم ليسوا من هنا",
+         "answer": "They are not from here",
+         "why": "معنى الجملة: هم ليسوا من هنا"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: we، they، friends، happy",
+        "القاعدة: we · you · they + are"
+       ]
+      }
+     ]
+    },
+    {
      "id": "a1u1l3",
      "title": "هل أنت طالب؟",
      "steps": [
@@ -19200,5 +19513,2279 @@
     "voice": "female"
    }
   ]
- }
+ },
+ "topics": [
+  {
+   "id": "be",
+   "title": "فعل be في الحاضر (am · is · are)",
+   "level": "A1",
+   "goal": "تعرّف بنفسك وبغيرك، وتنفي، وتسأل وتجيب.",
+   "needs": [],
+   "parts": [
+    {
+     "title": "am و are مع I و you",
+     "lessons": [
+      "a1u1l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "answer": 2,
+       "why": "مع I نستخدم am.",
+       "show": "I ___ very happy to see you."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am",
+        "are",
+        "is"
+       ],
+       "answer": 1,
+       "why": "مع you نستخدم are.",
+       "show": "You ___ my new classmate."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "I are Maha.",
+        "I is Maha.",
+        "I am Maha."
+       ],
+       "answer": 2,
+       "why": "مع I لا يأتي إلا am."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "I is Ahmed.",
+        "I are Ahmed.",
+        "I am Ahmed."
+       ],
+       "answer": 2,
+       "why": "لا تصح الجملة دون فعل be.",
+       "show": "I Ahmed."
+      }
+     ]
+    },
+    {
+     "title": "is مع he و she و it",
+     "lessons": [
+      "a1u1l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": 1,
+       "why": "Huda تعادل she، ومعها is.",
+       "show": "Huda ___ a kind friend."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "He",
+        "It",
+        "She"
+       ],
+       "answer": 1,
+       "why": "المدينة نتكلم عنها بـ it.",
+       "show": "Riyadh is big. ___ is my city."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He is from Makkah.",
+        "He from Makkah.",
+        "He am from Makkah."
+       ],
+       "answer": 0,
+       "why": "مع he نقول is.",
+       "show": "He are from Makkah."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هي من المدينة المنورة",
+       "answer": "She is from Madinah",
+       "why": "معنى الجملة: هي من المدينة المنورة"
+      }
+     ]
+    },
+    {
+     "title": "are مع we و you و they",
+     "lessons": [
+      "a1u1l6"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "are",
+        "am",
+        "is"
+       ],
+       "answer": 0,
+       "why": "friends جمع = they.",
+       "show": "My friends ___ at school."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": 2,
+       "why": "Khalid and I تعني we.",
+       "show": "Khalid and I ___ from Taif."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "They is teachers.",
+        "They are teachers.",
+        "They am teachers."
+       ],
+       "answer": 1,
+       "why": "مع they نقول are."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "We are ready.",
+        "We be ready.",
+        "We is ready."
+       ],
+       "answer": 0,
+       "why": "مع we نقول are.",
+       "show": "We am ready."
+      }
+     ]
+    },
+    {
+     "title": "النفي: am not · isn't · aren't",
+     "lessons": [
+      "a1u1l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "aren't",
+        "am not",
+        "isn't"
+       ],
+       "answer": 1,
+       "why": "نفي I هو am not.",
+       "show": "I ___ a doctor. I am a nurse."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "isn't",
+        "am not",
+        "aren't"
+       ],
+       "answer": 0,
+       "why": "مع الاسم المفرد isn't.",
+       "show": "Huda ___ at home. She is at work."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am not",
+        "isn't",
+        "aren't"
+       ],
+       "answer": 2,
+       "why": "مع they نقول aren't.",
+       "show": "They ___ from here."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "She are not a student.",
+        "She is not a student.",
+        "She not a student."
+       ],
+       "answer": 1,
+       "why": "not تأتي بعد الفعل.",
+       "show": "She not is a student."
+      }
+     ]
+    },
+    {
+     "title": "السؤال والإجابة القصيرة",
+     "lessons": [
+      "a1u1l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "You are from Dammam?",
+        "Are you from Dammam?",
+        "Do you from Dammam?"
+       ],
+       "answer": 1,
+       "why": "في السؤال نقدّم are على الضمير."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, I am.",
+        "Yes, she are.",
+        "Yes, she is."
+       ],
+       "answer": 2,
+       "why": "نجيب بالضمير والفعل نفسه.",
+       "show": "Is Huda a teacher?"
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "No, we am not.",
+        "No, they aren't.",
+        "No, they isn't."
+       ],
+       "answer": 1,
+       "why": "مع they نقول aren't.",
+       "show": "Are they your brothers?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هل أنتم مستعدون؟",
+       "answer": "Are you ready",
+       "why": "معنى الجملة: هل أنتم مستعدون؟"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أعرّف بنفسي وبالآخرين",
+    "أنفي المعلومة",
+    "أسأل بنعم أو لا وأجيب باختصار"
+   ]
+  },
+  {
+   "id": "poss",
+   "title": "الملكية: my و your و 's",
+   "level": "A1",
+   "goal": "تقول لمن الشيء أو الشخص.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "my · your · his · her",
+     "lessons": [
+      "a1u1l4"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Your",
+        "His",
+        "Her"
+       ],
+       "answer": 2,
+       "why": "مالكة مؤنثة: her.",
+       "show": "This is Huda. ___ bag is new."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "I",
+        "My",
+        "Me"
+       ],
+       "answer": 1,
+       "why": "قبل الاسم نقول my.",
+       "show": "I have a pen. ___ pen is blue."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Her",
+        "His",
+        "He"
+       ],
+       "answer": 1,
+       "why": "مالك مذكر: his.",
+       "show": "Ali is here. ___ car is outside."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Your name is nice.",
+        "You name is nice.",
+        "Name your is nice."
+       ],
+       "answer": 0,
+       "why": "your قبل الاسم."
+      }
+     ]
+    },
+    {
+     "title": "الملكية بـ 's",
+     "lessons": [
+      "a1u2l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "This is book Ahmed.",
+        "This is the Ahmed book's.",
+        "This is Ahmed's book."
+       ],
+       "answer": 2,
+       "why": "المالك أولاً مع ‎'s."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Maha",
+        "Maha's",
+        "of Maha"
+       ],
+       "answer": 1,
+       "why": "‎'s‎ تدل على الملكية.",
+       "show": "Huda is ___ mother."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "My car's father.",
+        "My father's car.",
+        "Father my car."
+       ],
+       "answer": 1,
+       "why": "الطبيعي: المالك ثم ‎'s‎ ثم الشيء.",
+       "show": "The car of my father."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هذه غرفة أخي",
+       "answer": "This is my brother's room",
+       "why": "معنى الجملة: هذه غرفة أخي"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول اسمي واسم غيري",
+    "أصف صلة القرابة"
+   ]
+  },
+  {
+   "id": "have",
+   "title": "have و has",
+   "level": "A1",
+   "goal": "تتكلم عما عندك وعما عند غيرك.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "متى have ومتى has",
+     "lessons": [
+      "a1u2l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "has",
+        "have",
+        "is"
+       ],
+       "answer": 0,
+       "why": "مع الاسم المفرد has.",
+       "show": "Huda ___ a new phone."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "are",
+        "has",
+        "have"
+       ],
+       "answer": 2,
+       "why": "مع we نقول have.",
+       "show": "We ___ two cars."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He has three sisters.",
+        "He haves three sisters.",
+        "He is have three sisters."
+       ],
+       "answer": 0,
+       "why": "مع he نقول has.",
+       "show": "He have three sisters."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: عندي عائلة صغيرة",
+       "answer": "I have a small family",
+       "why": "معنى الجملة: عندي عائلة صغيرة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول ماذا عندي",
+    "أقول ماذا عند شخص آخر"
+   ]
+  },
+  {
+   "id": "age",
+   "title": "السؤال عن العمر",
+   "level": "A1",
+   "goal": "تسأل عن العمر وتقوله.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "How old",
+     "lessons": [
+      "a1u2l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "How many years your uncle?",
+        "How old is your uncle?",
+        "How old has your uncle?"
+       ],
+       "answer": 1,
+       "why": "العمر بفعل be."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "have",
+        "has",
+        "am"
+       ],
+       "answer": 2,
+       "why": "نقول I am لا I have.",
+       "show": "I ___ fifteen years old."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "She is six years old.",
+        "She have six years.",
+        "She is six years."
+       ],
+       "answer": 0,
+       "why": "العمر بـ is ثم years old.",
+       "show": "She has six years."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: كم عمر جدك؟",
+       "answer": "How old is your grandfather",
+       "why": "معنى الجملة: كم عمر جدك؟"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أسأل: كم عمرك؟",
+    "أقول عمري"
+   ]
+  },
+  {
+   "id": "there",
+   "title": "there is و there are",
+   "level": "A1",
+   "goal": "تقول ما يوجد في المكان.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "المفرد والجمع",
+     "lessons": [
+      "a1u3l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "There is",
+        "It have",
+        "There are"
+       ],
+       "answer": 0,
+       "why": "مع المفرد There is.",
+       "show": "___ a sofa in this room."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "They is",
+        "There is",
+        "There are"
+       ],
+       "answer": 2,
+       "why": "مع الجمع There are.",
+       "show": "___ three chairs here."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "There are many doors.",
+        "There have many doors.",
+        "It is many doors."
+       ],
+       "answer": 0,
+       "why": "many تدل على الجمع.",
+       "show": "There is many doors."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: يوجد مفتاح في الصندوق",
+       "answer": "There is a key in the box",
+       "why": "معنى الجملة: يوجد مفتاح في الصندوق"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أصف غرفة أو بيتاً"
+   ]
+  },
+  {
+   "id": "place",
+   "title": "حروف المكان",
+   "level": "A1",
+   "goal": "تحدد مكان الأشياء والأماكن.",
+   "needs": [
+    "there"
+   ],
+   "parts": [
+    {
+     "title": "in · on · under · behind",
+     "lessons": [
+      "a1u3l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "under",
+        "in",
+        "behind"
+       ],
+       "answer": 1,
+       "why": "داخل الكأس: in.",
+       "show": "The milk is ___ the glass."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "in",
+        "behind",
+        "on"
+       ],
+       "answer": 2,
+       "why": "فوق السطح: on.",
+       "show": "The lamp is ___ the table, not under it."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Where my shoes are?",
+        "Where are my shoes?",
+        "Where is my shoes?"
+       ],
+       "answer": 1,
+       "why": "مع الجمع are."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: القلم تحت الكرسي",
+       "answer": "The pen is under the chair",
+       "why": "معنى الجملة: القلم تحت الكرسي"
+      }
+     ]
+    },
+    {
+     "title": "next to · between · across from",
+     "lessons": [
+      "a1u10l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "across",
+        "between",
+        "next"
+       ],
+       "answer": 2,
+       "why": "next to تعني «بجانب».",
+       "show": "The school is ___ to the mosque."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "across",
+        "between",
+        "next to"
+       ],
+       "answer": 1,
+       "why": "between شيئين.",
+       "show": "My house is ___ the park and the school."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "The shop is across from the bank.",
+        "The shop is from across bank.",
+        "The shop across is from the bank."
+       ],
+       "answer": 0,
+       "why": "العبارة across from.",
+       "show": "The shop is across the bank from."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: المقهى بجانب المكتبة",
+       "answer": "The cafe is next to the library",
+       "why": "معنى الجملة: المقهى بجانب المكتبة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول أين الشيء",
+    "أصف موقع مكان في المدينة"
+   ]
+  },
+  {
+   "id": "demo",
+   "title": "this و that و these و those",
+   "level": "A1",
+   "goal": "تشير إلى القريب والبعيد.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "القرب والعدد",
+     "lessons": [
+      "a1u3l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "These",
+        "Those",
+        "This"
+       ],
+       "answer": 2,
+       "why": "قريب ومفرد: this.",
+       "show": "___ is my phone, here in my hand."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Those",
+        "This",
+        "That"
+       ],
+       "answer": 0,
+       "why": "بعيد وجمع: those.",
+       "show": "___ are my shoes over there."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "This are a nice house.",
+        "This is a nice house.",
+        "Those is a nice house."
+       ],
+       "answer": 1,
+       "why": "المفرد القريب this is.",
+       "show": "These is a nice house."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: تلك سيارتنا",
+       "answer": "That is our car",
+       "why": "معنى الجملة: تلك سيارتنا"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أشير إلى شيء أو أشياء"
+   ]
+  },
+  {
+   "id": "present",
+   "title": "المضارع البسيط",
+   "level": "A1",
+   "goal": "تتكلم عن عاداتك وما تحب.",
+   "needs": [
+    "have"
+   ],
+   "parts": [
+    {
+     "title": "مع I و you و we و they",
+     "lessons": [
+      "a1u4l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "drinks",
+        "am drink",
+        "drink"
+       ],
+       "answer": 2,
+       "why": "مع I الفعل كما هو.",
+       "show": "I ___ tea every morning."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "wake",
+        "wakes",
+        "are wake"
+       ],
+       "answer": 0,
+       "why": "مع they دون s.",
+       "show": "They ___ up at seven."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "We eating at home.",
+        "We eats at home.",
+        "We eat at home."
+       ],
+       "answer": 2,
+       "why": "لا نضع are قبل فعل آخر هنا.",
+       "show": "We are eat at home."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: نحن نفطر مبكراً",
+       "answer": "We eat breakfast early",
+       "why": "معنى الجملة: نحن نفطر مبكراً"
+      }
+     ]
+    },
+    {
+     "title": "مع he و she: إضافة s",
+     "lessons": [
+      "a1u4l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "gos",
+        "goes",
+        "go"
+       ],
+       "answer": 1,
+       "why": "go تصير goes.",
+       "show": "My sister ___ to school by bus."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "study",
+        "studys",
+        "studies"
+       ],
+       "answer": 2,
+       "why": "study تصير studies.",
+       "show": "Ali ___ English at night."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He works in a shop.",
+        "He is work in a shop.",
+        "He workes in a shop."
+       ],
+       "answer": 0,
+       "why": "مع he نضيف s.",
+       "show": "He work in a shop."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أمي تطبخ الغداء",
+       "answer": "My mother cooks lunch",
+       "why": "معنى الجملة: أمي تطبخ الغداء"
+      }
+     ]
+    },
+    {
+     "title": "النفي والسؤال بـ do و does",
+     "lessons": [
+      "a1u4l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "isn't",
+        "don't",
+        "doesn't"
+       ],
+       "answer": 2,
+       "why": "مع he نقول doesn't.",
+       "show": "My uncle ___ like coffee."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Do you work on Friday?",
+        "Are you work on Friday?",
+        "Does you work on Friday?"
+       ],
+       "answer": 0,
+       "why": "مع you نقول Do."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Do she reads books?",
+        "Is she read books?",
+        "Does she read books?"
+       ],
+       "answer": 2,
+       "why": "بعد does الفعل دون s.",
+       "show": "Does she reads books?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أنا لا أشاهد التلفاز",
+       "answer": "I don't watch TV",
+       "why": "معنى الجملة: أنا لا أشاهد التلفاز"
+      }
+     ]
+    },
+    {
+     "title": "like و don't like",
+     "lessons": [
+      "a1u5l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am not",
+        "doesn't",
+        "don't"
+       ],
+       "answer": 2,
+       "why": "مع I نقول don't.",
+       "show": "I ___ like milk."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "like",
+        "likes",
+        "is like"
+       ],
+       "answer": 1,
+       "why": "مع she نقول likes.",
+       "show": "She ___ apples."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, they does.",
+        "Yes, they do.",
+        "Yes, they are."
+       ],
+       "answer": 1,
+       "why": "سؤال Do يُجاب بـ do.",
+       "show": "Do your parents like fish?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أخي يحب البرتقال",
+       "answer": "My brother likes oranges",
+       "why": "معنى الجملة: أخي يحب البرتقال"
+      }
+     ]
+    },
+    {
+     "title": "ظروف التكرار",
+     "lessons": [
+      "a1u6l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "She is late never.",
+        "She never is late.",
+        "She is never late."
+       ],
+       "answer": 2,
+       "why": "بعد be يأتي الظرف."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Often I to work walk.",
+        "I walk often to work.",
+        "I often walk to work."
+       ],
+       "answer": 2,
+       "why": "قبل الفعل العادي."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He goes by car always to.",
+        "Always goes he by car.",
+        "He always goes by car."
+       ],
+       "answer": 2,
+       "why": "الظرف قبل الفعل.",
+       "show": "He goes always by car."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: نحن أحياناً نطبخ معاً",
+       "answer": "We sometimes cook together",
+       "why": "معنى الجملة: نحن أحياناً نطبخ معاً"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أصف يومي",
+    "أصف يوم شخص آخر",
+    "أسأل وأنفي بـ do و does",
+    "أقول كم مرة أفعل شيئاً"
+   ]
+  },
+  {
+   "id": "articles",
+   "title": "الأدوات والكميات",
+   "level": "A1",
+   "goal": "تذكر الأشياء وعددها وسعرها.",
+   "needs": [
+    "there"
+   ],
+   "parts": [
+    {
+     "title": "a · an · some",
+     "lessons": [
+      "a1u5l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "an",
+        "some",
+        "a"
+       ],
+       "answer": 0,
+       "why": "قبل صوت متحرك an.",
+       "show": "She has ___ egg for breakfast."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "an",
+        "a",
+        "some"
+       ],
+       "answer": 2,
+       "why": "الماء لا يُعدّ.",
+       "show": "I want ___ water."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "an",
+        "a",
+        "some"
+       ],
+       "answer": 1,
+       "why": "قبل صوت ساكن a.",
+       "show": "He eats ___ banana a day."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "I would like an rice.",
+        "I would like rices.",
+        "I would like some rice."
+       ],
+       "answer": 2,
+       "why": "الأرز لا يُعدّ.",
+       "show": "I would like a rice."
+      }
+     ]
+    },
+    {
+     "title": "السؤال عن السعر",
+     "lessons": [
+      "a1u9l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "How much are this hat?",
+        "How many is this hat?",
+        "How much is this hat?"
+       ],
+       "answer": 2,
+       "why": "السعر: How much والمفرد is."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am",
+        "are",
+        "is"
+       ],
+       "answer": 1,
+       "why": "مع الجمع are.",
+       "show": "How much ___ these pants?"
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "There are two.",
+        "It is two dollars.",
+        "Yes, it is."
+       ],
+       "answer": 1,
+       "why": "السؤال عن السعر.",
+       "show": "How much is the bread?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: كم سعر هذه التذكرة؟",
+       "answer": "How much is this ticket",
+       "why": "معنى الجملة: كم سعر هذه التذكرة؟"
+      }
+     ]
+    },
+    {
+     "title": "how many · how much · any",
+     "lessons": [
+      "a1u9l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "much",
+        "many",
+        "any"
+       ],
+       "answer": 1,
+       "why": "eggs معدود.",
+       "show": "How ___ eggs do we need?"
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "many",
+        "much",
+        "any"
+       ],
+       "answer": 1,
+       "why": "الحليب لا يُعدّ.",
+       "show": "How ___ milk is in the bottle?"
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "some",
+        "a",
+        "any"
+       ],
+       "answer": 2,
+       "why": "في النفي any.",
+       "show": "We don't have ___ bread."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "How many brothers do you have?",
+        "How any brothers do you have?",
+        "How much brother do you have?"
+       ],
+       "answer": 0,
+       "why": "brothers معدود.",
+       "show": "How much brothers do you have?"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أستخدم a و an و some",
+    "أسأل عن السعر",
+    "أسأل عن الكمية"
+   ]
+  },
+  {
+   "id": "polite",
+   "title": "الطلب والعرض والدعوة",
+   "level": "A1",
+   "goal": "تطلب بأدب وتعرض وتدعو غيرك.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "I would like · Would you like",
+     "lessons": [
+      "a1u5l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "I would like drink a glass of milk.",
+        "I like would a glass of milk.",
+        "I would like a glass of milk."
+       ],
+       "answer": 2,
+       "why": "would like ثم الشيء."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, I do would.",
+        "Yes, please.",
+        "I am liking."
+       ],
+       "answer": 1,
+       "why": "قبول العرض: Yes, please.",
+       "show": "Would you like some salad?"
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Do you would like juice?",
+        "Would you like some juice?",
+        "Would you liking juice?"
+       ],
+       "answer": 1,
+       "why": "بعد would الفعل مجرد.",
+       "show": "Would you likes some juice?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أود شطيرة من فضلك",
+       "answer": "I would like a sandwich please",
+       "why": "معنى الجملة: أود شطيرة من فضلك"
+      }
+     ]
+    },
+    {
+     "title": "Can I · I'll take",
+     "lessons": [
+      "a1u9l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Can I to see that bag?",
+        "Can I see that bag?",
+        "I can see that bag to?"
+       ],
+       "answer": 1,
+       "why": "بعد can دون to."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "to take",
+        "take",
+        "took"
+       ],
+       "answer": 1,
+       "why": "I'll take it.",
+       "show": "I like this one. I'll ___ it."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Can I pays here?",
+        "Can I pay here?",
+        "Can I to pay here?"
+       ],
+       "answer": 1,
+       "why": "بعد can الفعل مجرد.",
+       "show": "Can I paying here?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: سآخذ القميص الأزرق",
+       "answer": "I will take the blue shirt",
+       "why": "معنى الجملة: سآخذ القميص الأزرق"
+      }
+     ]
+    },
+    {
+     "title": "Let's · Do you want to",
+     "lessons": [
+      "a1u11l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Let's",
+        "Let",
+        "We"
+       ],
+       "answer": 0,
+       "why": "Let's للاقتراح.",
+       "show": "___ go to the park!"
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Are you want to play tennis?",
+        "Do you want to play tennis?",
+        "Do you want play tennis?"
+       ],
+       "answer": 1,
+       "why": "want to ثم الفعل."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Lets we sing to.",
+        "Let's sing.",
+        "Let's singing."
+       ],
+       "answer": 1,
+       "why": "بعد Let's الفعل مجرد.",
+       "show": "Let's to sing."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, I am.",
+        "No, it isn't.",
+        "Good idea!"
+       ],
+       "answer": 2,
+       "why": "الرد على الاقتراح.",
+       "show": "Let's make a cake."
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أطلب في مطعم",
+    "أشتري",
+    "أدعو صديقاً"
+   ]
+  },
+  {
+   "id": "time",
+   "title": "التعبير عن الوقت",
+   "level": "A1",
+   "goal": "تقول الساعة واليوم والفصل.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "It is و at",
+     "lessons": [
+      "a1u6l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "It is eight o'clock.",
+        "It has eight o'clock.",
+        "Is eight o'clock."
+       ],
+       "answer": 0,
+       "why": "الوقت يبدأ بـ It is."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "on",
+        "at",
+        "in"
+       ],
+       "answer": 1,
+       "why": "مع الساعة at.",
+       "show": "The movie starts ___ six thirty."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "The lesson is on four o'clock.",
+        "The lesson is four at o'clock.",
+        "The lesson is at four o'clock."
+       ],
+       "answer": 2,
+       "why": "مع الساعة at.",
+       "show": "The lesson is in four o'clock."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: الساعة الآن العاشرة والنصف",
+       "answer": "It is ten thirty now",
+       "why": "معنى الجملة: الساعة الآن العاشرة والنصف"
+      }
+     ]
+    },
+    {
+     "title": "on · in · at",
+     "lessons": [
+      "a1u6l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "at",
+        "on",
+        "in"
+       ],
+       "answer": 1,
+       "why": "مع اليوم on.",
+       "show": "My test is ___ Sunday."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "at",
+        "in",
+        "on"
+       ],
+       "answer": 1,
+       "why": "مع الشهر in.",
+       "show": "We travel ___ July."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "answer": 2,
+       "why": "نقول at night.",
+       "show": "I sleep early ___ night."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "I drink milk in the morning.",
+        "I drink milk at the morning.",
+        "I drink milk on the morning."
+       ],
+       "answer": 0,
+       "why": "in the morning."
+      }
+     ]
+    },
+    {
+     "title": "الأمطار والثلج والفصول",
+     "lessons": [
+      "a1u8l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "rain",
+        "rains",
+        "raining"
+       ],
+       "answer": 1,
+       "why": "مع it نضيف s.",
+       "show": "It ___ a lot in winter."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "at",
+        "on",
+        "in"
+       ],
+       "answer": 2,
+       "why": "مع الفصول in.",
+       "show": "The flowers come out ___ spring."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "It snows in my city.",
+        "Snows in my city.",
+        "It is snow in my city."
+       ],
+       "answer": 0,
+       "why": "It ثم الفعل بـ s.",
+       "show": "It snow in my city."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: فصلي المفضل هو الخريف",
+       "answer": "My favorite season is fall",
+       "why": "معنى الجملة: فصلي المفضل هو الخريف"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول الساعة",
+    "أحدد يوماً أو شهراً",
+    "أتكلم عن الفصول"
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "It للكلام عن الطقس",
+   "level": "A1",
+   "goal": "تصف الجو.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "It is ثم الصفة",
+     "lessons": [
+      "a1u8l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Today is have cold.",
+        "Is very cold today.",
+        "It is very cold today."
+       ],
+       "answer": 2,
+       "why": "لا تُحذف It."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, it does.",
+        "It is cool and cloudy.",
+        "I am fine."
+       ],
+       "answer": 1,
+       "why": "السؤال عن الطقس.",
+       "show": "How is the weather in Abha?"
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "It windy.",
+        "The weather is windy.",
+        "The weather has wind is."
+       ],
+       "answer": 1,
+       "why": "نحتاج الصفة windy.",
+       "show": "The weather is wind."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: الجو ليس حاراً اليوم",
+       "answer": "It is not hot today",
+       "why": "معنى الجملة: الجو ليس حاراً اليوم"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أسأل عن الجو وأصفه"
+   ]
+  },
+  {
+   "id": "adj",
+   "title": "الصفة قبل الاسم",
+   "level": "A1",
+   "goal": "تصف الأشياء.",
+   "needs": [
+    "articles"
+   ],
+   "parts": [
+    {
+     "title": "ترتيب الصفة",
+     "lessons": [
+      "a1u7l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "She has red a car.",
+        "She has a car red.",
+        "She has a red car."
+       ],
+       "answer": 2,
+       "why": "الصفة قبل الاسم."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "They are houses old.",
+        "They are olds houses.",
+        "They are old houses."
+       ],
+       "answer": 2,
+       "why": "الصفة لا تُجمع."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "I wear white a hat.",
+        "I wear a white hat.",
+        "I wear a whites hat."
+       ],
+       "answer": 1,
+       "why": "a ثم الصفة ثم الاسم.",
+       "show": "I wear a hat white."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: عنده حقيبة سوداء كبيرة",
+       "answer": "He has a big black bag",
+       "why": "معنى الجملة: عنده حقيبة سوداء كبيرة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أصف الملابس والألوان"
+   ]
+  },
+  {
+   "id": "cont",
+   "title": "المضارع المستمر",
+   "level": "A1",
+   "goal": "تقول ما يحدث الآن.",
+   "needs": [
+    "be",
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "am / is / are + ing",
+     "lessons": [
+      "a1u7l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "are reading",
+        "reads now is",
+        "is reading"
+       ],
+       "answer": 2,
+       "why": "is ثم الفعل بـ ing.",
+       "show": "Huda ___ now."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "are playing",
+        "is playing",
+        "playing"
+       ],
+       "answer": 0,
+       "why": "الجمع: are.",
+       "show": "The children ___ in the garden."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He is siting on the chair.",
+        "He sitting on the chair.",
+        "He is sitting on the chair."
+       ],
+       "answer": 2,
+       "why": "sit تصير sitting.",
+       "show": "He is sit on the chair."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أنا أنتظر صديقي",
+       "answer": "I am waiting for my friend",
+       "why": "معنى الجملة: أنا أنتظر صديقي"
+      }
+     ]
+    },
+    {
+     "title": "السؤال والنفي",
+     "lessons": [
+      "a1u7l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "What is your dad doing?",
+        "What does your dad doing?",
+        "What your dad is doing?"
+       ],
+       "answer": 0,
+       "why": "is قبل الفاعل."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "No, I am not.",
+        "No, I don't.",
+        "No, I not."
+       ],
+       "answer": 0,
+       "why": "سؤال Are you يُجاب بـ am.",
+       "show": "Are you sleeping?"
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "not",
+        "doesn't",
+        "isn't"
+       ],
+       "answer": 2,
+       "why": "النفي: isn't.",
+       "show": "She ___ working today."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هل تلبس معطفك؟",
+       "answer": "Are you wearing your coat",
+       "why": "معنى الجملة: هل تلبس معطفك؟"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أصف ما أفعله الآن",
+    "أنفي وأسأل عما يحدث"
+   ]
+  },
+  {
+   "id": "can",
+   "title": "can والإتقان",
+   "level": "A1",
+   "goal": "تقول ما تستطيع وما تتقن.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "can و can't",
+     "lessons": [
+      "a1u8l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "ride",
+        "to ride",
+        "rides"
+       ],
+       "answer": 0,
+       "why": "بعد can الفعل مجرد.",
+       "show": "My brother can ___ a bike."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Can she cook?",
+        "Does she can cook?",
+        "Can she to cook?"
+       ],
+       "answer": 0,
+       "why": "نقدّم can للسؤال."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "No, I am not.",
+        "No, I don't.",
+        "No, I can't."
+       ],
+       "answer": 2,
+       "why": "سؤال Can يُجاب بـ can.",
+       "show": "Can you ride a horse?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هو لا يستطيع السباحة",
+       "answer": "He can't swim",
+       "why": "معنى الجملة: هو لا يستطيع السباحة"
+      }
+     ]
+    },
+    {
+     "title": "well و good at",
+     "lessons": [
+      "a1u11l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "well",
+        "goods",
+        "good"
+       ],
+       "answer": 0,
+       "why": "بعد الفعل well.",
+       "show": "Huda speaks English ___."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "answer": 2,
+       "why": "good at.",
+       "show": "I am good ___ football."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "cooking",
+        "cooks",
+        "cook"
+       ],
+       "answer": 0,
+       "why": "بعد at الفعل بـ ing.",
+       "show": "He is good at ___."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أنت ترسم جيداً",
+       "answer": "You draw well",
+       "why": "معنى الجملة: أنت ترسم جيداً"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول ما أستطيع وما لا أستطيع",
+    "أقول ما أتقنه"
+   ]
+  },
+  {
+   "id": "imperative",
+   "title": "فعل الأمر",
+   "level": "A1",
+   "goal": "تعطي التوجيهات.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "افعل ولا تفعل",
+     "lessons": [
+      "a1u10l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "You close window the to.",
+        "Closing the window.",
+        "Close the window."
+       ],
+       "answer": 2,
+       "why": "نبدأ بالفعل."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "Not",
+        "No",
+        "Don't"
+       ],
+       "answer": 2,
+       "why": "النهي: Don't ثم الفعل.",
+       "show": "___ run in the street."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Don't stopping here.",
+        "Not stop here.",
+        "Don't stop here."
+       ],
+       "answer": 2,
+       "why": "بعد Don't الفعل مجرد.",
+       "show": "Don't to stop here."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: انعطف يميناً عند المحطة",
+       "answer": "Turn right at the station",
+       "why": "معنى الجملة: انعطف يميناً عند المحطة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أدل شخصاً على الطريق"
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "وسائل المواصلات",
+   "level": "A1",
+   "goal": "تقول كيف تذهب.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "by و on foot",
+     "lessons": [
+      "a1u10l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "by",
+        "on",
+        "with"
+       ],
+       "answer": 0,
+       "why": "by ثم الوسيلة دون أداة.",
+       "show": "She goes to work ___ car."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "on",
+        "by",
+        "in"
+       ],
+       "answer": 0,
+       "why": "on foot.",
+       "show": "We go to the mosque ___ foot."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "He travels on plane by.",
+        "He travels by plane.",
+        "He travels by the plane."
+       ],
+       "answer": 1,
+       "why": "دون أداة بعد by.",
+       "show": "He travels by a plane."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أنا أذهب إلى المدرسة بالحافلة",
+       "answer": "I go to school by bus",
+       "why": "معنى الجملة: أنا أذهب إلى المدرسة بالحافلة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول وسيلتي في التنقل"
+   ]
+  },
+  {
+   "id": "liking",
+   "title": "like + ing",
+   "level": "A1",
+   "goal": "تتكلم عن هواياتك.",
+   "needs": [
+    "present"
+   ],
+   "parts": [
+    {
+     "title": "الفعل بعد like و love و enjoy",
+     "lessons": [
+      "a1u11l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "swims",
+        "swimming",
+        "swim"
+       ],
+       "answer": 1,
+       "why": "بعد love نضيف ing.",
+       "show": "We love ___ in the sea."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "reading",
+        "to reads",
+        "read"
+       ],
+       "answer": 0,
+       "why": "بعد enjoy نضيف ing.",
+       "show": "Do you enjoy ___?"
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "She likes painting.",
+        "She like painting.",
+        "She likes paints."
+       ],
+       "answer": 0,
+       "why": "like ثم الفعل بـ ing.",
+       "show": "She likes paint."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أبي يحب الطبخ",
+       "answer": "My father likes cooking",
+       "why": "معنى الجملة: أبي يحب الطبخ"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول ماذا أحب أن أفعل"
+   ]
+  },
+  {
+   "id": "pastbe",
+   "title": "was و were",
+   "level": "A1",
+   "goal": "تقول أين كنت وكيف كان الشيء.",
+   "needs": [
+    "be"
+   ],
+   "parts": [
+    {
+     "title": "was و were",
+     "lessons": [
+      "a1u12l1"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "am",
+        "were",
+        "was"
+       ],
+       "answer": 2,
+       "why": "مع I في الماضي was.",
+       "show": "I ___ at the library yesterday."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "was",
+        "are",
+        "were"
+       ],
+       "answer": 2,
+       "why": "مع we نقول were.",
+       "show": "We ___ very happy last week."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "She was sick.",
+        "She been sick.",
+        "She are sick yesterday."
+       ],
+       "answer": 0,
+       "why": "مع she نقول was.",
+       "show": "She were sick."
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: هو كان في العمل أمس",
+       "answer": "He was at work yesterday",
+       "why": "معنى الجملة: هو كان في العمل أمس"
+      }
+     ]
+    },
+    {
+     "title": "النفي والسؤال",
+     "lessons": [
+      "a1u12l2"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "wasn't",
+        "didn't",
+        "weren't"
+       ],
+       "answer": 2,
+       "why": "مع they نقول weren't.",
+       "show": "They ___ at the party."
+      },
+      {
+       "type": "choice",
+       "prompt": "أي جملة صحيحة؟",
+       "options": [
+        "Was your father at home?",
+        "Your father was at home?",
+        "Did your father at home?"
+       ],
+       "answer": 0,
+       "why": "نقدّم was للسؤال."
+      },
+      {
+       "type": "choice",
+       "prompt": "اختر الرد المناسب",
+       "options": [
+        "Yes, I was.",
+        "Yes, I were.",
+        "Yes, I did."
+       ],
+       "answer": 0,
+       "why": "مع I في الجواب was.",
+       "show": "Were you tired?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: الجو لم يكن بارداً",
+       "answer": "It was not cold",
+       "why": "معنى الجملة: الجو لم يكن بارداً"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أتكلم عن مكاني وحالي أمس",
+    "أنفي وأسأل في الماضي"
+   ]
+  },
+  {
+   "id": "past",
+   "title": "مدخل إلى الماضي البسيط",
+   "level": "A1",
+   "goal": "تقول ماذا فعلت.",
+   "needs": [
+    "pastbe"
+   ],
+   "parts": [
+    {
+     "title": "الأفعال المنتظمة وغير المنتظمة",
+     "lessons": [
+      "a1u12l3"
+     ],
+     "questions": [
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "visit",
+        "visiting",
+        "visited"
+       ],
+       "answer": 2,
+       "why": "فعل منتظم: ed.",
+       "show": "Yesterday I ___ my grandmother."
+      },
+      {
+       "type": "choice",
+       "prompt": "أكمل الجملة",
+       "options": [
+        "went",
+        "go",
+        "goed"
+       ],
+       "answer": 0,
+       "why": "ماضي go هو went.",
+       "show": "She ___ to Riyadh last week."
+      },
+      {
+       "type": "choice",
+       "prompt": "صحّح الخطأ",
+       "options": [
+        "Did you eat lunch?",
+        "Do you ate lunch?",
+        "Did you eating lunch?"
+       ],
+       "answer": 0,
+       "why": "بعد Did الفعل الأصلي.",
+       "show": "Did you ate lunch?"
+      },
+      {
+       "type": "order",
+       "prompt": "رتّب: أنا شاهدت المباراة",
+       "answer": "I watched the game",
+       "why": "معنى الجملة: أنا شاهدت المباراة"
+      }
+     ]
+    }
+   ],
+   "canDo": [
+    "أقول ماذا فعلت أمس"
+   ]
+  }
+ ]
 }

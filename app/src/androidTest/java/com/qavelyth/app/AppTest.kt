@@ -152,7 +152,7 @@ class AppTest {
         }
         val store = ProgressStore(context, "migration_test.db")
         assertTrue(store.get("a1u1l1") == Progress(3, true, 90))
-        assertTrue(store.mistakes().isEmpty() && store.cards().isEmpty())
+        assertTrue(store.mistakes().isEmpty() && store.cards().isEmpty() && store.partScores().isEmpty())
         store.close()
         context.deleteDatabase("migration_test.db")
     }
@@ -190,6 +190,40 @@ class AppTest {
         assertTrue(card.due == today() + 1 && card.reps == 1)
     }
 
+    @Test fun aRuleIsCompleteOnlyAfterItsAssessment() {
+        clearProgress()
+        app.onNodeWithTag("grammar").performScrollTo().performClick()
+        shot("10_rules")
+        app.onNodeWithTag("topic_be").performClick()
+        app.onNodeWithTag("assess").assertIsNotEnabled()
+        app.onNodeWithTag("open_a1u1l2").assertDoesNotExist()
+        shot("10_rule_new")
+        back()
+        back()
+        completeLessons(100)
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("grammar").performScrollTo().performClick()
+        app.onNodeWithTag("topic_age").performScrollTo().performClick()
+        app.onNodeWithTag("assess").performClick()
+        val topic = loadA1(context).topics.first { it.id == "age" }
+        topic.parts.single().questions.forEachIndexed { i, q ->
+            if (q.getString("type") == "choice") {
+                app.onNodeWithText(q.getJSONArray("options").getString(q.getInt("answer"))).performScrollTo().performClick()
+            } else {
+                q.getString("answer").split(" ").forEach { app.onNodeWithText(it).performScrollTo().performClick() }
+            }
+            if (i == 0) shot("10_rule_question")
+            app.onNodeWithTag("test_next").performClick()
+        }
+        shot("10_rule_result")
+        val store = ProgressStore(context)
+        assertTrue(store.partScores()[topic.key(0)] == 100)
+        // A later, weaker attempt takes nothing back.
+        store.savePartScore(topic.key(0), 25)
+        assertTrue(store.partScores()[topic.key(0)] == 100)
+        store.close()
+    }
+
     @Test fun everyUnitHasItsLessons() {
         val level = loadA1(context)
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
@@ -213,7 +247,7 @@ class AppTest {
             shot("night_3_grammar")
             back()
             back()
-            completeLessons(4)
+            completeLessons(5)
             app.onNodeWithTag("unit_1").performClick()
             app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_4_story")
@@ -262,6 +296,7 @@ class AppTest {
         store.writableDatabase.delete("lesson_progress", null, null)
         store.writableDatabase.delete("mistakes", null, null)
         store.writableDatabase.delete("cards", null, null)
+        store.writableDatabase.delete("grammar_parts", null, null)
         store.close()
     }
 

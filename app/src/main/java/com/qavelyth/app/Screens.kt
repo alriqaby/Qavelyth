@@ -67,6 +67,8 @@ fun HomeScreen(
     settings: () -> Unit,
     mistakes: () -> Unit,
     review: () -> Unit,
+    grammar: () -> Unit,
+    topics: List<Topic>,
     openA1: () -> Unit,
 ) = Page {
     val context = LocalContext.current
@@ -133,6 +135,22 @@ fun HomeScreen(
         Text("أخطائي", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
         Text(
             if (wrong == 0) "لا توجد أخطاء للمراجعة" else "أسئلة تحتاج مراجعة: $wrong",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+
+    val rules = remember {
+        val scores = course.partScores()
+        topics.count { topic ->
+            val best = topic.parts.indices.map { scores[topic.key(it)] }
+            Topics.status(topic, completed, best, false) >= TopicStatus.COMPLETE
+        }
+    }
+    Panel(Modifier.testTag("grammar"), onClick = grammar) {
+        Text("القواعد", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text(
+            "خريطة كل قاعدة واختبارها · أكملت $rules من ${topics.size}",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

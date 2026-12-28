@@ -1,0 +1,257 @@
+# A grammar topic: T id|title|goal|needs (ids)   can: things the learner can do after it
+# P part title|lesson ids   then four assessment questions that appear nowhere else.
+# c/x/r: shown|right|wrong|wrong|reason   (x shows a wrong sentence to fix)   s: right|wrong|wrong|reason   o: meaning|english
+T be|فعل be في الحاضر (am · is · are)|تعرّف بنفسك وبغيرك، وتنفي، وتسأل وتجيب.|
+can أعرّف بنفسي وبالآخرين; أنفي المعلومة; أسأل بنعم أو لا وأجيب باختصار
+P am و are مع I و you|a1u1l1
+c I ___ very happy to see you.|am|is|are|مع I نستخدم am.
+c You ___ my new classmate.|are|am|is|مع you نستخدم are.
+s I am Maha.|I is Maha.|I are Maha.|مع I لا يأتي إلا am.
+x I Ahmed.|I am Ahmed.|I are Ahmed.|I is Ahmed.|لا تصح الجملة دون فعل be.
+P is مع he و she و it|a1u1l2
+c Huda ___ a kind friend.|is|am|are|Huda تعادل she، ومعها is.
+c Riyadh is big. ___ is my city.|It|He|She|المدينة نتكلم عنها بـ it.
+x He are from Makkah.|He is from Makkah.|He am from Makkah.|He from Makkah.|مع he نقول is.
+o هي من المدينة المنورة|She is from Madinah
+P are مع we و you و they|a1u1l6
+c My friends ___ at school.|are|is|am|friends جمع = they.
+c Khalid and I ___ from Taif.|are|am|is|Khalid and I تعني we.
+s They are teachers.|They is teachers.|They am teachers.|مع they نقول are.
+x We am ready.|We are ready.|We is ready.|We be ready.|مع we نقول are.
+P النفي: am not · isn't · aren't|a1u1l3
+c I ___ a doctor. I am a nurse.|am not|isn't|aren't|نفي I هو am not.
+c Huda ___ at home. She is at work.|isn't|aren't|am not|مع الاسم المفرد isn't.
+c They ___ from here.|aren't|isn't|am not|مع they نقول aren't.
+x She not is a student.|She is not a student.|She not a student.|She are not a student.|not تأتي بعد الفعل.
+P السؤال والإجابة القصيرة|a1u1l3
+s Are you from Dammam?|You are from Dammam?|Do you from Dammam?|في السؤال نقدّم are على الضمير.
+r Is Huda a teacher?|Yes, she is.|Yes, she are.|Yes, I am.|نجيب بالضمير والفعل نفسه.
+r Are they your brothers?|No, they aren't.|No, they isn't.|No, we am not.|مع they نقول aren't.
+o هل أنتم مستعدون؟|Are you ready
+
+T poss|الملكية: my و your و 's|تقول لمن الشيء أو الشخص.|be
+can أقول اسمي واسم غيري; أصف صلة القرابة
+P my · your · his · her|a1u1l4
+c This is Huda. ___ bag is new.|Her|His|Your|مالكة مؤنثة: her.
+c I have a pen. ___ pen is blue.|My|Me|I|قبل الاسم نقول my.
+c Ali is here. ___ car is outside.|His|Her|He|مالك مذكر: his.
+s Your name is nice.|You name is nice.|Name your is nice.|your قبل الاسم.
+P الملكية بـ 's|a1u2l2
+s This is Ahmed's book.|This is book Ahmed.|This is the Ahmed book's.|المالك أولاً مع ‎'s.
+c Huda is ___ mother.|Maha's|Maha|of Maha|‎'s‎ تدل على الملكية.
+x The car of my father.|My father's car.|My car's father.|Father my car.|الطبيعي: المالك ثم ‎'s‎ ثم الشيء.
+o هذه غرفة أخي|This is my brother's room
+
+T have|have و has|تتكلم عما عندك وعما عند غيرك.|be
+can أقول ماذا عندي; أقول ماذا عند شخص آخر
+P متى have ومتى has|a1u2l1
+c Huda ___ a new phone.|has|have|is|مع الاسم المفرد has.
+c We ___ two cars.|have|has|are|مع we نقول have.
+x He have three sisters.|He has three sisters.|He is have three sisters.|He haves three sisters.|مع he نقول has.
+o عندي عائلة صغيرة|I have a small family
+
+T age|السؤال عن العمر|تسأل عن العمر وتقوله.|be
+can أسأل: كم عمرك؟; أقول عمري
+P How old|a1u2l3
+s How old is your uncle?|How old has your uncle?|How many years your uncle?|العمر بفعل be.
+c I ___ fifteen years old.|am|have|has|نقول I am لا I have.
+x She has six years.|She is six years old.|She have six years.|She is six years.|العمر بـ is ثم years old.
+o كم عمر جدك؟|How old is your grandfather
+
+T there|there is و there are|تقول ما يوجد في المكان.|be
+can أصف غرفة أو بيتاً
+P المفرد والجمع|a1u3l1
+c ___ a sofa in this room.|There is|There are|It have|مع المفرد There is.
+c ___ three chairs here.|There are|There is|They is|مع الجمع There are.
+x There is many doors.|There are many doors.|There have many doors.|It is many doors.|many تدل على الجمع.
+o يوجد مفتاح في الصندوق|There is a key in the box
+
+T place|حروف المكان|تحدد مكان الأشياء والأماكن.|there
+can أقول أين الشيء; أصف موقع مكان في المدينة
+P in · on · under · behind|a1u3l2
+c The milk is ___ the glass.|in|under|behind|داخل الكأس: in.
+c The lamp is ___ the table, not under it.|on|in|behind|فوق السطح: on.
+s Where are my shoes?|Where is my shoes?|Where my shoes are?|مع الجمع are.
+o القلم تحت الكرسي|The pen is under the chair
+P next to · between · across from|a1u10l1
+c The school is ___ to the mosque.|next|between|across|next to تعني «بجانب».
+c My house is ___ the park and the school.|between|next to|across|between شيئين.
+x The shop is across the bank from.|The shop is across from the bank.|The shop across is from the bank.|The shop is from across bank.|العبارة across from.
+o المقهى بجانب المكتبة|The cafe is next to the library
+
+T demo|this و that و these و those|تشير إلى القريب والبعيد.|be
+can أشير إلى شيء أو أشياء
+P القرب والعدد|a1u3l3
+c ___ is my phone, here in my hand.|This|Those|These|قريب ومفرد: this.
+c ___ are my shoes over there.|Those|This|That|بعيد وجمع: those.
+x These is a nice house.|This is a nice house.|Those is a nice house.|This are a nice house.|المفرد القريب this is.
+o تلك سيارتنا|That is our car
+
+T present|المضارع البسيط|تتكلم عن عاداتك وما تحب.|have
+can أصف يومي; أصف يوم شخص آخر; أسأل وأنفي بـ do و does; أقول كم مرة أفعل شيئاً
+P مع I و you و we و they|a1u4l1
+c I ___ tea every morning.|drink|drinks|am drink|مع I الفعل كما هو.
+c They ___ up at seven.|wake|wakes|are wake|مع they دون s.
+x We are eat at home.|We eat at home.|We eats at home.|We eating at home.|لا نضع are قبل فعل آخر هنا.
+o نحن نفطر مبكراً|We eat breakfast early
+P مع he و she: إضافة s|a1u4l2
+c My sister ___ to school by bus.|goes|go|gos|go تصير goes.
+c Ali ___ English at night.|studies|study|studys|study تصير studies.
+x He work in a shop.|He works in a shop.|He is work in a shop.|He workes in a shop.|مع he نضيف s.
+o أمي تطبخ الغداء|My mother cooks lunch
+P النفي والسؤال بـ do و does|a1u4l3
+c My uncle ___ like coffee.|doesn't|don't|isn't|مع he نقول doesn't.
+s Do you work on Friday?|Are you work on Friday?|Does you work on Friday?|مع you نقول Do.
+x Does she reads books?|Does she read books?|Do she reads books?|Is she read books?|بعد does الفعل دون s.
+o أنا لا أشاهد التلفاز|I don't watch TV
+P like و don't like|a1u5l2
+c I ___ like milk.|don't|doesn't|am not|مع I نقول don't.
+c She ___ apples.|likes|like|is like|مع she نقول likes.
+r Do your parents like fish?|Yes, they do.|Yes, they are.|Yes, they does.|سؤال Do يُجاب بـ do.
+o أخي يحب البرتقال|My brother likes oranges
+P ظروف التكرار|a1u6l3
+s She is never late.|She never is late.|She is late never.|بعد be يأتي الظرف.
+s I often walk to work.|I walk often to work.|Often I to work walk.|قبل الفعل العادي.
+x He goes always by car.|He always goes by car.|He goes by car always to.|Always goes he by car.|الظرف قبل الفعل.
+o نحن أحياناً نطبخ معاً|We sometimes cook together
+
+T articles|الأدوات والكميات|تذكر الأشياء وعددها وسعرها.|there
+can أستخدم a و an و some; أسأل عن السعر; أسأل عن الكمية
+P a · an · some|a1u5l1
+c She has ___ egg for breakfast.|an|a|some|قبل صوت متحرك an.
+c I want ___ water.|some|a|an|الماء لا يُعدّ.
+c He eats ___ banana a day.|a|an|some|قبل صوت ساكن a.
+x I would like a rice.|I would like some rice.|I would like an rice.|I would like rices.|الأرز لا يُعدّ.
+P السؤال عن السعر|a1u9l1
+s How much is this hat?|How many is this hat?|How much are this hat?|السعر: How much والمفرد is.
+c How much ___ these pants?|are|is|am|مع الجمع are.
+r How much is the bread?|It is two dollars.|There are two.|Yes, it is.|السؤال عن السعر.
+o كم سعر هذه التذكرة؟|How much is this ticket
+P how many · how much · any|a1u9l2
+c How ___ eggs do we need?|many|much|any|eggs معدود.
+c How ___ milk is in the bottle?|much|many|any|الحليب لا يُعدّ.
+c We don't have ___ bread.|any|some|a|في النفي any.
+x How much brothers do you have?|How many brothers do you have?|How much brother do you have?|How any brothers do you have?|brothers معدود.
+
+T polite|الطلب والعرض والدعوة|تطلب بأدب وتعرض وتدعو غيرك.|present
+can أطلب في مطعم; أشتري; أدعو صديقاً
+P I would like · Would you like|a1u5l3
+s I would like a glass of milk.|I would like drink a glass of milk.|I like would a glass of milk.|would like ثم الشيء.
+r Would you like some salad?|Yes, please.|Yes, I do would.|I am liking.|قبول العرض: Yes, please.
+x Would you likes some juice?|Would you like some juice?|Do you would like juice?|Would you liking juice?|بعد would الفعل مجرد.
+o أود شطيرة من فضلك|I would like a sandwich please
+P Can I · I'll take|a1u9l3
+s Can I see that bag?|Can I to see that bag?|I can see that bag to?|بعد can دون to.
+c I like this one. I'll ___ it.|take|took|to take|I'll take it.
+x Can I paying here?|Can I pay here?|Can I to pay here?|Can I pays here?|بعد can الفعل مجرد.
+o سآخذ القميص الأزرق|I will take the blue shirt
+P Let's · Do you want to|a1u11l2
+c ___ go to the park!|Let's|Let|We|Let's للاقتراح.
+s Do you want to play tennis?|Do you want play tennis?|Are you want to play tennis?|want to ثم الفعل.
+x Let's to sing.|Let's sing.|Let's singing.|Lets we sing to.|بعد Let's الفعل مجرد.
+r Let's make a cake.|Good idea!|Yes, I am.|No, it isn't.|الرد على الاقتراح.
+
+T time|التعبير عن الوقت|تقول الساعة واليوم والفصل.|be
+can أقول الساعة; أحدد يوماً أو شهراً; أتكلم عن الفصول
+P It is و at|a1u6l1
+s It is eight o'clock.|It has eight o'clock.|Is eight o'clock.|الوقت يبدأ بـ It is.
+c The movie starts ___ six thirty.|at|on|in|مع الساعة at.
+x The lesson is in four o'clock.|The lesson is at four o'clock.|The lesson is on four o'clock.|The lesson is four at o'clock.|مع الساعة at.
+o الساعة الآن العاشرة والنصف|It is ten thirty now
+P on · in · at|a1u6l2
+c My test is ___ Sunday.|on|in|at|مع اليوم on.
+c We travel ___ July.|in|on|at|مع الشهر in.
+c I sleep early ___ night.|at|in|on|نقول at night.
+s I drink milk in the morning.|I drink milk on the morning.|I drink milk at the morning.|in the morning.
+P الأمطار والثلج والفصول|a1u8l3
+c It ___ a lot in winter.|rains|rain|raining|مع it نضيف s.
+c The flowers come out ___ spring.|in|on|at|مع الفصول in.
+x It snow in my city.|It snows in my city.|It is snow in my city.|Snows in my city.|It ثم الفعل بـ s.
+o فصلي المفضل هو الخريف|My favorite season is fall
+
+T weather|It للكلام عن الطقس|تصف الجو.|be
+can أسأل عن الجو وأصفه
+P It is ثم الصفة|a1u8l1
+s It is very cold today.|Today is have cold.|Is very cold today.|لا تُحذف It.
+r How is the weather in Abha?|It is cool and cloudy.|I am fine.|Yes, it does.|السؤال عن الطقس.
+x The weather is wind.|The weather is windy.|The weather has wind is.|It windy.|نحتاج الصفة windy.
+o الجو ليس حاراً اليوم|It is not hot today
+
+T adj|الصفة قبل الاسم|تصف الأشياء.|articles
+can أصف الملابس والألوان
+P ترتيب الصفة|a1u7l1
+s She has a red car.|She has a car red.|She has red a car.|الصفة قبل الاسم.
+s They are old houses.|They are olds houses.|They are houses old.|الصفة لا تُجمع.
+x I wear a hat white.|I wear a white hat.|I wear white a hat.|I wear a whites hat.|a ثم الصفة ثم الاسم.
+o عنده حقيبة سوداء كبيرة|He has a big black bag
+
+T cont|المضارع المستمر|تقول ما يحدث الآن.|be present
+can أصف ما أفعله الآن; أنفي وأسأل عما يحدث
+P am / is / are + ing|a1u7l2
+c Huda ___ now.|is reading|reads now is|are reading|is ثم الفعل بـ ing.
+c The children ___ in the garden.|are playing|is playing|playing|الجمع: are.
+x He is sit on the chair.|He is sitting on the chair.|He sitting on the chair.|He is siting on the chair.|sit تصير sitting.
+o أنا أنتظر صديقي|I am waiting for my friend
+P السؤال والنفي|a1u7l3
+s What is your dad doing?|What your dad is doing?|What does your dad doing?|is قبل الفاعل.
+r Are you sleeping?|No, I am not.|No, I don't.|No, I not.|سؤال Are you يُجاب بـ am.
+c She ___ working today.|isn't|doesn't|not|النفي: isn't.
+o هل تلبس معطفك؟|Are you wearing your coat
+
+T can|can والإتقان|تقول ما تستطيع وما تتقن.|present
+can أقول ما أستطيع وما لا أستطيع; أقول ما أتقنه
+P can و can't|a1u8l2
+c My brother can ___ a bike.|ride|rides|to ride|بعد can الفعل مجرد.
+s Can she cook?|Does she can cook?|Can she to cook?|نقدّم can للسؤال.
+r Can you ride a horse?|No, I can't.|No, I don't.|No, I am not.|سؤال Can يُجاب بـ can.
+o هو لا يستطيع السباحة|He can't swim
+P well و good at|a1u11l3
+c Huda speaks English ___.|well|good|goods|بعد الفعل well.
+c I am good ___ football.|at|in|on|good at.
+c He is good at ___.|cooking|cook|cooks|بعد at الفعل بـ ing.
+o أنت ترسم جيداً|You draw well
+
+T imperative|فعل الأمر|تعطي التوجيهات.|present
+can أدل شخصاً على الطريق
+P افعل ولا تفعل|a1u10l2
+s Close the window.|You close window the to.|Closing the window.|نبدأ بالفعل.
+c ___ run in the street.|Don't|Not|No|النهي: Don't ثم الفعل.
+x Don't to stop here.|Don't stop here.|Not stop here.|Don't stopping here.|بعد Don't الفعل مجرد.
+o انعطف يميناً عند المحطة|Turn right at the station
+
+T transport|وسائل المواصلات|تقول كيف تذهب.|present
+can أقول وسيلتي في التنقل
+P by و on foot|a1u10l3
+c She goes to work ___ car.|by|on|with|by ثم الوسيلة دون أداة.
+c We go to the mosque ___ foot.|on|by|in|on foot.
+x He travels by a plane.|He travels by plane.|He travels on plane by.|He travels by the plane.|دون أداة بعد by.
+o أنا أذهب إلى المدرسة بالحافلة|I go to school by bus
+
+T liking|like + ing|تتكلم عن هواياتك.|present
+can أقول ماذا أحب أن أفعل
+P الفعل بعد like و love و enjoy|a1u11l1
+c We love ___ in the sea.|swimming|swim|swims|بعد love نضيف ing.
+c Do you enjoy ___?|reading|read|to reads|بعد enjoy نضيف ing.
+x She likes paint.|She likes painting.|She likes paints.|She like painting.|like ثم الفعل بـ ing.
+o أبي يحب الطبخ|My father likes cooking
+
+T pastbe|was و were|تقول أين كنت وكيف كان الشيء.|be
+can أتكلم عن مكاني وحالي أمس; أنفي وأسأل في الماضي
+P was و were|a1u12l1
+c I ___ at the library yesterday.|was|were|am|مع I في الماضي was.
+c We ___ very happy last week.|were|was|are|مع we نقول were.
+x She were sick.|She was sick.|She are sick yesterday.|She been sick.|مع she نقول was.
+o هو كان في العمل أمس|He was at work yesterday
+P النفي والسؤال|a1u12l2
+c They ___ at the party.|weren't|wasn't|didn't|مع they نقول weren't.
+s Was your father at home?|Did your father at home?|Your father was at home?|نقدّم was للسؤال.
+r Were you tired?|Yes, I was.|Yes, I were.|Yes, I did.|مع I في الجواب was.
+o الجو لم يكن بارداً|It was not cold
+
+T past|مدخل إلى الماضي البسيط|تقول ماذا فعلت.|pastbe
+can أقول ماذا فعلت أمس
+P الأفعال المنتظمة وغير المنتظمة|a1u12l3
+c Yesterday I ___ my grandmother.|visited|visit|visiting|فعل منتظم: ed.
+c She ___ to Riyadh last week.|went|goed|go|ماضي go هو went.
+x Did you ate lunch?|Did you eat lunch?|Do you ate lunch?|Did you eating lunch?|بعد Did الفعل الأصلي.
+o أنا شاهدت المباراة|I watched the game

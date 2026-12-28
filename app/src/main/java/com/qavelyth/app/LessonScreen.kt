@@ -52,7 +52,7 @@ private fun Steps(current: Int, total: Int) {
 }
 
 @Composable
-fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, showTranslation: Boolean, finish: () -> Unit) {
+fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: AudioPlayer, showTranslation: Boolean, finish: () -> Unit) {
     var progress by remember { mutableStateOf(course.get(lesson.id)) }
     // Steps already passed stay free to move through; only new ones have to be earned.
     var furthest by rememberSaveable { mutableStateOf(progress.step) }
@@ -152,7 +152,25 @@ fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, showTransla
                     step.optJSONArray(field)?.map { it }?.forEach { SentenceCard(it, translate, audio, mark) }
                 }
             }
-            if (type == "grammar") GrammarRule(step, translate, cards) else cards()
+            if (type == "grammar") {
+                // Says which rule this is a piece of, so one part is never taken for the whole.
+                topics.forEach { topic ->
+                    val here = topic.parts.indices.filter { lesson.id in topic.parts[it].lessons }
+                    if (here.isNotEmpty()) {
+                        Panel(Modifier.testTag("rule_banner")) {
+                            Text("قاعدة: ${topic.title}", fontWeight = FontWeight.Bold)
+                            val which = here.joinToString(" و") { "${it + 1}" }
+                            Text(
+                                "هذا الدرس: ${if (here.size > 1) "الأجزاء" else "الجزء"} $which من ${topic.parts.size} · " +
+                                    here.joinToString("، ") { topic.parts[it].title },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                    }
+                }
+                GrammarRule(step, translate, cards)
+            } else cards()
             step.optJSONArray("lines")?.map { it }?.let { lines ->
                 lines.forEach {
                     val second = it.getString("speaker") != lines.first().getString("speaker")

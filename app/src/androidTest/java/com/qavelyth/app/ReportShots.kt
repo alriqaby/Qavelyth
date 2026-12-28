@@ -66,12 +66,12 @@ class ReportShots {
             }
         }
         fun completeLessons(ids: List<String>) = ids.forEach { save(it, Progress(completed = true, bestScore = 80)) }
-        completeLessons(unit1.take(4).map { it.id })
+        completeLessons(unit1.dropLast(1).map { it.id })
         section("story") {
             save("a1u1l5", Progress())
             openLesson(1, "a1u1l5")
             shot("story")
-            val word = unit1[4].steps[0].getJSONArray("sentences").getJSONObject(0).getString("en").split(" ")[0]
+            val word = unit1.last().steps[0].getJSONArray("sentences").getJSONObject(0).getString("en").split(" ")[0]
             app.onAllNodes(hasText(word) and hasClickAction())[0].performClick()
             shot("story_word")
             home()
