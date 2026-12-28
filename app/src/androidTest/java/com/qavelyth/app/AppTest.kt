@@ -18,6 +18,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import java.io.File
@@ -26,6 +27,12 @@ class AppTest {
     @get:Rule val app = createAndroidComposeRule<MainActivity>()
 
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
+
+    // A slow emulator launcher puts a "not responding" box over the app and into the pictures.
+    @Before fun hideSystemDialogs() {
+        shell("settings put global hide_error_dialogs 1")
+        shell("am force-stop com.google.android.apps.nexuslauncher")
+    }
 
     private fun audioIds(node: Any?, into: MutableSet<String>) {
         when (node) {

@@ -29,14 +29,14 @@ r Is Huda a teacher?|Yes, she is.|Yes, she are.|Yes, I am.|نجيب بالضمي
 r Are they your brothers?|No, they aren't.|No, they isn't.|No, we am not.|مع they نقول aren't.
 o هل أنتم مستعدون؟|Are you ready
 
-T poss|الملكية: my و your و 's|تقول لمن الشيء أو الشخص.|be
+T poss|الملكية: my و your و ‎'s|تقول لمن الشيء أو الشخص.|be
 can أقول اسمي واسم غيري; أصف صلة القرابة
 P my · your · his · her|a1u1l4
 c This is Huda. ___ bag is new.|Her|His|Your|مالكة مؤنثة: her.
 c I have a pen. ___ pen is blue.|My|Me|I|قبل الاسم نقول my.
 c Ali is here. ___ car is outside.|His|Her|He|مالك مذكر: his.
 s Your name is nice.|You name is nice.|Name your is nice.|your قبل الاسم.
-P الملكية بـ 's|a1u2l2
+P الملكية بـ ‎'s|a1u2l2
 s This is Ahmed's book.|This is book Ahmed.|This is the Ahmed book's.|المالك أولاً مع ‎'s.
 c Huda is ___ mother.|Maha's|Maha|of Maha|‎'s‎ تدل على الملكية.
 x The car of my father.|My father's car.|My car's father.|Father my car.|الطبيعي: المالك ثم ‎'s‎ ثم الشيء.

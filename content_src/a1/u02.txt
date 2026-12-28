@@ -12,6 +12,7 @@ w small|صغير|صفة|Her room is small.|غرفتها صغيرة.
 g have و has|للتعبير عن الملكية نقول have أو has، ومعناها «عندي».
 e متى نستخدم has؟|مع he و she و it ومع الاسم المفرد. ومع البقية نستخدم have.
 e ترتيب الجملة|صاحب الشيء أولاً، ثم have أو has، ثم الشيء. لا نقول «عند» قبل الاسم.
+e النفي والسؤال|للنفي نقول don't have، ومع he و she نقول doesn't have. وللسؤال: Do you have a car? والجواب: Yes, I do أو No, I don't. بعد do و does و don't و doesn't تبقى الكلمة have ولا تصير has.
 r I|have|I have a brother.|عندي أخ.
 r she|has|She has a sister.|عندها أخت.
 r they|have|They have a son.|عندهم ابن.

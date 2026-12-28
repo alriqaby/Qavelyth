@@ -42,6 +42,7 @@ w outside|في الخارج|ظرف|It is cold outside.|الجو بارد في ا
 g can و can't|للقدرة والإمكان، ولا يتغير مع أي ضمير.
 e الفعل بعده|يأتي كما هو: دون s ودون to.
 e السؤال|نقدّم Can: Can you swim?
+e الإجابة القصيرة|نجيب بـ can نفسها: Yes, I can. أو No, she can't.
 r I|can|I can swim.|أستطيع السباحة.
 r she|can't|She can't drive.|لا تستطيع القيادة.
 x He cans swim.|He can swim.|can لا تأخذ s.

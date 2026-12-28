@@ -73,6 +73,7 @@ w too|أكثر من اللازم|ظرف|It is too big.|إنه كبير زياد�
 g السؤال والنفي في المستمر|نقدّم am أو is أو are للسؤال، ونضع not بعدها للنفي.
 e السؤال|Are you working? وللسؤال عن الفعل: What are you doing?
 e النفي|I am not sleeping.
+e الإجابة القصيرة|نجيب بفعل be: Yes, I am. أو No, he isn't.
 r Are|you|Are you waiting?|هل تنتظر؟
 r is|not|He is not sleeping.|هو ليس نائماً.
 x What you are doing?|What are you doing?|الفعل قبل الضمير.

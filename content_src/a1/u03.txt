@@ -12,6 +12,9 @@ w clean|نظيف|صفة|Her room is clean.|غرفتها نظيفة.
 g there is و there are|لنقول «يوجد» نستخدم there is للمفرد و there are للجمع.
 e المفرد|مع شيء واحد: There is ثم a ثم الاسم.
 e الجمع|مع أكثر من شيء: There are ثم العدد أو some ثم الاسم مع s.
+e النفي|There isn't a bed here. وللجمع: There aren't any chairs.
+e السؤال والجواب|نقدّم الفعل: Is there a bank? والجواب: Yes, there is. وللجمع: Are there any shops? والجواب: No, there aren't.
+e جمع الأسماء|أغلب الأسماء نضيف لها s مثل door و doors. وبعضها es مثل box و boxes. وقليل منها يتغير مثل man و men و child و children.
 r there|is|There is a window.|توجد نافذة.
 r there|are|There are two doors.|يوجد بابان.
 x There is two rooms.|There are two rooms.|الجمع يأخذ are.
@@ -42,6 +45,7 @@ w behind|خلف|حرف جر|The box is behind the door.|الصندوق خلف ا
 g in · on · under · behind|هذه كلمات تحدد مكان الشيء.
 e in و on|in تعني «داخل»، و on تعني «فوق» سطح يلامسه.
 e السؤال|نقول Where is للمفرد و Where are للجمع.
+e in front of و behind|in front of معناها «أمام»، وعكسها behind أي «خلف»: The car is in front of the house.
 r key|in|The key is in the box.|المفتاح في الصندوق.
 r key|on|The key is on the table.|المفتاح على الطاولة.
 r key|under|The key is under the chair.|المفتاح تحت الكرسي.

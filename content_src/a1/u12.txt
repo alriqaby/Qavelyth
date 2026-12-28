@@ -43,6 +43,7 @@ w there|هناك|ظرف|Were you there?|هل كنت هناك؟
 g wasn't · weren't · Was?|النفي بإضافة not، والسؤال بتقديم الفعل.
 e النفي|was not تختصر wasn't، و were not تختصر weren't.
 e السؤال|Was he there? و Were you there?
+e الإجابة القصيرة|نجيب بالفعل نفسه: Yes, I was. أو No, they weren't.
 r he|wasn't|He wasn't there.|لم يكن هناك.
 r they|weren't|They weren't busy.|لم يكونوا مشغولين.
 x He didn't was there.|He wasn't there.|لا نستخدم did مع be.
@@ -74,6 +75,7 @@ g مدخل إلى الماضي البسيط|للأفعال العادية نضي
 e منتظمة|play تصير played، و visit تصير visited.
 e غير منتظمة|go تصير went، و see تصير saw، و eat تصير ate.
 e السؤال|Did ثم الفاعل ثم الفعل بصيغته الأصلية.
+e النفي|نقول didn't ثم الفعل بصيغته الأصلية: I didn't go. ولا نقول I didn't went.
 r go|went|I went home.|ذهبت إلى البيت.
 r play|played|We played football.|لعبنا كرة القدم.
 r Did|go|Did you go?|هل ذهبت؟

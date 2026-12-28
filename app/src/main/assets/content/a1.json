@@ -1468,6 +1468,14 @@
         {
          "title": "لتقديم شخص",
          "text": "استخدم This is ثم اسمه أو صلته بك."
+        },
+        {
+         "title": "our و their و its",
+         "text": "مع we نقول our، ومع they نقول their، ومع it نقول its. انتبه: its للملكية، أما it's فمعناها it is."
+        },
+        {
+         "title": "السؤال بـ What و Who",
+         "text": "What معناها «ما»: What is your name? و Who معناها «من»: Who is this?"
         }
        ],
        "rulesTitle": "لكل ضمير ملكية",
@@ -1496,6 +1504,18 @@
          "verb": "her",
          "example": "Her name is Lina.",
          "ar": "اسمها لينا."
+        },
+        {
+         "subject": "we",
+         "verb": "our",
+         "example": "Our class is big.",
+         "ar": "صفنا كبير."
+        },
+        {
+         "subject": "they",
+         "verb": "their",
+         "example": "Their house is new.",
+         "ar": "بيتهم جديد."
         }
        ],
        "mistakes": [
@@ -2117,6 +2137,10 @@
         {
          "title": "ترتيب الجملة",
          "text": "صاحب الشيء أولاً، ثم have أو has، ثم الشيء. لا نقول «عند» قبل الاسم."
+        },
+        {
+         "title": "النفي والسؤال",
+         "text": "للنفي نقول don't have، ومع he و she نقول doesn't have. وللسؤال: Do you have a car? والجواب: Yes, I do أو No, I don't. بعد do و does و don't و doesn't تبقى الكلمة have ولا تصير has."
         }
        ],
        "rules": [
@@ -3445,6 +3469,18 @@
         {
          "title": "الجمع",
          "text": "مع أكثر من شيء: There are ثم العدد أو some ثم الاسم مع s."
+        },
+        {
+         "title": "النفي",
+         "text": "There isn't a bed here. وللجمع: There aren't any chairs."
+        },
+        {
+         "title": "السؤال والجواب",
+         "text": "نقدّم الفعل: Is there a bank? والجواب: Yes, there is. وللجمع: Are there any shops? والجواب: No, there aren't."
+        },
+        {
+         "title": "جمع الأسماء",
+         "text": "أغلب الأسماء نضيف لها s مثل door و doors. وبعضها es مثل box و boxes. وقليل منها يتغير مثل man و men و child و children."
         }
        ],
        "rules": [
@@ -3800,6 +3836,10 @@
         {
          "title": "السؤال",
          "text": "نقول Where is للمفرد و Where are للجمع."
+        },
+        {
+         "title": "in front of و behind",
+         "text": "in front of معناها «أمام»، وعكسها behind أي «خلف»: The car is in front of the house."
         }
        ],
        "rules": [
@@ -5514,6 +5554,10 @@
         {
          "title": "السؤال",
          "text": "نبدأ بـ Do أو Does ثم الفاعل ثم الفعل دون s."
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بـ do أو does ولا نكرر الفعل: Yes, I do. أو No, she doesn't."
         }
        ],
        "rules": [
@@ -9533,6 +9577,10 @@
         {
          "title": "النفي",
          "text": "I am not sleeping."
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بفعل be: Yes, I am. أو No, he isn't."
         }
        ],
        "rules": [
@@ -10511,6 +10559,10 @@
         {
          "title": "السؤال",
          "text": "نقدّم Can: Can you swim?"
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بـ can نفسها: Yes, I can. أو No, she can't."
         }
        ],
        "rules": [
@@ -15848,6 +15900,10 @@
         {
          "title": "السؤال",
          "text": "Was he there? و Were you there?"
+        },
+        {
+         "title": "الإجابة القصيرة",
+         "text": "نجيب بالفعل نفسه: Yes, I was. أو No, they weren't."
         }
        ],
        "rules": [
@@ -16209,6 +16265,10 @@
         {
          "title": "السؤال",
          "text": "Did ثم الفاعل ثم الفعل بصيغته الأصلية."
+        },
+        {
+         "title": "النفي",
+         "text": "نقول didn't ثم الفعل بصيغته الأصلية: I didn't go. ولا نقول I didn't went."
         }
        ],
        "rules": [
@@ -19796,7 +19856,7 @@
   },
   {
    "id": "poss",
-   "title": "الملكية: my و your و 's",
+   "title": "الملكية: my و your و ‎'s",
    "level": "A1",
    "goal": "تقول لمن الشيء أو الشخص.",
    "needs": [
@@ -19859,7 +19919,7 @@
      ]
     },
     {
-     "title": "الملكية بـ 's",
+     "title": "الملكية بـ ‎'s",
      "lessons": [
       "a1u2l2"
      ],

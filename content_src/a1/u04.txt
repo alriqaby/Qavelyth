@@ -73,6 +73,7 @@ w late|متأخراً|ظرف|She goes to bed late.|تنام متأخرة.
 g don't و doesn't و Do|للنفي والسؤال في المضارع البسيط نستعين بـ do أو does.
 e النفي|don't مع I و you و we و they، و doesn't مع he و she، ثم الفعل دون s.
 e السؤال|نبدأ بـ Do أو Does ثم الفاعل ثم الفعل دون s.
+e الإجابة القصيرة|نجيب بـ do أو does ولا نكرر الفعل: Yes, I do. أو No, she doesn't.
 r I|don't|I don't watch TV.|لا أشاهد التلفاز.
 r he|doesn't|He doesn't cook.|لا يطبخ.
 x She doesn't cooks.|She doesn't cook.|بعد doesn't الفعل دون s.
