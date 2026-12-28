@@ -66,6 +66,7 @@ fun HomeScreen(
     resume: (Int, String) -> Unit,
     settings: () -> Unit,
     mistakes: () -> Unit,
+    review: () -> Unit,
     openA1: () -> Unit,
 ) = Page {
     val context = LocalContext.current
@@ -113,6 +114,20 @@ fun HomeScreen(
         }
     }
 
+    val words = remember { learnedWords(units, completed) }
+    val queue = remember { reviewQueue(words, course.cards(), today()) }
+    Panel(Modifier.testTag("review"), onClick = if (queue.isEmpty()) null else review) {
+        Text("المراجعة اليومية", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text(
+            when {
+                words.isEmpty() -> "تظهر كلماتك هنا بعد إكمال أول درس"
+                queue.isEmpty() -> "لا توجد كلمات مستحقة اليوم"
+                else -> "كلمات تنتظرك: ${queue.size}"
+            },
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
     val wrong = remember { course.mistakes().size }
     Panel(Modifier.testTag("mistakes"), onClick = mistakes) {
         Text("أخطائي", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)

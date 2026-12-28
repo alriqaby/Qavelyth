@@ -14,6 +14,8 @@ class Course(private val store: ProgressStore, units: List<CourseUnit>) {
     fun answered(q: org.json.JSONObject, source: String, category: String, correct: Boolean, given: String) =
         store.answered(q, source, category, correct, given)
     fun mistakes(): List<Mistake> = store.mistakes()
+    fun cards(): Map<String, Card> = store.cards()
+    fun grade(id: String, card: Card) = store.saveCard(id, card)
 
     /**
      * Refuses locked lessons. A lesson counts as finished only with a passing quiz score,

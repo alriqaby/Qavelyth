@@ -33,18 +33,46 @@ fun loadA1(context: Context): Level {
 data class Progress(val step: Int = 0, val completed: Boolean = false, val bestScore: Int? = null)
 
 /** User data lives apart from lesson content, so app updates never overwrite it. */
-class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpenHelper(context, name, null, 2) {
+class ProgressStore(context: Context, name: String = "progress.db") : SQLiteOpenHelper(context, name, null, 3) {
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL(
             "CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, step INTEGER NOT NULL, " +
                 "completed INTEGER NOT NULL, best_score INTEGER)",
         )
         createMistakes(db)
+        createCards(db)
     }
 
     /** Each version only adds to what is there; nothing the learner saved is rewritten. */
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
         if (oldVersion < 2) createMistakes(db)
+        if (oldVersion < 3) createCards(db)
+    }
+
+    private fun createCards(db: SQLiteDatabase) = db.execSQL(
+        "CREATE TABLE cards (card_id TEXT PRIMARY KEY, due INTEGER NOT NULL, interval INTEGER NOT NULL, " +
+            "ease INTEGER NOT NULL, reps INTEGER NOT NULL, lapses INTEGER NOT NULL)",
+    )
+
+    fun cards(): Map<String, Card> =
+        readableDatabase.rawQuery("SELECT card_id, due, interval, ease, reps, lapses FROM cards", null).use {
+            buildMap {
+                while (it.moveToNext()) {
+                    put(it.getString(0), Card(it.getLong(1), it.getInt(2), it.getInt(3), it.getInt(4), it.getInt(5)))
+                }
+            }
+        }
+
+    fun saveCard(id: String, card: Card) {
+        val values = ContentValues().apply {
+            put("card_id", id)
+            put("due", card.due)
+            put("interval", card.interval)
+            put("ease", card.ease)
+            put("reps", card.reps)
+            put("lapses", card.lapses)
+        }
+        writableDatabase.insertWithOnConflict("cards", null, values, SQLiteDatabase.CONFLICT_REPLACE)
     }
 
     private fun createMistakes(db: SQLiteDatabase) = db.execSQL(

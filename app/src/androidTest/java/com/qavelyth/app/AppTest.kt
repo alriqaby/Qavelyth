@@ -152,7 +152,7 @@ class AppTest {
         }
         val store = ProgressStore(context, "migration_test.db")
         assertTrue(store.get("a1u1l1") == Progress(3, true, 90))
-        assertTrue(store.mistakes().isEmpty())
+        assertTrue(store.mistakes().isEmpty() && store.cards().isEmpty())
         store.close()
         context.deleteDatabase("migration_test.db")
     }
@@ -174,6 +174,20 @@ class AppTest {
         val after = ProgressStore(context)
         assertTrue(after.mistakes().isEmpty())
         after.close()
+    }
+
+    @Test fun wordsOfAFinishedLessonAreReviewedAndScheduled() {
+        clearProgress()
+        completeLessons(1)
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("review").performScrollTo().performClick()
+        app.onNodeWithTag("review_show").performClick()
+        shot("9_review")
+        app.onNodeWithTag("grade_GOOD").performClick()
+        val store = ProgressStore(context)
+        val card = store.cards().values.single()
+        store.close()
+        assertTrue(card.due == today() + 1 && card.reps == 1)
     }
 
     @Test fun everyUnitHasItsLessons() {
@@ -247,6 +261,7 @@ class AppTest {
         val store = ProgressStore(context)
         store.writableDatabase.delete("lesson_progress", null, null)
         store.writableDatabase.delete("mistakes", null, null)
+        store.writableDatabase.delete("cards", null, null)
         store.close()
     }
 
