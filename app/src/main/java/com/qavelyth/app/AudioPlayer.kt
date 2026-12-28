@@ -8,6 +8,9 @@ import android.util.Log
 class AudioPlayer(private val context: Context) {
     private var player: MediaPlayer? = null
 
+    /** The learner's chosen speed, applied on top of the normal or slow button. */
+    var rate = 1f
+
     fun play(id: String, speed: Float = 1f): Boolean {
         release()
         return runCatching {
@@ -17,7 +20,7 @@ class AudioPlayer(private val context: Context) {
                 next.setDataSource(it.fileDescriptor, it.startOffset, it.length)
             }
             next.prepare()
-            next.playbackParams = next.playbackParams.setSpeed(speed)
+            next.playbackParams = next.playbackParams.setSpeed(speed * rate)
             next.start()
         }.onFailure { Log.e("Qavelyth", "Cannot play $id", it) }.isSuccess
     }

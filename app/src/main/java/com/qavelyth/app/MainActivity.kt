@@ -1,15 +1,20 @@
 package com.qavelyth.app
 
+import android.graphics.Color
 import android.os.Bundle
+import androidx.activity.SystemBarStyle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -25,14 +30,26 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
         store = ProgressStore(applicationContext)
         audio = AudioPlayer(applicationContext)
         val level = loadA1(this)
         val units = level.units
         val course = Course(store, units)
+        val settings = Settings(applicationContext)
         setContent {
-            AppTheme {
+            val dark = when (settings.theme) {
+                ThemeChoice.SYSTEM -> isSystemInDarkTheme()
+                ThemeChoice.LIGHT -> false
+                ThemeChoice.DARK -> true
+            }
+            // The status bar icons must contrast with the chosen theme, not the device's.
+            DisposableEffect(dark) {
+                val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }
+                enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
+                onDispose {}
+            }
+            SideEffect { audio.rate = settings.speed }
+            AppTheme(dark) {
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
                     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                         var route by rememberSaveable { mutableStateOf("home") }
@@ -58,13 +75,16 @@ class MainActivity : ComponentActivity() {
                             "units" -> UnitsScreen(units, course, ::goBack, { route = "exam" }) { route = "unit/$it" }
                             "exam" -> ExamScreen(level, audio, ::goBack)
                             "unit" -> LessonsScreen(unit!!, course, ::goBack) { route = "lesson/${unit.id}/$it" }
+                            "settings" -> SettingsScreen(settings, ::goBack)
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
-                                LessonScreen(lesson, course, audio) { audio.release(); route = "unit/${parts[1]}" }
+                                LessonScreen(lesson, course, audio, settings.translate) { audio.release(); route = "unit/${parts[1]}" }
                             }
-                            else -> HomeScreen(units, course, { unitId, lessonId -> route = "lesson/$unitId/$lessonId" }) {
-                                route = "units"
-                            }
+                            else -> HomeScreen(
+                                units, course,
+                                resume = { unitId, lessonId -> route = "lesson/$unitId/$lessonId" },
+                                settings = { route = "settings" },
+                            ) { route = "units" }
                         }
                     }
                 }

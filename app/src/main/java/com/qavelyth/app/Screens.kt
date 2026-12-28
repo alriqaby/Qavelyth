@@ -10,7 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -64,31 +64,38 @@ fun HomeScreen(
     units: List<CourseUnit>,
     course: Course,
     resume: (Int, String) -> Unit,
+    settings: () -> Unit,
     openA1: () -> Unit,
 ) = Page {
     val context = LocalContext.current
     val passed = remember { examStore(context).getBoolean("passed", false) }
+    val progress = remember { course.all() }
+    val completed = progress.filterValues { it.completed }.keys
     Row(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
+            .clip(RoundedCornerShape(Space.corner))
             .background(Brush.linearGradient(listOf(Navy, Violet)))
-            .padding(20.dp),
+            .padding(Space.screen),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(16.dp),
+        horizontalArrangement = Arrangement.spacedBy(Space.gap),
     ) {
-        Image(painterResource(R.drawable.ic_launcher_art), null, Modifier.size(84.dp).clip(RoundedCornerShape(20.dp)))
-        Column {
-            Text("Qavelyth", color = Color.White, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-            Text("الإنجليزية الأمريكية خطوة بخطوة", color = Color(0xFFD9CFFF))
+        Image(painterResource(R.drawable.ic_launcher_art), null, Modifier.size(56.dp).clip(RoundedCornerShape(14.dp)))
+        Column(Modifier.weight(1f)) {
+            Text("Qavelyth", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            Text("الإنجليزية الأمريكية خطوة بخطوة", color = Color(0xFFD9CFFF), style = MaterialTheme.typography.bodySmall)
+        }
+        IconButton(settings, Modifier.testTag("settings")) {
+            Icon(painterResource(R.drawable.ic_settings), "الإعدادات", tint = Color.White)
         }
     }
-    val progress = remember { course.all() }
-    val completed = progress.filterValues { it.completed }.keys
+
     val next = Progression.current(course.order, completed)
     units.firstOrNull { unit -> unit.lessons.any { it.id == next } }?.let { unit ->
         val lesson = unit.lessons.first { it.id == next }
         val step = progress[lesson.id]?.step ?: 0
+        val inUnit = unit.lessons.count { it.id in completed }
+        val on = MaterialTheme.colorScheme.onPrimaryContainer
         Panel(
             Modifier.testTag("continue"),
             color = MaterialTheme.colorScheme.primaryContainer,
@@ -96,40 +103,36 @@ fun HomeScreen(
         ) {
             Text(
                 if (completed.isEmpty() && step == 0) "ابدأ التعلم" else "تابع التعلم",
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = on,
             )
-            Text("الوحدة ${unit.id}: ${unit.title}", color = MaterialTheme.colorScheme.onPrimaryContainer)
-            Text(
-                lesson.title + if (step > 0) " · الخطوة ${step + 1} من ${lesson.steps.size}" else "",
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-            )
+            Text(lesson.title, style = MaterialTheme.typography.titleMedium, color = on)
+            if (step > 0) Text("الخطوة ${step + 1} من ${lesson.steps.size}", style = MaterialTheme.typography.bodySmall, color = on)
+            Text("الوحدة ${unit.id}: ${unit.title} · $inUnit من ${unit.lessons.size} دروس", color = on)
+            Meter(inUnit, unit.lessons.size)
         }
     }
-    Text("المستويات", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
 
-    val lessons = units.flatMap { it.lessons }
-    val done = lessons.count { it.id in completed }
+    SectionTitle("المستويات")
+    val total = course.order.size
+    val done = course.order.count { it in completed }
+    val status = when {
+        passed -> "نجحت في اختبار المستوى"
+        done == total -> "اختبار المستوى مفتوح"
+        else -> "باقي على اختبار المستوى: ${total - done}"
+    }
     Panel(Modifier.testTag("level_A1"), border = MaterialTheme.colorScheme.primary, onClick = openA1) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             LabelBadge("A1", true)
             Column {
                 Text("مبتدئ", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Text(
-                    "أكملت $done من ${lessons.size} درساً",
+                    "أكملت $done من $total درساً · $status",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
         }
-        LinearProgressIndicator(
-            progress = { if (lessons.isEmpty()) 0f else done.toFloat() / lessons.size },
-            modifier = Modifier.fillMaxWidth(),
-            color = MaterialTheme.colorScheme.secondary,
-            trackColor = MaterialTheme.colorScheme.outlineVariant,
-            drawStopIndicator = {},
-        )
+        Meter(done, total)
     }
     listOf("A2" to "أساسي", "B1" to "متوسط", "B2" to "فوق المتوسط").forEach { (level, name) ->
         val note = if (level == "A2" && passed) "نجحت في اختبار A1 · محتوى A2 قيد الإعداد" else "يُفتح بعد اختبار المستوى السابق"

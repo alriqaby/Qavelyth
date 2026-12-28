@@ -1,10 +1,11 @@
 package com.qavelyth.app
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.ui.graphics.Color
 
@@ -32,14 +33,18 @@ private val Dark = darkColorScheme(
 )
 
 val Good: Color @Composable @ReadOnlyComposable
-    get() = if (isSystemInDarkTheme()) Color(0xFF6EE7A8) else Color(0xFF12784A)
+    get() = if (LocalDark.current) Color(0xFF6EE7A8) else Color(0xFF12784A)
 val GoodBg: Color @Composable @ReadOnlyComposable
-    get() = if (isSystemInDarkTheme()) Color(0xFF0F3A2B) else Color(0xFFE3F6EC)
+    get() = if (LocalDark.current) Color(0xFF0F3A2B) else Color(0xFFE3F6EC)
 val Bad: Color @Composable @ReadOnlyComposable
-    get() = if (isSystemInDarkTheme()) Color(0xFFFF9DA6) else Color(0xFFB4232F)
+    get() = if (LocalDark.current) Color(0xFFFF9DA6) else Color(0xFFB4232F)
 val BadBg: Color @Composable @ReadOnlyComposable
-    get() = if (isSystemInDarkTheme()) Color(0xFF44182A) else Color(0xFFFDE8EA)
+    get() = if (LocalDark.current) Color(0xFF44182A) else Color(0xFFFDE8EA)
+
+private val LocalDark = staticCompositionLocalOf { false }
 
 @Composable
-fun AppTheme(content: @Composable () -> Unit) =
-    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, content = content)
+fun AppTheme(dark: Boolean, content: @Composable () -> Unit) =
+    CompositionLocalProvider(LocalDark provides dark) {
+        MaterialTheme(colorScheme = if (dark) Dark else Light, content = content)
+    }

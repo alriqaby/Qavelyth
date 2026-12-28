@@ -52,12 +52,12 @@ private fun Steps(current: Int, total: Int) {
 }
 
 @Composable
-fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, finish: () -> Unit) {
+fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, showTranslation: Boolean, finish: () -> Unit) {
     var progress by remember { mutableStateOf(course.get(lesson.id)) }
     // Steps already passed stay free to move through; only new ones have to be earned.
     var furthest by rememberSaveable { mutableStateOf(progress.step) }
     var written by remember { mutableStateOf(false) }
-    var translate by rememberSaveable { mutableStateOf(true) }
+    var translate by rememberSaveable { mutableStateOf(showTranslation) }
     var answered by rememberSaveable { mutableStateOf(0) }
     var correct by rememberSaveable { mutableStateOf(0) }
     var attempt by rememberSaveable { mutableStateOf(0) }
@@ -147,13 +147,12 @@ fun LessonScreen(lesson: Lesson, course: Course, audio: AudioPlayer, finish: () 
                 }
             }
             val mark = step.optJSONArray("highlight")?.strings().orEmpty()
-            if (type == "grammar") {
-                GrammarRule(step, translate)
-                Heading("أمثلة")
+            val cards: @Composable () -> Unit = {
+                listOf("items", "examples").forEach { field ->
+                    step.optJSONArray(field)?.map { it }?.forEach { SentenceCard(it, translate, audio, mark) }
+                }
             }
-            listOf("items", "examples").forEach { field ->
-                step.optJSONArray(field)?.map { it }?.forEach { SentenceCard(it, translate, audio, mark) }
-            }
+            if (type == "grammar") GrammarRule(step, translate, cards) else cards()
             step.optJSONArray("lines")?.map { it }?.let { lines ->
                 lines.forEach {
                     val second = it.getString("speaker") != lines.first().getString("speaker")

@@ -6,6 +6,7 @@ import android.os.Build
 import android.os.ParcelFileDescriptor
 import androidx.compose.ui.test.assertHasNoClickAction
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -127,6 +128,16 @@ class AppTest {
         openLesson()
         app.onNodeWithTag("next").assertIsNotEnabled()
         app.onNodeWithTag("needed").assertExists()
+    }
+
+    @Test fun chosenThemeIsKept() {
+        app.onNodeWithTag("settings").performClick()
+        app.onNodeWithTag("theme_DARK").performClick()
+        shot("9_settings_dark")
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("theme_DARK").assertIsSelected()
+        assertTrue(Settings(context).theme == ThemeChoice.DARK)
+        app.onNodeWithTag("theme_SYSTEM").performClick()
     }
 
     @Test fun everyUnitHasItsLessons() {
