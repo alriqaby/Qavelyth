@@ -18,7 +18,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
-import org.junit.Before
+import org.junit.BeforeClass
 import org.junit.Rule
 import org.junit.Test
 import java.io.File
@@ -28,10 +28,16 @@ class AppTest {
 
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
 
-    // A slow emulator launcher puts a "not responding" box over the app and into the pictures.
-    @Before fun hideSystemDialogs() {
-        shell("settings put global hide_error_dialogs 1")
-        shell("am force-stop com.google.android.apps.nexuslauncher")
+    companion object {
+        // A slow emulator launcher puts a "not responding" box over the app and into the pictures.
+        // Cleared once, before any activity is on screen.
+        @BeforeClass @JvmStatic fun hideSystemDialogs() {
+            val automation = InstrumentationRegistry.getInstrumentation().uiAutomation
+            listOf("settings put global hide_error_dialogs 1", "am force-stop com.google.android.apps.nexuslauncher")
+                .forEach { command ->
+                    ParcelFileDescriptor.AutoCloseInputStream(automation.executeShellCommand(command)).use { it.readBytes() }
+                }
+        }
     }
 
     private fun audioIds(node: Any?, into: MutableSet<String>) {
