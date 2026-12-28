@@ -80,7 +80,7 @@ class AppTest {
     @Test fun screenshots() {
         clearProgress()
         shot("1_home")
-        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("level_A1").performScrollTo().performClick()
         shot("2_units")
         app.onNodeWithTag("unit_1").performClick()
         app.onNodeWithTag("lesson_a1u1l1").performClick()
@@ -95,7 +95,7 @@ class AppTest {
         clearProgress()
         completeLessons(100)
         examStore(context).edit().clear().commit()
-        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("level_A1").performScrollTo().performClick()
         app.onNodeWithTag("exam").performScrollTo().performClick()
         app.onNodeWithTag("exam_start").performClick()
         shot("8_exam")
@@ -111,7 +111,7 @@ class AppTest {
 
     @Test fun lockedLessonsCannotBeOpenedOrWritten() {
         clearProgress()
-        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("level_A1").performScrollTo().performClick()
         app.onNodeWithTag("unit_2").performScrollTo().assertHasNoClickAction()
         app.onNodeWithTag("exam").performScrollTo().assertHasNoClickAction()
         app.onNodeWithTag("unit_1").performScrollTo().performClick()
@@ -237,6 +237,22 @@ class AppTest {
         store.close()
     }
 
+    @Test fun aSentenceCanBeRecordedAndHeardBack() {
+        shell("pm grant ${context.packageName} android.permission.RECORD_AUDIO")
+        clearProgress()
+        completeLessons(1)
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("speaking").performScrollTo().performClick()
+        app.onNodeWithTag("speak_record").performScrollTo().performClick()
+        shot("11_recording")
+        Thread.sleep(2000)
+        app.onNodeWithTag("speak_record").performScrollTo().performClick()
+        app.onNodeWithTag("speak_mine").performScrollTo().performClick()
+        shot("11_recorded")
+        app.onNodeWithTag("speak_next").performClick()
+        app.onNodeWithTag("speak_mine").assertDoesNotExist()
+    }
+
     @Test fun everyUnitHasItsLessons() {
         val level = loadA1(context)
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
@@ -251,7 +267,7 @@ class AppTest {
             Thread.sleep(2000)
             app.waitForIdle()
             shot("night_1_home")
-            app.onNodeWithTag("level_A1").performClick()
+            app.onNodeWithTag("level_A1").performScrollTo().performClick()
             app.onNodeWithTag("unit_1").performClick()
             shot("night_2_lessons")
             app.onNodeWithTag("lesson_a1u1l1").performClick()
@@ -314,7 +330,7 @@ class AppTest {
     }
 
     private fun openLesson() {
-        app.onNodeWithTag("level_A1").performClick()
+        app.onNodeWithTag("level_A1").performScrollTo().performClick()
         app.onNodeWithTag("unit_1").performClick()
         app.onNodeWithTag("lesson_a1u1l1").performClick()
     }

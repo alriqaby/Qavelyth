@@ -94,6 +94,7 @@ class MainActivity : ComponentActivity() {
                             )
                             "test" -> TopicTestScreen(topic!!, course, audio, ::goBack)
                             "review" -> ReviewScreen(units, course, audio, ::goBack)
+                            "speaking" -> SpeakingScreen(units, course, audio, ::goBack)
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
                                 LessonScreen(lesson, level.topics, course, audio, settings.translate, ::goBack)
@@ -106,6 +107,7 @@ class MainActivity : ComponentActivity() {
                                 settings = { route = "settings" },
                                 mistakes = { route = "mistakes" },
                                 review = { route = "review" },
+                                speaking = { route = "speaking" },
                             ) { route = "units" }
                         }
                     }

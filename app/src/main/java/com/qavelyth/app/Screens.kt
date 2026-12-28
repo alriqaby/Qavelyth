@@ -68,6 +68,7 @@ fun HomeScreen(
     mistakes: () -> Unit,
     review: () -> Unit,
     grammar: () -> Unit,
+    speaking: () -> Unit,
     topics: List<Topic>,
     openA1: () -> Unit,
 ) = Page {
@@ -151,6 +152,15 @@ fun HomeScreen(
         Text("القواعد", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
         Text(
             "خريطة كل قاعدة واختبارها · أكملت $rules من ${topics.size}",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+
+    Panel(Modifier.testTag("speaking"), onClick = if (completed.isEmpty()) null else speaking) {
+        Text("تدريب التحدث", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text(
+            if (completed.isEmpty()) "يبدأ بعد إكمال أول درس" else "استمع، سجّل، وقارن بصوتك",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
