@@ -1,5 +1,6 @@
 package com.qavelyth.app
 
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -11,7 +12,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextDirection
 
 /** The notebook: every open mistake, and a run through them one question at a time. */
 @Composable
@@ -71,10 +71,11 @@ fun MistakesScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, 
         }
         open.forEach { mistake ->
             val q = mistake.question
-            val content = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Content)
             Panel {
                 Text(q.getString("prompt"), fontWeight = FontWeight.Bold)
-                listOf(q.optString("show"), q.optString("en")).firstOrNull { it.isNotEmpty() }?.let { Text(it, style = content) }
+                listOf(q.optString("show"), q.optString("en")).firstOrNull { it.isNotEmpty() }?.let {
+                    English { Text(it, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge) }
+                }
                 if (mistake.given.isNotEmpty()) Text("إجابتك: ${mistake.given}", color = Bad)
                 Text("الصحيح: ${correctAnswer(q)}", color = Good)
                 q.optString("why").takeIf { it.isNotEmpty() }?.let { Text(it, color = muted) }

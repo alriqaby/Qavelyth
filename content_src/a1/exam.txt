@@ -1,0 +1,182 @@
+# Exam-only questions: nothing here appears in a lesson. In each unit the lines of one kind follow the lesson order.
+# v/c: sentence|right|wrong|wrong|reason   r: said|right|wrong|wrong|reason   l: english|meaning|wrong|wrong   o: meaning|english
+= 1
+v ___! I am your new teacher.|Hello|Goodbye|No|Hello تحية عند اللقاء.
+v Jeddah is a big ___.|city|friend|teacher|city تعني مدينة.
+v Sami is in my class. He is my ___.|classmate|city|name|classmate تعني زميل الصف.
+c We are not late, but I ___ tired.|am|is|are|مع I نستخدم am.
+c Maha is here. ___ is from Dammam.|She|He|It|Maha مؤنث، فنقول She.
+c Ali has a sister. ___ name is Reem.|His|Her|Your|الأخت أخت Ali، وهو مذكر: His.
+r Are you a doctor?|No, I am a nurse.|She is from Cairo.|My name is Adam.|سؤال Are you يُجاب عن النفس بـ I am.
+r Is he from Egypt?|Yes, he is.|Yes, I do.|He is my name.|سؤال Is he يُجاب بـ he is.
+r Goodbye, Sara!|See you tomorrow.|I am twenty.|Yes, she is.|عند الوداع نقول See you.
+l I am a new student here.|أنا طالب جديد هنا.|هو معلّم جديد هنا.|أنا لست طالباً هنا.
+l Her city is Abha.|مدينتها أبها.|مدينته أبها.|اسمها أبها.
+l Are they your friends?|هل هم أصدقاؤك؟|هل هم زملاؤه؟|هم ليسوا أصدقاءك.
+o هو من الرياض|He is from Riyadh
+o هل هي صديقتك؟|Is she your friend
+= 2
+v My mother and father are my ___.|parents|brothers|sons|parents تعني الوالدين.
+v My father's father is my ___.|grandfather|husband|son|أبو الأب هو الجد.
+v Six and six is ___.|twelve|twenty|ten|ستة وستة اثنا عشر.
+c Nora ___ two brothers.|has|have|is|مع he وshe نستخدم has.
+c That is ___ phone.|Huda's|Huda is|the Huda|الملكية بإضافة ‎'s‎ إلى الاسم.
+c ___ old is your son?|How|What|Where|السؤال عن العمر: How old.
+r Do you have any sisters?|Yes, I have two.|He is very old.|I am from Jeddah.|السؤال عن وجود أخوات.
+r How old is your daughter?|She is five.|She has five.|I am fine.|العمر نقوله بفعل is لا has.
+r Who is that woman?|She is my grandmother.|It is a big house.|Yes, I am.|Who تسأل عن الشخص.
+l My brother is three years old.|عمر أخي ثلاث سنوات.|عندي ثلاثة إخوة.|عمر أختي ثلاث سنوات.
+l We are a small family.|نحن عائلة صغيرة.|نحن عائلة كبيرة.|بيتنا صغير.
+l Her husband is a young teacher.|زوجها معلّم شاب.|ابنها معلّم شاب.|زوجته معلّمة شابة.
+o جدي عنده ابنان|My grandfather has two sons
+o هذا أخو سارة|This is Sara's brother
+= 3
+v I cook food in the ___.|kitchen|bedroom|bathroom|kitchen تعني المطبخ.
+v The door is locked. Where is the ___?|key|sofa|bed|key تعني مفتاح.
+v Look at the flowers in our ___.|garden|lamp|chair|garden تعني الحديقة.
+c ___ two windows in my room.|There are|There is|It is|مع الجمع نقول There are.
+c The shoes are ___ the bed, on the floor.|under|on|in|under تعني تحت.
+c ___ books here are new.|These|This|That|books جمع قريب: These.
+r Is there a sofa in your room?|No, there isn't.|Yes, it does.|It is under the bed.|سؤال Is there يُجاب بـ there is أو there isn't.
+r Where is my blue pen?|It is under the chair.|Yes, it is.|That is a pen.|Where تسأل عن المكان.
+r What is that over there?|That is my new lamp.|Yes, there is.|I am in the kitchen.|What تسأل عن الشيء.
+l The box is behind the chair.|الصندوق خلف الكرسي.|الصندوق تحت الكرسي.|الكرسي في الصندوق.
+l There is a bathroom next to the kitchen.|يوجد حمام بجانب المطبخ.|يوجد مطبخ داخل الحمام.|لا يوجد حمام في البيت.
+l Those cars are very clean.|تلك السيارات نظيفة جداً.|هذه السيارة نظيفة.|تلك البيوت كبيرة.
+o غرفتي صغيرة ونظيفة|My room is small and clean
+o هل توجد حديقة هنا؟|Is there a garden here
+= 4
+v I ___ my face in the morning.|wash|drink|sleep|wash تعني يغسل.
+v Students go to ___ every morning.|school|dinner|night|school تعني المدرسة.
+v At night, I ___ for eight hours.|sleep|cook|read|sleep تعني ينام.
+c They ___ coffee every day.|drink|drinks|drinking|مع they يبقى الفعل دون s.
+c My father ___ in a bank.|works|work|working|مع he نضيف s للفعل.
+c She ___ watch TV at night.|doesn't|don't|isn't|نفي الفعل مع she بـ doesn't.
+r What time do you wake up?|I wake up at five.|He wakes up early.|Yes, I do.|السؤال لك، فالجواب I wake up.
+r Does your brother study English?|Yes, he does.|Yes, he is.|Yes, I do.|سؤال Does يُجاب بـ does.
+r Do you read at night?|No, I don't.|No, I'm not.|No, she doesn't.|سؤال Do you يُجاب بـ do أو don't.
+l He takes the bus to work.|يذهب إلى العمل بالحافلة.|يذهب إلى المدرسة مشياً.|ينتظر الحافلة في المدرسة.
+l We don't eat late.|لا نأكل متأخرين.|لا ننام متأخرين.|نأكل مبكرين جداً.
+l My sister finishes work at four.|تنهي أختي العمل الساعة الرابعة.|تبدأ أختي العمل الساعة الرابعة.|ينهي أخي الدراسة الساعة الرابعة.
+o هي تدرس في الصباح|She studies in the morning
+o هو لا يشرب القهوة|He does not drink coffee
+= 5
+v Cows give us ___.|milk|bread|rice|milk تعني حليب.
+v This cake is very ___. It has a lot of sugar.|sweet|meat|salad|sweet تعني حلو.
+v We finished eating. Can we have the ___, please?|bill|menu|soup|bill تعني الفاتورة.
+c I eat ___ orange every day.|an|a|some|قبل الصوت المتحرك نستخدم an.
+c My son ___ like fish.|doesn't|don't|isn't|مع he نقول doesn't like.
+c I ___ like a salad, please.|would|am|do|I would like طلب مهذب.
+r What would you like to eat?|A chicken sandwich, please.|Yes, I like it.|I am hungry yesterday.|السؤال عما تريد أن تأكل.
+r Do you like bananas?|Yes, I love them.|Yes, I would.|It is a banana.|الجمع يعود عليه them.
+r Here is your juice.|Thank you very much.|No, I don't.|What is the bill?|عند تقديم الطلب نشكر.
+l I would like some water.|أريد بعض الماء.|أنا لا أحب الماء.|عندي ماء كثير.
+l The soup is delicious.|الحساء لذيذ.|الحساء حار جداً.|السمك لذيذ.
+l She doesn't eat meat.|هي لا تأكل اللحم.|هو لا يأكل الخبز.|هي تحب اللحم.
+o أنا أحب الأرز والدجاج|I like rice and chicken
+o أود عصير تفاح من فضلك|I would like apple juice please
+= 6
+v Sixty minutes make one ___.|hour|week|noon|الساعة ستون دقيقة.
+v The day after Saturday is ___.|Sunday|Friday|Monday|بعد السبت الأحد.
+v He is never late. He is ___ on time.|always|never|again|always تعني دائماً.
+c The class starts ___ nine o'clock.|at|on|in|مع الساعة نستخدم at.
+c We visit my grandmother ___ Friday.|on|at|in|مع اليوم نستخدم on.
+c I ___ drink tea in the morning.|usually|usual|am usually|الظرف يأتي قبل الفعل العادي.
+r What time is your lunch?|At half past twelve.|On Monday.|At the weekend.|What time تسأل عن الساعة.
+r Are you busy today?|No, I am free.|Yes, I do.|It is noon.|سؤال Are you يُجاب بـ I am.
+r When is your English class?|On Monday and Wednesday.|It is half an hour.|Yes, it is.|When تسأل عن الموعد.
+l It is a quarter past seven.|الساعة السابعة والربع.|الساعة السابعة والنصف.|الساعة الرابعة إلا ربعاً.
+l I am sometimes busy at the weekend.|أكون مشغولاً أحياناً في نهاية الأسبوع.|أنا دائماً مشغول في نهاية الأسبوع.|لا أكون مشغولاً أبداً.
+l See you again tomorrow.|أراك غداً مرة أخرى.|رأيتك أمس.|أراك الأسبوع القادم.
+o أخي لا ينام مبكراً أبداً|My brother never sleeps early
+o اليوم هو الاثنين|Today is Monday
+= 7
+v I wear ___ on my feet.|shoes|hats|glasses|shoes تعني حذاء.
+v I can't see well without my ___.|glasses|socks|pants|glasses تعني نظارة.
+v This shirt is very small. I need a bigger ___.|size|hat|bag|size تعني المقاس.
+c She has a ___ dress.|blue|dress blue|blues|الصفة قبل الاسم ولا تُجمع.
+c Look! The boys ___ near the door.|are standing|is standing|stands|الفاعل جمع والحدث الآن: are + ing.
+c Are you ___ for the bus?|waiting|wait|waits|في المستمر يأتي الفعل بـ ing.
+r What are you wearing today?|I am wearing a white shirt.|I wear it yesterday.|Yes, I am.|السؤال عما تلبسه الآن.
+r Is the jacket too long?|No, it is fine.|Yes, I do.|It is a jacket black.|سؤال Is it يُجاب بـ it is أو it is fine.
+r Can I try these shoes?|Yes, of course.|No, it isn't.|I am trying.|طلب تجربة الملابس.
+l He is carrying a big bag.|هو يحمل حقيبة كبيرة.|هو يلبس قبعة كبيرة.|هي تحمل حقيبة صغيرة.
+l These pants are too short.|هذا البنطال قصير جداً.|هذا البنطال طويل جداً.|هذه الجوارب قصيرة.
+l I need black socks.|أحتاج جوارب سوداء.|أحتاج حذاء أسود.|عندي جوارب بيضاء.
+o هي تلبس قبعة بيضاء|She is wearing a white hat
+o نحن لا ننتظر أحداً|We are not waiting for anyone
+= 8
+v Take an ___. It is raining.|umbrella|park|beach|umbrella تعني مظلة.
+v The sky is grey and ___ today.|cloudy|sunny|swim|cloudy تعني غائم.
+v The hottest season is ___.|summer|winter|snow|summer تعني الصيف.
+c ___ is very windy today.|It|There|He|نصف الطقس بـ It is.
+c My baby brother can't ___ yet.|walk|walks|walking|بعد can يأتي الفعل مجرداً.
+c It snows ___ winter.|in|on|at|مع الفصول نستخدم in.
+r What is the weather like today?|It is warm and sunny.|I like summer.|Yes, I can.|السؤال عن حالة الجو.
+r Can your sister drive?|No, she can't.|No, she doesn't.|No, she isn't.|سؤال Can يُجاب بـ can أو can't.
+r Do you want to play outside?|No, it is too cold.|Yes, it is rain.|I can a park.|الرد يذكر سبباً من الطقس.
+l We can swim at the beach.|نستطيع السباحة في الشاطئ.|لا نستطيع السباحة في الشاطئ.|نستطيع اللعب في الحديقة.
+l Winter is very cold in my city.|الشتاء بارد جداً في مدينتي.|الصيف حار جداً في مدينتي.|الشتاء دافئ في مدينتي.
+l There is a lot of snow outside.|يوجد ثلج كثير في الخارج.|يوجد مطر كثير في الخارج.|لا يوجد ثلج هذا العام.
+o أنا أستطيع قيادة السيارة|I can drive a car
+o الجو غائم وبارد اليوم|It is cloudy and cold today
+= 9
+v It costs only two dollars. It is very ___.|cheap|expensive|closed|cheap تعني رخيص.
+v A ___ of water, please.|bottle|kilo|money|bottle تعني قارورة.
+v The shop is ___ on Friday morning, so we can't go in.|closed|open|change|closed تعني مغلق.
+c How ___ is this bag?|much|many|old|السؤال عن السعر: How much.
+c How ___ tomatoes do you want?|many|much|long|الأشياء المعدودة: How many.
+c It is nice. I ___ take it.|will|am|do|عند قرار الشراء: I'll take it.
+r Can I pay with a card here?|Sorry, only cash.|It is fifty dollars.|Yes, I buy.|السؤال عن طريقة الدفع.
+r How much sugar do you need?|One kilo, please.|Two, many.|It is cheap.|السؤال عن الكمية.
+r Here is your change, sir.|Thank you.|How much is it?|No, I don't have any.|عند استلام الباقي نشكر.
+l The watch is too expensive.|الساعة غالية جداً.|الساعة رخيصة جداً.|الحقيبة غالية جداً.
+l I don't have any money.|ليس معي أي مال.|معي مال كثير.|لا أريد أي شيء.
+l They sell fresh potatoes here.|يبيعون بطاطس طازجة هنا.|يشترون الطماطم هنا.|لا يبيعون البطاطس هنا.
+o أريد أن أشتري هدية|I want to buy a gift
+o هل المتجر مفتوح اليوم؟|Is the shop open today
+= 10
+v Sick people go to the ___.|hospital|library|bank|hospital تعني المستشفى.
+v Don't turn. Go ___ on.|straight|corner|station|straight تعني إلى الأمام مباشرة.
+v Planes leave from the ___.|airport|mosque|street|airport تعني المطار.
+c The bank is ___ the hospital and the library.|between|next|behind of|between … and تعني «بين».
+c ___ right at the station.|Turn|Turning|You turning|الأمر يبدأ بالفعل المجرد.
+c I go to work ___ train.|by|on|with|وسيلة المواصلات بـ by.
+r Excuse me, is the mosque far?|No, it is very near.|Yes, I am.|By taxi.|السؤال عن البعد.
+r How can I get to the station?|Take a taxi.|It is a station.|Yes, you can't.|السؤال عن طريقة الوصول.
+r Where can I get a train ticket?|At the window over there.|It is a fast train.|Yes, I have.|Where تسأل عن المكان.
+l The restaurant is next to the bank.|المطعم بجانب البنك.|المطعم مقابل البنك.|البنك داخل المطعم.
+l Turn left and you will see it.|انعطف يساراً وستراه.|انعطف يميناً وستراه.|امش مباشرة وستراه.
+l The bus is slow but the train is fast.|الحافلة بطيئة لكن القطار سريع.|الحافلة سريعة والقطار بطيء.|القطار بعيد والحافلة قريبة.
+o المكتبة في هذا الشارع|The library is on this street
+o أنا أذهب مشياً|I go on foot
+= 11
+v He can play the ___. It has strings.|guitar|team|camera|guitar تعني الجيتار.
+v Eleven players make a football ___.|team|game|movie|team تعني فريق.
+v To speak English well, you must ___ every day.|practice|paint|run|practice تعني يتدرب.
+c My sister enjoys ___.|drawing|draw|draws|بعد enjoy يأتي الفعل بـ ing.
+c ___ play tennis this evening!|Let's|Let|We are|Let's للاقتراح.
+c He is very good ___ singing.|at|in|on|good at تعني «ماهر في».
+r Do you want to watch a movie?|Sorry, I am busy.|Yes, I watched.|It is a movie good.|اعتذار مهذب عن دعوة.
+r What do you like doing on weekends?|I enjoy painting.|I am free.|It is five o'clock.|السؤال عن الهواية.
+r Can you play the guitar?|Yes, but not very well.|Yes, I like guitar is.|No, I am not.|سؤال Can يُجاب بـ can.
+l I am learning to cook.|أنا أتعلم الطبخ.|أنا أحب الأكل.|أنا أتعلم الرسم.
+l They sing together every week.|يغنون معاً كل أسبوع.|يركضون معاً كل يوم.|يغني وحده كل أسبوع.
+l She takes beautiful photos with her camera.|تلتقط صوراً جميلة بكاميرتها.|ترسم لوحات جميلة في بيتها.|تشاهد أفلاماً جميلة.
+o هو يحب السباحة كثيراً|He likes swimming very much
+o هل تريد أن تنضم إلى فريقنا؟|Do you want to join our team
+= 12
+v Today is Monday, so ___ was Sunday.|yesterday|tomorrow|ago|yesterday تعني أمس.
+v The test was not difficult. It was ___.|easy|boring|sick|easy تعني سهل.
+v Last summer we took a ___ to Taif.|trip|party|week|trip تعني رحلة.
+c My parents ___ at home last night.|were|was|are|مع الجمع في الماضي: were.
+c The party ___ boring at all.|wasn't|weren't|didn't|مع المفرد: wasn't.
+c We ___ our uncle two days ago.|visited|visit|visiting|ago تدل على الماضي.
+r Were you at school yesterday?|No, I was sick.|No, I wasn't go.|Yes, I am.|السؤال في الماضي وجوابه I was.
+r Where were you born?|I was born in Makkah.|I am born at home.|Yes, I was.|نقول I was born للولادة.
+r What did you eat last night?|I had rice and fish.|I eat rice now.|Yes, I did.|السؤال في الماضي، وماضي have هو had.
+l I saw a good movie last week.|شاهدت فيلماً جيداً الأسبوع الماضي.|سأشاهد فيلماً الأسبوع القادم.|قرأت كتاباً جيداً أمس.
+l She called her friend an hour ago.|اتصلت بصديقتها قبل ساعة.|تتصل بصديقتها كل ساعة.|زارت صديقتها قبل يوم.
+l We were very tired after the game.|كنا متعبين جداً بعد المباراة.|كنا سعداء جداً قبل المباراة.|هم متعبون من العمل.
+o ذهبنا إلى الحديقة أمس|We went to the park yesterday
+o هل كان الدرس سهلاً؟|Was the lesson easy

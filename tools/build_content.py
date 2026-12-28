@@ -212,38 +212,56 @@ def review(rng, unit, block, banks, glossary):
     return result, {"passage": [s["en"] for s in sentences], "questions": questions}
 
 
-def unit_one_bank(rng, unit):
-    """Exam questions for the hand-written first unit."""
+def story_of_unit_one(unit):
+    story = next(s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story")
+    return {"passage": [s["en"] for s in story["sentences"]], "questions": story["questions"]}
+
+
+def normal(text):
+    return re.sub(r"[^a-z' ]", "", text.lower()).strip()
+
+
+def exam_bank(units):
+    """The questions from exam.txt. Three of each kind per unit give three different exam forms."""
+    rng = random.Random(100)
+    taught = {normal(n[k]) for n in nodes(units) for k in ("en", "show", "answer")
+              if isinstance(n.get(k), str)}
     bank = {k: [] for k in ("vocabulary", "grammar", "listening", "communication", "writing")}
-    words, lines, story = [], [], None
-    for les in unit["lessons"]:
-        for step in les["steps"]:
-            words += step.get("items", []) if step["type"] == "vocab" else []
-            lines += step.get("lines", [])
-            if step["type"] == "story":
-                story = step
-            for q in step.get("questions", []):
-                if q["type"] == "order":
-                    bank["writing"].append(q)
-                elif "___" in q.get("show", ""):
-                    bank["grammar"].append(q)
-    for w in words:
-        others = [x["ar"] for x in words if x["ar"] != w["ar"]]
-        bank["vocabulary"].append(choice(rng, f"ما معنى {w['en']}؟", w["ar"], rng.sample(others, 2)))
-    for line in lines:
-        others = [x["ar"] for x in lines if x["ar"] != line["ar"]]
-        bank["listening"].append(choice(rng, "استمع واختر المعنى.", line["ar"], rng.sample(others, 2), heard=line))
-    bank["communication"] = [reply(rng, p) for p in UNIT1_REPLIES]
-    return bank, {"passage": [s["en"] for s in story["sentences"]], "questions": story["questions"]}
+    text = (SRC / "exam.txt").read_text(encoding="utf-8")
+    blocks = re.split(r"^= (\d+)\n", text, flags=re.M)[1:]
+    assert [int(n) for n in blocks[::2]] == list(range(1, len(units) + 1)), "a unit has no exam block"
+    for number, body in zip(map(int, blocks[::2]), blocks[1::2]):
+        found = {k: [] for k in "vcrlo"}
+        for line in body.splitlines():
+            if line:
+                key, rest = line.split(" ", 1)
+                found[key].append(rest.split("|"))
+        assert [len(found[k]) for k in "vcrlo"] == [3, 3, 3, 3, 2], f"unit {number} is incomplete"
+
+        def add(kind, question, sentence, lesson=None):
+            assert normal(sentence) not in taught, f"already in a lesson: {sentence}"
+            extra = {"lesson": f"a1u{number}l{lesson}"} if lesson else {}
+            bank[kind].append({"unit": number, **extra, **question})
+
+        for key, kind, prompt in (("v", "vocabulary", "اختر الكلمة المناسبة"), ("c", "grammar", "أكمل الجملة")):
+            for i, (show, right, w1, w2, why) in enumerate(found[key], 1):
+                add(kind, choice(rng, prompt, right, [w1, w2], why, show), show, i)
+        for said, right, w1, w2, why in found["r"]:
+            add("communication", choice(rng, "اختر الرد المناسب", right, [w1, w2], why, said), said)
+        for i, (en, ar, w1, w2) in enumerate(found["l"], 1):
+            heard = clip(f"e{number}l{i}", en, ar, "male" if (number + i) % 2 else "female")
+            why = f"سمعت: {en} ومعناها: {ar}"
+            add("listening", choice(rng, "استمع واختر المعنى.", ar, [w1, w2], why, heard=heard), en)
+        for parts in found["o"]:
+            add("writing", {**order(parts), "why": f"معنى الجملة: {parts[0]}"}, parts[1])
+    return bank
 
 
 def main():
     data = json.loads(JSON.read_text(encoding="utf-8"))
     first = data["units"][0]
     rng = random.Random(1)
-    bank1, reading1 = unit_one_bank(rng, first)
-    exam = {k: [{"unit": 1, **q} for q in v] for k, v in bank1.items()}
-    exam["reading"] = [{"unit": 1, **reading1}]
+    exam = {"reading": [{"unit": 1, **story_of_unit_one(first)}]}
 
     glossary = {"sara": "سارة (اسم)"}
     for les in first["lessons"]:
@@ -263,8 +281,6 @@ def main():
         stories.append(last["steps"][0])
         lessons.append(last)
         units.append({"id": number, "title": title, "lessons": lessons})
-        for key in bank1:
-            exam[key] += [{"unit": number, **q} for bank in banks for q in bank[key]]
         exam["reading"].append({"unit": number, **reading})
 
     missing = set()
@@ -274,6 +290,8 @@ def main():
         story["glossary"] = {w: glossary[w] for w in sorted(words & glossary.keys())}
     assert not missing, f"add meanings for: {sorted(missing)}"
 
+    bank = exam_bank(units)
+    exam.update(bank)
     exam["writingTask"] = {
         "type": "writing", "title": "الكتابة الحرة",
         "ar": "اكتب خمس جمل على الأقل: عرّف بنفسك، وعائلتك، ويومك، وما تحب.",
@@ -288,7 +306,7 @@ def main():
     explain(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(units), "units,", sum(len(u["lessons"]) for u in units), "lessons,",
-          sum(len(exam[k]) for k in bank1), "exam questions")
+          sum(len(v) for v in bank.values()), "exam questions")
 
 
 if __name__ == "__main__":
