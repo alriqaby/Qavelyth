@@ -173,7 +173,7 @@ class AppTest {
     @Test fun aWrongAnswerIsNotedUntilAnsweredRight() {
         clearProgress()
         val store = ProgressStore(context)
-        val q = loadA1(context).units[0].lessons[0].steps[4].getJSONArray("questions").getJSONObject(0)
+        val q = loadA1(context).units[0].lessons[0].steps.first { it.getString("type") == "practice" }.getJSONArray("questions").getJSONObject(0)
         store.answered(q, "a1u1l1", "x", false, "are")
         store.answered(q, "a1u1l1", "x", false, "are")
         assertTrue(store.mistakes().single().times == 2)
