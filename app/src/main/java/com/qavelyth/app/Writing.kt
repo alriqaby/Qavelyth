@@ -22,6 +22,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
@@ -85,6 +86,7 @@ fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Uni
     var checked by rememberSaveable { mutableStateOf(false) }
     var notes by remember { mutableStateOf<List<Note>?>(null) }
     val colors = MaterialTheme.colorScheme
+    val focus = LocalFocusManager.current
 
     val complete = writingComplete(text, step.getInt("minSentences"))
     LaunchedEffect(complete) { onComplete(complete) }
@@ -116,7 +118,13 @@ fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Uni
             )
         }
     }
-    TextButton(onClick = { checked = true }, enabled = text.isNotBlank()) { Text("افحص كتابتي") }
+    TextButton(
+        onClick = {
+            checked = true
+            focus.clearFocus() // closes the keyboard, which would cover the result
+        },
+        enabled = text.isNotBlank(),
+    ) { Text("افحص كتابتي") }
     if (checked) {
         val problems = writingProblems(text, step.getInt("minSentences"))
         Panel(color = if (problems.isEmpty()) GoodBg else BadBg) {

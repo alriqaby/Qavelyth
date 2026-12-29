@@ -296,6 +296,7 @@ class AppTest {
         app.onNodeWithText("افحص كتابتي").performScrollTo().performClick()
         app.waitUntil(20_000) { app.onAllNodesWithTag("spell_notes").fetchSemanticsNodes().isNotEmpty() }
         app.onNodeWithText("student").performScrollTo()
+        Thread.sleep(1000) // let the keyboard finish closing
         shot("13_spelling")
         app.onNodeWithText("student").performClick()
         app.waitUntil(20_000) { app.onAllNodesWithTag("spell_ok").fetchSemanticsNodes().isNotEmpty() }
