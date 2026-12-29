@@ -229,7 +229,12 @@ class AppTest {
             if (q.getString("type") == "choice") {
                 app.onNodeWithText(q.getJSONArray("options").getString(q.getInt("answer"))).performScrollTo().performClick()
             } else {
-                q.getString("answer").split(" ").forEach { app.onNodeWithText(it).performScrollTo().performClick() }
+                val words = q.getString("answer").split(" ")
+                // A wrong tap is taken back by tapping the placed word.
+                app.onNodeWithTag("pool_${words.lastIndex}").performScrollTo().performClick()
+                app.onNodeWithTag("placed_${words.lastIndex}").performScrollTo().performClick()
+                words.indices.forEach { app.onNodeWithTag("pool_$it").performScrollTo().performClick() }
+                app.onNodeWithText("تحقق").performScrollTo().performClick()
             }
             if (i == 0) shot("10_rule_question")
             app.onNodeWithTag("test_next").performClick()
