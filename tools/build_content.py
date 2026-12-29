@@ -96,7 +96,7 @@ def explain(data):
             written[key, right] = why
     for unit in data["units"]:
         for step in (s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story"):
-            for q, i in zip(step["questions"], EVIDENCE[unit["id"]], strict=True):
+            for q, i in zip([q for q in step["questions"] if not q.get("added")], EVIDENCE[unit["id"]], strict=True):
                 q["why"] = f"من القصة: {step['sentences'][i]['en']}"
     for q in [n for n in nodes(data) if "prompt" in n and not n.get("why")]:
         if q["type"] == "order":
@@ -318,11 +318,80 @@ def add_extra_lessons(unit, first_number, after):
     unit["lessons"] = lessons
 
 
+def parse_more():
+    """What the new words add to each unit's story and conversation, from more.txt."""
+    more = {}
+    for line in (SRC / "more.txt").read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        key, rest = line.split(" ", 1)
+        if key == "=":
+            unit = more[int(rest)] = {k: [] for k in ("t", "gl", "q", "d", "lq")}
+        else:
+            unit["t" if key == "t!" else key].append(((key, rest) if key.startswith("t") else rest))
+    return more
+
+
+def extend_stories(units, glossary):
+    """Continues each unit's story with the new words. Ids start with "um" so a rebuild replaces them."""
+    rng, more = random.Random(400), parse_more()
+    for block in (SRC / "words.txt").read_text(encoding="utf-8").splitlines():
+        if block.count("|") == 4:
+            word, ar = block.split("|")[:2]
+            glossary.setdefault(word.lower(), ar)
+    for unit in units:
+        step = next(s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story")
+        add, number = more[unit["id"]], unit["id"]
+        for line in add["gl"]:
+            for item in line.split("; "):
+                word, _, meaning = item.partition("=")
+                glossary.setdefault(word.strip().lower(), meaning.strip())
+        sentences = [clip(f"um{number}s{i}", *rest.split("|"), "male" if key == "t!" else "female")
+                     for i, (key, rest) in enumerate(add["t"], 1)]
+        step["sentences"] = [s for s in step["sentences"] if not s["audio"].startswith("um")] + sentences
+        step["questions"] = [q for q in step["questions"] if not q.get("added")]
+        for line in add["q"]:
+            question, options, right, at = line.split("|")
+            options = options.split(";")
+            q = choice(rng, question, options[int(right)], [o for n, o in enumerate(options) if n != int(right)],
+                       f"من القصة: \u2066{sentences[int(at) - 1]['en']}\u2069")
+            step["questions"].append({**q, "added": True})
+        if "glossary" in step:
+            words = {w.lower() for s in sentences for w in re.findall(r"[A-Za-z']+", s["en"])}
+            step["glossary"].update({w: glossary[w] for w in sorted(words & glossary.keys())})
+
+
+def extend_unit_tests(units):
+    """The unit test also asks one word from each of the unit's word lessons."""
+    rng = random.Random(500)
+    for unit in units:
+        test = [s for s in unit["lessons"][-1]["steps"] if s["type"] == "quiz"][-1]
+        test["questions"] = [q for q in test["questions"] if not q.get("added")]
+        for les in unit["lessons"]:
+            if int(les["id"].split("l")[-1]) < 20:
+                continue
+            words = next(s["items"] for s in les["steps"] if s["type"] == "vocab")
+            word, *others = rng.sample(words, 3)
+            q = choice(rng, f"ما معنى {word['en']}؟", word["ar"], [w["ar"] for w in others],
+                       f"{word['en']} تعني «{word['ar']}»")
+            test["questions"].append({**q, "added": True})
+
+
+def word_talks():
+    talks = []
+    for block in (SRC / "word_talks.txt").read_text(encoding="utf-8").split("\n= ")[1:]:
+        head, *lines = block.strip().splitlines()
+        names = head.split("|")
+        talks.append([(names[i % 2], "male" if i % 2 == 0 else "female", *line.split("|"))
+                      for i, line in enumerate(lines)])
+    return talks
+
+
 def word_lessons(units):
     """Short lessons of new words at the end of each unit, before its review, from words.txt."""
     taught = {w["en"].lower() for u in units for les in u["lessons"] if int(les["id"].split("l")[-1]) < 20
               for s in les["steps"] if s["type"] == "vocab" for w in s["items"]}
-    added = {}
+    added, talks = {}, iter(word_talks())
     for block in (SRC / "words.txt").read_text(encoding="utf-8").split("\n= ")[1:]:
         head, *lines = block.strip().splitlines()
         number, title = head.split("|")
@@ -353,16 +422,27 @@ def word_lessons(units):
             return choice(rng, "استمع واختر المعنى.", line["ar"], rng.sample(others, 2),
                           f"سمعت: \u2066{line['en']}\u2069", heard=line)
 
+        lines_ = [clip(f"{prefix}d{i}", en, ar_, who, speaker=name)
+                  for i, (name, who, en, ar_) in enumerate(next(talks), 1)]
+
+        def understood(line):
+            others = [x["ar"] for x in lines_ if x is not line]
+            return choice(rng, "استمع واختر المعنى.", line["ar"], rng.sample(others, 2),
+                          f"سمعت: \u2066{line['en']}\u2069", heard=line)
+
+        first, second = rng.sample(lines_, 2)
         mixed = rng.sample(words, 8)
-        practice = [meaning(w) for w in mixed[:4]] + [reverse(w) for w in mixed[4:]]
-        quiz = [heard(w) for w in mixed[:4]] + [reverse(w) for w in mixed[:2]] + [meaning(w) for w in mixed[4:6]]
+        practice = [meaning(w) for w in mixed[:4]] + [reverse(w) for w in mixed[4:]] + [understood(first)]
+        quiz = [heard(w) for w in mixed[:4]] + [reverse(w) for w in mixed[:2]] + [meaning(w) for w in mixed[4:6]] + [understood(second)]
         unit.append({"id": f"a1u{number}l{n}", "title": title, "steps": [
             {"type": "text", "title": "ماذا ستتعلم؟", "points": ["ثماني كلمات جديدة مع مثال لكل كلمة"]},
             {"type": "vocab", "title": "كلمات الدرس", "items": words},
+            {"type": "dialogue", "title": f"محادثة: {title.removeprefix('كلمات: ')}", "lines": lines_},
             {"type": "practice", "title": "تدرّب", "questions": practice},
             {"type": "quiz", "title": "اختبار قصير", "questions": quiz},
             {"type": "summary", "title": "ملخص الدرس", "points": ["الكلمات: " + "، ".join(w["en"] for w in words)]},
         ]})
+    assert next(talks, None) is None, "a talk without a word lesson"
     for unit in units:
         new = added[unit["id"]]
         lessons = [les for les in unit["lessons"] if les["id"] not in {x["id"] for x in new}]
@@ -427,6 +507,16 @@ def listening_tasks(units):
             heard = tasks[-1]["lines"][int(at) - 1]["en"]
             tasks[-1]["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: \u2066{heard}\u2069"))
     assert [t["unit"] for t in tasks] == [u["id"] for u in units], "one conversation a unit, in order"
+    more = parse_more()
+    for task in tasks:
+        add, before = more[task["unit"]], len(task["lines"])
+        for line in add["d"]:
+            name, v, en, ar = line.split("|")
+            task["lines"].append(clip(f"ls{task['unit']}_{len(task['lines']) + 1}", en, ar, voice(v), speaker=name))
+        for line in add["lq"]:
+            question, right, w1, w2, at = line.split("|")
+            heard = task["lines"][before + int(at) - 1]["en"]
+            task["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: \u2066{heard}\u2069"))
     return tasks
 
 
@@ -457,6 +547,7 @@ def main():
         units.append({"id": number, "title": title, "lessons": lessons})
         exam["reading"].append({"unit": number, **reading})
 
+    extend_stories([first] + units[1:], glossary)
     missing = set()
     for story in stories:
         words = {w.lower() for s in story["sentences"] for w in re.findall(r"[A-Za-z']+", s["en"])}
@@ -479,6 +570,8 @@ def main():
     five = next(u for u in units if u["id"] == 5)
     add_extra_lessons(five, [5, 6], ["a1u5l2", "a1u5l5"])
     word_lessons(units)
+    extend_unit_tests(units)
+    exam["reading"] = [{"unit": u["id"], **story_of_unit_one(u)} for u in units]
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     place_rules_first(units, data["topics"])

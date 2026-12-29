@@ -24,6 +24,13 @@ r@8 How do you spell your name?|It is A, D, A, M.|I am fine.|It is on Monday.|ط
 l See you in the evening.|أراك في المساء.|أراك في الصباح.|رأيتك أمس.
 l Please say the letter again.|من فضلك قل الحرف مرة أخرى.|من فضلك اكتب الرسالة غداً.|من فضلك لا تقل الحرف.
 o هل تقدر تتهجى هذا|Can you spell this
+v@20 Sami is six years old. He is a ___.|child|manager|driver|child تعني طفل.
+v@21 A ___ works with doctors at the hospital.|nurse|farmer|chef|nurse تعني ممرض.
+v@21 The ___ cooks food at the restaurant.|chef|engineer|police officer|chef تعني طبّاخ.
+v@22 Maha has a husband. She is ___.|married|single|English|married تعني متزوجة.
+v@23 The class is at eight and it is nine now. I am ___.|late|ready|great|late تعني متأخر.
+l The woman over there is a nurse.|المرأة التي هناك ممرضة.|المرأة التي هناك طبيبة.|الرجل الذي هناك ممرض.
+l Excuse me, I am not ready.|لو سمحت، لست مستعداً.|آسف، أنا متأخر.|لو سمحت، هو ليس مستعداً.
 = 2
 v My mother and father are my ___.|parents|brothers|sons|parents تعني الوالدين.
 v My father's father is my ___.|grandfather|husband|son|أبو الأب هو الجد.
@@ -48,6 +55,13 @@ r@6 Which country are you from?|I am from Saudi Arabia.|I am Saudi Arabia.|It is
 l My address is twelve Green Street.|عنواني 12 شارع قرين.|رقمي 20 شارع قرين.|عنوانه 12 شارع قرين.
 l Her birthday is on Tuesday.|عيد ميلادها يوم الثلاثاء.|عيد ميلاده يوم الخميس.|عيد ميلادها في يوليو.
 o اليوم هو يوم السبت|It is Saturday today
+v@20 My father's brother is my ___.|uncle|aunt|niece|أخو الأب هو العم.
+v@20 My mother's sister is my ___.|aunt|uncle|nephew|أخت الأم هي الخالة.
+v@22 Three and four is ___.|seven|nine|six|ثلاثة وأربعة سبعة.
+v@23 The month after January is ___.|February|April|June|بعد يناير يأتي فبراير.
+v@21 My baby brother never cries. He is very ___.|quiet|tall|strong|quiet تعني هادئ.
+l My cousin is very funny.|ابن عمي مضحك جداً.|عمي هادئ جداً.|ابن عمي ذكي جداً.
+l Her aunt is seventy years old.|خالتها عمرها سبعون سنة.|خالتها عمرها سبع سنوات.|جدتها عمرها سبعون سنة.
 = 3
 v I cook food in the ___.|kitchen|bedroom|bathroom|kitchen تعني المطبخ.
 v The door is locked. Where is the ___?|key|sofa|bed|key تعني مفتاح.
@@ -63,6 +77,13 @@ l There is a bathroom next to the kitchen.|يوجد حمام بجانب المط
 l Those cars are very clean.|تلك السيارات نظيفة جداً.|هذه السيارة نظيفة.|تلك البيوت كبيرة.
 o غرفتي صغيرة ونظيفة|My room is small and clean
 o هل توجد حديقة هنا؟|Is there a garden here
+v@21 We keep the milk cold in the ___.|fridge|oven|closet|fridge تعني ثلاجة.
+v@21 We cut the bread with a ___.|knife|spoon|cup|knife تعني سكين.
+v@22 I write with a ___.|pen|pillow|towel|pen تعني قلم.
+v@20 I see my face in the ___.|mirror|carpet|curtain|mirror تعني مرآة.
+v@23 We go up the ___ to the bedroom.|stairs|yard|garage|stairs تعني درج.
+l The towel is on the chair.|المنشفة على الكرسي.|الوسادة على الكرسي.|المنشفة على السرير.
+l There is a mirror in my closet.|في خزانتي مرآة.|في غرفتي ستارة.|على جداري مرآة.
 = 4
 v I ___ my face in the morning.|wash|drink|sleep|wash تعني يغسل.
 v Students go to ___ every morning.|school|dinner|night|school تعني المدرسة.
@@ -78,6 +99,13 @@ l We don't eat late.|لا نأكل متأخرين.|لا ننام متأخرين.
 l My sister finishes work at four.|تنهي أختي العمل الساعة الرابعة.|تبدأ أختي العمل الساعة الرابعة.|ينهي أخي الدراسة الساعة الرابعة.
 o هي تدرس في الصباح|She studies in the morning
 o هو لا يشرب القهوة|He does not drink coffee
+v@20 Muslims ___ five times a day.|pray|leave|shower|pray تعني يصلي.
+v@21 The teacher gives us ___ to do at home.|homework|class|pencil|homework تعني واجب.
+v@22 The manager of my work is my ___.|boss|company|email|boss تعني رئيس العمل.
+v@23 I am tired, so I ___ for an hour.|rest|speak|open|rest تعني يرتاح.
+v@22 We have a ___ with the team at ten.|meeting|break|office|meeting تعني اجتماع.
+l The meeting starts at eight.|الاجتماع يبدأ في الثامنة.|الحصة تنتهي في الثامنة.|الاجتماع يبدأ في التاسعة.
+l I do my homework after dinner.|أحل واجبي بعد العشاء.|أقرأ بريدي بعد العشاء.|أحل واجبي قبل العشاء.
 = 5
 v Cows give us ___.|milk|bread|rice|milk تعني حليب.
 v This cake is very ___. It has a lot of sugar.|sweet|meat|salad|sweet تعني حلو.
@@ -101,6 +129,13 @@ r@5 Where is your phone? Do you have it?|Yes, I have it here.|Yes, I have him he
 r@6 Why are you at home today?|Because I am sick.|But I am sick.|And I am sick.|Why يُجاب بـ because.
 l Wait for me, please.|انتظرني من فضلك.|انتظره من فضلك.|أنا أنتظرك.
 l He is rich but not happy.|هو غني لكنه ليس سعيداً.|هو غني وسعيد.|هو ليس غنياً لكنه سعيد.
+v@20 A banana is a ___.|fruit|vegetable|meal|الموز فاكهة.
+v@22 Sugar is sweet, but a lemon is ___.|sour|salty|full|sour تعني حامض.
+v@23 I want some water. I am ___.|thirsty|full|fresh|thirsty تعني عطشان.
+v@23 The ___ brings the food to our table.|waiter|fork|napkin|waiter تعني نادل.
+v@21 Bees make ___.|honey|butter|cheese|النحل يصنع العسل.
+l Can I have a fork and a napkin?|هل لي بشوكة ومنديل؟|هل لي بملعقة وكأس؟|هل لي بصحن وشوكة؟
+l The vegetables are very fresh.|الخضار طازجة جداً.|الفاكهة حلوة جداً.|الخضار مالحة جداً.
 = 6
 v Sixty minutes make one ___.|hour|week|noon|الساعة ستون دقيقة.
 v The day after Saturday is ___.|Sunday|Friday|Monday|بعد السبت الأحد.
@@ -116,6 +151,13 @@ l I am sometimes busy at the weekend.|أكون مشغولاً أحياناً ف�
 l See you again tomorrow.|أراك غداً مرة أخرى.|رأيتك أمس.|أراك الأسبوع القادم.
 o أخي لا ينام مبكراً أبداً|My brother never sleeps early
 o اليوم هو الاثنين|Today is Monday
+v@20 The month after June is ___.|July|August|May|بعد يونيو يأتي يوليو.
+v@21 Monday is the ___ day after Sunday.|next|third|once|next تعني التالي.
+v@23 She runs on Sunday and on Monday only. She runs ___ a week.|twice|once|daily|twice تعني مرتين.
+v@22 There is no school today. It is a ___.|holiday|schedule|calendar|holiday تعني إجازة.
+v@21 I wash my hands ___ I eat.|before|third|every|before تعني قبل.
+l I have an appointment on Wednesday.|عندي موعد يوم الأربعاء.|عندي حصة يوم الأربعاء.|عندي موعد يوم الثلاثاء.
+l We meet twice a month.|نلتقي مرتين في الشهر.|نلتقي مرة في الشهر.|نلتقي مرتين في الأسبوع.
 = 7
 v I wear ___ on my feet.|shoes|hats|glasses|shoes تعني حذاء.
 v I can't see well without my ___.|glasses|socks|pants|glasses تعني نظارة.
@@ -131,6 +173,13 @@ l These pants are too short.|هذا البنطال قصير جداً.|هذا ا�
 l I need black socks.|أحتاج جوارب سوداء.|أحتاج حذاء أسود.|عندي جوارب بيضاء.
 o هي تلبس قبعة بيضاء|She is wearing a white hat
 o نحن لا ننتظر أحداً|We are not waiting for anyone
+v@20 It is very cold. Wear your ___.|coat|belt|skirt|coat تعني معطف.
+v@21 Grass is ___.|green|pink|purple|العشب أخضر.
+v@22 I see with my ___.|eyes|ears|arms|نرى بالعين.
+v@22 We hear with our ___.|ears|hands|hair|نسمع بالأذن.
+v@23 These shoes are small. They are too ___.|tight|loose|large|tight تعني ضيق.
+l My sweater is yellow and gray.|كنزتي صفراء ورمادية.|تنورتي صفراء ورمادية.|كنزتي خضراء وبنية.
+l Put on your boots.|البس حذاءك الطويل.|اخلع حذاءك الطويل.|البس حزامك.
 = 8
 v Take an ___. It is raining.|umbrella|park|beach|umbrella تعني مظلة.
 v The sky is grey and ___ today.|cloudy|sunny|swim|cloudy تعني غائم.
@@ -146,6 +195,13 @@ l Winter is very cold in my city.|الشتاء بارد جداً في مدينت
 l There is a lot of snow outside.|يوجد ثلج كثير في الخارج.|يوجد مطر كثير في الخارج.|لا يوجد ثلج هذا العام.
 o أنا أستطيع قيادة السيارة|I can drive a car
 o الجو غائم وبارد اليوم|It is cloudy and cold today
+v@20 We see the ___ at night.|moon|desert|sea|القمر يظهر في الليل.
+v@21 A ___ can fly.|bird|sheep|cow|الطائر يطير.
+v@21 The ___ lives in the desert and can walk far.|camel|cat|fish|camel تعني جمل.
+v@23 Spring is a ___.|season|storm|degree|الربيع فصل.
+v@23 It is raining. My clothes are ___.|wet|dry|high|wet تعني مبلل.
+l The horse can jump very high.|الحصان يستطيع القفز عالياً جداً.|الحصان يستطيع الجري بسرعة.|الجمل يستطيع القفز عالياً.
+l There is a lot of dust today.|في الجو غبار كثير اليوم.|في الجو ضباب كثير اليوم.|في الطريق ثلج كثير اليوم.
 = 9
 v It costs only two dollars. It is very ___.|cheap|expensive|closed|cheap تعني رخيص.
 v A ___ of water, please.|bottle|kilo|money|bottle تعني قارورة.
@@ -161,6 +217,13 @@ l I don't have any money.|ليس معي أي مال.|معي مال كثير.|ل�
 l They sell fresh potatoes here.|يبيعون بطاطس طازجة هنا.|يشترون الطماطم هنا.|لا يبيعون البطاطس هنا.
 o أريد أن أشتري هدية|I want to buy a gift
 o هل المتجر مفتوح اليوم؟|Is the shop open today
+v@20 We buy medicine at the ___.|pharmacy|bakery|bookstore|الدواء من الصيدلية.
+v@20 We buy bread at the ___.|bakery|pharmacy|mall|الخبز من المخبز.
+v@21 I put my money and cards in my ___.|wallet|receipt|total|wallet تعني محفظة.
+v@22 Twelve eggs are a ___.|dozen|piece|kilo|dozen تعني اثنا عشر.
+v@23 We wash our hands with ___.|soap|perfume|toy|soap تعني صابون.
+l The supermarket has a big sale.|في السوبرماركت تخفيضات كبيرة.|السوبرماركت مغلق اليوم.|في المخبز تخفيضات كبيرة.
+l I want to exchange this perfume.|أريد استبدال هذا العطر.|أريد شراء هذا العطر.|أريد استبدال هذه اللعبة.
 = 10
 v Sick people go to the ___.|hospital|library|bank|hospital تعني المستشفى.
 v Don't turn. Go ___ on.|straight|corner|station|straight تعني إلى الأمام مباشرة.
@@ -176,6 +239,13 @@ l Turn left and you will see it.|انعطف يساراً وستراه.|انعط�
 l The bus is slow but the train is fast.|الحافلة بطيئة لكن القطار سريع.|الحافلة سريعة والقطار بطيء.|القطار بعيد والحافلة قريبة.
 o المكتبة في هذا الشارع|The library is on this street
 o أنا أذهب مشياً|I go on foot
+v@20 Sick people go to the ___.|clinic|museum|hotel|المرضى يذهبون إلى العيادة.
+v@22 A ___ goes on the sea.|ship|truck|metro|السفينة في البحر.
+v@23 You need a ___ to travel to a new country.|passport|sign|gate|passport تعني جواز سفر.
+v@21 The red ___ says stop.|traffic light|bridge|block|إشارة المرور.
+v@23 Jazan is in the ___ of Saudi Arabia.|south|gate|flight|south تعني جنوب.
+l The embassy is across from the university.|السفارة مقابل الجامعة.|السفارة بجانب الجامعة.|المتحف مقابل الجامعة.
+l My suitcase is in the truck.|حقيبة سفري في الشاحنة.|جوازي في الشاحنة.|حقيبة سفري في الطائرة.
 = 11
 v He can play the ___. It has strings.|guitar|team|camera|guitar تعني الجيتار.
 v Eleven players make a football ___.|team|game|movie|team تعني فريق.
@@ -191,6 +261,13 @@ l They sing together every week.|يغنون معاً كل أسبوع.|يركضو
 l She takes beautiful photos with her camera.|تلتقط صوراً جميلة بكاميرتها.|ترسم لوحات جميلة في بيتها.|تشاهد أفلاماً جميلة.
 o هو يحب السباحة كثيراً|He likes swimming very much
 o هل تريد أن تنضم إلى فريقنا؟|Do you want to join our team
+v@20 Football is played with a ___.|ball|gym|match|ball تعني كرة.
+v@21 He plays the ___ with his hands.|piano|song|poetry|piano تعني بيانو.
+v@23 The ___ trains our team.|coach|member|club|coach تعني مدرب.
+v@22 We eat outside in the park. It is a ___.|picnic|magazine|story|picnic تعني نزهة.
+v@23 I want to ___ my English, so I study every day.|improve|teach|join|improve تعني يحسّن.
+l Our team won the match.|فاز فريقنا بالمباراة.|خسر فريقنا المباراة.|فاز مدربنا بالمباراة.
+l She reads a magazine to relax.|تقرأ مجلة لتسترخي.|تقرأ قصة لتنام.|ترسم صورة لتسترخي.
 = 12
 v Today is Monday, so ___ was Sunday.|yesterday|tomorrow|ago|yesterday تعني أمس.
 v The test was not difficult. It was ___.|easy|boring|sick|easy تعني سهل.
@@ -206,3 +283,10 @@ l She called her friend an hour ago.|اتصلت بصديقتها قبل ساعة
 l We were very tired after the game.|كنا متعبين جداً بعد المباراة.|كنا سعداء جداً قبل المباراة.|هم متعبون من العمل.
 o ذهبنا إلى الحديقة أمس|We went to the park yesterday
 o هل كان الدرس سهلاً؟|Was the lesson easy
+v@20 A man and a woman got married. We went to their ___.|wedding|news|memory|wedding تعني زفاف.
+v@21 He lost his phone, so he was ___.|sad|amazing|excited|sad تعني حزين.
+v@22 The past of buy is ___.|bought|brought|came|ماضي buy هو bought.
+v@22 The past of take is ___.|took|made|got|ماضي take هو took.
+v@23 I waited and waited, and ___ the bus came.|finally|tonight|last year|finally تعني أخيراً.
+l We were scared during the storm.|كنا خائفين أثناء العاصفة.|كنا متفاجئين من العاصفة.|كانوا خائفين أثناء العاصفة.
+l She met her aunt two days ago.|قابلت خالتها قبل يومين.|زارت خالتها أمس.|قابلت خالتها قبل أسبوعين.

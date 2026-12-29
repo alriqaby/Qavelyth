@@ -1,0 +1,242 @@
+# A short talk for each word lesson, in the order of words.txt. "= man|woman", then english|arabic, the man first.
+# The woman never says "you" or "two": only the male voice says them clearly.
+= Ali|Lina
+Who is that man?|من ذلك الرجل؟
+He is my neighbor. The boy is his child.|هو جاري. والولد طفله.
+And the girl?|والبنت؟
+She is his child too. They are nice people.|هي طفلته أيضاً. هم ناس لطفاء.
+= Tom|Sara
+Is your friend a doctor?|هل صديقك طبيب؟
+No, he is an engineer. I am a nurse.|لا، هو مهندس. وأنا ممرضة.
+Is your manager a woman?|هل مديرك امرأة؟
+Yes, she is. She is very kind.|نعم. هي طيبة جداً.
+= Ben|Mia
+What is your first name?|ما اسمك الأول؟
+My first name is Mia. My last name is Ali.|اسمي الأول ميا. واسم عائلتي علي.
+Is English your job?|هل الإنجليزية وظيفتك؟
+No. My job is in Arabic.|لا. وظيفتي بالعربية.
+= Adam|Emma
+Excuse me, are you ready?|لو سمحت، هل أنتِ مستعدة؟
+Sorry, I am not ready.|آسفة، لست مستعدة.
+It is OK. You are not late.|لا بأس. لستِ متأخرة.
+Great. Thanks, Adam.|رائع. شكراً يا آدم.
+= Jack|Noor
+Is your uncle here?|هل عمك هنا؟
+Yes, and my aunt and my cousin.|نعم، وعمتي وابن عمي.
+Is that boy your nephew?|هل ذلك الولد ابن أخيك؟
+Yes, he is. My niece is at home.|نعم. وبنت أخي في البيت.
+= Sam|Sara
+Is your brother tall?|هل أخوك طويل؟
+Yes, he is tall and strong.|نعم، طويل وقوي.
+Is your sister quiet?|هل أختك هادئة؟
+No, she is funny and smart.|لا، هي مضحكة وذكية.
+= Omar|Lina
+How old is your grandfather?|كم عمر جدك؟
+He is seventy. My brother is nine.|عمره سبعون. وأخي تسعة.
+Is your sister seven?|هل أختك عمرها سبع؟
+No, she is eight.|لا، عمرها ثمان.
+= Ali|Mia
+Is your birthday in March?|هل عيد ميلادك في مارس؟
+No, it is in April.|لا، في أبريل.
+Is today Tuesday?|هل اليوم الثلاثاء؟
+No, today is Thursday.|لا، اليوم الخميس.
+= Tom|Emma
+Where is your new mirror?|أين مرآتك الجديدة؟
+It is on the wall, next to the closet.|على الجدار بجانب الخزانة.
+Is your bag on the desk?|هل حقيبتك على المكتب؟
+No, it is on the floor.|لا، على الأرض.
+= Ben|Noor
+Is the milk in the fridge?|هل الحليب في الثلاجة؟
+Yes, it is. The cup is on the table.|نعم. والكوب على الطاولة.
+Where is the knife?|أين السكين؟
+It is next to the plate.|بجانب الصحن.
+= Adam|Sara
+Is this your phone?|هل هذا هاتفك؟
+No, my phone is next to the computer.|لا، هاتفي بجانب الحاسوب.
+Is that your book on the pillow?|هل ذلك كتابك على الوسادة؟
+Yes, it is my book.|نعم، هو كتابي.
+= Jack|Lina
+Is your apartment big?|هل شقتك كبيرة؟
+It is small, but the living room is nice.|صغيرة، لكن غرفة الجلوس جميلة.
+Where is your car?|أين سيارتك؟
+It is in the garage, next to the yard.|في الكراج بجانب الفناء.
+= Sam|Mia
+Do you shower in the morning?|هل تستحمين في الصباح؟
+Yes, and then I brush my teeth.|نعم، ثم أنظف أسناني.
+When do you leave home?|متى تغادرين البيت؟
+I leave at seven and arrive at eight.|أغادر السابعة وأصل الثامنة.
+= Omar|Emma
+Do you have a class today?|هل عندك حصة اليوم؟
+Yes, and I do my homework at night.|نعم، وأحل واجبي في الليل.
+When is the exam?|متى الاختبار؟
+It is on Sunday. I write the lesson in my notebook.|يوم الأحد. أكتب الدرس في دفتري.
+= Ali|Noor
+Do you work in an office?|هل تعملين في مكتب؟
+Yes, I work for a small company.|نعم، أعمل في شركة صغيرة.
+Is your boss nice?|هل رئيسك لطيف؟
+Yes. We take a break after the meeting.|نعم. نأخذ استراحة بعد الاجتماع.
+= Tom|Sara
+What do you do in the afternoon?|ماذا تفعلين بعد الظهر؟
+I rest, and then I exercise.|أرتاح ثم أتمرن.
+Do you visit your family?|هل تزورين عائلتك؟
+Yes, and we speak Arabic.|نعم، ونتحدث العربية.
+= Ben|Lina
+Which fruit do you like?|أي فاكهة تحبين؟
+I like grapes and dates.|أحب العنب والتمر.
+Do you like onion in your salad?|هل تحبين البصل في السلطة؟
+No, but I like carrot and cucumber.|لا، لكني أحب الجزر والخيار.
+= Adam|Mia
+Would you like some cake?|هل تودين بعض الكعك؟
+Yes, please. I love chocolate cake.|نعم من فضلك. أحب كعك الشوكولاتة.
+Do you want ice cream too?|هل تريدين مثلجات أيضاً؟
+No, thanks. Yogurt with honey, please.|لا شكراً. زبادي بالعسل من فضلك.
+= Jack|Emma
+How is your soup?|كيف شوربتك؟
+It is very salty.|مالحة جداً.
+Is the fish spicy?|هل السمك حار؟
+No, but the food is fresh.|لا، لكن الأكل طازج.
+= Sam|Noor
+Are you thirsty?|هل أنتِ عطشانة؟
+Yes. A glass of water, please.|نعم. كأس ماء من فضلك.
+Do you need a fork?|هل تحتاجين شوكة؟
+No, thanks. I need a napkin. I am full.|لا شكراً. أحتاج منديلاً. أنا شبعانة.
+= Omar|Sara
+Do you travel in July?|هل تسافرين في يوليو؟
+No, we travel in August.|لا، نسافر في أغسطس.
+Is the midterm in October?|هل اختبار المنتصف في أكتوبر؟
+No, it is in November, on a Wednesday.|لا، في نوفمبر، يوم أربعاء.
+= Ali|Lina
+Is this your first class?|هل هذه أول حصة لك؟
+No, it is my second class.|لا، هي حصتي الثانية.
+What do you do after class?|ماذا تفعلين بعد الحصة؟
+I visit my aunt once a week.|أزور خالتي مرة في الأسبوع.
+= Tom|Mia
+Is your schedule busy?|هل جدولك مزدحم؟
+Yes, I have an appointment today.|نعم، عندي موعد اليوم.
+When is your vacation?|متى عطلتك؟
+It is soon. It is on my calendar.|قريباً. هي على تقويمي.
+= Ben|Emma
+Do you exercise daily?|هل تتمرنين يومياً؟
+No, twice a week.|لا، مرتين في الأسبوع.
+Do you work until five?|هل تعملين حتى الخامسة؟
+Yes, and I am always on time.|نعم، وأنا دائماً في الموعد.
+= Adam|Noor
+Is your coat new?|هل معطفك جديد؟
+No, but my scarf is new.|لا، لكن وشاحي جديد.
+Are you wearing boots?|هل تلبسين حذاء طويلاً؟
+Yes, with a long skirt and a sweater.|نعم، مع تنورة طويلة وكنزة.
+= Jack|Sara
+What color is your dress?|ما لون فستانك؟
+It is green. My bag is brown.|أخضر. وحقيبتي بنية.
+Do you like pink?|هل تحبين الوردي؟
+No, I like purple and red.|لا، أحب البنفسجي والأحمر.
+= Sam|Lina
+What are you doing with your hair?|ماذا تفعلين بشعرك؟
+I am brushing it and washing my face.|أمشطه وأغسل وجهي.
+Is your hand OK?|هل يدك بخير؟
+My hand is fine, but my arm is not.|يدي بخير لكن ذراعي لا.
+= Omar|Mia
+Does this jacket fit you?|هل هذه السترة على مقاسك؟
+No, it is too loose.|لا، واسعة جداً.
+Do you need a medium size?|هل تحتاجين مقاساً وسطاً؟
+Yes. I am taking off this large one.|نعم. سأخلع هذه الكبيرة.
+= Ali|Emma
+Can you see the moon?|هل ترين القمر؟
+Yes, and I can see a star in the sky.|نعم، وأرى نجمة في السماء.
+Do you like the desert or the sea?|هل تحبين الصحراء أم البحر؟
+I like the sea and the mountain.|أحب البحر والجبل.
+= Tom|Noor
+What is your favorite animal?|ما حيوانك المفضل؟
+I love the horse, and my cat too.|أحب الحصان، وقطتي أيضاً.
+Can a camel run fast?|هل يجري الجمل بسرعة؟
+Yes, it can. A sheep cannot run like a camel.|نعم. الخروف لا يجري مثل الجمل.
+= Ben|Sara
+Can you ride a bike?|هل تعرفين ركوب الدراجة؟
+Yes, I can, but I can't climb.|نعم، لكني لا أعرف التسلق.
+Do you travel in summer?|هل تسافرين في الصيف؟
+No, we stay here and camp in winter.|لا، نبقى هنا ونخيم في الشتاء.
+= Adam|Lina
+Is there a storm today?|هل هناك عاصفة اليوم؟
+No, but there is fog and dust.|لا، لكن هناك ضباب وغبار.
+Are your shoes wet?|هل حذاؤك مبلل؟
+No, they are dry. I like this season.|لا، جاف. أحب هذا الفصل.
+= Jack|Mia
+Do you shop at the mall?|هل تتسوقين في المجمع؟
+No, I shop at the market and the bakery.|لا، أتسوق من السوق والمخبز.
+Is the pharmacy open?|هل الصيدلية مفتوحة؟
+Yes, but the bookstore is closed.|نعم، لكن المكتبة مغلقة.
+= Sam|Emma
+Is there a sale today?|هل فيه تخفيضات اليوم؟
+Yes, there is a discount on bags.|نعم، فيه خصم على الحقائب.
+Do you need your receipt?|هل تحتاجين الإيصال؟
+Yes, please. What is the total?|نعم من فضلك. كم المجموع؟
+= Omar|Noor
+Do you want a box of dates?|هل تريدين علبة تمر؟
+Yes, and a bag of rice.|نعم، وكيس رز.
+How many eggs do you need?|كم بيضة تحتاجين؟
+A dozen, please. I need a lot of eggs.|اثنتي عشرة من فضلك. أحتاج بيضاً كثيراً.
+= Ali|Sara
+Which perfume do you want?|أي عطر تريدين؟
+I want to choose a toy first.|أريد اختيار لعبة أولاً.
+Is the quality good?|هل الجودة جيدة؟
+Yes. I can exchange it, too.|نعم. ويمكنني استبداله أيضاً.
+= Tom|Lina
+Where is the museum?|أين المتحف؟
+It is next to the hotel.|بجانب الفندق.
+Is there a clinic near here?|هل هناك عيادة قريبة؟
+Yes, it is next to the post office.|نعم، بجانب مكتب البريد.
+= Ben|Mia
+How do I get to the hotel?|كيف أصل إلى الفندق؟
+Cross the road at the traffic light.|اعبر الطريق عند الإشارة.
+Is it in front of the bridge?|هل هو أمام الجسر؟
+No, it is across from the bridge.|لا، مقابل الجسر.
+= Adam|Emma
+Do you take the metro?|هل تركبين المترو؟
+No, I go by bike.|لا، أذهب بالدراجة.
+Where is the bus stop?|أين موقف الحافلة؟
+It is next to the parking lot.|بجانب موقف السيارات.
+= Jack|Noor
+Do you have your passport?|هل معك جوازك؟
+Yes, it is in my suitcase.|نعم، في حقيبة سفري.
+When is your flight?|متى رحلتك؟
+It is at six, from gate nine.|في السادسة، من البوابة تسعة.
+= Sam|Sara
+Do you play volleyball?|هل تلعبين الطائرة؟
+No, I play basketball at the gym.|لا، ألعب السلة في النادي.
+Did your team win?|هل فاز فريقك؟
+Not yet. The match is on Friday.|ليس بعد. المباراة يوم الجمعة.
+= Omar|Lina
+Do you like art?|هل تحبين الفن؟
+Yes, I like to draw and to dance.|نعم، أحب الرسم والرقص.
+Can you play the piano?|هل تعزفين البيانو؟
+No, but I can sing that song.|لا، لكني أعرف أغني تلك الأغنية.
+= Ali|Mia
+What do you do to relax?|ماذا تفعلين لتسترخي؟
+I read a story or a magazine.|أقرأ قصة أو مجلة.
+Do you play chess?|هل تلعبين الشطرنج؟
+Yes, and we have a picnic on Saturday.|نعم، ولدينا نزهة يوم السبت.
+= Tom|Emma
+Are you a member of the club?|هل أنتِ عضوة في النادي؟
+Yes, and our coach is great.|نعم، ومدربنا ممتاز.
+Why do you go there?|لماذا تذهبين إلى هناك؟
+I want to improve. It is interesting.|أريد أن أتحسن. إنه ممتع.
+= Ben|Noor
+How was the wedding?|كيف كان الزفاف؟
+It was nice. There was a dinner party.|كان جميلاً. وكان هناك عشاء للضيوف.
+Did you hear the news?|هل سمعتِ الأخبار؟
+Yes. Her graduation was last week.|نعم. كان تخرجها الأسبوع الماضي.
+= Adam|Sara
+Were you excited about the trip?|هل كنتِ متحمسة للرحلة؟
+Yes, it was amazing.|نعم، كانت مذهلة.
+Was the city crowded?|هل كانت المدينة مزدحمة؟
+Yes, and I was surprised.|نعم، وتفاجأت.
+= Jack|Lina
+What did you do yesterday?|ماذا فعلتِ أمس؟
+I met my friend and we watched a match.|قابلت صديقتي وشاهدنا مباراة.
+Did you buy a gift?|هل اشتريتِ هدية؟
+Yes, I bought one and I took a photo.|نعم، اشتريت واحدة والتقطت صورة.
+= Sam|Mia
+Did you travel last year?|هل سافرتِ السنة الماضية؟
+Yes, and I came back last month.|نعم، ورجعت الشهر الماضي.
+What did you do last night?|ماذا فعلتِ الليلة الماضية؟
+I ate, then I studied, and finally I slept.|أكلت ثم ذاكرت وأخيراً نمت.

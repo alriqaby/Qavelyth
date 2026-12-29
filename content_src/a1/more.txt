@@ -1,0 +1,141 @@
+# What the new words add to each unit's story and conversation.
+# "= unit"; t/t! english|arabic continue the story; gl meanings; q question|a;b;c|right|added line.
+# d name|m/f|english|arabic continue the conversation; lq question|right|wrong|wrong|added line.
+= 1
+t Emma is a nice woman.|إيما امرأة لطيفة.
+t The people in the class are great.|الناس في الفصل رائعون.
+t One man is a doctor.|أحد الرجال طبيب.
+t! “What is your job, Omar?”|«ما وظيفتك يا عمر؟»
+t “I am an engineer,” Omar says.|يقول عمر: «أنا مهندس».
+q ما وظيفة عمر؟|طبيب;مهندس;ممرض|1|5
+d Omar|m|What is your job?|ما وظيفتك؟
+d Mia|f|I am a nurse. My last name is Ali.|أنا ممرضة. واسم عائلتي علي.
+d Omar|m|Great. Welcome to Boston.|رائع. أهلاً بك في بوسطن.
+lq ما وظيفة ميا؟|A nurse|A doctor|A chef|2
+gl nice=لطيفة; what=ما; across=عبر / مقابل; arrives=يصل; because=لأن; ben=بن (اسم); birthday=عيد ميلاد; blocks=مربعات سكنية; bottle=زجاجة; bread=خبز; brushes=ينظف بالفرشاة; chooses=يختار; crosses=يعبر; dinner=عشاء; does=يفعل; drawing=الرسم; fifty=خمسون; fits=يناسب المقاس; front=أمام; guests=ضيوف; hands=يدان; have=يملك / عندهم; jumping=يقفز; light=خفيف; living=المعيشة; many=كثير; needs=يحتاج; orders=يطلب; party=حفلة; photos=صور; pockets=جيوب; post=بريد; prays=يصلي; puts=يضع; riyadh=الرياض; room=غرفة; soup=شوربة; teeth=أسنان; time=وقت / مرة; traffic=المرور; two=اثنان; visits=يزور; walk=يمشي; walks=يمشي; water=ماء; weekend=نهاية الأسبوع; work=عمل; writes=يكتب
+= 2
+t His uncle is a doctor in Riyadh.|عمه طبيب في الرياض.
+t His aunt is very kind.|عمته طيبة جداً.
+t His cousin Ben is tall and funny.|ابن عمه بن طويل ومضحك.
+t Ben is eleven years old.|بن عمره إحدى عشرة سنة.
+t His birthday is in March.|عيد ميلاده في مارس.
+q كم عمر ابن عمه؟|تسع;إحدى عشرة;سبعون|1|4
+d Sara|f|Is the boy your cousin?|هل الولد ابن عمك؟
+d Adam|m|No, he is my nephew. He is six.|لا، هو ابن أخي. عمره ست.
+d Sara|f|He is a smart boy!|إنه ولد ذكي!
+lq ما قرابة الولد من آدم؟|His nephew|His cousin|His son|2
+= 3
+t There is a fridge and a stove in the kitchen.|في المطبخ ثلاجة وموقد.
+t There is a desk next to the wall.|هناك مكتب بجانب الجدار.
+t A big mirror is in the bedroom.|في غرفة النوم مرآة كبيرة.
+t The carpet in the living room is new.|سجادة غرفة الجلوس جديدة.
+t Omar puts his computer on the desk.|يضع عمر حاسوبه على المكتب.
+q أين يضع عمر حاسوبه؟|على المكتب;على السرير;على الرف|0|5
+d Jack|m|Is there a fridge in the kitchen?|هل في المطبخ ثلاجة؟
+d Emma|f|Yes, and there is a new stove.|نعم، وهناك موقد جديد.
+d Jack|m|Great. Your apartment is nice.|رائع. شقتك جميلة.
+lq ما الجديد في المطبخ؟|The stove|The oven|The sink|2
+= 4
+t He brushes his teeth and prays.|ينظف أسنانه ويصلي.
+t He arrives at class at eight.|يصل إلى الحصة في الثامنة.
+t He writes every lesson in his notebook.|يكتب كل درس في دفتره.
+t He does his homework after work.|يحل واجبه بعد العمل.
+t On the weekend he visits Adam.|في نهاية الأسبوع يزور آدم.
+q أين يكتب عمر الدروس؟|في هاتفه;في دفتره;على الجدار|1|3
+d Tom|m|Do you have a meeting at work?|هل عندك اجتماع في العمل؟
+d Sara|f|Yes, I arrive early and read my email.|نعم، أصل مبكرة وأقرأ بريدي.
+d Tom|m|Do you take a break?|هل تأخذين استراحة؟
+d Sara|f|Yes, at noon.|نعم، في الظهر.
+lq متى تأخذ سارة استراحة؟|At noon|At eight|At midnight|4
+= 5
+t A man orders soup and bread.|رجل يطلب شوربة وخبزاً.
+t The soup is too salty for him.|الشوربة مالحة عليه.
+t Omar brings him fresh soup and a glass of water.|يحضر له عمر شوربة جديدة وكأس ماء.
+t The man is thirsty.|الرجل عطشان.
+t “This is delicious,” he says, and he orders cake.|يقول: «هذه لذيذة»، ويطلب كعكاً.
+q ما مشكلة الشوربة الأولى؟|باردة;مالحة;حلوة|1|2
+d Ben|m|Do you want cake or ice cream?|هل تريدين كعكاً أم مثلجات؟
+d Noor|f|Chocolate cake, please, with tea.|كعك الشوكولاتة من فضلك، مع شاي.
+d Ben|m|Do you like honey in your tea?|هل تحبين العسل في الشاي؟
+d Noor|f|No, I like lemon.|لا، أحب الليمون.
+lq ماذا تحب نور في الشاي؟|Lemon|Honey|Milk|4
+= 6
+t On Saturday he looks at his calendar.|يوم السبت ينظر إلى تقويمه.
+t The class is at ten.|الحصة في العاشرة.
+t This time he is on time.|هذه المرة وصل في الموعد.
+t He has class twice a week.|عنده حصة مرتين في الأسبوع.
+t After class, he has an appointment with the doctor.|بعد الحصة عنده موعد مع الطبيب.
+q كم مرة في الأسبوع عنده حصة؟|مرة;مرتين;كل يوم|1|4
+d Ali|m|Wait! Is the game in October or November?|انتظري! المباراة في أكتوبر أم نوفمبر؟
+d Lina|f|It is in October. It is on my calendar.|في أكتوبر. هي على تقويمي.
+d Ali|m|OK. See you there.|حسناً. أراكِ هناك.
+lq في أي شهر المباراة؟|October|November|August|2
+= 7
+t He needs a coat and boots.|يحتاج معطفاً وحذاءً طويلاً.
+t He goes to the store with Emma.|يذهب إلى المتجر مع إيما.
+t The first coat is too tight.|المعطف الأول ضيق جداً.
+t The brown coat fits him.|المعطف البني على مقاسه.
+t Now his hands are in his warm pockets.|الآن يداه في جيبيه الدافئين.
+q أي معطف ناسبه؟|البني;الأحمر;الأخضر|0|4
+d Sam|m|Do you want your scarf too?|هل تريدين وشاحك أيضاً؟
+d Mia|f|Yes, the purple scarf, please.|نعم، الوشاح البنفسجي من فضلك.
+d Sam|m|Here it is. It is next to your skirt.|تفضلي. كان بجانب تنورتك.
+lq ما لون الوشاح؟|Purple|Pink|Yellow|2
+= 8
+t The sky is gray and there is ice on the road.|السماء رمادية وعلى الطريق جليد.
+t A dog is jumping in the snow.|كلب يقفز في الثلج.
+t Omar can't walk fast.|لا يستطيع عمر المشي بسرعة.
+t Adam can climb the little hill.|يستطيع آدم تسلق التل الصغير.
+t After that, they stay at home because of the storm.|بعد ذلك يبقيان في البيت بسبب العاصفة.
+gl little=صغير; hill=تل; that=ذلك; after=بعد
+q لماذا بقيا في البيت؟|بسبب العاصفة;بسبب الغبار;بسبب الاختبار|0|5
+d Omar|m|Can your cat go outside?|هل تخرج قطتك؟
+d Emma|f|No, she can't. She doesn't like wet days.|لا. لا تحب الأيام المبللة.
+d Omar|m|My bird doesn't like them, too.|وطائري لا يحبها أيضاً.
+lq أي حيوان عند إيما؟|A cat|A dog|A bird|1
+= 9
+t He also wants a perfume for his father.|ويريد أيضاً عطراً لأبيه.
+t There is a sale in the mall.|في المجمع تخفيضات.
+t He chooses a small bottle.|يختار زجاجة صغيرة.
+t The total is fifty dollars with the scarf.|المجموع خمسون دولاراً مع الوشاح.
+t He keeps the receipt in his wallet.|يحفظ الإيصال في محفظته.
+gl keeps=يحتفظ; also=أيضاً
+q أين وضع الإيصال؟|في محفظته;في جيبه;في الكيس|0|5
+d Jack|m|Do you want a bag?|هل تريدين كيساً؟
+d Sara|f|Yes, please. And the receipt.|نعم من فضلك. والإيصال.
+d Jack|m|Here you are. Come to our sale on Friday.|تفضلي. تعالي لتخفيضاتنا يوم الجمعة.
+lq ماذا طلبت سارة مع الكيس؟|The receipt|A coin|A box|2
+= 10
+t The library is across from the post office.|المكتبة مقابل مكتب البريد.
+t Omar walks two blocks.|يمشي عمر مربعين سكنيين.
+t He crosses the road at the traffic light.|يعبر الطريق عند الإشارة.
+t He sees the sign in front of the library.|يرى اللافتة أمام المكتبة.
+t Next time, he wants to take the metro.|المرة القادمة يريد ركوب المترو.
+q أين عبر عمر الطريق؟|عند الجسر;عند الإشارة;عند الموقف|1|3
+d Ali|m|Is there a metro near the pharmacy?|هل هناك مترو قرب الصيدلية؟
+d Noor|f|No, but there is a bus stop.|لا، لكن هناك موقف حافلة.
+d Ali|m|Thank you. I want to go to the museum later.|شكراً. أريد الذهاب إلى المتحف لاحقاً.
+lq ماذا يوجد قرب الصيدلية؟|A bus stop|A metro|A gas station|2
+= 11
+t The coach is happy with the team.|المدرب سعيد بالفريق.
+t Omar is a new member of the club.|عمر عضو جديد في النادي.
+t He wants to improve.|يريد أن يتحسن.
+t He also likes chess and drawing.|ويحب أيضاً الشطرنج والرسم.
+t After the match, they have a picnic.|بعد المباراة يخرجون في نزهة.
+gl also=أيضاً
+q ماذا فعلوا بعد المباراة؟|خرجوا في نزهة;لعبوا الشطرنج;ناموا|0|5
+d Adam|m|We have a new coach. Do you want to join the club?|عندنا مدرب جديد. هل تنضمين إلى النادي؟
+d Lina|f|Yes, I want to improve my volleyball.|نعم، أريد تحسين لعبي للطائرة.
+d Adam|m|Great. You can try it on Sunday.|رائع. جربيها يوم الأحد.
+lq ماذا تريد لينا أن تحسن؟|Her volleyball|Her painting|Her swimming|2
+= 12
+t Last night there was a small dinner party.|الليلة الماضية كان هناك عشاء صغير.
+t Many guests came.|جاء ضيوف كثيرون.
+t Adam made a cake, and Lina took photos.|آدم صنع كعكة ولينا التقطت صوراً.
+t Omar was surprised and very happy.|تفاجأ عمر وكان سعيداً جداً.
+t It was an amazing moment.|كانت لحظة مذهلة.
+q من صنع الكعكة؟|إيما;آدم;لينا|1|3
+d Tom|m|Did you take any photos?|هل التقطتِ صوراً؟
+d Emma|f|Yes, I took many photos. The beach was not crowded.|نعم، التقطت صوراً كثيرة. الشاطئ لم يكن مزدحماً.
+d Tom|m|You were lucky.|كنتِ محظوظة.
+lq كيف كان الشاطئ؟|Not crowded|Very crowded|Closed|2
