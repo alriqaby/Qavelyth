@@ -71,31 +71,29 @@ private val VERBS = mapOf(
  * [studied] are words from the lessons: always accepted, and suggested first.
  */
 class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyList()) {
-    private val exact = HashSet<String>(220_000)
-    private val suggestable = HashMap<String, String>(220_000)
-    private val capitalOnly = HashMap<String, String>(40_000)
-    private val lowercase = HashSet<String>(160_000)
+    // One table keeps memory small for old phones: small-letter key to the way the word is written.
+    private val forms = HashMap<String, String>(230_000)
+    private val hidden = HashSet<String>()
     private val preferred = HashSet<String>()
 
     init {
-        fun add(word: String, hidden: Boolean) {
-            exact += word
+        fun add(word: String, unsuggested: Boolean) {
             val low = word.lowercase()
-            if (word == low) {
-                lowercase += low
-                capitalOnly -= low
-            } else if (low !in lowercase) {
-                capitalOnly[low] = word
-            }
-            if (!hidden && (word == low || low !in suggestable)) suggestable[low] = word
+            val old = forms[low]
+            if (old == null || word == low) forms[low] = if (word == low) low else word
+            if (!unsuggested) hidden -= low else if (old == null) hidden += low
         }
         dictionary.filter { it.isNotEmpty() }.forEach { add(it.removePrefix("!"), it.startsWith("!")) }
         (LOCAL_NAMES + ALSO_WORDS).forEach { add(it, false) }
         studied.forEach {
-            preferred += it.lowercase()
-            if (it.lowercase() !in lowercase && it.lowercase() !in capitalOnly) add(it, false)
+            val low = it.lowercase()
+            preferred += low
+            if (low !in forms) add(it, false)
         }
     }
+
+    /** The capital-letter spelling of a word that is never written small. */
+    private fun capitalForm(low: String) = forms[low]?.takeIf { it != low }
 
     fun check(text: String): List<Note> {
         val tokens = Regex("[\\p{L}\\p{N}]+(?:['’‘ʼ´`][\\p{L}]+)*['’]?").findAll(text)
@@ -108,10 +106,9 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
 
     /** True when the word is right as typed, capitals included. */
     private fun known(word: String): Boolean {
-        if (word in exact) return true
         val low = word.lowercase()
-        if (low in lowercase) return true
-        return low in capitalOnly && word.first().isUpperCase()
+        val form = forms[low] ?: return false
+        return form == low || form == word || word.first().isUpperCase()
     }
 
     private fun spelling(token: Token): Note? {
@@ -130,7 +127,7 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
             if (low in CONTRACTIONS) return null
             val base = word.substringBefore('\'')
             if (low.endsWith("'s") && known(base)) return null
-            if (low.endsWith("'s") && base.lowercase() in capitalOnly) {
+            if (low.endsWith("'s") && capitalForm(base.lowercase()) != null) {
                 return note("${en(word)}: الاسم يبدأ بحرف كبير.", listOf(capital(word)))
             }
             val bare = low.replace("'", "")
@@ -143,7 +140,7 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
         // The dictionary also holds a rare small-letter "english"; a learner means the language.
         if (word == "english") return note("${en(word)}: تبدأ بحرف كبير.", listOf("English"))
         if (known(word)) return null
-        capitalOnly[low]?.let { return note("${en(word)}: تبدأ بحرف كبير.", listOf(it)) }
+        capitalForm(low)?.let { return note("${en(word)}: تبدأ بحرف كبير.", listOf(it)) }
         val fixes = suggestions(low).map { cased(it, word) }
         val message = if (word.first().isUpperCase()) {
             "${en(word)}: لا أعرف هذه الكلمة. إن كانت اسماً فتجاهل التنبيه."
@@ -163,7 +160,8 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
         if (word.length < 2 || word.length > 20) return emptyList()
         val found = HashMap<String, Int>()
         fun offer(candidate: String, cost: Int) {
-            val form = suggestable[candidate] ?: return
+            if (candidate in hidden) return
+            val form = forms[candidate] ?: return
             val score = cost + (if (candidate in preferred) 0 else 6) + (if (candidate.first() == word.first()) 0 else 5)
             found.merge(form, score, ::minOf)
         }
