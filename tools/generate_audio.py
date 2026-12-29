@@ -11,7 +11,7 @@ from content import load
 # Names that the pronunciation dictionary does not know (misaki inline phoneme syntax).
 NAMES = {"Sara": "sˈɛɹə", "Omar": "ˈOmˌɑɹ", "Jeddah": "ʤˈɛdə", "Riyadh": "ɹijˈɑd",
          "Lina": "lˈinə", "Ali": "ˈɑli",
-         "Mia": "mˈiə"}
+         "Mia": "mˈiə", "Noor": "nˈʊɹ"}
 SPEED = 0.95
 # Names of the letters, so that a spelled word is never read as a word ("A" as the article).
 LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", (
