@@ -106,7 +106,6 @@ class MainActivity : ComponentActivity() {
                             )
                             "test" -> TopicTestScreen(topic!!, course, audio, ::goBack)
                             "review" -> ReviewScreen(units, course, audio, ::goBack)
-                            "speaking" -> SpeakingScreen(units, course, audio, ::goBack)
                             "listening" -> ListeningListScreen(level.listening, units, course, ::goBack) { route = "listen/$it" }
                             "listen" -> ListeningScreen(level.listening.first { it.getInt("unit") == parts[1].toInt() }, audio, ::goBack)
                             "lesson" -> {
@@ -121,7 +120,6 @@ class MainActivity : ComponentActivity() {
                                 settings = { route = "settings" },
                                 mistakes = { route = "mistakes" },
                                 review = { route = "review" },
-                                speaking = { route = "speaking" },
                                 listening = { route = "listening" },
                             ) { route = "units" }
                         }

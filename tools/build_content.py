@@ -80,11 +80,6 @@ def assign_voices(data):
             n["voice"] = "male"
 
 
-# The story sentence that answers each comprehension question, by unit and question order.
-EVIDENCE = {1: (0, 5, 7), 2: (2, 3, 5), 3: (1, 3, 5), 4: (0, 3, 1), 5: (1, 2, 4), 6: (1, 7, 6),
-            7: (1, 5, 6), 8: (0, 4, 5), 9: (3, 5, 0), 10: (1, 2, 5), 11: (0, 2, 4), 12: (1, 3, 4)}
-
-
 def explain(data):
     """Gives every question without a reason one that is taken from the lesson's own material."""
     words = {w["en"]: w for w in nodes(data) if "pos" in w}
@@ -94,10 +89,6 @@ def explain(data):
         if line:
             key, right, why = line.split("|")
             written[key, right] = why
-    for unit in data["units"]:
-        for step in (s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story"):
-            for q, i in zip([q for q in step["questions"] if not q.get("added")], EVIDENCE[unit["id"]], strict=True):
-                q["why"] = f"من القصة: {step['sentences'][i]['en']}"
     for q in [n for n in nodes(data) if "prompt" in n and not n.get("why")]:
         if q["type"] == "order":
             q["why"] = f"معنى الجملة: {q['prompt'].removeprefix('رتّب: ').rstrip('.')}"
@@ -188,10 +179,6 @@ def review(rng, unit, block, banks, glossary):
     for item in next(rest for k, rest in block["rows"] if k == "gl").split("; "):
         word, _, meaning = item.partition("=")
         glossary[word.strip().lower()] = meaning.strip()
-    sentences = [clip(f"u{unit}s{i}", rest.split("|")[0], rest.split("|")[1], "male" if key == "t!" else "female")
-                 for i, (key, rest) in enumerate([r for r in block["rows"] if r[0] in ("t", "t!")], 1)]
-    questions = [choice(rng, p, p_options[int(i)], [o for n, o in enumerate(p_options) if n != int(i)])
-                 for p, options, i in rows(block, "q") for p_options in [options.split(";")]]
     (w_prompt, starters, model, checks), = rows(block, "write")
     writing = {"type": "writing", "title": "اكتب", "ar": w_prompt, "starters": starters.split(";"),
                "minSentences": 3, "model": model, "checks": checks.split(";")}
@@ -201,15 +188,15 @@ def review(rng, unit, block, banks, glossary):
     test += [rng.choice(banks[0]["listening"]), rng.choice(banks[1]["communication"]),
              rng.choice(banks[2]["writing"])]
     result = {"id": f"a1u{unit}l4", "title": "قصة ومراجعة الوحدة", "steps": [
-        {"type": "story", "title": f"قصة: {block['title']}",
+        {"type": "story", "title": "",
          "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
-         "sentences": sentences, "questions": questions},
+         "sentences": [], "questions": []},
         writing,
         {"type": "quiz", "title": "اختبار الوحدة", "questions": test},
         {"type": "summary", "title": "ملخص الوحدة", "points": [
             "أنهيت دروس الوحدة", "قرأت جزءاً من قصة عمر", "تدربت على الكتابة"]},
     ]}
-    return result, {"passage": [s["en"] for s in sentences], "questions": questions}
+    return result
 
 
 def story_of_unit_one(unit):
@@ -318,47 +305,44 @@ def add_extra_lessons(unit, first_number, after):
     unit["lessons"] = lessons
 
 
-def parse_more():
-    """What the new words add to each unit's story and conversation, from more.txt."""
-    more = {}
-    for line in (SRC / "more.txt").read_text(encoding="utf-8").splitlines():
+def write_stories(units, glossary):
+    """Puts each unit's story, from stories.txt, into its review lesson."""
+    rng, stories = random.Random(400), {}
+    for line in (SRC / "stories.txt").read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         key, rest = line.split(" ", 1)
         if key == "=":
-            unit = more[int(rest)] = {k: [] for k in ("t", "gl", "q", "d", "lq")}
+            number, title = rest.split("|")
+            story = stories[int(number)] = {"title": title, "sentences": [], "questions": []}
+        elif key == "gl":
+            for item in rest.split("; "):
+                word, _, meaning = item.partition("=")
+                glossary.setdefault(word.strip().lower(), meaning.strip())
+        elif key == "q":
+            question, options, right, at = rest.split("|")
+            options = options.split(";")
+            heard = story["sentences"][int(at) - 1]["en"]
+            story["questions"].append(choice(rng, question, options[int(right)],
+                                             [o for n, o in enumerate(options) if n != int(right)],
+                                             f"من القصة: \u2066{heard}\u2069"))
         else:
-            unit["t" if key == "t!" else key].append(((key, rest) if key.startswith("t") else rest))
-    return more
-
-
-def extend_stories(units, glossary):
-    """Continues each unit's story with the new words. Ids start with "um" so a rebuild replaces them."""
-    rng, more = random.Random(400), parse_more()
+            voice_ = "male" if key == "t!" else "female"
+            story["sentences"].append(clip(f"st{number}s{len(story['sentences']) + 1}", *rest.split("|"), voice_))
     for block in (SRC / "words.txt").read_text(encoding="utf-8").splitlines():
         if block.count("|") == 4:
             word, ar = block.split("|")[:2]
             glossary.setdefault(word.lower(), ar)
+    missing = set()
     for unit in units:
+        story = stories[unit["id"]]
         step = next(s for les in unit["lessons"] for s in les["steps"] if s["type"] == "story")
-        add, number = more[unit["id"]], unit["id"]
-        for line in add["gl"]:
-            for item in line.split("; "):
-                word, _, meaning = item.partition("=")
-                glossary.setdefault(word.strip().lower(), meaning.strip())
-        sentences = [clip(f"um{number}s{i}", *rest.split("|"), "male" if key == "t!" else "female")
-                     for i, (key, rest) in enumerate(add["t"], 1)]
-        step["sentences"] = [s for s in step["sentences"] if not s["audio"].startswith("um")] + sentences
-        step["questions"] = [q for q in step["questions"] if not q.get("added")]
-        for line in add["q"]:
-            question, options, right, at = line.split("|")
-            options = options.split(";")
-            q = choice(rng, question, options[int(right)], [o for n, o in enumerate(options) if n != int(right)],
-                       f"من القصة: \u2066{sentences[int(at) - 1]['en']}\u2069")
-            step["questions"].append({**q, "added": True})
-        if "glossary" in step:
-            words = {w.lower() for s in sentences for w in re.findall(r"[A-Za-z']+", s["en"])}
-            step["glossary"].update({w: glossary[w] for w in sorted(words & glossary.keys())})
+        words = {w.lower() for s in story["sentences"] for w in re.findall(r"[A-Za-z']+", s["en"])}
+        own = step.get("glossary", {})
+        missing |= words - glossary.keys() - own.keys()
+        step.update(title=f"قصة: {story['title']}", sentences=story["sentences"], questions=story["questions"],
+                    glossary={w: own.get(w) or glossary[w] for w in sorted(words) if w in own or w in glossary})
+    assert not missing, f"add meanings for: {sorted(missing)}"
 
 
 def extend_unit_tests(units):
@@ -507,16 +491,6 @@ def listening_tasks(units):
             heard = tasks[-1]["lines"][int(at) - 1]["en"]
             tasks[-1]["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: \u2066{heard}\u2069"))
     assert [t["unit"] for t in tasks] == [u["id"] for u in units], "one conversation a unit, in order"
-    more = parse_more()
-    for task in tasks:
-        add, before = more[task["unit"]], len(task["lines"])
-        for line in add["d"]:
-            name, v, en, ar = line.split("|")
-            task["lines"].append(clip(f"ls{task['unit']}_{len(task['lines']) + 1}", en, ar, voice(v), speaker=name))
-        for line in add["lq"]:
-            question, right, w1, w2, at = line.split("|")
-            heard = task["lines"][before + int(at) - 1]["en"]
-            task["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: \u2066{heard}\u2069"))
     return tasks
 
 
@@ -525,13 +499,13 @@ def main():
     first = data["units"][0]
     add_extra_lessons(first, [6, 7, 8], ["a1u1l2", "a1u1l4", "a1u1l7"])
     rng = random.Random(1)
-    exam = {"reading": [{"unit": 1, **story_of_unit_one(first)}]}
+    exam = {}
 
     glossary = {"sara": "سارة (اسم)"}
     for les in first["lessons"]:
         for step in les["steps"]:
             glossary.update(step.get("glossary", {}))
-    stories, units = [], [first]
+    units = [first]
     for path in sorted(SRC.glob("u??.txt")):
         number = int(path.stem[1:])
         rng = random.Random(number)
@@ -541,20 +515,11 @@ def main():
             les, bank = lesson(rng, number, i, block)
             lessons.append(les)
             banks.append(bank)
-        last, reading = review(rng, number, blocks[-1], banks, glossary)
-        stories.append(last["steps"][0])
+        last = review(rng, number, blocks[-1], banks, glossary)
         lessons.append(last)
         units.append({"id": number, "title": title, "lessons": lessons})
-        exam["reading"].append({"unit": number, **reading})
 
-    extend_stories([first] + units[1:], glossary)
-    missing = set()
-    for story in stories:
-        words = {w.lower() for s in story["sentences"] for w in re.findall(r"[A-Za-z']+", s["en"])}
-        missing |= words - glossary.keys()
-        story["glossary"] = {w: glossary[w] for w in sorted(words & glossary.keys())}
-    assert not missing, f"add meanings for: {sorted(missing)}"
-
+    write_stories(units, glossary)
     bank = exam_bank(units)
     exam.update(bank)
     exam["writingTask"] = {

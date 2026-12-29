@@ -92,14 +92,4 @@ o لا تثلج في الرياض|It doesn't snow in Riyadh
 rp What is your favorite season?|I like spring.|It is rainy now.|Yes, it is.
 = story أول ثلج
 gl it=هو; is=يكون; winter=الشتاء; in=في; boston=بوسطن; omar=عمر; looks=ينظر; out=إلى خارج; the=الـ; window=النافذة; everything=كل شيء; white=أبيض; snowing=تثلج; he=هو; never=أبداً; sees=يرى; snow=ثلج; jeddah=جدة; calls=يتصل بـ; adam=آدم; can=تستطيع; you=أنت; come=تأتي; outside=الخارج; yes=نعم; i=أنا; but=لكن; wear=البس; a=أداة; warm=دافئ; jacket=سترة; they=هم; play=يلعبون; like=مثل; children=أطفال
-t It is winter in Boston.|الوقت شتاء في بوسطن.
-t Omar looks out the window.|ينظر عمر من النافذة.
-t Everything is white. It is snowing!|كل شيء أبيض. إنها تثلج!
-t He never sees snow in Jeddah.|لا يرى الثلج أبداً في جدة.
-t He calls Adam. “Can you come outside?”|يتصل بآدم: «تقدر تطلع؟»
-t! “Yes, but wear a warm jacket!”|«نعم، لكن البس سترة دافئة!»
-t They play in the snow like children.|يلعبان في الثلج مثل الأطفال.
-q ما الفصل؟|الصيف;الشتاء;الربيع|1
-q بمن يتصل عمر؟|آدم;إيما;أمه|0
-q ماذا طلب آدم منه؟|أن يأخذ مظلة;أن يلبس سترة دافئة;أن ينام|1
 write اكتب عن الطقس في مدينتك وما تستطيع فعله.|It is … in …;In summer …;I can …|It is very hot in Riyadh in summer. I can swim. I can't play outside at noon.|استخدمت It is;استخدمت can أو can't;بدأت كل جملة بحرف كبير

@@ -98,14 +98,4 @@ o تلك حديقة جميلة|That is a beautiful garden
 rp Are those your books?|Yes, they are.|Yes, it is.|I like books.
 = story الشقة الجديدة
 gl adam=آدم (اسم); shows=يُري; omar=عمر; a=أداة; small=صغير; apartment=شقة; there=يوجد; is=يكون; one=واحد; bedroom=غرفة نوم; and=و; kitchen=مطبخ; window=نافذة; big=كبير; you=أنت; can=تستطيع; see=ترى; the=الـ; river=النهر; from=من; here=هنا; likes=يحب; it=هو; very=جداً; much=كثيراً; where=أين; key=مفتاح; on=على; table=طاولة; says=يقول; now=الآن; has=عنده; home=بيت
-t Adam shows Omar a small apartment.|آدم يُري عمر شقة صغيرة.
-t There is one bedroom and a kitchen.|فيها غرفة نوم واحدة ومطبخ.
-t The window is big.|النافذة كبيرة.
-t You can see the river from here.|تستطيع أن ترى النهر من هنا.
-t Omar likes it very much.|عمر يحبها كثيراً.
-t! “The key is on the table,” Adam says.|يقول آدم: «المفتاح على الطاولة».
-t Now Omar has a home.|الآن صار لعمر بيت.
-q كم غرفة نوم في الشقة؟|واحدة;اثنتان;ثلاث|0
-q ماذا يرى من النافذة؟|البحر;النهر;الحديقة|1
-q أين المفتاح؟|تحت السرير;على الطاولة;في الصندوق|1
 write صف غرفتك بثلاث جمل على الأقل: ماذا يوجد فيها وأين.|There is …;There are …;My … is on …|There is a bed in my room. There are two windows. My lamp is on the table.|استخدمت there is أو there are;استخدمت in أو on أو under;أنهيت كل جملة بنقطة

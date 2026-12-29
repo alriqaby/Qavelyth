@@ -96,14 +96,4 @@ o ماذا فعلت أمس|What did you do yesterday
 rp Did you have a good day?|Yes, I did.|Yes, I was.|Yes, I have.
 = story سنة جديدة من الحكاية
 gl yesterday=أمس; was=كان; omar's=لعمر; last=الأخير; day=يوم; of=من; class=الصف; emma=إيما; gave=أعطت; him=ـه; a=أداة; book=كتاب; he=هو; remembered=تذكر; his=ـه; first=أول; week=أسبوع; in=في; boston=بوسطن; then=آنذاك; everything=كل شيء; new=جديد; and=و; difficult=صعب; now=الآن; has=عنده; friends=أصدقاء; job=وظيفة; home=بيت; you=أنت; were=كنت; very=جداً; quiet=هادئ; says=تقول; i=أنا; am=أكون; not=لست; quiet.=هادئ; ready=جاهز; for=لـ; next=التالي; level=المستوى; the=الـ
-t Yesterday was Omar's last day of class.|أمس كان آخر يوم في صف عمر.
-t Emma gave him a book.|أعطته إيما كتاباً.
-t He remembered his first week in Boston.|تذكر أسبوعه الأول في بوسطن.
-t Then everything was new and difficult.|آنذاك كان كل شيء جديداً وصعباً.
-t Now he has friends, a job and a home.|الآن عنده أصدقاء ووظيفة وبيت.
-t “You were very quiet,” Emma says.|تقول إيما: «كنت هادئاً جداً».
-t! “Now I am ready for the next level.”|«الآن أنا جاهز للمستوى التالي».
-q ماذا أعطته إيما؟|هاتفاً;كتاباً;سترة|1
-q كيف كان أسبوعه الأول؟|سهلاً;صعباً;مملاً|1
-q ماذا عنده الآن؟|أصدقاء ووظيفة وبيت;سيارة;لا شيء|0
 write احكِ عن يومك أمس بثلاث جمل على الأقل.|Yesterday I was …;I went …;I didn't …|Yesterday I was busy. I went to work. I didn't watch TV.|استخدمت was أو were;استخدمت فعلاً في الماضي;بدأت كل جملة بحرف كبير

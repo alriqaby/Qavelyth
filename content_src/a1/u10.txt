@@ -92,14 +92,4 @@ o أحتاج تذكرة للمطار|I need a ticket to the airport
 rp How do you go to school?|By bus.|At seven.|To school.
 = story الضياع
 gl omar=عمر; is=يكون; in=في; a=أداة; new=جديد; part=جزء; of=من; the=الـ; city=المدينة; he=هو; can't=لا يستطيع; find=يجد; library=المكتبة; his=ـه; phone=هاتف; off=مطفأ; asks=يسأل; an=أداة; old=كبير السن; man=رجل; go=اذهب; straight=على طول; and=ثم; turn=انعطف; left=يساراً; says=يقول; it=هي; next=بجانب; to=إلى; mosque=المسجد; thank=يشكر; you=أنت; emma=إيما; waiting=تنتظر; there=هناك
-t Omar is in a new part of the city.|عمر في حي جديد من المدينة.
-t He can't find the library.|لا يجد المكتبة.
-t His phone is off.|هاتفه مطفأ.
-t He asks an old man.|يسأل رجلاً كبير السن.
-t! “Go straight and turn left,” the man says.|يقول الرجل: «امشِ على طول ثم انعطف يساراً».
-t “It is next to the mosque.”|«إنها بجانب المسجد».
-t Emma is waiting there.|إيما تنتظر هناك.
-q عمّ يبحث عمر؟|البنك;المكتبة;المحطة|1
-q لماذا لم يستخدم هاتفه؟|نسيه;كان مطفأ;ضاع|1
-q أين المكتبة؟|بجانب المسجد;مقابل الحديقة;عند المطار|0
 write صف الطريق من بيتك إلى مكان قريب بثلاث جمل.|Go …;Turn …;The … is next to …|Go straight from my house. Turn right at the corner. The mosque is next to the park.|استخدمت فعل أمر;استخدمت كلمة مكان مثل next to;بدأت كل جملة بحرف كبير

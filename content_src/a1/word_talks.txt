@@ -13,13 +13,13 @@ Yes, she is. She is very kind.|نعم. هي طيبة جداً.
 = Ben|Mia
 What is your first name?|ما اسمك الأول؟
 My first name is Mia. My last name is Ali.|اسمي الأول ميا. واسم عائلتي علي.
-Is English your job?|هل الإنجليزية وظيفتك؟
-No. My job is in Arabic.|لا. وظيفتي بالعربية.
+Are you married?|هل أنت متزوجة؟
+No, I am single. Arabic is my language.|لا، أنا عزباء. العربية لغتي.
 = Adam|Emma
 Excuse me, are you ready?|لو سمحت، هل أنتِ مستعدة؟
 Sorry, I am not ready.|آسفة، لست مستعدة.
 It is OK. You are not late.|لا بأس. لستِ متأخرة.
-Great. Thanks, Adam.|رائع. شكراً يا آدم.
+OK. Thanks, Adam.|حسناً. شكراً يا آدم.
 = Jack|Noor
 Is your uncle here?|هل عمك هنا؟
 Yes, and my aunt and my cousin.|نعم، وعمتي وابن عمي.
@@ -32,9 +32,9 @@ Is your sister quiet?|هل أختك هادئة؟
 No, she is funny and smart.|لا، هي مضحكة وذكية.
 = Omar|Lina
 How old is your grandfather?|كم عمر جدك؟
-He is seventy. My brother is nine.|عمره سبعون. وأخي تسعة.
-Is your sister seven?|هل أختك عمرها سبع؟
-No, she is eight.|لا، عمرها ثمان.
+He is seventy years old.|عمره سبعون سنة.
+And your brother? Is he seven?|وأخوك؟ هل عمره سبع؟
+No, he is nine.|لا، عمره تسع.
 = Ali|Mia
 Is your birthday in March?|هل عيد ميلادك في مارس؟
 No, it is in April.|لا، في أبريل.
@@ -67,9 +67,9 @@ When do you leave home?|متى تغادرين البيت؟
 I leave at seven and arrive at eight.|أغادر السابعة وأصل الثامنة.
 = Omar|Emma
 Do you have a class today?|هل عندك حصة اليوم؟
-Yes, and I do my homework at night.|نعم، وأحل واجبي في الليل.
+Yes, at nine. I do my homework at night.|نعم، في التاسعة. وأحل واجبي في الليل.
 When is the exam?|متى الاختبار؟
-It is on Sunday. I write the lesson in my notebook.|يوم الأحد. أكتب الدرس في دفتري.
+It is on Sunday. I write every lesson in my notebook.|يوم الأحد. أكتب كل درس في دفتري.
 = Ali|Noor
 Do you work in an office?|هل تعملين في مكتب؟
 Yes, I work for a small company.|نعم، أعمل في شركة صغيرة.
@@ -99,7 +99,7 @@ No, but the food is fresh.|لا، لكن الأكل طازج.
 Are you thirsty?|هل أنتِ عطشانة؟
 Yes. A glass of water, please.|نعم. كأس ماء من فضلك.
 Do you need a fork?|هل تحتاجين شوكة؟
-No, thanks. I need a napkin. I am full.|لا شكراً. أحتاج منديلاً. أنا شبعانة.
+No, thanks. Just a napkin. I am full.|لا شكراً. منديل فقط. أنا شبعانة.
 = Omar|Sara
 Do you travel in July?|هل تسافرين في يوليو؟
 No, we travel in August.|لا، نسافر في أغسطس.
@@ -109,7 +109,7 @@ No, it is in November, on a Wednesday.|لا، في نوفمبر، يوم أرب�
 Is this your first class?|هل هذه أول حصة لك؟
 No, it is my second class.|لا، هي حصتي الثانية.
 What do you do after class?|ماذا تفعلين بعد الحصة؟
-I visit my aunt once a week.|أزور خالتي مرة في الأسبوع.
+I rest. I visit my aunt once a week.|أرتاح. وأزور خالتي مرة في الأسبوع.
 = Tom|Mia
 Is your schedule busy?|هل جدولك مزدحم؟
 Yes, I have an appointment today.|نعم، عندي موعد اليوم.
@@ -132,7 +132,7 @@ Do you like pink?|هل تحبين الوردي؟
 No, I like purple and red.|لا، أحب البنفسجي والأحمر.
 = Sam|Lina
 What are you doing with your hair?|ماذا تفعلين بشعرك؟
-I am brushing it and washing my face.|أمشطه وأغسل وجهي.
+I am brushing it before I wash my face.|أمشطه قبل أن أغسل وجهي.
 Is your hand OK?|هل يدك بخير؟
 My hand is fine, but my arm is not.|يدي بخير لكن ذراعي لا.
 = Omar|Mia
@@ -149,7 +149,7 @@ I like the sea and the mountain.|أحب البحر والجبل.
 What is your favorite animal?|ما حيوانك المفضل؟
 I love the horse, and my cat too.|أحب الحصان، وقطتي أيضاً.
 Can a camel run fast?|هل يجري الجمل بسرعة؟
-Yes, it can. A sheep cannot run like a camel.|نعم. الخروف لا يجري مثل الجمل.
+Yes, it can. A sheep can't run so fast.|نعم. الخروف لا يجري بهذه السرعة.
 = Ben|Sara
 Can you ride a bike?|هل تعرفين ركوب الدراجة؟
 Yes, I can, but I can't climb.|نعم، لكني لا أعرف التسلق.
@@ -179,7 +179,7 @@ A dozen, please. I need a lot of eggs.|اثنتي عشرة من فضلك. أحت
 Which perfume do you want?|أي عطر تريدين؟
 I want to choose a toy first.|أريد اختيار لعبة أولاً.
 Is the quality good?|هل الجودة جيدة؟
-Yes. I can exchange it, too.|نعم. ويمكنني استبداله أيضاً.
+Yes, and I can exchange it.|نعم، ويمكنني استبداله.
 = Tom|Lina
 Where is the museum?|أين المتحف؟
 It is next to the hotel.|بجانب الفندق.
@@ -189,7 +189,7 @@ Yes, it is next to the post office.|نعم، بجانب مكتب البريد.
 How do I get to the hotel?|كيف أصل إلى الفندق؟
 Cross the road at the traffic light.|اعبر الطريق عند الإشارة.
 Is it in front of the bridge?|هل هو أمام الجسر؟
-No, it is across from the bridge.|لا، مقابل الجسر.
+No, it is across from the park.|لا، مقابل الحديقة.
 = Adam|Emma
 Do you take the metro?|هل تركبين المترو؟
 No, I go by bike.|لا، أذهب بالدراجة.
@@ -203,8 +203,8 @@ It is at six, from gate nine.|في السادسة، من البوابة تسعة
 = Sam|Sara
 Do you play volleyball?|هل تلعبين الطائرة؟
 No, I play basketball at the gym.|لا، ألعب السلة في النادي.
-Did your team win?|هل فاز فريقك؟
-Not yet. The match is on Friday.|ليس بعد. المباراة يوم الجمعة.
+Do you want your team to win?|هل تريدين أن يفوز فريقك؟
+Yes! The match is on Friday.|نعم! المباراة يوم الجمعة.
 = Omar|Lina
 Do you like art?|هل تحبين الفن؟
 Yes, I like to draw and to dance.|نعم، أحب الرسم والرقص.
@@ -236,7 +236,7 @@ I met my friend and we watched a match.|قابلت صديقتي وشاهدنا �
 Did you buy a gift?|هل اشتريتِ هدية؟
 Yes, I bought one and I took a photo.|نعم، اشتريت واحدة والتقطت صورة.
 = Sam|Mia
-Did you travel last year?|هل سافرتِ السنة الماضية؟
-Yes, and I came back last month.|نعم، ورجعت الشهر الماضي.
+When did you come back from your trip?|متى رجعتِ من رحلتك؟
+I came back last month.|رجعت الشهر الماضي.
 What did you do last night?|ماذا فعلتِ الليلة الماضية؟
 I ate, then I studied, and finally I slept.|أكلت ثم ذاكرت وأخيراً نمت.

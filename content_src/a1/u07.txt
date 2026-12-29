@@ -93,14 +93,4 @@ o البنطال قصير جداً|The pants are too short
 rp Is the shirt OK?|No, it is too big.|Yes, I am trying.|It is Monday.
 = story المطر والسترة
 gl it=هو; is=يكون; monday=الاثنين; and=و; cold=بارد; omar=عمر; wearing=لابس; a=أداة; white=أبيض; shirt=قميص; he=هو; not=ليس; jacket=سترة; emma=إيما; waiting=تنتظر; at=عند; the=الـ; bus=حافلة; stop=موقف; are=تكون; you=أنت; yes=نعم; i=أنا; am=أكون; gives=تعطي; him=ـه; her=ـها; brother's=أخيها; old=قديم; too=زيادة; big=كبير; but=لكن; warm=دافئ; says=يقول; thank=يشكر
-t It is Monday and it is cold.|اليوم الاثنين والجو بارد.
-t Omar is wearing a white shirt.|عمر لابس قميصاً أبيض.
-t He is not wearing a jacket.|ليس لابساً سترة.
-t Emma is waiting at the bus stop.|إيما تنتظر في موقف الحافلة.
-t “Are you cold?” “Yes, I am!”|«هل تشعر بالبرد؟» «نعم!»
-t Emma gives him her brother's old jacket.|تعطيه إيما سترة أخيها القديمة.
-t! “It is too big, but it is warm,” Omar says. “Thank you.”|يقول عمر: «كبيرة علي لكنها دافئة. شكراً».
-q ماذا كان عمر يلبس؟|سترة;قميصاً أبيض;قبعة|1
-q من أعطاه السترة؟|جاك;إيما;آدم|1
-q كيف كانت السترة؟|كبيرة ودافئة;صغيرة;جديدة|0
 write صف ما تلبسه الآن بثلاث جمل على الأقل.|I am wearing …;My … is …;I am not wearing …|I am wearing a blue shirt. My pants are black. I am not wearing a hat.|استخدمت am wearing;ذكرت لوناً قبل الاسم;أنهيت كل جملة بنقطة

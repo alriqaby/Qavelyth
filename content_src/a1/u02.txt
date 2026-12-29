@@ -93,14 +93,4 @@ o عمري عشرون سنة|I am twenty years old
 rp How old are you?|I am twenty.|I have twenty.|I am fine.
 = story صورة من البيت
 gl photo=صورة; this=هذه; family=عائلة; has=عنده; his=ـه; on=على; phone=هاتف; looks=ينظر; at=إلى; mother=أم; father=أب; sister=أخت; ten=عشرة; years=سنوات; old=كبير / عمر; misses=يشتاق إلى; them=هم; tonight=الليلة; calls=يتصل بـ; happy=سعيد; very=جداً
-t Omar has a photo on his phone.|عند عمر صورة في هاتفه.
-t It is a photo of his family.|إنها صورة عائلته.
-t His mother and father are in Jeddah.|أمه وأبوه في جدة.
-t His sister Sara is ten years old.|أخته سارة عمرها عشر سنوات.
-t Omar misses them.|عمر يشتاق إليهم.
-t Tonight he calls his mother.|الليلة يتصل بأمه.
-t She is very happy.|هي سعيدة جداً.
-q أين والدا عمر؟|في بوسطن;في جدة;في الرياض|1
-q كم عمر أخته؟|خمس;عشر;عشرون|1
-q بمن يتصل الليلة؟|أمه;أخته;معلمته|0
 write اكتب ثلاث جمل على الأقل عن عائلتك: من فيها، وكم أعمارهم.|I have …;My mother is …;My brother is … years old.|I have a small family. I have one sister. She is ten years old.|ذكرت فرداً من عائلتي;استخدمت have أو has;بدأت كل جملة بحرف كبير

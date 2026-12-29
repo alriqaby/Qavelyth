@@ -93,14 +93,4 @@ o ممكن أرى القائمة|Can I see the menu
 rp What would you like to drink?|Tea, please.|I like my job.|At eight.
 = story مقهى جاك
 gl today=اليوم; omar=عمر; is=يكون; at=في; the=الـ; cafe=مقهى; a=أداة; woman=امرأة; says=تقول; i=أنا; would=(أسلوب طلب); like=أريد; tea=شاي; and=و; sandwich=شطيرة; please=من فضلك; gives=يعطي; her=ـها; coffee=قهوة; no=لا; this=هذا; not=ليس; my=ـي; order=طلب; sorry=آسف; he=هو; brings=يُحضر; smiles=تبتسم; it=هو; delicious=لذيذ
-t Today Omar is at the cafe.|اليوم عمر في المقهى.
-t A woman says, “I would like tea and a sandwich, please.”|امرأة تقول: «أريد شاياً وشطيرة من فضلك».
-t Omar gives her coffee.|عمر يعطيها قهوة.
-t “This is not my order,” she says.|تقول: «هذا ليس طلبي».
-t! “Sorry!” Omar says.|يقول عمر: «آسف!».
-t He brings the tea and the sandwich.|يُحضر الشاي والشطيرة.
-t She smiles. “It is delicious.”|تبتسم: «إنه لذيذ».
-q ماذا طلبت المرأة؟|قهوة;شاي وشطيرة;شوربة|1
-q ماذا أعطاها عمر أولاً؟|قهوة;عصير;ماء|0
-q ماذا قال عمر؟|شكراً;آسف;مع السلامة|1
 write اكتب ثلاث جمل عن الطعام الذي تحبه والذي لا تحبه.|I like …;I don't like …;I would like …|I like rice and chicken. I don't like fish. I would like some juice.|استخدمت like;ذكرت شيئاً لا أحبه;أنهيت كل جملة بنقطة

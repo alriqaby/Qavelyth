@@ -6,6 +6,7 @@ import android.os.ParcelFileDescriptor
 import android.util.Log
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isEnabled
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -159,7 +160,13 @@ class ReportShots {
         }
         questions.forEach { q ->
             if (q.getString("type") == "choice") press(q.getJSONArray("options").getString(q.getInt("answer")))
-            else q.getString("answer").split(" ").forEach { press(it) }
+            else {
+                // Pool chips are numbered by the word's place in the right sentence.
+                q.getString("answer").split(" ").indices.forEach {
+                    app.onAllNodes(hasTestTag("pool_$it") and isEnabled())[0].performScrollTo().performClick()
+                }
+                press("تحقق")
+            }
         }
     }
 

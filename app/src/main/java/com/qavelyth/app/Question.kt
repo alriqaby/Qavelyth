@@ -19,6 +19,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDirection
@@ -99,12 +100,24 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
             val shuffled = words.indices.sortedBy { words[it].lowercase() }
             English {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Surface(shape = RoundedCornerShape(14.dp), color = colors.background) {
-                        Text(
-                            if (picked.isEmpty()) "…" else picked.joinToString(" ") { words[it] },
-                            Modifier.fillMaxWidth().padding(14.dp),
-                            style = MaterialTheme.typography.titleLarge,
-                        )
+                    // The sentence being built: tapping a word sends it back without touching the rest.
+                    Surface(Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp), color = colors.background) {
+                        if (picked.isEmpty()) {
+                            Text("…", Modifier.padding(14.dp), style = MaterialTheme.typography.titleLarge)
+                        } else {
+                            FlowRow(
+                                Modifier.padding(8.dp),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                picked.forEach { i ->
+                                    Choice(
+                                        words[i], result == null, colors.surface, colors.onSurface,
+                                        Modifier.testTag("placed_$i"),
+                                    ) { picked = picked - i }
+                                }
+                            }
+                        }
                     }
                     FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -116,19 +129,18 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
                                 words[i], free && result == null,
                                 if (free) colors.primaryContainer else colors.background,
                                 if (free) colors.onPrimaryContainer else colors.outline,
-                            ) {
-                                picked = picked + i
-                                if (picked.size == words.size) {
-                                    val built = picked.map { words[it] }
-                                    answer(built == words, built.joinToString(" "))
-                                }
-                            }
+                                Modifier.testTag("pool_$i"),
+                            ) { picked = picked + i }
                         }
                     }
-                    if (result == null && picked.isNotEmpty()) {
-                        TextButton(onClick = { picked = emptyList() }) { Text("مسح") }
-                    }
                 }
+            }
+            if (result == null) {
+                MainButton("تحقق", enabled = picked.size == words.size) {
+                    val built = picked.map { words[it] }
+                    answer(built == words, built.joinToString(" "))
+                }
+                if (picked.isNotEmpty()) TextButton(onClick = { picked = emptyList() }) { Text("مسح") }
             }
         }
         result?.takeUnless { exam }?.let { ok ->

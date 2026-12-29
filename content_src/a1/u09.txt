@@ -92,14 +92,4 @@ o هل المتجر مفتوح|Is the shop open
 rp Would you like a bag?|No, thanks.|Yes, I can bag.|It is closed.
 = story هدية لأمي
 gl omar=عمر; wants=يريد; to=أن / إلى; buy=يشتري; a=أداة; gift=هدية; for=لـ; his=ـه; mother=أم; he=هو; goes=يذهب; shop=متجر; with=مع; lina=لينا; sees=يرى; beautiful=جميل; watch=ساعة يد; how=كم; much=سعر; is=يكون; it=هو; hundred=مئة; dollars=دولارات; has=معه; only=فقط; forty=أربعون; then=ثم; blue=أزرق; scarf=وشاح; thirty=ثلاثون; i'll=سوف; take=آخذ; says=يقول; her=ـها; favorite=المفضل; color=لون
-t Omar wants to buy a gift for his mother.|يريد عمر شراء هدية لأمه.
-t He goes to a shop with Lina.|يذهب إلى متجر مع لينا.
-t He sees a beautiful watch. “How much is it?”|يرى ساعة جميلة: «بكم هي؟»
-t It is a hundred dollars.|سعرها مئة دولار.
-t He has only forty dollars.|معه أربعون دولاراً فقط.
-t Then he sees a blue scarf for thirty dollars.|ثم يرى وشاحاً أزرق بثلاثين دولاراً.
-t! “I'll take it,” he says. “Blue is her favorite color.”|يقول: «سآخذه. الأزرق لونها المفضل».
-q بكم الساعة؟|ثلاثون;أربعون;مئة|2
-q ماذا اشترى؟|ساعة;وشاحاً أزرق;حقيبة|1
-q لمن الهدية؟|لأمه;للينا;لأخته|0
 write اكتب حواراً قصيراً أو ثلاث جمل عن شيء تريد شراءه.|I want to buy …;How much …?;I'll take …|I want to buy a new phone. It is not cheap. I don't have much money.|استخدمت How much أو I want to buy;ذكرت سعراً أو وصفاً;أنهيت كل جملة بعلامة ترقيم

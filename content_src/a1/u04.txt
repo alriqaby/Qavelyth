@@ -93,14 +93,4 @@ o هل تطبخ العشاء|Do you cook dinner
 rp Do you watch TV?|No, I don't.|No, I'm not.|No, he doesn't.
 = story أول أسبوع
 gl every=كل; day=يوم; omar=عمر; wakes=يستيقظ; up=(مع wakes) ينهض; at=عند; six=السادسة; he=هو; drinks=يشرب; coffee=قهوة; and=و; takes=يركب; the=الـ; bus=حافلة; to=إلى; school=مدرسة; studies=يدرس; english=الإنجليزية; in=في; morning=صباح; afternoon=بعد الظهر; works=يعمل; a=أداة; small=صغير; café=مقهى; cafe=مقهى; his=ـه; boss=مدير; is=يكون; jack=جاك (اسم); night=الليل; tired=متعب; but=لكن; happy=سعيد; doesn't=لا; sleep=ينام; late=متأخراً
-t Omar wakes up at six every day.|يستيقظ عمر السادسة كل يوم.
-t He drinks coffee and takes the bus to school.|يشرب القهوة ويركب الحافلة إلى المدرسة.
-t He studies English in the morning.|يدرس الإنجليزية في الصباح.
-t In the afternoon he works in a small cafe.|بعد الظهر يعمل في مقهى صغير.
-t His boss is Jack.|مديره جاك.
-t At night he is tired but happy.|في الليل يكون متعباً لكنه سعيد.
-t He doesn't sleep late.|لا ينام متأخراً.
-q متى يستيقظ عمر؟|الخامسة;السادسة;السابعة|1
-q أين يعمل؟|في مقهى;في بنك;في مدرسة|0
-q كيف يذهب إلى المدرسة؟|بالسيارة;بالحافلة;مشياً|1
 write اكتب عن يومك بثلاث جمل على الأقل.|I wake up …;I eat …;I don't …|I wake up at seven. I drink tea and go to work. I don't sleep late.|استخدمت أفعال المضارع البسيط;لم أضع am قبل الفعل;بدأت كل جملة بحرف كبير

@@ -243,22 +243,6 @@ class AppTest {
         store.close()
     }
 
-    @Test fun aSentenceCanBeRecordedAndHeardBack() {
-        shell("pm grant ${context.packageName} android.permission.RECORD_AUDIO")
-        clearProgress()
-        completeLessons(1)
-        app.activityRule.scenario.recreate()
-        app.onNodeWithTag("speaking").performScrollTo().performClick()
-        app.onNodeWithTag("speak_record").performScrollTo().performClick()
-        shot("11_recording")
-        Thread.sleep(2000)
-        app.onNodeWithTag("speak_record").performScrollTo().performClick()
-        app.onNodeWithTag("speak_mine").performScrollTo().performClick()
-        shot("11_recorded")
-        app.onNodeWithTag("speak_next").performClick()
-        app.onNodeWithTag("speak_mine").assertDoesNotExist()
-    }
-
     @Test fun aUnitsConversationIsHeardBeforeItIsRead() {
         clearProgress()
         app.activityRule.scenario.recreate()

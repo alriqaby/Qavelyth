@@ -93,15 +93,4 @@ o أنا أحياناً أطبخ|I sometimes cook
 rp Do you often cook?|No, I never cook.|I am at noon.|It is Friday.
 = story موعد يوم الجمعة
 gl on=يوم; friday=الجمعة; omar=عمر; is=يكون; free=متفرغ; emma=إيما; has=عندها; a=أداة; class=صف; at=عند; ten=العاشرة; it=هي; nine=التاسعة; now=الآن; he=هو; sleeps=ينام; then=ثم; looks=ينظر; the=الـ; clock=الساعة; oh=أوه; no=لا; i=أنا; am=أكون; late=متأخر; runs=يركض; to=إلى; bus=الحافلة; says=تقول; never=أبداً; today=اليوم; saturday=السبت
-t On Friday Omar is free.|يوم الجمعة عمر متفرغ.
-t Emma has a class at ten.|عند إيما صف الساعة العاشرة.
-t It is nine now.|الساعة التاسعة الآن.
-t Omar sleeps.|عمر نائم.
-t Then he looks at the clock.|ثم ينظر إلى الساعة.
-t! “Oh no, I am late!”|«أوه لا، تأخرت!»
-t He runs to the bus.|يركض إلى الحافلة.
-t Emma says, “Today is Friday. The class is on Saturday.”|تقول إيما: «اليوم الجمعة. الصف يوم السبت».
-q متى صف إيما الساعة؟|التاسعة;العاشرة;الثانية عشرة|1
-q في أي يوم الصف حقيقة؟|الجمعة;السبت;الأحد|1
-q ماذا فعل عمر حين رأى الساعة؟|نام;ركض;أكل|1
 write اكتب ثلاث جمل عن أسبوعك: أيام ومواعيد.|On Sunday I …;I usually …;At … I …|On Sunday I work. I usually wake up at six. I never sleep late.|استخدمت on أو at;استخدمت ظرف تكرار;بدأت كل جملة بحرف كبير

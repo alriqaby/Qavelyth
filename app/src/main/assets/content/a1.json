@@ -3424,15 +3424,15 @@
         },
         {
          "audio": "u1l22d3",
-         "en": "Is English your job?",
-         "ar": "هل الإنجليزية وظيفتك؟",
+         "en": "Are you married?",
+         "ar": "هل أنت متزوجة؟",
          "voice": "male",
          "speaker": "Ben"
         },
         {
          "audio": "u1l22d4",
-         "en": "No. My job is in Arabic.",
-         "ar": "لا. وظيفتي بالعربية.",
+         "en": "No, I am single. Arabic is my language.",
+         "ar": "لا، أنا عزباء. العربية لغتي.",
          "voice": "female",
          "speaker": "Mia"
         }
@@ -3535,7 +3535,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "ما اسمك الأول؟",
-          "لا. وظيفتي بالعربية.",
+          "لا، أنا عزباء. العربية لغتي.",
           "اسمي الأول ميا. واسم عائلتي علي."
          ],
          "answer": 2,
@@ -3654,14 +3654,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل الإنجليزية وظيفتك؟",
+          "هل أنت متزوجة؟",
           "ما اسمك الأول؟",
-          "لا. وظيفتي بالعربية."
+          "لا، أنا عزباء. العربية لغتي."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦No. My job is in Arabic.⁩",
+         "why": "سمعت: ⁦No, I am single. Arabic is my language.⁩",
          "audio": "u1l22d4",
-         "en": "No. My job is in Arabic.",
+         "en": "No, I am single. Arabic is my language.",
          "voice": "female"
         }
        ]
@@ -3823,8 +3823,8 @@
         },
         {
          "audio": "u1l23d4",
-         "en": "Great. Thanks, Adam.",
-         "ar": "رائع. شكراً يا آدم.",
+         "en": "OK. Thanks, Adam.",
+         "ar": "حسناً. شكراً يا آدم.",
          "voice": "female",
          "speaker": "Emma"
         }
@@ -3926,14 +3926,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "رائع. شكراً يا آدم.",
+          "حسناً. شكراً يا آدم.",
           "آسفة، لست مستعدة.",
           "لا بأس. لستِ متأخرة."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Great. Thanks, Adam.⁩",
+         "why": "سمعت: ⁦OK. Thanks, Adam.⁩",
          "audio": "u1l23d4",
-         "en": "Great. Thanks, Adam.",
+         "en": "OK. Thanks, Adam.",
          "voice": "female"
         }
        ]
@@ -4076,180 +4076,174 @@
        "title": "قصة: اليوم الأول",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "glossary": {
-        "omar": "عمر",
-        "is": "يكون",
-        "new": "جديد",
-        "in": "في",
-        "boston": "بوسطن (مدينة أمريكية)",
-        "he": "هو",
         "a": "أداة",
-        "student": "طالب",
-        "today": "اليوم",
-        "his": "ـه (له)",
-        "first": "أول",
-        "day": "يوم",
-        "woman": "امرأة",
-        "says": "تقول",
-        "hello": "مرحباً",
-        "her": "ـها (لها)",
-        "name": "اسم",
-        "emma": "إيما",
-        "she": "هي",
-        "teacher": "معلّم",
-        "where": "أين",
-        "are": "تكون",
-        "you": "أنت",
-        "from": "من",
-        "i": "أنا",
+        "adam": "آدم",
+        "alone": "وحيد",
         "am": "أكون",
-        "jeddah": "جدة",
-        "welcome": "أهلاً بك",
-        "to": "إلى / في",
-        "your": "ـك (لك)",
-        "class": "الصف",
         "an": "أداة",
-        "doctor": "طبيب",
+        "and": "و",
+        "arabic": "العربية",
+        "are": "تكون",
+        "asks": "يسأل",
+        "boston": "بوسطن (مدينة أمريكية)",
+        "class": "الصف",
+        "day": "يوم",
+        "emma": "إيما",
         "engineer": "مهندس",
-        "great": "رائع",
-        "job": "وظيفة",
+        "english": "الإنجليزية",
+        "first": "أول",
+        "friendly": "ودود",
+        "from": "من",
+        "he": "هو",
+        "hello": "مرحباً",
+        "him": "ـه",
+        "his": "ـه (له)",
+        "i": "أنا",
+        "in": "في",
+        "is": "يكون",
+        "jeddah": "جدة",
+        "language": "لغة",
         "man": "رجل",
-        "one": "واحد",
-        "people": "ناس",
-        "the": "الـ",
+        "my": "ـي",
+        "name": "اسم",
+        "new": "جديد",
+        "next": "التالي",
         "nice": "لطيفة",
-        "what": "ما"
+        "not": "لست",
+        "now": "الآن",
+        "omar": "عمر",
+        "people": "ناس",
+        "says": "تقول",
+        "she": "هي",
+        "student": "طالب",
+        "teacher": "معلّم",
+        "the": "الـ",
+        "to": "إلى / في",
+        "today": "اليوم",
+        "very": "جداً",
+        "welcome": "أهلاً بك",
+        "where": "أين",
+        "woman": "امرأة",
+        "you": "أنت"
        },
        "sentences": [
         {
-         "audio": "s1",
+         "audio": "st1s1",
          "en": "Omar is new in Boston.",
          "ar": "عمر جديد في بوسطن.",
          "voice": "female"
         },
         {
-         "audio": "s2",
-         "en": "He is a student.",
-         "ar": "هو طالب.",
+         "audio": "st1s2",
+         "en": "He is a student from Jeddah.",
+         "ar": "هو طالب من جدة.",
          "voice": "female"
         },
         {
-         "audio": "s3",
-         "en": "Today is his first day.",
-         "ar": "اليوم هو يومه الأول.",
+         "audio": "st1s3",
+         "en": "Today is his first day in the English class.",
+         "ar": "اليوم هو يومه الأول في فصل الإنجليزية.",
          "voice": "female"
         },
         {
-         "audio": "s4",
-         "en": "A woman says hello.",
-         "ar": "امرأة تلقي التحية.",
+         "audio": "st1s4",
+         "en": "The people in the class are new to him.",
+         "ar": "الناس في الفصل جدد عليه.",
          "voice": "female"
         },
         {
-         "audio": "s5",
-         "en": "Her name is Emma.",
-         "ar": "اسمها إيما.",
+         "audio": "st1s5",
+         "en": "A woman says, “Hello! My name is Emma.”",
+         "ar": "امرأة تقول: «أهلاً! اسمي إيما».",
          "voice": "female"
         },
         {
-         "audio": "s6",
-         "en": "She is his teacher.",
-         "ar": "هي معلّمته.",
+         "audio": "st1s6",
+         "en": "She is the teacher, and she is very nice.",
+         "ar": "هي المعلمة، وهي لطيفة جداً.",
          "voice": "female"
         },
         {
-         "audio": "s7",
-         "en": "“Where are you from, Omar?”",
-         "ar": "«من أين أنت يا عمر؟»",
+         "audio": "st1s7",
+         "en": "“Where are you from?” Emma asks.",
+         "ar": "تسأل إيما: «من أين أنت؟».",
          "voice": "male"
         },
         {
-         "audio": "s8",
-         "en": "“I am from Jeddah,” he says.",
-         "ar": "يقول: «أنا من جدة».",
+         "audio": "st1s8",
+         "en": "“I am from Jeddah,” Omar says. “My language is Arabic.”",
+         "ar": "يقول عمر: «أنا من جدة. لغتي العربية».",
          "voice": "male"
         },
         {
-         "audio": "s9",
-         "en": "“Welcome to your new class!”",
-         "ar": "«أهلاً بك في صفك الجديد!»",
+         "audio": "st1s9",
+         "en": "The man next to Omar is Adam.",
+         "ar": "الرجل الذي بجانب عمر هو آدم.",
          "voice": "female"
         },
         {
-         "audio": "um1s1",
-         "en": "Emma is a nice woman.",
-         "ar": "إيما امرأة لطيفة.",
+         "audio": "st1s10",
+         "en": "Adam is an engineer, and he is friendly.",
+         "ar": "آدم مهندس، وهو ودود.",
          "voice": "female"
         },
         {
-         "audio": "um1s2",
-         "en": "The people in the class are great.",
-         "ar": "الناس في الفصل رائعون.",
-         "voice": "female"
-        },
-        {
-         "audio": "um1s3",
-         "en": "One man is a doctor.",
-         "ar": "أحد الرجال طبيب.",
-         "voice": "female"
-        },
-        {
-         "audio": "um1s4",
-         "en": "“What is your job, Omar?”",
-         "ar": "«ما وظيفتك يا عمر؟»",
+         "audio": "st1s11",
+         "en": "“Welcome to the class!” Adam says.",
+         "ar": "يقول آدم: «أهلاً بك في الفصل!».",
          "voice": "male"
         },
         {
-         "audio": "um1s5",
-         "en": "“I am an engineer,” Omar says.",
-         "ar": "يقول عمر: «أنا مهندس».",
+         "audio": "st1s12",
+         "en": "Omar is not alone now.",
+         "ar": "عمر ليس وحيداً الآن.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "أين عمر؟",
+         "prompt": "من أين عمر؟",
          "options": [
-          "في جدة",
-          "في بوسطن",
-          "في الرياض"
+          "من جدة",
+          "من بوسطن",
+          "من الرياض"
          ],
-         "answer": 1,
-         "why": "من القصة: Omar is new in Boston."
+         "answer": 0,
+         "why": "من القصة: ⁦He is a student from Jeddah.⁩"
         },
         {
          "type": "choice",
          "prompt": "من هي Emma؟",
          "options": [
-          "صديقته",
-          "معلّمته",
-          "طالبة"
-         ],
-         "answer": 1,
-         "why": "من القصة: She is his teacher."
-        },
-        {
-         "type": "choice",
-         "prompt": "من أين عمر؟",
-         "options": [
-          "من بوسطن",
-          "من الرياض",
-          "من جدة"
+          "جارة",
+          "طالبة",
+          "المعلمة"
          ],
          "answer": 2,
-         "why": "من القصة: “I am from Jeddah,” he says."
+         "why": "من القصة: ⁦She is the teacher, and she is very nice.⁩"
         },
         {
          "type": "choice",
-         "prompt": "ما وظيفة عمر؟",
+         "prompt": "ما عمل Adam؟",
          "options": [
           "مهندس",
-          "ممرض",
+          "سائق",
           "طبيب"
          ],
          "answer": 0,
-         "why": "من القصة: ⁦“I am an engineer,” Omar says.⁩",
-         "added": true
+         "why": "من القصة: ⁦Adam is an engineer, and he is friendly.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما لغة عمر؟",
+         "options": [
+          "العربية",
+          "الفرنسية",
+          "الإنجليزية"
+         ],
+         "answer": 0,
+         "why": "من القصة: ⁦“I am from Jeddah,” Omar says. “My language is Arabic.”⁩"
         }
        ]
       },
@@ -7477,22 +7471,22 @@
         },
         {
          "audio": "u2l22d2",
-         "en": "He is seventy. My brother is nine.",
-         "ar": "عمره سبعون. وأخي تسعة.",
+         "en": "He is seventy years old.",
+         "ar": "عمره سبعون سنة.",
          "voice": "female",
          "speaker": "Lina"
         },
         {
          "audio": "u2l22d3",
-         "en": "Is your sister seven?",
-         "ar": "هل أختك عمرها سبع؟",
+         "en": "And your brother? Is he seven?",
+         "ar": "وأخوك؟ هل عمره سبع؟",
          "voice": "male",
          "speaker": "Omar"
         },
         {
          "audio": "u2l22d4",
-         "en": "No, she is eight.",
-         "ar": "لا، عمرها ثمان.",
+         "en": "No, he is nine.",
+         "ar": "لا، عمره تسع.",
          "voice": "female",
          "speaker": "Lina"
         }
@@ -7594,14 +7588,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل أختك عمرها سبع؟",
-          "لا، عمرها ثمان.",
-          "عمره سبعون. وأخي تسعة."
+          "وأخوك؟ هل عمره سبع؟",
+          "لا، عمره تسع.",
+          "عمره سبعون سنة."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Is your sister seven?⁩",
+         "why": "سمعت: ⁦And your brother? Is he seven?⁩",
          "audio": "u2l22d3",
-         "en": "Is your sister seven?",
+         "en": "And your brother? Is he seven?",
          "voice": "male"
         }
        ]
@@ -7714,14 +7708,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "عمره سبعون. وأخي تسعة.",
-          "لا، عمرها ثمان.",
-          "هل أختك عمرها سبع؟"
+          "عمره سبعون سنة.",
+          "لا، عمره تسع.",
+          "وأخوك؟ هل عمره سبع؟"
          ],
          "answer": 0,
-         "why": "سمعت: ⁦He is seventy. My brother is nine.⁩",
+         "why": "سمعت: ⁦He is seventy years old.⁩",
          "audio": "u2l22d2",
-         "en": "He is seventy. My brother is nine.",
+         "en": "He is seventy years old.",
          "voice": "female"
         }
        ]
@@ -8133,169 +8127,171 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story صورة من البيت",
+       "title": "قصة: صورة من البيت",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u2s1",
-         "en": "Omar has a photo on his phone.",
-         "ar": "عند عمر صورة في هاتفه.",
+         "audio": "st2s1",
+         "en": "Tonight Omar is in his room.",
+         "ar": "الليلة عمر في غرفته.",
          "voice": "female"
         },
         {
-         "audio": "u2s2",
-         "en": "It is a photo of his family.",
-         "ar": "إنها صورة عائلته.",
+         "audio": "st2s2",
+         "en": "A photo of his family is on his phone.",
+         "ar": "صورة عائلته في هاتفه.",
          "voice": "female"
         },
         {
-         "audio": "u2s3",
-         "en": "His mother and father are in Jeddah.",
-         "ar": "أمه وأبوه في جدة.",
+         "audio": "st2s3",
+         "en": "His father and mother are in the photo.",
+         "ar": "أبوه وأمه في الصورة.",
          "voice": "female"
         },
         {
-         "audio": "u2s4",
-         "en": "His sister Sara is ten years old.",
-         "ar": "أخته سارة عمرها عشر سنوات.",
+         "audio": "st2s4",
+         "en": "His sister Sara is next to them. She is ten years old.",
+         "ar": "أخته سارة بجانبهم. عمرها عشر سنوات.",
          "voice": "female"
         },
         {
-         "audio": "u2s5",
-         "en": "Omar misses them.",
-         "ar": "عمر يشتاق إليهم.",
+         "audio": "st2s5",
+         "en": "His grandfather is seventy, and he is very funny.",
+         "ar": "جده عمره سبعون، وهو مضحك جداً.",
          "voice": "female"
         },
         {
-         "audio": "u2s6",
-         "en": "Tonight he calls his mother.",
-         "ar": "الليلة يتصل بأمه.",
+         "audio": "st2s6",
+         "en": "His uncle and his aunt are in the photo, too.",
+         "ar": "عمه وعمته في الصورة أيضاً.",
          "voice": "female"
         },
         {
-         "audio": "u2s7",
+         "audio": "st2s7",
+         "en": "The tall boy is his cousin Ali.",
+         "ar": "الولد الطويل ابن عمه علي.",
+         "voice": "female"
+        },
+        {
+         "audio": "st2s8",
+         "en": "The family is in Jeddah, and Omar is in Boston.",
+         "ar": "العائلة في جدة، وعمر في بوسطن.",
+         "voice": "female"
+        },
+        {
+         "audio": "st2s9",
+         "en": "His mother's birthday is in March.",
+         "ar": "عيد ميلاد أمه في مارس.",
+         "voice": "female"
+        },
+        {
+         "audio": "st2s10",
+         "en": "Omar calls her. “I am fine, Mom,” he says.",
+         "ar": "يتصل بها عمر ويقول: «أنا بخير يا أمي».",
+         "voice": "female"
+        },
+        {
+         "audio": "st2s11",
          "en": "She is very happy.",
          "ar": "هي سعيدة جداً.",
-         "voice": "female"
-        },
-        {
-         "audio": "um2s1",
-         "en": "His uncle is a doctor in Riyadh.",
-         "ar": "عمه طبيب في الرياض.",
-         "voice": "female"
-        },
-        {
-         "audio": "um2s2",
-         "en": "His aunt is very kind.",
-         "ar": "عمته طيبة جداً.",
-         "voice": "female"
-        },
-        {
-         "audio": "um2s3",
-         "en": "His cousin Ben is tall and funny.",
-         "ar": "ابن عمه بن طويل ومضحك.",
-         "voice": "female"
-        },
-        {
-         "audio": "um2s4",
-         "en": "Ben is eleven years old.",
-         "ar": "بن عمره إحدى عشرة سنة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um2s5",
-         "en": "His birthday is in March.",
-         "ar": "عيد ميلاده في مارس.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "أين والدا عمر؟",
+         "prompt": "كم عمر أخت عمر؟",
          "options": [
-          "في الرياض",
-          "في جدة",
-          "في بوسطن"
-         ],
-         "answer": 1,
-         "why": "من القصة: His mother and father are in Jeddah."
-        },
-        {
-         "type": "choice",
-         "prompt": "كم عمر أخته؟",
-         "options": [
-          "خمس",
           "عشر",
-          "عشرون"
+          "سبع",
+          "خمس"
          ],
-         "answer": 1,
-         "why": "من القصة: His sister Sara is ten years old."
+         "answer": 0,
+         "why": "من القصة: ⁦His sister Sara is next to them. She is ten years old.⁩"
         },
         {
          "type": "choice",
-         "prompt": "بمن يتصل الليلة؟",
+         "prompt": "من هو الولد الطويل؟",
          "options": [
-          "معلمته",
-          "أمه",
-          "أخته"
-         ],
-         "answer": 1,
-         "why": "من القصة: Tonight he calls his mother."
-        },
-        {
-         "type": "choice",
-         "prompt": "كم عمر ابن عمه؟",
-         "options": [
-          "سبعون",
-          "تسع",
-          "إحدى عشرة"
+          "عمه",
+          "أخوه",
+          "ابن عمه علي"
          ],
          "answer": 2,
-         "why": "من القصة: ⁦Ben is eleven years old.⁩",
-         "added": true
+         "why": "من القصة: ⁦The tall boy is his cousin Ali.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "متى عيد ميلاد أمه؟",
+         "options": [
+          "في أبريل",
+          "في يونيو",
+          "في مارس"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦His mother's birthday is in March.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "بمن يتصل عمر؟",
+         "options": [
+          "بأخته",
+          "بجده",
+          "بأمه"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Omar calls her. “I am fine, Mom,” he says.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
+        "ali": "علي (اسم)",
+        "am": "أكون",
         "and": "و",
         "are": "تكون",
         "aunt": "العمة أو الخالة",
-        "ben": "بن (اسم)",
         "birthday": "عيد ميلاد",
+        "boston": "بوسطن",
+        "boy": "ولد",
         "calls": "يتصل بـ",
         "cousin": "ابن العم أو الخال",
-        "doctor": "طبيب",
-        "eleven": "أحد عشر",
         "family": "عائلة",
         "father": "أب",
+        "fine": "بخير",
         "funny": "مضحك",
+        "grandfather": "جد",
         "happy": "سعيد",
-        "has": "عنده",
         "he": "هو",
+        "her": "ـها",
         "his": "ـه",
+        "i": "أنا",
         "in": "في",
         "is": "يكون",
-        "it": "هي",
         "jeddah": "جدة",
-        "kind": "طيب",
         "march": "مارس",
-        "misses": "يشتاق إلى",
+        "mom": "أمي",
         "mother": "أم",
+        "mother's": "الخاص بأمه",
+        "next": "التالي",
         "of": "من",
         "old": "كبير السن",
         "omar": "عمر",
         "on": "يوم",
         "phone": "هاتف",
         "photo": "صورة",
-        "riyadh": "الرياض",
+        "room": "غرفة",
         "sara": "سارة (اسم)",
+        "says": "تقول",
+        "seventy": "سبعون",
         "she": "هي",
         "sister": "أخت",
         "tall": "طويل القامة",
         "ten": "العاشرة",
+        "the": "الـ",
         "them": "هم",
+        "to": "إلى",
         "tonight": "الليلة",
+        "too": "زيادة",
         "uncle": "العم أو الخال",
         "very": "جداً",
         "years": "سنوات"
@@ -8360,13 +8356,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "son",
-          "old",
-          "young"
+          "Ali",
+          "Ali's",
+          "Alis"
          ],
          "answer": 1,
-         "why": "الجدة كبيرة في السن.",
-         "show": "My grandmother is ___."
+         "why": "نضيف 's بعد المالك.",
+         "show": "This is ___ car."
         },
         {
          "type": "choice",
@@ -8383,26 +8379,26 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "have",
+          "is",
           "am",
-          "has"
+          "are"
          ],
-         "answer": 1,
-         "why": "العمر مع be.",
-         "show": "I ___ ten years old."
+         "answer": 0,
+         "why": "أبوك مفرد فنقول is.",
+         "show": "How old ___ your father?"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم. عندي أخوان وأخت.",
-          "هل والداك في بوسطن؟",
-          "هل عندك عائلة كبيرة؟"
+          "لا، هما في جدة.",
+          "هل عندك عائلة كبيرة؟",
+          "نعم. عندي أخوان وأخت."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Yes. I have two brothers and one sister.⁩ ومعناها: نعم. عندي أخوان وأخت.",
-         "audio": "u2l1d2",
-         "en": "Yes. I have two brothers and one sister.",
+         "why": "سمعت: ⁦No, they are in Jeddah.⁩ ومعناها: لا، هما في جدة.",
+         "audio": "u2l1d4",
+         "en": "No, they are in Jeddah.",
          "voice": "male"
         },
         {
@@ -8419,9 +8415,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: كم عمر أختك",
-         "answer": "How old is your sister",
-         "why": "معنى الجملة: كم عمر أختك"
+         "prompt": "رتّب: عمري عشرون سنة",
+         "answer": "I am twenty years old",
+         "why": "معنى الجملة: عمري عشرون سنة"
         },
         {
          "type": "choice",
@@ -11205,127 +11201,114 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story الشقة الجديدة",
+       "title": "قصة: الشقة الجديدة",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u3s1",
+         "audio": "st3s1",
          "en": "Adam shows Omar a small apartment.",
          "ar": "آدم يُري عمر شقة صغيرة.",
          "voice": "female"
         },
         {
-         "audio": "u3s2",
-         "en": "There is one bedroom and a kitchen.",
-         "ar": "فيها غرفة نوم واحدة ومطبخ.",
+         "audio": "st3s2",
+         "en": "There is one bedroom, a living room and a kitchen.",
+         "ar": "فيها غرفة نوم وغرفة جلوس ومطبخ.",
          "voice": "female"
         },
         {
-         "audio": "u3s3",
-         "en": "The window is big.",
-         "ar": "النافذة كبيرة.",
+         "audio": "st3s3",
+         "en": "There is a new fridge in the kitchen.",
+         "ar": "في المطبخ ثلاجة جديدة.",
          "voice": "female"
         },
         {
-         "audio": "u3s4",
-         "en": "You can see the river from here.",
-         "ar": "تستطيع أن ترى النهر من هنا.",
-         "voice": "male"
-        },
-        {
-         "audio": "u3s5",
-         "en": "Omar likes it very much.",
-         "ar": "عمر يحبها كثيراً.",
+         "audio": "st3s4",
+         "en": "There is a sofa in the living room, and the carpet is clean.",
+         "ar": "في غرفة الجلوس أريكة، والسجادة نظيفة.",
          "voice": "female"
         },
         {
-         "audio": "u3s6",
+         "audio": "st3s5",
+         "en": "In the bedroom there is a bed and a desk.",
+         "ar": "في غرفة النوم سرير ومكتب.",
+         "voice": "female"
+        },
+        {
+         "audio": "st3s6",
+         "en": "The desk is next to the window.",
+         "ar": "المكتب بجانب النافذة.",
+         "voice": "female"
+        },
+        {
+         "audio": "st3s7",
+         "en": "The window is big, and the river is beautiful from here.",
+         "ar": "النافذة كبيرة، والنهر جميل من هنا.",
+         "voice": "female"
+        },
+        {
+         "audio": "st3s8",
          "en": "“The key is on the table,” Adam says.",
          "ar": "يقول آدم: «المفتاح على الطاولة».",
          "voice": "male"
         },
         {
-         "audio": "u3s7",
-         "en": "Now Omar has a home.",
-         "ar": "الآن صار لعمر بيت.",
+         "audio": "st3s9",
+         "en": "Omar puts the family picture on the wall.",
+         "ar": "يعلق عمر صورة العائلة على الجدار.",
          "voice": "female"
         },
         {
-         "audio": "um3s1",
-         "en": "There is a fridge and a stove in the kitchen.",
-         "ar": "في المطبخ ثلاجة وموقد.",
-         "voice": "female"
-        },
-        {
-         "audio": "um3s2",
-         "en": "There is a desk next to the wall.",
-         "ar": "هناك مكتب بجانب الجدار.",
-         "voice": "female"
-        },
-        {
-         "audio": "um3s3",
-         "en": "A big mirror is in the bedroom.",
-         "ar": "في غرفة النوم مرآة كبيرة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um3s4",
-         "en": "The carpet in the living room is new.",
-         "ar": "سجادة غرفة الجلوس جديدة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um3s5",
-         "en": "Omar puts his computer on the desk.",
-         "ar": "يضع عمر حاسوبه على المكتب.",
+         "audio": "st3s10",
+         "en": "Now this apartment is his home.",
+         "ar": "الآن هذه الشقة هي بيته.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "كم غرفة نوم في الشقة؟",
+         "prompt": "أين المكتب؟",
          "options": [
-          "اثنتان",
-          "ثلاث",
-          "واحدة"
+          "بجانب النافذة",
+          "تحت السرير",
+          "في المطبخ"
          ],
-         "answer": 2,
-         "why": "من القصة: There is one bedroom and a kitchen."
+         "answer": 0,
+         "why": "من القصة: ⁦The desk is next to the window.⁩"
         },
         {
          "type": "choice",
-         "prompt": "ماذا يرى من النافذة؟",
+         "prompt": "ما الجديد في المطبخ؟",
          "options": [
-          "النهر",
-          "البحر",
-          "الحديقة"
+          "الموقد",
+          "الثلاجة",
+          "الفرن"
          ],
-         "answer": 0,
-         "why": "من القصة: You can see the river from here."
+         "answer": 1,
+         "why": "من القصة: ⁦There is a new fridge in the kitchen.⁩"
         },
         {
          "type": "choice",
          "prompt": "أين المفتاح؟",
          "options": [
-          "تحت السرير",
           "في الصندوق",
-          "على الطاولة"
+          "على الطاولة",
+          "على الجدار"
          ],
-         "answer": 2,
-         "why": "من القصة: “The key is on the table,” Adam says."
+         "answer": 1,
+         "why": "من القصة: ⁦“The key is on the table,” Adam says.⁩"
         },
         {
          "type": "choice",
-         "prompt": "أين يضع عمر حاسوبه؟",
+         "prompt": "ماذا وضع عمر على الجدار؟",
          "options": [
-          "على المكتب",
-          "على الرف",
-          "على السرير"
+          "مرآة",
+          "ساعة",
+          "صورة العائلة"
          ],
-         "answer": 0,
-         "why": "من القصة: ⁦Omar puts his computer on the desk.⁩",
-         "added": true
+         "answer": 2,
+         "why": "من القصة: ⁦Omar puts the family picture on the wall.⁩"
         }
        ],
        "glossary": {
@@ -11333,49 +11316,45 @@
         "adam": "آدم",
         "and": "و",
         "apartment": "شقة",
+        "beautiful": "جميل",
+        "bed": "سرير",
         "bedroom": "غرفة نوم",
         "big": "كبير",
-        "can": "تستطيع",
         "carpet": "سجادة",
-        "computer": "حاسوب",
+        "clean": "نظيف",
         "desk": "مكتب",
+        "family": "عائلة",
         "fridge": "ثلاجة",
         "from": "من",
-        "has": "عنده",
         "here": "هنا",
         "his": "ـه",
         "home": "بيت",
         "in": "في",
         "is": "يكون",
-        "it": "هي",
         "key": "مفتاح",
         "kitchen": "مطبخ",
-        "likes": "يحب",
-        "living": "المعيشة",
-        "mirror": "مرآة",
-        "much": "سعر",
+        "living": "المعيشة (الجلوس)",
         "new": "جديد",
         "next": "التالي",
         "now": "الآن",
         "omar": "عمر",
         "on": "يوم",
         "one": "واحد",
+        "picture": "صورة",
         "puts": "يضع",
         "river": "النهر",
         "room": "غرفة",
         "says": "تقول",
-        "see": "ترى",
         "shows": "يُري",
         "small": "صغير",
-        "stove": "موقد",
+        "sofa": "أريكة",
         "table": "طاولة",
         "the": "الـ",
         "there": "هناك",
+        "this": "هذا",
         "to": "إلى",
-        "very": "جداً",
         "wall": "جدار",
-        "window": "النافذة",
-        "you": "أنت"
+        "window": "النافذة"
        }
       },
       {
@@ -11461,26 +11440,26 @@
          "prompt": "أكمل الجملة",
          "options": [
           "These",
-          "That",
-          "This"
+          "Those",
+          "That"
          ],
-         "answer": 0,
-         "why": "shoes جمع.",
-         "show": "___ are my shoes."
+         "answer": 2,
+         "why": "مفرد بعيد.",
+         "show": "___ is my car over there."
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم. فيه ثلاث غرف نوم.",
-          "هل توجد حديقة؟",
-          "لا، لكن يوجد مطبخ كبير."
+          "لا، لكن يوجد مطبخ كبير.",
+          "هل بيتكم الجديد كبير؟",
+          "هل توجد حديقة؟"
          ],
-         "answer": 2,
-         "why": "سمعت: ⁦No, but there is a big kitchen.⁩ ومعناها: لا، لكن يوجد مطبخ كبير.",
-         "audio": "u3l1d4",
-         "en": "No, but there is a big kitchen.",
-         "voice": "male"
+         "answer": 1,
+         "why": "سمعت: ⁦Is your new house big?⁩ ومعناها: هل بيتكم الجديد كبير؟",
+         "audio": "u3l1d1",
+         "en": "Is your new house big?",
+         "voice": "female"
         },
         {
          "type": "choice",
@@ -13197,8 +13176,8 @@
         },
         {
          "audio": "u4l21d2",
-         "en": "Yes, and I do my homework at night.",
-         "ar": "نعم، وأحل واجبي في الليل.",
+         "en": "Yes, at nine. I do my homework at night.",
+         "ar": "نعم، في التاسعة. وأحل واجبي في الليل.",
          "voice": "female",
          "speaker": "Emma"
         },
@@ -13211,8 +13190,8 @@
         },
         {
          "audio": "u4l21d4",
-         "en": "It is on Sunday. I write the lesson in my notebook.",
-         "ar": "يوم الأحد. أكتب الدرس في دفتري.",
+         "en": "It is on Sunday. I write every lesson in my notebook.",
+         "ar": "يوم الأحد. أكتب كل درس في دفتري.",
          "voice": "female",
          "speaker": "Emma"
         }
@@ -13314,7 +13293,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم، وأحل واجبي في الليل.",
+          "نعم، في التاسعة. وأحل واجبي في الليل.",
           "هل عندك حصة اليوم؟",
           "متى الاختبار؟"
          ],
@@ -13434,8 +13413,8 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "يوم الأحد. أكتب الدرس في دفتري.",
-          "نعم، وأحل واجبي في الليل.",
+          "يوم الأحد. أكتب كل درس في دفتري.",
+          "نعم، في التاسعة. وأحل واجبي في الليل.",
           "متى الاختبار؟"
          ],
          "answer": 2,
@@ -14245,79 +14224,67 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story أول أسبوع",
+       "title": "قصة: أول أسبوع",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u4s1",
+         "audio": "st4s1",
          "en": "Omar wakes up at six every day.",
          "ar": "يستيقظ عمر السادسة كل يوم.",
          "voice": "female"
         },
         {
-         "audio": "u4s2",
-         "en": "He drinks coffee and takes the bus to school.",
-         "ar": "يشرب القهوة ويركب الحافلة إلى المدرسة.",
+         "audio": "st4s2",
+         "en": "He prays, takes a shower and eats breakfast.",
+         "ar": "يصلي ويستحم ويفطر.",
          "voice": "female"
         },
         {
-         "audio": "u4s3",
-         "en": "He studies English in the morning.",
-         "ar": "يدرس الإنجليزية في الصباح.",
+         "audio": "st4s3",
+         "en": "He leaves home early and takes the bus to school.",
+         "ar": "يغادر البيت مبكراً ويركب الحافلة إلى المدرسة.",
          "voice": "female"
         },
         {
-         "audio": "u4s4",
+         "audio": "st4s4",
+         "en": "His class starts at eight.",
+         "ar": "تبدأ حصته في الثامنة.",
+         "voice": "female"
+        },
+        {
+         "audio": "st4s5",
+         "en": "He listens to Emma and writes in his notebook.",
+         "ar": "يستمع إلى إيما ويكتب في دفتره.",
+         "voice": "female"
+        },
+        {
+         "audio": "st4s6",
          "en": "In the afternoon he works in a small cafe.",
          "ar": "بعد الظهر يعمل في مقهى صغير.",
          "voice": "female"
         },
         {
-         "audio": "u4s5",
-         "en": "His boss is Jack.",
-         "ar": "مديره جاك.",
+         "audio": "st4s7",
+         "en": "His boss is Jack. He is a kind man.",
+         "ar": "رئيسه جاك. هو رجل طيب.",
          "voice": "female"
         },
         {
-         "audio": "u4s6",
-         "en": "At night he is tired but happy.",
-         "ar": "في الليل يكون متعباً لكنه سعيد.",
+         "audio": "st4s8",
+         "en": "They take a break at five and drink coffee.",
+         "ar": "يأخذان استراحة في الخامسة ويشربان القهوة.",
          "voice": "female"
         },
         {
-         "audio": "u4s7",
-         "en": "He doesn't sleep late.",
-         "ar": "لا ينام متأخراً.",
+         "audio": "st4s9",
+         "en": "At night Omar does his homework.",
+         "ar": "في الليل يحل عمر واجبه.",
          "voice": "female"
         },
         {
-         "audio": "um4s1",
-         "en": "He brushes his teeth and prays.",
-         "ar": "ينظف أسنانه ويصلي.",
-         "voice": "female"
-        },
-        {
-         "audio": "um4s2",
-         "en": "He arrives at class at eight.",
-         "ar": "يصل إلى الحصة في الثامنة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um4s3",
-         "en": "He writes every lesson in his notebook.",
-         "ar": "يكتب كل درس في دفتره.",
-         "voice": "female"
-        },
-        {
-         "audio": "um4s4",
-         "en": "He does his homework after work.",
-         "ar": "يحل واجبه بعد العمل.",
-         "voice": "female"
-        },
-        {
-         "audio": "um4s5",
-         "en": "On the weekend he visits Adam.",
-         "ar": "في نهاية الأسبوع يزور آدم.",
+         "audio": "st4s10",
+         "en": "He is tired, but he is happy.",
+         "ar": "هو متعب، لكنه سعيد.",
          "voice": "female"
         }
        ],
@@ -14326,100 +14293,98 @@
          "type": "choice",
          "prompt": "متى يستيقظ عمر؟",
          "options": [
-          "السادسة",
+          "السابعة",
           "الخامسة",
-          "السابعة"
+          "السادسة"
          ],
-         "answer": 0,
-         "why": "من القصة: Omar wakes up at six every day."
+         "answer": 2,
+         "why": "من القصة: ⁦Omar wakes up at six every day.⁩"
         },
         {
          "type": "choice",
          "prompt": "أين يعمل؟",
          "options": [
           "في بنك",
-          "في مدرسة",
+          "في مكتبة",
           "في مقهى"
          ],
          "answer": 2,
-         "why": "من القصة: In the afternoon he works in a small cafe."
+         "why": "من القصة: ⁦In the afternoon he works in a small cafe.⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف يذهب إلى المدرسة؟",
+         "prompt": "من رئيسه؟",
          "options": [
-          "بالسيارة",
-          "مشياً",
-          "بالحافلة"
+          "بن",
+          "جاك",
+          "آدم"
+         ],
+         "answer": 1,
+         "why": "من القصة: ⁦His boss is Jack. He is a kind man.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا يفعل في الليل؟",
+         "options": [
+          "يزور آدم",
+          "يطبخ",
+          "يحل واجبه"
          ],
          "answer": 2,
-         "why": "من القصة: He drinks coffee and takes the bus to school."
-        },
-        {
-         "type": "choice",
-         "prompt": "أين يكتب عمر الدروس؟",
-         "options": [
-          "في دفتره",
-          "على الجدار",
-          "في هاتفه"
-         ],
-         "answer": 0,
-         "why": "من القصة: ⁦He writes every lesson in his notebook.⁩",
-         "added": true
+         "why": "من القصة: ⁦At night Omar does his homework.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
-        "adam": "آدم",
-        "after": "بعد",
         "afternoon": "بعد الظهر",
         "and": "و",
-        "arrives": "يصل",
         "at": "عند",
         "boss": "مدير",
-        "brushes": "ينظف بالفرشاة",
+        "break": "استراحة",
+        "breakfast": "فطور",
         "bus": "حافلة",
         "but": "لكن",
         "cafe": "مقهى",
         "class": "الصف",
         "coffee": "قهوة",
         "day": "يوم",
-        "does": "يفعل",
-        "doesn't": "لا",
-        "drinks": "يشرب",
+        "does": "يفعل (يحل)",
+        "drink": "يشربون",
+        "early": "مبكراً",
+        "eats": "يأكل",
         "eight": "ثمانية",
-        "english": "الإنجليزية",
+        "emma": "إيما",
         "every": "كل",
+        "five": "خمسة",
         "happy": "سعيد",
         "he": "هو",
         "his": "ـه",
+        "home": "بيت",
         "homework": "واجب",
         "in": "في",
         "is": "يكون",
         "jack": "جاك",
-        "late": "متأخر",
-        "lesson": "درس",
-        "morning": "صباح",
+        "kind": "طيب",
+        "leaves": "يغادر",
+        "listens": "يستمع",
+        "man": "رجل",
         "night": "الليل",
         "notebook": "دفتر",
         "omar": "عمر",
-        "on": "يوم",
         "prays": "يصلي",
         "school": "مدرسة",
+        "shower": "يستحم",
         "six": "السادسة",
-        "sleep": "ينام",
         "small": "صغير",
-        "studies": "يدرس",
+        "starts": "تبدأ",
+        "take": "آخذ",
         "takes": "يركب",
-        "teeth": "أسنان",
         "the": "الـ",
+        "they": "هم",
         "tired": "متعب",
         "to": "إلى",
         "up": "(مع wakes) ينهض",
-        "visits": "يزور",
         "wakes": "يستيقظ",
-        "weekend": "نهاية الأسبوع",
-        "work": "عمل",
         "works": "يعمل",
         "writes": "يكتب"
        }
@@ -14483,13 +14448,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "study",
-          "studys",
-          "studies"
+          "going",
+          "goes",
+          "go"
          ],
-         "answer": 2,
-         "why": "y تتحول إلى ies.",
-         "show": "My brother ___ English."
+         "answer": 1,
+         "why": "مع she نقول goes.",
+         "show": "She ___ to school by bus."
         },
         {
          "type": "choice",
@@ -14542,9 +14507,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: أنا لا أنام متأخراً",
-         "answer": "I don't sleep late",
-         "why": "معنى الجملة: أنا لا أنام متأخراً"
+         "prompt": "رتّب: هل تطبخ العشاء",
+         "answer": "Do you cook dinner",
+         "why": "معنى الجملة: هل تطبخ العشاء"
         },
         {
          "type": "choice",
@@ -17773,8 +17738,8 @@
         },
         {
          "audio": "u5l23d4",
-         "en": "No, thanks. I need a napkin. I am full.",
-         "ar": "لا شكراً. أحتاج منديلاً. أنا شبعانة.",
+         "en": "No, thanks. Just a napkin. I am full.",
+         "ar": "لا شكراً. منديل فقط. أنا شبعانة.",
          "voice": "female",
          "speaker": "Noor"
         }
@@ -17876,14 +17841,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لا شكراً. أحتاج منديلاً. أنا شبعانة.",
+          "لا شكراً. منديل فقط. أنا شبعانة.",
           "نعم. كأس ماء من فضلك.",
           "هل تحتاجين شوكة؟"
          ],
          "answer": 0,
-         "why": "سمعت: ⁦No, thanks. I need a napkin. I am full.⁩",
+         "why": "سمعت: ⁦No, thanks. Just a napkin. I am full.⁩",
          "audio": "u5l23d4",
-         "en": "No, thanks. I need a napkin. I am full.",
+         "en": "No, thanks. Just a napkin. I am full.",
          "voice": "female"
         }
        ]
@@ -17997,7 +17962,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "نعم. كأس ماء من فضلك.",
-          "لا شكراً. أحتاج منديلاً. أنا شبعانة.",
+          "لا شكراً. منديل فقط. أنا شبعانة.",
           "هل تحتاجين شوكة؟"
          ],
          "answer": 0,
@@ -18023,79 +17988,67 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story مقهى جاك",
+       "title": "قصة: يوم في المقهى",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u5s1",
-         "en": "Today Omar is at the cafe.",
-         "ar": "اليوم عمر في المقهى.",
+         "audio": "st5s1",
+         "en": "Today the cafe is busy.",
+         "ar": "اليوم المقهى مزدحم.",
          "voice": "female"
         },
         {
-         "audio": "u5s2",
-         "en": "A woman says, “I would like tea and a sandwich, please.”",
-         "ar": "امرأة تقول: «أريد شاياً وشطيرة من فضلك».",
+         "audio": "st5s2",
+         "en": "A woman says, “I would like tea and a cheese sandwich, please.”",
+         "ar": "تقول امرأة: «أريد شاياً وشطيرة جبن من فضلك».",
          "voice": "female"
         },
         {
-         "audio": "u5s3",
-         "en": "Omar gives her coffee.",
-         "ar": "عمر يعطيها قهوة.",
+         "audio": "st5s3",
+         "en": "Omar brings her coffee.",
+         "ar": "يُحضر لها عمر قهوة.",
          "voice": "female"
         },
         {
-         "audio": "u5s4",
-         "en": "“This is not my order,” she says.",
-         "ar": "تقول: «هذا ليس طلبي».",
-         "voice": "female"
+         "audio": "st5s4",
+         "en": "“Excuse me, this is not my order,” she says.",
+         "ar": "تقول: «لو سمحت، هذا ليس طلبي».",
+         "voice": "male"
         },
         {
-         "audio": "u5s5",
+         "audio": "st5s5",
          "en": "“Sorry!” Omar says.",
          "ar": "يقول عمر: «آسف!».",
          "voice": "male"
         },
         {
-         "audio": "u5s6",
+         "audio": "st5s6",
          "en": "He brings the tea and the sandwich.",
          "ar": "يُحضر الشاي والشطيرة.",
          "voice": "female"
         },
         {
-         "audio": "u5s7",
-         "en": "She smiles. “It is delicious.”",
-         "ar": "تبتسم: «إنه لذيذ».",
+         "audio": "st5s7",
+         "en": "He gives her a small cake, too, because he is sorry.",
+         "ar": "ويعطيها كعكة صغيرة أيضاً لأنه آسف.",
          "voice": "female"
         },
         {
-         "audio": "um5s1",
-         "en": "A man orders soup and bread.",
-         "ar": "رجل يطلب شوربة وخبزاً.",
+         "audio": "st5s8",
+         "en": "She likes it very much.",
+         "ar": "تعجبها كثيراً.",
          "voice": "female"
         },
         {
-         "audio": "um5s2",
-         "en": "The soup is too salty for him.",
-         "ar": "الشوربة مالحة عليه.",
-         "voice": "female"
+         "audio": "st5s9",
+         "en": "“The food here is fresh and delicious,” she says.",
+         "ar": "تقول: «الأكل هنا طازج ولذيذ».",
+         "voice": "male"
         },
         {
-         "audio": "um5s3",
-         "en": "Omar brings him fresh soup and a glass of water.",
-         "ar": "يحضر له عمر شوربة جديدة وكأس ماء.",
-         "voice": "female"
-        },
-        {
-         "audio": "um5s4",
-         "en": "The man is thirsty.",
-         "ar": "الرجل عطشان.",
-         "voice": "female"
-        },
-        {
-         "audio": "um5s5",
-         "en": "“This is delicious,” he says, and he orders cake.",
-         "ar": "يقول: «هذه لذيذة»، ويطلب كعكاً.",
+         "audio": "st5s10",
+         "en": "Jack sees this and smiles.",
+         "ar": "يرى جاك هذا ويبتسم.",
          "voice": "female"
         }
        ],
@@ -18104,91 +18057,91 @@
          "type": "choice",
          "prompt": "ماذا طلبت المرأة؟",
          "options": [
-          "شاي وشطيرة",
-          "قهوة",
-          "شوربة"
-         ],
-         "answer": 0,
-         "why": "من القصة: A woman says, “I would like tea and a sandwich, please.”"
-        },
-        {
-         "type": "choice",
-         "prompt": "ماذا أعطاها عمر أولاً؟",
-         "options": [
-          "عصير",
-          "قهوة",
-          "ماء"
-         ],
-         "answer": 1,
-         "why": "من القصة: Omar gives her coffee."
-        },
-        {
-         "type": "choice",
-         "prompt": "ماذا قال عمر؟",
-         "options": [
-          "شكراً",
-          "مع السلامة",
-          "آسف"
+          "قهوة وكعكة",
+          "شوربة وخبزاً",
+          "شاياً وشطيرة جبن"
          ],
          "answer": 2,
-         "why": "من القصة: “Sorry!” Omar says."
+         "why": "من القصة: ⁦A woman says, “I would like tea and a cheese sandwich, please.”⁩"
         },
         {
          "type": "choice",
-         "prompt": "ما مشكلة الشوربة الأولى؟",
+         "prompt": "ماذا أحضر لها عمر أولاً؟",
          "options": [
-          "مالحة",
-          "حلوة",
-          "باردة"
+          "ماء",
+          "عصيراً",
+          "قهوة"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Omar brings her coffee.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "لماذا أعطاها كعكة؟",
+         "options": [
+          "لأن المقهى مزدحم",
+          "لأنها جائعة",
+          "لأنه آسف"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦He gives her a small cake, too, because he is sorry.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف الأكل هنا حسب المرأة؟",
+         "options": [
+          "طازج ولذيذ",
+          "حامض",
+          "مالح"
          ],
          "answer": 0,
-         "why": "من القصة: ⁦The soup is too salty for him.⁩",
-         "added": true
+         "why": "من القصة: ⁦“The food here is fresh and delicious,” she says.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
         "and": "و",
-        "at": "عند",
-        "bread": "خبز",
+        "because": "لأن",
         "brings": "يُحضر",
+        "busy": "مزدحم / مشغول",
         "cafe": "مقهى",
         "cake": "كعكة",
+        "cheese": "جبن",
         "coffee": "قهوة",
         "delicious": "لذيذ",
-        "for": "لـ",
+        "excuse": "(لو) سمحت",
+        "food": "طعام",
         "fresh": "طازج",
         "gives": "تعطي",
-        "glass": "كأس",
         "he": "هو",
         "her": "ـها",
-        "him": "ـه",
+        "here": "هنا",
         "i": "أنا",
         "is": "يكون",
         "it": "هي",
+        "jack": "جاك",
         "like": "مثل",
-        "man": "رجل",
+        "likes": "يحب",
+        "me": "لي / أنا",
+        "much": "سعر",
         "my": "ـي",
         "not": "لست",
-        "of": "من",
         "omar": "عمر",
         "order": "طلب",
-        "orders": "يطلب",
         "please": "من فضلك",
-        "salty": "مالح",
         "sandwich": "شطيرة",
         "says": "تقول",
+        "sees": "يرى",
         "she": "هي",
+        "small": "صغير",
         "smiles": "تبتسم",
         "sorry": "آسف",
-        "soup": "شوربة",
         "tea": "شاي",
         "the": "الـ",
-        "thirsty": "عطشان",
         "this": "هذا",
         "today": "اليوم",
         "too": "زيادة",
-        "water": "ماء",
+        "very": "جداً",
         "woman": "امرأة",
         "would": "(أسلوب طلب)"
        }
@@ -18229,13 +18182,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "an",
+          "some",
           "a",
-          "some"
+          "an"
          ],
          "answer": 0,
-         "why": "apple تبدأ بصوت متحرك.",
-         "show": "I eat ___ apple."
+         "why": "الحليب لا يُعدّ.",
+         "show": "There is ___ milk."
         },
         {
          "type": "choice",
@@ -18252,13 +18205,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "Is",
-          "Does",
-          "Do"
+          "like",
+          "likes",
+          "liking"
          ],
          "answer": 1,
-         "why": "مع he نقول Does.",
-         "show": "___ he like fish?"
+         "why": "مع she نقول likes.",
+         "show": "She ___ oranges."
         },
         {
          "type": "choice",
@@ -18311,9 +18264,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: أريد بعض الشاي",
-         "answer": "I would like some tea",
-         "why": "معنى الجملة: أريد بعض الشاي"
+         "prompt": "رتّب: ممكن أرى القائمة",
+         "answer": "Can I see the menu",
+         "why": "معنى الجملة: ممكن أرى القائمة"
         },
         {
          "type": "choice",
@@ -20026,8 +19979,8 @@
         },
         {
          "audio": "u6l21d4",
-         "en": "I visit my aunt once a week.",
-         "ar": "أزور خالتي مرة في الأسبوع.",
+         "en": "I rest. I visit my aunt once a week.",
+         "ar": "أرتاح. وأزور خالتي مرة في الأسبوع.",
          "voice": "female",
          "speaker": "Lina"
         }
@@ -20131,7 +20084,7 @@
          "options": [
           "ماذا تفعلين بعد الحصة؟",
           "هل هذه أول حصة لك؟",
-          "أزور خالتي مرة في الأسبوع."
+          "أرتاح. وأزور خالتي مرة في الأسبوع."
          ],
          "answer": 0,
          "why": "سمعت: ⁦What do you do after class?⁩",
@@ -21060,178 +21013,174 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story موعد يوم الجمعة",
+       "title": "قصة: موعد يوم الجمعة",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u6s1",
-         "en": "On Friday Omar is free.",
-         "ar": "يوم الجمعة عمر متفرغ.",
+         "audio": "st6s1",
+         "en": "On Friday Omar usually sleeps late.",
+         "ar": "يوم الجمعة ينام عمر عادة إلى وقت متأخر.",
          "voice": "female"
         },
         {
-         "audio": "u6s2",
-         "en": "Emma has a class at ten.",
-         "ar": "عند إيما صف الساعة العاشرة.",
+         "audio": "st6s2",
+         "en": "His calendar says, “Class trip, ten o'clock.”",
+         "ar": "في تقويمه: «رحلة الفصل، الساعة العاشرة».",
          "voice": "female"
         },
         {
-         "audio": "u6s3",
-         "en": "It is nine now.",
-         "ar": "الساعة التاسعة الآن.",
+         "audio": "st6s3",
+         "en": "Omar looks at the clock. It is half past nine.",
+         "ar": "ينظر عمر إلى الساعة. إنها التاسعة والنصف.",
          "voice": "female"
         },
         {
-         "audio": "u6s4",
-         "en": "Omar sleeps.",
-         "ar": "عمر نائم.",
-         "voice": "female"
-        },
-        {
-         "audio": "u6s5",
-         "en": "Then he looks at the clock.",
-         "ar": "ثم ينظر إلى الساعة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u6s6",
+         "audio": "st6s4",
          "en": "“Oh no, I am late!”",
          "ar": "«أوه لا، تأخرت!»",
          "voice": "male"
         },
         {
-         "audio": "u6s7",
-         "en": "He runs to the bus.",
-         "ar": "يركض إلى الحافلة.",
+         "audio": "st6s5",
+         "en": "He washes quickly and runs to the bus.",
+         "ar": "يغتسل بسرعة ويركض إلى الحافلة.",
          "voice": "female"
         },
         {
-         "audio": "u6s8",
-         "en": "Emma says, “Today is Friday. The class is on Saturday.”",
-         "ar": "تقول إيما: «اليوم الجمعة. الصف يوم السبت».",
+         "audio": "st6s6",
+         "en": "He is at the school at ten, but the door is closed.",
+         "ar": "يصل المدرسة في العاشرة، لكن الباب مغلق.",
          "voice": "female"
         },
         {
-         "audio": "um6s1",
-         "en": "On Saturday he looks at his calendar.",
-         "ar": "يوم السبت ينظر إلى تقويمه.",
+         "audio": "st6s7",
+         "en": "Emma calls him. “Omar, the trip is tomorrow, on Saturday.”",
+         "ar": "تتصل به إيما: «يا عمر، الرحلة غداً يوم السبت».",
          "voice": "female"
         },
         {
-         "audio": "um6s2",
-         "en": "The class is at ten.",
-         "ar": "الحصة في العاشرة.",
+         "audio": "st6s8",
+         "en": "Omar laughs. The date on his calendar is not right.",
+         "ar": "يضحك عمر. التاريخ في تقويمه ليس صحيحاً.",
          "voice": "female"
         },
         {
-         "audio": "um6s3",
-         "en": "This time he is on time.",
-         "ar": "هذه المرة وصل في الموعد.",
+         "audio": "st6s9",
+         "en": "Now he has a free day.",
+         "ar": "الآن عنده يوم فارغ.",
          "voice": "female"
         },
         {
-         "audio": "um6s4",
-         "en": "He has class twice a week.",
-         "ar": "عنده حصة مرتين في الأسبوع.",
-         "voice": "female"
-        },
-        {
-         "audio": "um6s5",
-         "en": "After class, he has an appointment with the doctor.",
-         "ar": "بعد الحصة عنده موعد مع الطبيب.",
+         "audio": "st6s10",
+         "en": "He visits Jack's cafe and drinks coffee slowly.",
+         "ar": "يزور مقهى جاك ويشرب القهوة على مهل.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "متى صف إيما الساعة؟",
+         "prompt": "كم كانت الساعة حين نظر إليها؟",
          "options": [
-          "التاسعة",
-          "الثانية عشرة",
+          "الثامنة",
+          "التاسعة والنصف",
           "العاشرة"
          ],
-         "answer": 2,
-         "why": "من القصة: Emma has a class at ten."
-        },
-        {
-         "type": "choice",
-         "prompt": "في أي يوم الصف حقيقة؟",
-         "options": [
-          "الجمعة",
-          "السبت",
-          "الأحد"
-         ],
          "answer": 1,
-         "why": "من القصة: Emma says, “Today is Friday. The class is on Saturday.”"
+         "why": "من القصة: ⁦Omar looks at the clock. It is half past nine.⁩"
         },
         {
          "type": "choice",
-         "prompt": "ماذا فعل عمر حين رأى الساعة؟",
+         "prompt": "كيف كان باب المدرسة؟",
          "options": [
-          "ركض",
-          "نام",
-          "أكل"
+          "مفتوحاً",
+          "مكسوراً",
+          "مغلقاً"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦He is at the school at ten, but the door is closed.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "في أي يوم الرحلة؟",
+         "options": [
+          "السبت",
+          "الأحد",
+          "الجمعة"
          ],
          "answer": 0,
-         "why": "من القصة: He runs to the bus."
+         "why": "من القصة: ⁦Emma calls him. “Omar, the trip is tomorrow, on Saturday.”⁩"
         },
         {
          "type": "choice",
-         "prompt": "كم مرة في الأسبوع عنده حصة؟",
+         "prompt": "ماذا فعل عمر في يومه الفارغ؟",
          "options": [
-          "كل يوم",
-          "مرة",
-          "مرتين"
+          "زار مقهى جاك",
+          "نام",
+          "ذهب إلى السوق"
          ],
-         "answer": 2,
-         "why": "من القصة: ⁦He has class twice a week.⁩",
-         "added": true
+         "answer": 0,
+         "why": "من القصة: ⁦He visits Jack's cafe and drinks coffee slowly.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
-        "after": "بعد",
         "am": "أكون",
-        "an": "أداة",
-        "appointment": "موعد",
+        "and": "و",
         "at": "عند",
         "bus": "حافلة",
+        "but": "لكن",
+        "cafe": "مقهى",
         "calendar": "تقويم",
+        "calls": "يتصل بـ",
         "class": "الصف",
         "clock": "الساعة",
-        "doctor": "طبيب",
+        "closed": "مغلق",
+        "coffee": "قهوة",
+        "date": "تمر",
+        "day": "يوم",
+        "door": "باب",
+        "drinks": "يشرب",
         "emma": "إيما",
         "free": "متفرغ",
         "friday": "الجمعة",
+        "half": "نصف",
         "has": "عنده",
         "he": "هو",
+        "him": "ـه",
         "his": "ـه",
         "i": "أنا",
         "is": "يكون",
         "it": "هي",
+        "jack's": "خاص بجاك",
         "late": "متأخر",
+        "laughs": "يضحك",
         "looks": "ينظر",
         "nine": "التاسعة",
         "no": "لا",
+        "not": "لست",
         "now": "الآن",
+        "o'clock": "الساعة (تماماً)",
         "oh": "أوه",
         "omar": "عمر",
         "on": "يوم",
+        "past": "بعد",
+        "quickly": "بسرعة",
+        "right": "صحيح",
         "runs": "يركض",
         "saturday": "السبت",
         "says": "تقول",
+        "school": "مدرسة",
         "sleeps": "ينام",
+        "slowly": "ببطء",
         "ten": "العاشرة",
         "the": "الـ",
-        "then": "آنذاك",
-        "this": "هذا",
-        "time": "وقت / مرة",
         "to": "إلى",
-        "today": "اليوم",
-        "twice": "مرتين",
-        "week": "أسبوع",
-        "with": "مع"
+        "tomorrow": "غداً",
+        "trip": "رحلة",
+        "usually": "عادة",
+        "visits": "يزور",
+        "washes": "يغتسل"
        }
       },
       {
@@ -21270,13 +21219,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "What",
-          "Who",
-          "Where"
+          "in",
+          "at",
+          "on"
          ],
-         "answer": 0,
-         "why": "السؤال عن الوقت What time.",
-         "show": "___ time is it?"
+         "answer": 1,
+         "why": "قبل الساعة at.",
+         "show": "The lesson is ___ ten."
         },
         {
          "type": "choice",
@@ -21328,15 +21277,15 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
+          "الساعة الثالثة والنصف.",
           "عفواً، كم الساعة؟",
-          "الثالثة والربع.",
-          "متى الحافلة؟"
+          "الثالثة والربع."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Excuse me, what time is it?⁩ ومعناها: عفواً، كم الساعة؟",
-         "audio": "u6l1d1",
-         "en": "Excuse me, what time is it?",
-         "voice": "female"
+         "why": "سمعت: ⁦It is at half past three.⁩ ومعناها: الساعة الثالثة والنصف.",
+         "audio": "u6l1d4",
+         "en": "It is at half past three.",
+         "voice": "male"
         },
         {
          "type": "choice",
@@ -23456,8 +23405,8 @@
         },
         {
          "audio": "u7l22d2",
-         "en": "I am brushing it and washing my face.",
-         "ar": "أمشطه وأغسل وجهي.",
+         "en": "I am brushing it before I wash my face.",
+         "ar": "أمشطه قبل أن أغسل وجهي.",
          "voice": "female",
          "speaker": "Lina"
         },
@@ -23573,7 +23522,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "أمشطه وأغسل وجهي.",
+          "أمشطه قبل أن أغسل وجهي.",
           "ماذا تفعلين بشعرك؟",
           "هل يدك بخير؟"
          ],
@@ -23694,13 +23643,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "يدي بخير لكن ذراعي لا.",
-          "أمشطه وأغسل وجهي.",
+          "أمشطه قبل أن أغسل وجهي.",
           "هل يدك بخير؟"
          ],
          "answer": 1,
-         "why": "سمعت: ⁦I am brushing it and washing my face.⁩",
+         "why": "سمعت: ⁦I am brushing it before I wash my face.⁩",
          "audio": "u7l22d2",
-         "en": "I am brushing it and washing my face.",
+         "en": "I am brushing it before I wash my face.",
          "voice": "female"
         }
        ]
@@ -24112,80 +24061,68 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story المطر والسترة",
+       "title": "قصة: المطر والسترة",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u7s1",
-         "en": "It is Monday and it is cold.",
-         "ar": "اليوم الاثنين والجو بارد.",
+         "audio": "st7s1",
+         "en": "It is Monday morning, and it is cold.",
+         "ar": "صباح الاثنين والجو بارد.",
          "voice": "female"
         },
         {
-         "audio": "u7s2",
-         "en": "Omar is wearing a white shirt.",
-         "ar": "عمر لابس قميصاً أبيض.",
+         "audio": "st7s2",
+         "en": "Omar is wearing a white shirt and black pants.",
+         "ar": "عمر يلبس قميصاً أبيض وبنطالاً أسود.",
          "voice": "female"
         },
         {
-         "audio": "u7s3",
-         "en": "He is not wearing a jacket.",
-         "ar": "ليس لابساً سترة.",
+         "audio": "st7s3",
+         "en": "He is not wearing a coat.",
+         "ar": "لا يلبس معطفاً.",
          "voice": "female"
         },
         {
-         "audio": "u7s4",
-         "en": "Emma is waiting at the bus stop.",
-         "ar": "إيما تنتظر في موقف الحافلة.",
+         "audio": "st7s4",
+         "en": "He is waiting at the bus stop, and it is raining.",
+         "ar": "ينتظر في موقف الحافلة، والمطر ينزل.",
          "voice": "female"
         },
         {
-         "audio": "u7s5",
-         "en": "“Are you cold?” “Yes, I am!”",
-         "ar": "«هل تشعر بالبرد؟» «نعم!»",
+         "audio": "st7s5",
+         "en": "Emma is standing there too. She is wearing a red scarf.",
+         "ar": "إيما واقفة هناك أيضاً. تلبس وشاحاً أحمر.",
+         "voice": "female"
+        },
+        {
+         "audio": "st7s6",
+         "en": "“Are you cold?” she asks.",
+         "ar": "تسأل: «هل تشعر بالبرد؟».",
          "voice": "male"
         },
         {
-         "audio": "u7s6",
-         "en": "Emma gives him her brother's old jacket.",
-         "ar": "تعطيه إيما سترة أخيها القديمة.",
-         "voice": "female"
-        },
-        {
-         "audio": "u7s7",
-         "en": "“It is too big, but it is warm,” Omar says. “Thank you.”",
-         "ar": "يقول عمر: «كبيرة علي لكنها دافئة. شكراً».",
+         "audio": "st7s7",
+         "en": "“Yes, I am. My hands are very cold!”",
+         "ar": "«نعم. يداي باردتان جداً!»",
          "voice": "male"
         },
         {
-         "audio": "um7s1",
-         "en": "He needs a coat and boots.",
-         "ar": "يحتاج معطفاً وحذاءً طويلاً.",
+         "audio": "st7s8",
+         "en": "Emma has her brother's old jacket in her bag.",
+         "ar": "مع إيما في حقيبتها سترة أخيها القديمة.",
          "voice": "female"
         },
         {
-         "audio": "um7s2",
-         "en": "He goes to the store with Emma.",
-         "ar": "يذهب إلى المتجر مع إيما.",
+         "audio": "st7s9",
+         "en": "Omar is putting it on. It is big and loose.",
+         "ar": "عمر يلبسها الآن. هي كبيرة وواسعة.",
          "voice": "female"
         },
         {
-         "audio": "um7s3",
-         "en": "The first coat is too tight.",
-         "ar": "المعطف الأول ضيق جداً.",
-         "voice": "female"
-        },
-        {
-         "audio": "um7s4",
-         "en": "The brown coat fits him.",
-         "ar": "المعطف البني على مقاسه.",
-         "voice": "female"
-        },
-        {
-         "audio": "um7s5",
-         "en": "Now his hands are in his warm pockets.",
-         "ar": "الآن يداه في جيبيه الدافئين.",
-         "voice": "female"
+         "audio": "st7s10",
+         "en": "“It is big, but it is warm,” he says. “Thank you.”",
+         "ar": "يقول: «هي كبيرة لكنها دافئة. شكراً».",
+         "voice": "male"
         }
        ],
        "questions": [
@@ -24193,46 +24130,45 @@
          "type": "choice",
          "prompt": "ماذا كان عمر يلبس؟",
          "options": [
-          "قبعة",
-          "سترة",
-          "قميصاً أبيض"
+          "قميصاً أبيض وبنطالاً أسود",
+          "معطفاً",
+          "قميصاً أزرق"
          ],
-         "answer": 2,
-         "why": "من القصة: Omar is wearing a white shirt."
+         "answer": 0,
+         "why": "من القصة: ⁦Omar is wearing a white shirt and black pants.⁩"
         },
         {
          "type": "choice",
-         "prompt": "من أعطاه السترة؟",
+         "prompt": "ماذا كانت إيما تلبس؟",
          "options": [
-          "إيما",
-          "آدم",
-          "جاك"
+          "وشاحاً أحمر",
+          "قبعة",
+          "معطفاً بنياً"
          ],
          "answer": 0,
-         "why": "من القصة: Emma gives him her brother's old jacket."
+         "why": "من القصة: ⁦Emma is standing there too. She is wearing a red scarf.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "لمن السترة؟",
+         "options": [
+          "لأبي عمر",
+          "لأخي إيما",
+          "لآدم"
+         ],
+         "answer": 1,
+         "why": "من القصة: ⁦Emma has her brother's old jacket in her bag.⁩"
         },
         {
          "type": "choice",
          "prompt": "كيف كانت السترة؟",
          "options": [
+          "واسعة ودافئة",
           "جديدة",
-          "كبيرة ودافئة",
-          "صغيرة"
+          "ضيقة"
          ],
-         "answer": 1,
-         "why": "من القصة: “It is too big, but it is warm,” Omar says. “Thank you.”"
-        },
-        {
-         "type": "choice",
-         "prompt": "أي معطف ناسبه؟",
-         "options": [
-          "الأحمر",
-          "الأخضر",
-          "البني"
-         ],
-         "answer": 2,
-         "why": "من القصة: ⁦The brown coat fits him.⁩",
-         "added": true
+         "answer": 0,
+         "why": "من القصة: ⁦“It is big, but it is warm,” he says. “Thank you.”⁩"
         }
        ],
        "glossary": {
@@ -24240,51 +24176,53 @@
         "am": "أكون",
         "and": "و",
         "are": "تكون",
+        "asks": "يسأل",
         "at": "عند",
+        "bag": "حقيبة",
         "big": "كبير",
-        "boots": "حذاء طويل",
+        "black": "أسود",
         "brother's": "أخيها",
-        "brown": "بني",
         "bus": "حافلة",
         "but": "لكن",
         "coat": "معطف",
         "cold": "بارد",
         "emma": "إيما",
-        "first": "أول",
-        "fits": "يناسب المقاس",
-        "gives": "تعطي",
-        "goes": "يذهب",
         "hands": "يدان",
+        "has": "عنده",
         "he": "هو",
         "her": "ـها",
-        "him": "ـه",
-        "his": "ـه",
         "i": "أنا",
         "in": "في",
         "is": "يكون",
         "it": "هي",
         "jacket": "سترة",
+        "loose": "واسع",
         "monday": "الاثنين",
-        "needs": "يحتاج",
+        "morning": "صباح",
+        "my": "ـي",
         "not": "لست",
-        "now": "الآن",
         "old": "كبير السن",
         "omar": "عمر",
-        "pockets": "جيوب",
+        "on": "يوم",
+        "pants": "بنطال",
+        "putting": "يلبس",
+        "raining": "تمطر",
+        "red": "أحمر",
         "says": "تقول",
+        "scarf": "وشاح",
+        "she": "هي",
         "shirt": "قميص",
+        "standing": "واقفة",
         "stop": "موقف",
-        "store": "متجر",
         "thank": "يشكر",
         "the": "الـ",
-        "tight": "ضيق",
-        "to": "إلى",
+        "there": "هناك",
         "too": "زيادة",
+        "very": "جداً",
         "waiting": "تنتظر",
         "warm": "دافئ",
         "wearing": "لابس",
         "white": "أبيض",
-        "with": "مع",
         "yes": "نعم",
         "you": "أنت"
        }
@@ -24348,13 +24286,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "talks",
-          "talking",
-          "talk"
+          "are",
+          "is",
+          "does"
          ],
          "answer": 1,
-         "why": "بعد are نضيف ing.",
-         "show": "They are ___ now."
+         "why": "مع she نقول is.",
+         "show": "She ___ wearing glasses."
         },
         {
          "type": "choice",
@@ -24371,27 +24309,27 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "are",
-          "do",
-          "is"
+          "don't",
+          "not",
+          "no"
          ],
-         "answer": 0,
-         "why": "مع you نقول are.",
-         "show": "What ___ you doing?"
+         "answer": 1,
+         "why": "النفي بـ not.",
+         "show": "He is ___ sleeping."
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "أزرق غامق.",
           "ما لون سترتك الجديدة؟",
-          "أبيض."
+          "أزرق غامق.",
+          "وحذاؤك؟"
          ],
          "answer": 2,
-         "why": "سمعت: ⁦They are white.⁩ ومعناها: أبيض.",
-         "audio": "u7l1d4",
-         "en": "They are white.",
-         "voice": "male"
+         "why": "سمعت: ⁦And your shoes?⁩ ومعناها: وحذاؤك؟",
+         "audio": "u7l1d3",
+         "en": "And your shoes?",
+         "voice": "female"
         },
         {
          "type": "choice",
@@ -24407,9 +24345,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: البنطال قصير جداً",
-         "answer": "The pants are too short",
-         "why": "معنى الجملة: البنطال قصير جداً"
+         "prompt": "رتّب: ماذا تفعل الآن",
+         "answer": "What are you doing now",
+         "why": "معنى الجملة: ماذا تفعل الآن"
         },
         {
          "type": "choice",
@@ -26112,8 +26050,8 @@
         },
         {
          "audio": "u8l21d4",
-         "en": "Yes, it can. A sheep cannot run like a camel.",
-         "ar": "نعم. الخروف لا يجري مثل الجمل.",
+         "en": "Yes, it can. A sheep can't run so fast.",
+         "ar": "نعم. الخروف لا يجري بهذه السرعة.",
          "voice": "female",
          "speaker": "Noor"
         }
@@ -26215,14 +26153,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم. الخروف لا يجري مثل الجمل.",
+          "نعم. الخروف لا يجري بهذه السرعة.",
           "ما حيوانك المفضل؟",
           "أحب الحصان، وقطتي أيضاً."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Yes, it can. A sheep cannot run like a camel.⁩",
+         "why": "سمعت: ⁦Yes, it can. A sheep can't run so fast.⁩",
          "audio": "u8l21d4",
-         "en": "Yes, it can. A sheep cannot run like a camel.",
+         "en": "Yes, it can. A sheep can't run so fast.",
          "voice": "female"
         }
        ]
@@ -26335,7 +26273,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم. الخروف لا يجري مثل الجمل.",
+          "نعم. الخروف لا يجري بهذه السرعة.",
           "ما حيوانك المفضل؟",
           "أحب الحصان، وقطتي أيضاً."
          ],
@@ -27146,79 +27084,67 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story أول ثلج",
+       "title": "قصة: أول ثلج",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u8s1",
+         "audio": "st8s1",
          "en": "It is winter in Boston.",
          "ar": "الوقت شتاء في بوسطن.",
          "voice": "female"
         },
         {
-         "audio": "u8s2",
-         "en": "Omar looks out the window.",
-         "ar": "ينظر عمر من النافذة.",
+         "audio": "st8s2",
+         "en": "Omar looks out the window. Everything is white.",
+         "ar": "ينظر عمر من النافذة. كل شيء أبيض.",
          "voice": "female"
         },
         {
-         "audio": "u8s3",
-         "en": "Everything is white. It is snowing!",
-         "ar": "كل شيء أبيض. إنها تثلج!",
+         "audio": "st8s3",
+         "en": "It is snowing! He can't believe it.",
+         "ar": "إنها تثلج! لا يصدق.",
          "voice": "female"
         },
         {
-         "audio": "u8s4",
-         "en": "He never sees snow in Jeddah.",
-         "ar": "لا يرى الثلج أبداً في جدة.",
+         "audio": "st8s4",
+         "en": "He never sees snow in the desert at home.",
+         "ar": "لا يرى الثلج أبداً في صحراء بلده.",
          "voice": "female"
         },
         {
-         "audio": "u8s5",
-         "en": "He calls Adam. “Can you come outside?”",
-         "ar": "يتصل بآدم: «تقدر تطلع؟»",
+         "audio": "st8s5",
+         "en": "He calls Adam. “Can you come to the park?”",
+         "ar": "يتصل بآدم: «تقدر تجي الحديقة؟».",
          "voice": "male"
         },
         {
-         "audio": "u8s6",
-         "en": "“Yes, but wear a warm jacket!”",
-         "ar": "«نعم، لكن البس سترة دافئة!»",
+         "audio": "st8s6",
+         "en": "“Yes, I can, but wear a warm coat and boots!”",
+         "ar": "«نعم أقدر، لكن البس معطفاً دافئاً وحذاءً طويلاً!»",
          "voice": "male"
         },
         {
-         "audio": "u8s7",
-         "en": "They play in the snow like children.",
-         "ar": "يلعبان في الثلج مثل الأطفال.",
+         "audio": "st8s7",
+         "en": "In the park, a dog is jumping in the snow.",
+         "ar": "في الحديقة كلب يقفز في الثلج.",
          "voice": "female"
         },
         {
-         "audio": "um8s1",
-         "en": "The sky is gray and there is ice on the road.",
-         "ar": "السماء رمادية وعلى الطريق جليد.",
+         "audio": "st8s8",
+         "en": "Omar and Adam play like children.",
+         "ar": "يلعب عمر وآدم مثل الأطفال.",
          "voice": "female"
         },
         {
-         "audio": "um8s2",
-         "en": "A dog is jumping in the snow.",
-         "ar": "كلب يقفز في الثلج.",
-         "voice": "female"
+         "audio": "st8s9",
+         "en": "Omar can't walk fast, and he falls two times.",
+         "ar": "لا يستطيع عمر المشي بسرعة، ويسقط مرتين.",
+         "voice": "male"
         },
         {
-         "audio": "um8s3",
-         "en": "Omar can't walk fast.",
-         "ar": "لا يستطيع عمر المشي بسرعة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um8s4",
-         "en": "Adam can climb the little hill.",
-         "ar": "يستطيع آدم تسلق التل الصغير.",
-         "voice": "female"
-        },
-        {
-         "audio": "um8s5",
-         "en": "After that, they stay at home because of the storm.",
-         "ar": "بعد ذلك يبقيان في البيت بسبب العاصفة.",
+         "audio": "st8s10",
+         "en": "Then they drink hot chocolate at home.",
+         "ar": "ثم يشربان شوكولاتة ساخنة في البيت.",
          "voice": "female"
         }
        ],
@@ -27228,97 +27154,92 @@
          "prompt": "ما الفصل؟",
          "options": [
           "الشتاء",
-          "الربيع",
-          "الصيف"
+          "الصيف",
+          "الربيع"
          ],
          "answer": 0,
-         "why": "من القصة: It is winter in Boston."
+         "why": "من القصة: ⁦It is winter in Boston.⁩"
         },
         {
          "type": "choice",
          "prompt": "بمن يتصل عمر؟",
          "options": [
-          "آدم",
-          "إيما",
-          "أمه"
-         ],
-         "answer": 0,
-         "why": "من القصة: He calls Adam. “Can you come outside?”"
-        },
-        {
-         "type": "choice",
-         "prompt": "ماذا طلب آدم منه؟",
-         "options": [
-          "أن يلبس سترة دافئة",
-          "أن يأخذ مظلة",
-          "أن ينام"
-         ],
-         "answer": 0,
-         "why": "من القصة: “Yes, but wear a warm jacket!”"
-        },
-        {
-         "type": "choice",
-         "prompt": "لماذا بقيا في البيت؟",
-         "options": [
-          "بسبب الغبار",
-          "بسبب الاختبار",
-          "بسبب العاصفة"
+          "بأمه",
+          "بإيما",
+          "بآدم"
          ],
          "answer": 2,
-         "why": "من القصة: ⁦After that, they stay at home because of the storm.⁩",
-         "added": true
+         "why": "من القصة: ⁦He calls Adam. “Can you come to the park?”⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا كان يقفز في الثلج؟",
+         "options": [
+          "طائر",
+          "قطة",
+          "كلب"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦In the park, a dog is jumping in the snow.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا شربا في البيت؟",
+         "options": [
+          "شاياً",
+          "شوكولاتة ساخنة",
+          "قهوة"
+         ],
+         "answer": 1,
+         "why": "من القصة: ⁦Then they drink hot chocolate at home.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
         "adam": "آدم",
-        "after": "بعد",
         "and": "و",
         "at": "عند",
-        "because": "لأن",
+        "believe": "يصدق",
+        "boots": "حذاء طويل",
         "boston": "بوسطن",
         "but": "لكن",
         "calls": "يتصل بـ",
         "can": "تستطيع",
         "can't": "لا يستطيع",
         "children": "أطفال",
-        "climb": "يتسلق",
+        "chocolate": "شوكولاتة",
+        "coat": "معطف",
         "come": "تأتي",
+        "desert": "صحراء",
         "dog": "كلب",
+        "drink": "يشربون",
         "everything": "كل شيء",
+        "falls": "يسقط",
         "fast": "بسرعة",
-        "gray": "رمادي",
         "he": "هو",
-        "hill": "تل",
         "home": "بيت",
-        "ice": "ثلج متجمد",
+        "hot": "ساخن",
+        "i": "أنا",
         "in": "في",
         "is": "يكون",
         "it": "هي",
-        "jacket": "سترة",
-        "jeddah": "جدة",
         "jumping": "يقفز",
         "like": "مثل",
-        "little": "صغير",
         "looks": "ينظر",
         "never": "أبداً",
-        "of": "من",
         "omar": "عمر",
-        "on": "يوم",
         "out": "إلى خارج",
-        "outside": "الخارج",
+        "park": "حديقة",
         "play": "يلعبون",
-        "road": "طريق",
         "sees": "يرى",
-        "sky": "سماء",
         "snow": "ثلج",
         "snowing": "تثلج",
-        "stay": "يبقى",
-        "storm": "عاصفة",
-        "that": "ذلك",
         "the": "الـ",
-        "there": "هناك",
+        "then": "آنذاك",
         "they": "هم",
+        "times": "مرات",
+        "to": "إلى",
+        "two": "اثنان",
         "walk": "يمشي",
         "warm": "دافئ",
         "wear": "البس",
@@ -27388,13 +27309,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "swims",
-          "swim",
-          "to swim"
+          "Are",
+          "Can",
+          "Have"
          ],
          "answer": 1,
-         "why": "الفعل كما هو.",
-         "show": "She can ___."
+         "why": "السؤال عن القدرة.",
+         "show": "___ you drive?"
         },
         {
          "type": "choice",
@@ -27423,14 +27344,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "بارد وغائم.",
-          "كيف الطقس عندكم؟",
-          "يا حظك!"
+          "يا حظك!",
+          "هنا حار جداً.",
+          "بارد وغائم."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦How is the weather there?⁩ ومعناها: كيف الطقس عندكم؟",
-         "audio": "u8l1d1",
-         "en": "How is the weather there?",
+         "why": "سمعت: ⁦It is very hot here.⁩ ومعناها: هنا حار جداً.",
+         "audio": "u8l1d3",
+         "en": "It is very hot here.",
          "voice": "male"
         },
         {
@@ -29908,8 +29829,8 @@
         },
         {
          "audio": "u9l23d4",
-         "en": "Yes. I can exchange it, too.",
-         "ar": "نعم. ويمكنني استبداله أيضاً.",
+         "en": "Yes, and I can exchange it.",
+         "ar": "نعم، ويمكنني استبداله.",
          "voice": "female",
          "speaker": "Sara"
         }
@@ -30011,7 +29932,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نعم. ويمكنني استبداله أيضاً.",
+          "نعم، ويمكنني استبداله.",
           "أي عطر تريدين؟",
           "هل الجودة جيدة؟"
          ],
@@ -30132,7 +30053,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "أريد اختيار لعبة أولاً.",
-          "نعم. ويمكنني استبداله أيضاً.",
+          "نعم، ويمكنني استبداله.",
           "هل الجودة جيدة؟"
          ],
          "answer": 2,
@@ -30158,144 +30079,131 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story هدية لأمي",
+       "title": "قصة: هدية لأمي",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u9s1",
-         "en": "Omar wants to buy a gift for his mother.",
-         "ar": "يريد عمر شراء هدية لأمه.",
+         "audio": "st9s1",
+         "en": "Omar wants a gift for his mother.",
+         "ar": "يريد عمر هدية لأمه.",
          "voice": "female"
         },
         {
-         "audio": "u9s2",
-         "en": "He goes to a shop with Lina.",
-         "ar": "يذهب إلى متجر مع لينا.",
+         "audio": "st9s2",
+         "en": "He goes to the mall with Lina.",
+         "ar": "يذهب إلى المجمع مع لينا.",
          "voice": "female"
         },
         {
-         "audio": "u9s3",
-         "en": "He sees a beautiful watch. “How much is it?”",
-         "ar": "يرى ساعة جميلة: «بكم هي؟»",
+         "audio": "st9s3",
+         "en": "First they look at perfume. “How much is this bottle?”",
+         "ar": "أولاً ينظران إلى العطور: «بكم هذه الزجاجة؟».",
          "voice": "female"
         },
         {
-         "audio": "u9s4",
-         "en": "It is a hundred dollars.",
-         "ar": "سعرها مئة دولار.",
+         "audio": "st9s4",
+         "en": "It is ninety dollars, and that is too expensive.",
+         "ar": "سعرها تسعون دولاراً، وهذا غالٍ جداً.",
          "voice": "female"
         },
         {
-         "audio": "u9s5",
-         "en": "He has only forty dollars.",
-         "ar": "معه أربعون دولاراً فقط.",
+         "audio": "st9s5",
+         "en": "Omar has only fifty dollars in his wallet.",
+         "ar": "مع عمر خمسون دولاراً فقط في محفظته.",
          "voice": "female"
         },
         {
-         "audio": "u9s6",
-         "en": "Then he sees a blue scarf for thirty dollars.",
-         "ar": "ثم يرى وشاحاً أزرق بثلاثين دولاراً.",
+         "audio": "st9s6",
+         "en": "Then Lina sees a blue scarf.",
+         "ar": "ثم ترى لينا وشاحاً أزرق.",
          "voice": "female"
         },
         {
-         "audio": "u9s7",
-         "en": "“I'll take it,” he says. “Blue is her favorite color.”",
-         "ar": "يقول: «سآخذه. الأزرق لونها المفضل».",
+         "audio": "st9s7",
+         "en": "It is on sale for thirty dollars.",
+         "ar": "هو في التخفيضات بثلاثين دولاراً.",
+         "voice": "female"
+        },
+        {
+         "audio": "st9s8",
+         "en": "“I want it,” Omar says. “Blue is her favorite color.”",
+         "ar": "يقول عمر: «أريده. الأزرق لونها المفضل».",
          "voice": "male"
         },
         {
-         "audio": "um9s1",
-         "en": "He also wants a perfume for his father.",
-         "ar": "ويريد أيضاً عطراً لأبيه.",
+         "audio": "st9s9",
+         "en": "He pays and keeps the receipt.",
+         "ar": "يدفع ويحتفظ بالإيصال.",
          "voice": "female"
         },
         {
-         "audio": "um9s2",
-         "en": "There is a sale in the mall.",
-         "ar": "في المجمع تخفيضات.",
-         "voice": "female"
-        },
-        {
-         "audio": "um9s3",
-         "en": "He chooses a small bottle.",
-         "ar": "يختار زجاجة صغيرة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um9s4",
-         "en": "The total is fifty dollars with the scarf.",
-         "ar": "المجموع خمسون دولاراً مع الوشاح.",
-         "voice": "female"
-        },
-        {
-         "audio": "um9s5",
-         "en": "He keeps the receipt in his wallet.",
-         "ar": "يحفظ الإيصال في محفظته.",
+         "audio": "st9s10",
+         "en": "With the rest of the money, he buys some dates for Lina.",
+         "ar": "وبباقي المال يشتري بعض التمر للينا.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "بكم الساعة؟",
+         "prompt": "بكم زجاجة العطر؟",
          "options": [
-          "أربعون",
-          "مئة",
-          "ثلاثون"
-         ],
-         "answer": 1,
-         "why": "من القصة: It is a hundred dollars."
-        },
-        {
-         "type": "choice",
-         "prompt": "ماذا اشترى؟",
-         "options": [
-          "وشاحاً أزرق",
-          "حقيبة",
-          "ساعة"
-         ],
-         "answer": 0,
-         "why": "من القصة: Then he sees a blue scarf for thirty dollars."
-        },
-        {
-         "type": "choice",
-         "prompt": "لمن الهدية؟",
-         "options": [
-          "للينا",
-          "لأخته",
-          "لأمه"
+          "خمسون دولاراً",
+          "ثلاثون دولاراً",
+          "تسعون دولاراً"
          ],
          "answer": 2,
-         "why": "من القصة: Omar wants to buy a gift for his mother."
+         "why": "من القصة: ⁦It is ninety dollars, and that is too expensive.⁩"
         },
         {
          "type": "choice",
-         "prompt": "أين وضع الإيصال؟",
+         "prompt": "كم مع عمر؟",
          "options": [
-          "في محفظته",
-          "في الكيس",
-          "في جيبه"
+          "مئة دولار",
+          "أربعون دولاراً",
+          "خمسون دولاراً"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Omar has only fifty dollars in his wallet.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا اشترى لأمه؟",
+         "options": [
+          "وشاحاً أزرق",
+          "لعبة",
+          "عطراً"
          ],
          "answer": 0,
-         "why": "من القصة: ⁦He keeps the receipt in his wallet.⁩",
-         "added": true
+         "why": "من القصة: ⁦“I want it,” Omar says. “Blue is her favorite color.”⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا اشترى للينا؟",
+         "options": [
+          "تمراً",
+          "كعكة",
+          "وشاحاً"
+         ],
+         "answer": 0,
+         "why": "من القصة: ⁦With the rest of the money, he buys some dates for Lina.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
-        "also": "أيضاً",
-        "beautiful": "جميل",
+        "and": "و",
+        "at": "عند",
         "blue": "أزرق",
         "bottle": "زجاجة",
-        "buy": "يشتري",
-        "chooses": "يختار",
+        "buys": "يشتري",
         "color": "لون",
+        "dates": "تمر",
         "dollars": "دولارات",
-        "father": "أب",
+        "expensive": "غالٍ",
         "favorite": "المفضل",
         "fifty": "خمسون",
+        "first": "أول",
         "for": "لـ",
-        "forty": "أربعون",
         "gift": "هدية",
         "goes": "يذهب",
         "has": "عنده",
@@ -30303,36 +30211,42 @@
         "her": "ـها",
         "his": "ـه",
         "how": "كم",
-        "hundred": "مئة",
-        "i'll": "سوف",
+        "i": "أنا",
         "in": "في",
         "is": "يكون",
         "it": "هي",
         "keeps": "يحتفظ",
         "lina": "لينا",
+        "look": "ينظران",
         "mall": "مجمع تجاري",
+        "money": "مال",
         "mother": "أم",
         "much": "سعر",
+        "ninety": "تسعون",
+        "of": "من",
         "omar": "عمر",
+        "on": "يوم",
         "only": "فقط",
+        "pays": "يدفع",
         "perfume": "عطر",
         "receipt": "إيصال",
+        "rest": "باقي",
         "sale": "تخفيضات",
         "says": "تقول",
         "scarf": "وشاح",
         "sees": "يرى",
-        "shop": "متجر",
-        "small": "صغير",
-        "take": "آخذ",
+        "some": "بعض",
+        "that": "هذا / أن",
         "the": "الـ",
         "then": "آنذاك",
-        "there": "هناك",
+        "they": "هم",
         "thirty": "ثلاثون",
+        "this": "هذا",
         "to": "إلى",
-        "total": "المجموع",
+        "too": "زيادة",
         "wallet": "محفظة",
+        "want": "يريد",
         "wants": "يريد",
-        "watch": "ساعة يد",
         "with": "مع"
        }
       },
@@ -30372,13 +30286,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "are",
-          "am",
-          "is"
+          "free",
+          "expensive",
+          "cheap"
          ],
-         "answer": 0,
-         "why": "socks جمع.",
-         "show": "How much ___ these socks?"
+         "answer": 1,
+         "why": "لا أستطيع الدفع لأنه غالٍ.",
+         "show": "It is very ___. I can't pay."
         },
         {
          "type": "choice",
@@ -32136,8 +32050,8 @@
         },
         {
          "audio": "u10l21d4",
-         "en": "No, it is across from the bridge.",
-         "ar": "لا، مقابل الجسر.",
+         "en": "No, it is across from the park.",
+         "ar": "لا، مقابل الحديقة.",
          "voice": "female",
          "speaker": "Mia"
         }
@@ -32240,13 +32154,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "اعبر الطريق عند الإشارة.",
-          "لا، مقابل الجسر.",
+          "لا، مقابل الحديقة.",
           "كيف أصل إلى الفندق؟"
          ],
          "answer": 1,
-         "why": "سمعت: ⁦No, it is across from the bridge.⁩",
+         "why": "سمعت: ⁦No, it is across from the park.⁩",
          "audio": "u10l21d4",
-         "en": "No, it is across from the bridge.",
+         "en": "No, it is across from the park.",
          "voice": "female"
         }
        ]
@@ -33170,79 +33084,67 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story الضياع",
+       "title": "قصة: الضياع",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u10s1",
-         "en": "Omar is in a new part of the city.",
-         "ar": "عمر في حي جديد من المدينة.",
+         "audio": "st10s1",
+         "en": "Today Omar is in a new part of the city.",
+         "ar": "اليوم عمر في حي جديد من المدينة.",
          "voice": "female"
         },
         {
-         "audio": "u10s2",
-         "en": "He can't find the library.",
-         "ar": "لا يجد المكتبة.",
+         "audio": "st10s2",
+         "en": "He wants to send the gift from the post office.",
+         "ar": "يريد إرسال الهدية من مكتب البريد.",
          "voice": "female"
         },
         {
-         "audio": "u10s3",
-         "en": "His phone is off.",
-         "ar": "هاتفه مطفأ.",
+         "audio": "st10s3",
+         "en": "He can't find it, and his phone is off.",
+         "ar": "لا يجده، وهاتفه مطفأ.",
          "voice": "female"
         },
         {
-         "audio": "u10s4",
-         "en": "He asks an old man.",
-         "ar": "يسأل رجلاً كبير السن.",
+         "audio": "st10s4",
+         "en": "He sees an old man at the bus stop.",
+         "ar": "يرى رجلاً كبير السن في موقف الحافلة.",
          "voice": "female"
         },
         {
-         "audio": "u10s5",
-         "en": "“Go straight and turn left,” the man says.",
-         "ar": "يقول الرجل: «امشِ على طول ثم انعطف يساراً».",
+         "audio": "st10s5",
+         "en": "“Excuse me, where is the post office?” Omar asks.",
+         "ar": "يسأل عمر: «لو سمحت، أين مكتب البريد؟».",
          "voice": "male"
         },
         {
-         "audio": "u10s6",
-         "en": "“It is next to the mosque.”",
-         "ar": "«إنها بجانب المسجد».",
-         "voice": "female"
-        },
-        {
-         "audio": "u10s7",
-         "en": "Emma is waiting there.",
-         "ar": "إيما تنتظر هناك.",
-         "voice": "female"
-        },
-        {
-         "audio": "um10s1",
-         "en": "The library is across from the post office.",
-         "ar": "المكتبة مقابل مكتب البريد.",
-         "voice": "female"
-        },
-        {
-         "audio": "um10s2",
-         "en": "Omar walks two blocks.",
-         "ar": "يمشي عمر مربعين سكنيين.",
+         "audio": "st10s6",
+         "en": "“Go straight and turn left at the traffic light,” the man says.",
+         "ar": "يقول الرجل: «امشِ على طول ثم انعطف يساراً عند الإشارة».",
          "voice": "male"
         },
         {
-         "audio": "um10s3",
-         "en": "He crosses the road at the traffic light.",
-         "ar": "يعبر الطريق عند الإشارة.",
+         "audio": "st10s7",
+         "en": "“Cross the road. It is next to the bank, across from the mosque.”",
+         "ar": "«اعبر الطريق. هو بجانب البنك، مقابل المسجد».",
+         "voice": "male"
+        },
+        {
+         "audio": "st10s8",
+         "en": "Omar walks two blocks and finds it.",
+         "ar": "يمشي عمر مربعين فيجده.",
+         "voice": "male"
+        },
+        {
+         "audio": "st10s9",
+         "en": "The gift is on its way to Jeddah.",
+         "ar": "الهدية في طريقها إلى جدة.",
          "voice": "female"
         },
         {
-         "audio": "um10s4",
-         "en": "He sees the sign in front of the library.",
-         "ar": "يرى اللافتة أمام المكتبة.",
-         "voice": "female"
-        },
-        {
-         "audio": "um10s5",
-         "en": "Next time, he wants to take the metro.",
-         "ar": "المرة القادمة يريد ركوب المترو.",
+         "audio": "st10s10",
+         "en": "Then he takes the metro home.",
+         "ar": "ثم يركب المترو إلى البيت.",
          "voice": "female"
         }
        ],
@@ -33251,73 +33153,78 @@
          "type": "choice",
          "prompt": "عمّ يبحث عمر؟",
          "options": [
-          "المكتبة",
-          "البنك",
-          "المحطة"
+          "عن المتحف",
+          "عن البنك",
+          "عن مكتب البريد"
          ],
-         "answer": 0,
-         "why": "من القصة: He can't find the library."
+         "answer": 2,
+         "why": "من القصة: ⁦“Excuse me, where is the post office?” Omar asks.⁩"
         },
         {
          "type": "choice",
          "prompt": "لماذا لم يستخدم هاتفه؟",
          "options": [
-          "كان مطفأ",
-          "ضاع",
-          "نسيه"
+          "لأنه مطفأ",
+          "نسيه",
+          "ضاع"
          ],
          "answer": 0,
-         "why": "من القصة: His phone is off."
+         "why": "من القصة: ⁦He can't find it, and his phone is off.⁩"
         },
         {
          "type": "choice",
-         "prompt": "أين المكتبة؟",
+         "prompt": "أين مكتب البريد؟",
          "options": [
-          "بجانب المسجد",
-          "عند المطار",
-          "مقابل الحديقة"
+          "بجانب البنك",
+          "أمام الفندق",
+          "عند المطار"
          ],
          "answer": 0,
-         "why": "من القصة: “It is next to the mosque.”"
+         "why": "من القصة: ⁦“Cross the road. It is next to the bank, across from the mosque.”⁩"
         },
         {
          "type": "choice",
-         "prompt": "أين عبر عمر الطريق؟",
+         "prompt": "كيف رجع إلى البيت؟",
          "options": [
-          "عند الجسر",
-          "عند الإشارة",
-          "عند الموقف"
+          "بالمترو",
+          "مشياً",
+          "بالحافلة"
          ],
-         "answer": 1,
-         "why": "من القصة: ⁦He crosses the road at the traffic light.⁩",
-         "added": true
+         "answer": 0,
+         "why": "من القصة: ⁦Then he takes the metro home.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
-        "across": "عبر / مقابل",
+        "across": "مقابل",
         "an": "أداة",
         "and": "و",
         "asks": "يسأل",
         "at": "عند",
+        "bank": "بنك",
         "blocks": "مربعات سكنية",
+        "bus": "حافلة",
         "can't": "لا يستطيع",
         "city": "المدينة",
-        "crosses": "يعبر",
-        "emma": "إيما",
+        "cross": "يعبر",
+        "excuse": "(لو) سمحت",
         "find": "يجد",
+        "finds": "يجد",
         "from": "من",
-        "front": "أمام",
+        "gift": "هدية",
         "go": "اذهب",
         "he": "هو",
         "his": "ـه",
+        "home": "بيت",
         "in": "في",
         "is": "يكون",
         "it": "هي",
+        "its": "ها",
+        "jeddah": "جدة",
         "left": "يساراً",
-        "library": "المكتبة",
         "light": "خفيف",
         "man": "رجل",
+        "me": "لي / أنا",
         "metro": "قطار الأنفاق",
         "mosque": "المسجد",
         "new": "جديد",
@@ -33327,25 +33234,28 @@
         "office": "مكتب العمل",
         "old": "كبير السن",
         "omar": "عمر",
+        "on": "يوم",
         "part": "جزء",
         "phone": "هاتف",
-        "post": "بريد",
+        "post": "البريد",
         "road": "طريق",
         "says": "تقول",
         "sees": "يرى",
-        "sign": "لافتة",
+        "send": "يرسل",
+        "stop": "موقف",
         "straight": "على طول",
-        "take": "آخذ",
+        "takes": "يركب",
         "the": "الـ",
-        "there": "هناك",
-        "time": "وقت / مرة",
+        "then": "آنذاك",
         "to": "إلى",
+        "today": "اليوم",
         "traffic": "المرور",
         "turn": "انعطف",
         "two": "اثنان",
-        "waiting": "تنتظر",
         "walks": "يمشي",
-        "wants": "يريد"
+        "wants": "يريد",
+        "way": "طريق",
+        "where": "أين"
        }
       },
       {
@@ -33430,27 +33340,27 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "with",
           "by",
-          "on"
+          "on",
+          "in"
          ],
          "answer": 1,
-         "why": "الوسيلة بـ by.",
-         "show": "She goes to school ___ bus."
+         "why": "نقول on foot.",
+         "show": "I go to the mosque ___ foot."
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
           "بجانب المكتبة.",
-          "أين في الشارع؟",
+          "نعم، يوجد واحد في الشارع الرئيسي.",
           "عفواً، هل يوجد بنك قريب؟"
          ],
-         "answer": 1,
-         "why": "سمعت: ⁦Where on Main Street?⁩ ومعناها: أين في الشارع؟",
-         "audio": "u10l1d3",
-         "en": "Where on Main Street?",
-         "voice": "male"
+         "answer": 0,
+         "why": "سمعت: ⁦It is next to the library.⁩ ومعناها: بجانب المكتبة.",
+         "audio": "u10l1d4",
+         "en": "It is next to the library.",
+         "voice": "female"
         },
         {
          "type": "choice",
@@ -33466,9 +33376,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: أذهب إلى العمل بالقطار",
-         "answer": "I go to work by train",
-         "why": "معنى الجملة: أذهب إلى العمل بالقطار"
+         "prompt": "رتّب: أحتاج تذكرة للمطار",
+         "answer": "I need a ticket to the airport",
+         "why": "معنى الجملة: أحتاج تذكرة للمطار"
         },
         {
          "type": "choice",
@@ -34749,15 +34659,15 @@
         },
         {
          "audio": "u11l20d3",
-         "en": "Did your team win?",
-         "ar": "هل فاز فريقك؟",
+         "en": "Do you want your team to win?",
+         "ar": "هل تريدين أن يفوز فريقك؟",
          "voice": "male",
          "speaker": "Sam"
         },
         {
          "audio": "u11l20d4",
-         "en": "Not yet. The match is on Friday.",
-         "ar": "ليس بعد. المباراة يوم الجمعة.",
+         "en": "Yes! The match is on Friday.",
+         "ar": "نعم! المباراة يوم الجمعة.",
          "voice": "female",
          "speaker": "Sara"
         }
@@ -34859,14 +34769,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل فاز فريقك؟",
+          "هل تريدين أن يفوز فريقك؟",
           "لا، ألعب السلة في النادي.",
-          "ليس بعد. المباراة يوم الجمعة."
+          "نعم! المباراة يوم الجمعة."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦Not yet. The match is on Friday.⁩",
+         "why": "سمعت: ⁦Yes! The match is on Friday.⁩",
          "audio": "u11l20d4",
-         "en": "Not yet. The match is on Friday.",
+         "en": "Yes! The match is on Friday.",
          "voice": "female"
         }
        ]
@@ -34979,14 +34889,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل فاز فريقك؟",
+          "هل تريدين أن يفوز فريقك؟",
           "لا، ألعب السلة في النادي.",
-          "ليس بعد. المباراة يوم الجمعة."
+          "نعم! المباراة يوم الجمعة."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Did your team win?⁩",
+         "why": "سمعت: ⁦Do you want your team to win?⁩",
          "audio": "u11l20d3",
-         "en": "Did your team win?",
+         "en": "Do you want your team to win?",
          "voice": "male"
         }
        ]
@@ -36182,181 +36092,173 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story المباراة",
+       "title": "قصة: المباراة",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u11s1",
-         "en": "On Saturday Omar plays football with Adam and Jack.",
-         "ar": "يوم السبت يلعب عمر مع آدم وجاك.",
+         "audio": "st11s1",
+         "en": "Omar is a new member of a football club.",
+         "ar": "عمر عضو جديد في نادي كرة قدم.",
          "voice": "female"
         },
         {
-         "audio": "u11s2",
-         "en": "The other team is very good.",
-         "ar": "الفريق الآخر جيد جداً.",
+         "audio": "st11s2",
+         "en": "He likes playing football, but he is not very good at it.",
+         "ar": "يحب لعب الكرة، لكنه لا يجيدها كثيراً.",
          "voice": "female"
         },
         {
-         "audio": "u11s3",
+         "audio": "st11s3",
+         "en": "The coach is a kind man. He teaches Omar every Friday.",
+         "ar": "المدرب رجل طيب. يعلّم عمر كل جمعة.",
+         "voice": "female"
+        },
+        {
+         "audio": "st11s4",
+         "en": "On Saturday there is a big match.",
+         "ar": "يوم السبت مباراة كبيرة.",
+         "voice": "female"
+        },
+        {
+         "audio": "st11s5",
+         "en": "Omar plays with Adam and Jack.",
+         "ar": "يلعب عمر مع آدم وجاك.",
+         "voice": "female"
+        },
+        {
+         "audio": "st11s6",
          "en": "Emma and Lina are watching.",
          "ar": "إيما ولينا تشاهدان.",
          "voice": "female"
         },
         {
-         "audio": "u11s4",
+         "audio": "st11s7",
          "en": "At the end, the score is one to one.",
          "ar": "في النهاية النتيجة واحد لواحد.",
          "voice": "female"
         },
         {
-         "audio": "u11s5",
+         "audio": "st11s8",
          "en": "Then Omar runs fast and kicks the ball.",
          "ar": "ثم يركض عمر بسرعة ويركل الكرة.",
          "voice": "female"
         },
         {
-         "audio": "u11s6",
-         "en": "“Goal!”",
-         "ar": "«هدف!»",
+         "audio": "st11s9",
+         "en": "“Goal!” Everyone shouts his name.",
+         "ar": "«هدف!» يهتف الجميع باسمه.",
          "voice": "male"
         },
         {
-         "audio": "u11s7",
-         "en": "Everyone shouts his name.",
-         "ar": "يهتف الجميع باسمه.",
-         "voice": "female"
-        },
-        {
-         "audio": "um11s1",
-         "en": "The coach is happy with the team.",
-         "ar": "المدرب سعيد بالفريق.",
-         "voice": "female"
-        },
-        {
-         "audio": "um11s2",
-         "en": "Omar is a new member of the club.",
-         "ar": "عمر عضو جديد في النادي.",
-         "voice": "female"
-        },
-        {
-         "audio": "um11s3",
-         "en": "He wants to improve.",
-         "ar": "يريد أن يتحسن.",
-         "voice": "female"
-        },
-        {
-         "audio": "um11s4",
-         "en": "He also likes chess and drawing.",
-         "ar": "ويحب أيضاً الشطرنج والرسم.",
-         "voice": "female"
-        },
-        {
-         "audio": "um11s5",
-         "en": "After the match, they have a picnic.",
-         "ar": "بعد المباراة يخرجون في نزهة.",
+         "audio": "st11s10",
+         "en": "After the match, they enjoy a picnic in the park.",
+         "ar": "بعد المباراة يستمتعون بنزهة في الحديقة.",
          "voice": "female"
         }
        ],
        "questions": [
         {
          "type": "choice",
-         "prompt": "في أي يوم المباراة؟",
+         "prompt": "من يعلّم عمر كل جمعة؟",
          "options": [
-          "الجمعة",
-          "السبت",
-          "الأحد"
+          "المدرب",
+          "آدم",
+          "إيما"
          ],
-         "answer": 1,
-         "why": "من القصة: On Saturday Omar plays football with Adam and Jack."
+         "answer": 0,
+         "why": "من القصة: ⁦The coach is a kind man. He teaches Omar every Friday.⁩"
         },
         {
          "type": "choice",
-         "prompt": "من يشاهد؟",
+         "prompt": "في أي يوم المباراة؟",
          "options": [
-          "إيما ولينا",
-          "سارة",
-          "جاك وآدم"
+          "الجمعة",
+          "الأحد",
+          "السبت"
          ],
-         "answer": 0,
-         "why": "من القصة: Emma and Lina are watching."
+         "answer": 2,
+         "why": "من القصة: ⁦On Saturday there is a big match.⁩"
         },
         {
          "type": "choice",
          "prompt": "ماذا حدث في النهاية؟",
          "options": [
           "سجل عمر هدفاً",
-          "خسر الفريق",
-          "توقفت المباراة"
+          "توقفت المباراة",
+          "خسر الفريق"
          ],
          "answer": 0,
-         "why": "من القصة: Then Omar runs fast and kicks the ball."
+         "why": "من القصة: ⁦“Goal!” Everyone shouts his name.⁩"
         },
         {
          "type": "choice",
          "prompt": "ماذا فعلوا بعد المباراة؟",
          "options": [
-          "ناموا",
           "خرجوا في نزهة",
-          "لعبوا الشطرنج"
+          "ناموا",
+          "ذهبوا إلى المجمع"
          ],
-         "answer": 1,
-         "why": "من القصة: ⁦After the match, they have a picnic.⁩",
-         "added": true
+         "answer": 0,
+         "why": "من القصة: ⁦After the match, they enjoy a picnic in the park.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
         "adam": "آدم",
         "after": "بعد",
-        "also": "أيضاً",
         "and": "و",
         "are": "تكون",
         "at": "عند",
         "ball": "الكرة",
-        "chess": "شطرنج",
+        "big": "كبير",
+        "but": "لكن",
         "club": "نادٍ",
         "coach": "مدرب",
-        "drawing": "الرسم",
         "emma": "إيما",
         "end": "النهاية",
+        "enjoy": "يستمتعون",
+        "every": "كل",
         "everyone": "الجميع",
         "fast": "بسرعة",
         "football": "كرة القدم",
+        "friday": "الجمعة",
         "goal": "هدف",
         "good": "جيد",
-        "happy": "سعيد",
-        "have": "يملك / عندهم",
         "he": "هو",
         "his": "ـه",
-        "improve": "يتحسن",
+        "in": "في",
         "is": "يكون",
+        "it": "هي",
         "jack": "جاك",
         "kicks": "يركل",
+        "kind": "طيب",
         "likes": "يحب",
         "lina": "لينا",
+        "man": "رجل",
         "match": "مباراة",
         "member": "عضو",
         "name": "اسم",
         "new": "جديد",
+        "not": "لست",
         "of": "من",
         "omar": "عمر",
         "on": "يوم",
         "one": "واحد",
-        "other": "الآخر",
+        "park": "حديقة",
         "picnic": "نزهة",
+        "playing": "لعب",
         "plays": "يلعب",
         "runs": "يركض",
         "saturday": "السبت",
         "score": "النتيجة",
         "shouts": "يصيح",
-        "team": "الفريق",
+        "teaches": "يعلّم",
         "the": "الـ",
         "then": "آنذاك",
+        "there": "هناك",
         "they": "هم",
         "to": "إلى",
         "very": "جداً",
-        "wants": "يريد",
         "watching": "تشاهدان",
         "with": "مع"
        }
@@ -36397,13 +36299,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "cook",
-          "cooking",
-          "to cook"
+          "swimming",
+          "swims",
+          "swim"
          ],
-         "answer": 1,
-         "why": "بعد enjoy نضيف ing.",
-         "show": "He enjoys ___ food."
+         "answer": 0,
+         "why": "بعد like نضيف ing.",
+         "show": "She likes ___."
         },
         {
          "type": "choice",
@@ -36455,14 +36357,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
+          "هل تحب القراءة؟",
           "ماذا تحب أن تفعل في فراغك؟",
-          "أحب لعب كرة القدم.",
-          "ليس كثيراً. أستمتع بالطبخ."
+          "أحب لعب كرة القدم."
          ],
-         "answer": 2,
-         "why": "سمعت: ⁦Not really. I enjoy cooking.⁩ ومعناها: ليس كثيراً. أستمتع بالطبخ.",
-         "audio": "u11l1d4",
-         "en": "Not really. I enjoy cooking.",
+         "answer": 0,
+         "why": "سمعت: ⁦Do you like reading?⁩ ومعناها: هل تحب القراءة؟",
+         "audio": "u11l1d3",
+         "en": "Do you like reading?",
          "voice": "male"
         },
         {
@@ -36479,9 +36381,9 @@
         },
         {
          "type": "order",
-         "prompt": "رتّب: أنا ماهر في الطبخ",
-         "answer": "I am good at cooking",
-         "why": "معنى الجملة: أنا ماهر في الطبخ"
+         "prompt": "رتّب: هي تستطيع الغناء جيداً",
+         "answer": "She can sing well",
+         "why": "معنى الجملة: هي تستطيع الغناء جيداً"
         },
         {
          "type": "choice",
@@ -38974,15 +38876,15 @@
        "lines": [
         {
          "audio": "u12l23d1",
-         "en": "Did you travel last year?",
-         "ar": "هل سافرتِ السنة الماضية؟",
+         "en": "When did you come back from your trip?",
+         "ar": "متى رجعتِ من رحلتك؟",
          "voice": "male",
          "speaker": "Sam"
         },
         {
          "audio": "u12l23d2",
-         "en": "Yes, and I came back last month.",
-         "ar": "نعم، ورجعت الشهر الماضي.",
+         "en": "I came back last month.",
+         "ar": "رجعت الشهر الماضي.",
          "voice": "female",
          "speaker": "Mia"
         },
@@ -39099,13 +39001,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "ماذا فعلتِ الليلة الماضية؟",
-          "نعم، ورجعت الشهر الماضي.",
-          "هل سافرتِ السنة الماضية؟"
+          "رجعت الشهر الماضي.",
+          "متى رجعتِ من رحلتك؟"
          ],
          "answer": 1,
-         "why": "سمعت: ⁦Yes, and I came back last month.⁩",
+         "why": "سمعت: ⁦I came back last month.⁩",
          "audio": "u12l23d2",
-         "en": "Yes, and I came back last month.",
+         "en": "I came back last month.",
          "voice": "female"
         }
        ]
@@ -39218,9 +39120,9 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل سافرتِ السنة الماضية؟",
+          "متى رجعتِ من رحلتك؟",
           "أكلت ثم ذاكرت وأخيراً نمت.",
-          "نعم، ورجعت الشهر الماضي."
+          "رجعت الشهر الماضي."
          ],
          "answer": 1,
          "why": "سمعت: ⁦I ate, then I studied, and finally I slept.⁩",
@@ -39245,116 +39147,71 @@
      "steps": [
       {
        "type": "story",
-       "title": "قصة: story سنة جديدة من الحكاية",
+       "title": "قصة: بعد سنة",
        "intro": "اضغط أي كلمة لتعرف معناها، واضغط السماعة لتسمع الجملة.",
        "sentences": [
         {
-         "audio": "u12s1",
-         "en": "Yesterday was Omar's last day of class.",
-         "ar": "أمس كان آخر يوم في صف عمر.",
+         "audio": "st12s1",
+         "en": "Yesterday was the last day of the class.",
+         "ar": "أمس كان آخر يوم في الفصل.",
          "voice": "female"
         },
         {
-         "audio": "u12s2",
-         "en": "Emma gave him a book.",
-         "ar": "أعطته إيما كتاباً.",
+         "audio": "st12s2",
+         "en": "There was a small party, and Adam made a cake.",
+         "ar": "كانت هناك حفلة صغيرة، وآدم صنع كعكة.",
          "voice": "female"
         },
         {
-         "audio": "u12s3",
-         "en": "He remembered his first week in Boston.",
-         "ar": "تذكر أسبوعه الأول في بوسطن.",
+         "audio": "st12s3",
+         "en": "Emma gave Omar a book.",
+         "ar": "أعطت إيما عمر كتاباً.",
          "voice": "female"
         },
         {
-         "audio": "u12s4",
+         "audio": "st12s4",
+         "en": "Omar remembered his first week in Boston.",
+         "ar": "تذكر عمر أسبوعه الأول في بوسطن.",
+         "voice": "female"
+        },
+        {
+         "audio": "st12s5",
          "en": "Then everything was new and difficult.",
          "ar": "آنذاك كان كل شيء جديداً وصعباً.",
          "voice": "female"
         },
         {
-         "audio": "u12s5",
+         "audio": "st12s6",
+         "en": "He was quiet, and he missed his family.",
+         "ar": "كان هادئاً، واشتاق إلى عائلته.",
+         "voice": "female"
+        },
+        {
+         "audio": "st12s7",
          "en": "Now he has friends, a job and a home.",
          "ar": "الآن عنده أصدقاء ووظيفة وبيت.",
          "voice": "female"
         },
         {
-         "audio": "u12s6",
-         "en": "“You were very quiet,” Emma says.",
-         "ar": "تقول إيما: «كنت هادئاً جداً».",
+         "audio": "st12s8",
+         "en": "Last night his mother called. She loved the blue scarf.",
+         "ar": "اتصلت أمه الليلة الماضية. أعجبها الوشاح الأزرق كثيراً.",
+         "voice": "female"
+        },
+        {
+         "audio": "st12s9",
+         "en": "“We are proud of you,” she said.",
+         "ar": "قالت: «نحن فخورون بك».",
          "voice": "male"
         },
         {
-         "audio": "u12s7",
-         "en": "“Now I am ready for the next level.”",
-         "ar": "«الآن أنا جاهز للمستوى التالي».",
-         "voice": "male"
-        },
-        {
-         "audio": "um12s1",
-         "en": "Last night there was a small dinner party.",
-         "ar": "الليلة الماضية كان هناك عشاء صغير.",
-         "voice": "female"
-        },
-        {
-         "audio": "um12s2",
-         "en": "Many guests came.",
-         "ar": "جاء ضيوف كثيرون.",
-         "voice": "female"
-        },
-        {
-         "audio": "um12s3",
-         "en": "Adam made a cake, and Lina took photos.",
-         "ar": "آدم صنع كعكة ولينا التقطت صوراً.",
-         "voice": "female"
-        },
-        {
-         "audio": "um12s4",
-         "en": "Omar was surprised and very happy.",
-         "ar": "تفاجأ عمر وكان سعيداً جداً.",
-         "voice": "female"
-        },
-        {
-         "audio": "um12s5",
-         "en": "It was an amazing moment.",
-         "ar": "كانت لحظة مذهلة.",
+         "audio": "st12s10",
+         "en": "Omar was very happy. He is ready for the next level.",
+         "ar": "كان عمر سعيداً جداً. هو جاهز للمستوى التالي.",
          "voice": "female"
         }
        ],
        "questions": [
-        {
-         "type": "choice",
-         "prompt": "ماذا أعطته إيما؟",
-         "options": [
-          "سترة",
-          "هاتفاً",
-          "كتاباً"
-         ],
-         "answer": 2,
-         "why": "من القصة: Emma gave him a book."
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف كان أسبوعه الأول؟",
-         "options": [
-          "مملاً",
-          "صعباً",
-          "سهلاً"
-         ],
-         "answer": 1,
-         "why": "من القصة: Then everything was new and difficult."
-        },
-        {
-         "type": "choice",
-         "prompt": "ماذا عنده الآن؟",
-         "options": [
-          "لا شيء",
-          "أصدقاء ووظيفة وبيت",
-          "سيارة"
-         ],
-         "answer": 1,
-         "why": "من القصة: Now he has friends, a job and a home."
-        },
         {
          "type": "choice",
          "prompt": "من صنع الكعكة؟",
@@ -39364,71 +39221,98 @@
           "آدم"
          ],
          "answer": 2,
-         "why": "من القصة: ⁦Adam made a cake, and Lina took photos.⁩",
-         "added": true
+         "why": "من القصة: ⁦There was a small party, and Adam made a cake.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا أعطته إيما؟",
+         "options": [
+          "سترة",
+          "هاتفاً",
+          "كتاباً"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Emma gave Omar a book.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف كان أسبوعه الأول؟",
+         "options": [
+          "سهلاً",
+          "مملاً",
+          "صعباً"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Then everything was new and difficult.⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ماذا أعجب أمه؟",
+         "options": [
+          "العطر",
+          "الساعة",
+          "الوشاح الأزرق"
+         ],
+         "answer": 2,
+         "why": "من القصة: ⁦Last night his mother called. She loved the blue scarf.⁩"
         }
        ],
        "glossary": {
         "a": "أداة",
         "adam": "آدم",
-        "am": "أكون",
-        "amazing": "مذهل",
-        "an": "أداة",
         "and": "و",
+        "are": "تكون",
+        "blue": "أزرق",
         "book": "كتاب",
         "boston": "بوسطن",
         "cake": "كعكة",
-        "came": "جاء",
+        "called": "اتصل",
         "class": "الصف",
         "day": "يوم",
         "difficult": "صعب",
-        "dinner": "عشاء",
         "emma": "إيما",
         "everything": "كل شيء",
+        "family": "عائلة",
         "first": "أول",
         "for": "لـ",
         "friends": "أصدقاء",
         "gave": "أعطت",
-        "guests": "ضيوف",
         "happy": "سعيد",
         "has": "عنده",
         "he": "هو",
-        "him": "ـه",
         "his": "ـه",
         "home": "بيت",
-        "i": "أنا",
         "in": "في",
-        "it": "هي",
+        "is": "يكون",
         "job": "وظيفة",
         "last": "الأخير",
         "level": "المستوى",
-        "lina": "لينا",
+        "loved": "أحب",
         "made": "صنع",
-        "many": "كثير",
-        "moment": "لحظة",
+        "missed": "اشتاق",
+        "mother": "أم",
         "new": "جديد",
         "next": "التالي",
         "night": "الليل",
         "now": "الآن",
         "of": "من",
         "omar": "عمر",
-        "omar's": "لعمر",
         "party": "حفلة",
-        "photos": "صور",
+        "proud": "فخور",
         "quiet": "هادئ",
         "ready": "جاهز",
         "remembered": "تذكر",
-        "says": "تقول",
+        "said": "قال",
+        "scarf": "وشاح",
+        "she": "هي",
         "small": "صغير",
-        "surprised": "متفاجئ",
         "the": "الـ",
         "then": "آنذاك",
         "there": "هناك",
-        "took": "أخذ",
         "very": "جداً",
         "was": "كان",
+        "we": "نحن",
         "week": "أسبوع",
-        "were": "كنت",
         "yesterday": "أمس",
         "you": "أنت"
        }
@@ -39492,13 +39376,13 @@
          "type": "choice",
          "prompt": "أكمل الجملة",
          "options": [
-          "Was",
-          "Were",
-          "Did"
+          "didn't",
+          "weren't",
+          "wasn't"
          ],
-         "answer": 1,
-         "why": "مع you نقول Were.",
-         "show": "___ you at the party?"
+         "answer": 2,
+         "why": "مفرد منفي.",
+         "show": "The movie ___ boring. I liked it."
         },
         {
          "type": "choice",
@@ -39527,14 +39411,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "كنت في البيت. كنت مريضاً.",
           "هل أنت بخير الآن؟",
-          "نعم، شكراً. كنت متعباً فقط."
+          "أين كنت أمس؟",
+          "كنت في البيت. كنت مريضاً."
          ],
-         "answer": 1,
-         "why": "سمعت: ⁦Are you OK now?⁩ ومعناها: هل أنت بخير الآن؟",
-         "audio": "u12l1d3",
-         "en": "Are you OK now?",
+         "answer": 2,
+         "why": "سمعت: ⁦I was at home. I was sick.⁩ ومعناها: كنت في البيت. كنت مريضاً.",
+         "audio": "u12l1d2",
+         "en": "I was at home. I was sick.",
          "voice": "male"
         },
         {
@@ -39620,779 +39504,6 @@
   }
  ],
  "exam": {
-  "reading": [
-   {
-    "unit": 1,
-    "passage": [
-     "Omar is new in Boston.",
-     "He is a student.",
-     "Today is his first day.",
-     "A woman says hello.",
-     "Her name is Emma.",
-     "She is his teacher.",
-     "“Where are you from, Omar?”",
-     "“I am from Jeddah,” he says.",
-     "“Welcome to your new class!”",
-     "Emma is a nice woman.",
-     "The people in the class are great.",
-     "One man is a doctor.",
-     "“What is your job, Omar?”",
-     "“I am an engineer,” Omar says."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "أين عمر؟",
-      "options": [
-       "في جدة",
-       "في بوسطن",
-       "في الرياض"
-      ],
-      "answer": 1,
-      "why": "من القصة: Omar is new in Boston."
-     },
-     {
-      "type": "choice",
-      "prompt": "من هي Emma؟",
-      "options": [
-       "صديقته",
-       "معلّمته",
-       "طالبة"
-      ],
-      "answer": 1,
-      "why": "من القصة: She is his teacher."
-     },
-     {
-      "type": "choice",
-      "prompt": "من أين عمر؟",
-      "options": [
-       "من بوسطن",
-       "من الرياض",
-       "من جدة"
-      ],
-      "answer": 2,
-      "why": "من القصة: “I am from Jeddah,” he says."
-     },
-     {
-      "type": "choice",
-      "prompt": "ما وظيفة عمر؟",
-      "options": [
-       "مهندس",
-       "ممرض",
-       "طبيب"
-      ],
-      "answer": 0,
-      "why": "من القصة: ⁦“I am an engineer,” Omar says.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 2,
-    "passage": [
-     "Omar has a photo on his phone.",
-     "It is a photo of his family.",
-     "His mother and father are in Jeddah.",
-     "His sister Sara is ten years old.",
-     "Omar misses them.",
-     "Tonight he calls his mother.",
-     "She is very happy.",
-     "His uncle is a doctor in Riyadh.",
-     "His aunt is very kind.",
-     "His cousin Ben is tall and funny.",
-     "Ben is eleven years old.",
-     "His birthday is in March."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "أين والدا عمر؟",
-      "options": [
-       "في الرياض",
-       "في جدة",
-       "في بوسطن"
-      ],
-      "answer": 1,
-      "why": "من القصة: His mother and father are in Jeddah."
-     },
-     {
-      "type": "choice",
-      "prompt": "كم عمر أخته؟",
-      "options": [
-       "خمس",
-       "عشر",
-       "عشرون"
-      ],
-      "answer": 1,
-      "why": "من القصة: His sister Sara is ten years old."
-     },
-     {
-      "type": "choice",
-      "prompt": "بمن يتصل الليلة؟",
-      "options": [
-       "معلمته",
-       "أمه",
-       "أخته"
-      ],
-      "answer": 1,
-      "why": "من القصة: Tonight he calls his mother."
-     },
-     {
-      "type": "choice",
-      "prompt": "كم عمر ابن عمه؟",
-      "options": [
-       "سبعون",
-       "تسع",
-       "إحدى عشرة"
-      ],
-      "answer": 2,
-      "why": "من القصة: ⁦Ben is eleven years old.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 3,
-    "passage": [
-     "Adam shows Omar a small apartment.",
-     "There is one bedroom and a kitchen.",
-     "The window is big.",
-     "You can see the river from here.",
-     "Omar likes it very much.",
-     "“The key is on the table,” Adam says.",
-     "Now Omar has a home.",
-     "There is a fridge and a stove in the kitchen.",
-     "There is a desk next to the wall.",
-     "A big mirror is in the bedroom.",
-     "The carpet in the living room is new.",
-     "Omar puts his computer on the desk."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "كم غرفة نوم في الشقة؟",
-      "options": [
-       "اثنتان",
-       "ثلاث",
-       "واحدة"
-      ],
-      "answer": 2,
-      "why": "من القصة: There is one bedroom and a kitchen."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا يرى من النافذة؟",
-      "options": [
-       "النهر",
-       "البحر",
-       "الحديقة"
-      ],
-      "answer": 0,
-      "why": "من القصة: You can see the river from here."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين المفتاح؟",
-      "options": [
-       "تحت السرير",
-       "في الصندوق",
-       "على الطاولة"
-      ],
-      "answer": 2,
-      "why": "من القصة: “The key is on the table,” Adam says."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين يضع عمر حاسوبه؟",
-      "options": [
-       "على المكتب",
-       "على الرف",
-       "على السرير"
-      ],
-      "answer": 0,
-      "why": "من القصة: ⁦Omar puts his computer on the desk.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 4,
-    "passage": [
-     "Omar wakes up at six every day.",
-     "He drinks coffee and takes the bus to school.",
-     "He studies English in the morning.",
-     "In the afternoon he works in a small cafe.",
-     "His boss is Jack.",
-     "At night he is tired but happy.",
-     "He doesn't sleep late.",
-     "He brushes his teeth and prays.",
-     "He arrives at class at eight.",
-     "He writes every lesson in his notebook.",
-     "He does his homework after work.",
-     "On the weekend he visits Adam."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "متى يستيقظ عمر؟",
-      "options": [
-       "السادسة",
-       "الخامسة",
-       "السابعة"
-      ],
-      "answer": 0,
-      "why": "من القصة: Omar wakes up at six every day."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين يعمل؟",
-      "options": [
-       "في بنك",
-       "في مدرسة",
-       "في مقهى"
-      ],
-      "answer": 2,
-      "why": "من القصة: In the afternoon he works in a small cafe."
-     },
-     {
-      "type": "choice",
-      "prompt": "كيف يذهب إلى المدرسة؟",
-      "options": [
-       "بالسيارة",
-       "مشياً",
-       "بالحافلة"
-      ],
-      "answer": 2,
-      "why": "من القصة: He drinks coffee and takes the bus to school."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين يكتب عمر الدروس؟",
-      "options": [
-       "في دفتره",
-       "على الجدار",
-       "في هاتفه"
-      ],
-      "answer": 0,
-      "why": "من القصة: ⁦He writes every lesson in his notebook.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 5,
-    "passage": [
-     "Today Omar is at the cafe.",
-     "A woman says, “I would like tea and a sandwich, please.”",
-     "Omar gives her coffee.",
-     "“This is not my order,” she says.",
-     "“Sorry!” Omar says.",
-     "He brings the tea and the sandwich.",
-     "She smiles. “It is delicious.”",
-     "A man orders soup and bread.",
-     "The soup is too salty for him.",
-     "Omar brings him fresh soup and a glass of water.",
-     "The man is thirsty.",
-     "“This is delicious,” he says, and he orders cake."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "ماذا طلبت المرأة؟",
-      "options": [
-       "شاي وشطيرة",
-       "قهوة",
-       "شوربة"
-      ],
-      "answer": 0,
-      "why": "من القصة: A woman says, “I would like tea and a sandwich, please.”"
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا أعطاها عمر أولاً؟",
-      "options": [
-       "عصير",
-       "قهوة",
-       "ماء"
-      ],
-      "answer": 1,
-      "why": "من القصة: Omar gives her coffee."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا قال عمر؟",
-      "options": [
-       "شكراً",
-       "مع السلامة",
-       "آسف"
-      ],
-      "answer": 2,
-      "why": "من القصة: “Sorry!” Omar says."
-     },
-     {
-      "type": "choice",
-      "prompt": "ما مشكلة الشوربة الأولى؟",
-      "options": [
-       "مالحة",
-       "حلوة",
-       "باردة"
-      ],
-      "answer": 0,
-      "why": "من القصة: ⁦The soup is too salty for him.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 6,
-    "passage": [
-     "On Friday Omar is free.",
-     "Emma has a class at ten.",
-     "It is nine now.",
-     "Omar sleeps.",
-     "Then he looks at the clock.",
-     "“Oh no, I am late!”",
-     "He runs to the bus.",
-     "Emma says, “Today is Friday. The class is on Saturday.”",
-     "On Saturday he looks at his calendar.",
-     "The class is at ten.",
-     "This time he is on time.",
-     "He has class twice a week.",
-     "After class, he has an appointment with the doctor."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "متى صف إيما الساعة؟",
-      "options": [
-       "التاسعة",
-       "الثانية عشرة",
-       "العاشرة"
-      ],
-      "answer": 2,
-      "why": "من القصة: Emma has a class at ten."
-     },
-     {
-      "type": "choice",
-      "prompt": "في أي يوم الصف حقيقة؟",
-      "options": [
-       "الجمعة",
-       "السبت",
-       "الأحد"
-      ],
-      "answer": 1,
-      "why": "من القصة: Emma says, “Today is Friday. The class is on Saturday.”"
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا فعل عمر حين رأى الساعة؟",
-      "options": [
-       "ركض",
-       "نام",
-       "أكل"
-      ],
-      "answer": 0,
-      "why": "من القصة: He runs to the bus."
-     },
-     {
-      "type": "choice",
-      "prompt": "كم مرة في الأسبوع عنده حصة؟",
-      "options": [
-       "كل يوم",
-       "مرة",
-       "مرتين"
-      ],
-      "answer": 2,
-      "why": "من القصة: ⁦He has class twice a week.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 7,
-    "passage": [
-     "It is Monday and it is cold.",
-     "Omar is wearing a white shirt.",
-     "He is not wearing a jacket.",
-     "Emma is waiting at the bus stop.",
-     "“Are you cold?” “Yes, I am!”",
-     "Emma gives him her brother's old jacket.",
-     "“It is too big, but it is warm,” Omar says. “Thank you.”",
-     "He needs a coat and boots.",
-     "He goes to the store with Emma.",
-     "The first coat is too tight.",
-     "The brown coat fits him.",
-     "Now his hands are in his warm pockets."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "ماذا كان عمر يلبس؟",
-      "options": [
-       "قبعة",
-       "سترة",
-       "قميصاً أبيض"
-      ],
-      "answer": 2,
-      "why": "من القصة: Omar is wearing a white shirt."
-     },
-     {
-      "type": "choice",
-      "prompt": "من أعطاه السترة؟",
-      "options": [
-       "إيما",
-       "آدم",
-       "جاك"
-      ],
-      "answer": 0,
-      "why": "من القصة: Emma gives him her brother's old jacket."
-     },
-     {
-      "type": "choice",
-      "prompt": "كيف كانت السترة؟",
-      "options": [
-       "جديدة",
-       "كبيرة ودافئة",
-       "صغيرة"
-      ],
-      "answer": 1,
-      "why": "من القصة: “It is too big, but it is warm,” Omar says. “Thank you.”"
-     },
-     {
-      "type": "choice",
-      "prompt": "أي معطف ناسبه؟",
-      "options": [
-       "الأحمر",
-       "الأخضر",
-       "البني"
-      ],
-      "answer": 2,
-      "why": "من القصة: ⁦The brown coat fits him.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 8,
-    "passage": [
-     "It is winter in Boston.",
-     "Omar looks out the window.",
-     "Everything is white. It is snowing!",
-     "He never sees snow in Jeddah.",
-     "He calls Adam. “Can you come outside?”",
-     "“Yes, but wear a warm jacket!”",
-     "They play in the snow like children.",
-     "The sky is gray and there is ice on the road.",
-     "A dog is jumping in the snow.",
-     "Omar can't walk fast.",
-     "Adam can climb the little hill.",
-     "After that, they stay at home because of the storm."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "ما الفصل؟",
-      "options": [
-       "الشتاء",
-       "الربيع",
-       "الصيف"
-      ],
-      "answer": 0,
-      "why": "من القصة: It is winter in Boston."
-     },
-     {
-      "type": "choice",
-      "prompt": "بمن يتصل عمر؟",
-      "options": [
-       "آدم",
-       "إيما",
-       "أمه"
-      ],
-      "answer": 0,
-      "why": "من القصة: He calls Adam. “Can you come outside?”"
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا طلب آدم منه؟",
-      "options": [
-       "أن يلبس سترة دافئة",
-       "أن يأخذ مظلة",
-       "أن ينام"
-      ],
-      "answer": 0,
-      "why": "من القصة: “Yes, but wear a warm jacket!”"
-     },
-     {
-      "type": "choice",
-      "prompt": "لماذا بقيا في البيت؟",
-      "options": [
-       "بسبب الغبار",
-       "بسبب الاختبار",
-       "بسبب العاصفة"
-      ],
-      "answer": 2,
-      "why": "من القصة: ⁦After that, they stay at home because of the storm.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 9,
-    "passage": [
-     "Omar wants to buy a gift for his mother.",
-     "He goes to a shop with Lina.",
-     "He sees a beautiful watch. “How much is it?”",
-     "It is a hundred dollars.",
-     "He has only forty dollars.",
-     "Then he sees a blue scarf for thirty dollars.",
-     "“I'll take it,” he says. “Blue is her favorite color.”",
-     "He also wants a perfume for his father.",
-     "There is a sale in the mall.",
-     "He chooses a small bottle.",
-     "The total is fifty dollars with the scarf.",
-     "He keeps the receipt in his wallet."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "بكم الساعة؟",
-      "options": [
-       "أربعون",
-       "مئة",
-       "ثلاثون"
-      ],
-      "answer": 1,
-      "why": "من القصة: It is a hundred dollars."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا اشترى؟",
-      "options": [
-       "وشاحاً أزرق",
-       "حقيبة",
-       "ساعة"
-      ],
-      "answer": 0,
-      "why": "من القصة: Then he sees a blue scarf for thirty dollars."
-     },
-     {
-      "type": "choice",
-      "prompt": "لمن الهدية؟",
-      "options": [
-       "للينا",
-       "لأخته",
-       "لأمه"
-      ],
-      "answer": 2,
-      "why": "من القصة: Omar wants to buy a gift for his mother."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين وضع الإيصال؟",
-      "options": [
-       "في محفظته",
-       "في الكيس",
-       "في جيبه"
-      ],
-      "answer": 0,
-      "why": "من القصة: ⁦He keeps the receipt in his wallet.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 10,
-    "passage": [
-     "Omar is in a new part of the city.",
-     "He can't find the library.",
-     "His phone is off.",
-     "He asks an old man.",
-     "“Go straight and turn left,” the man says.",
-     "“It is next to the mosque.”",
-     "Emma is waiting there.",
-     "The library is across from the post office.",
-     "Omar walks two blocks.",
-     "He crosses the road at the traffic light.",
-     "He sees the sign in front of the library.",
-     "Next time, he wants to take the metro."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "عمّ يبحث عمر؟",
-      "options": [
-       "المكتبة",
-       "البنك",
-       "المحطة"
-      ],
-      "answer": 0,
-      "why": "من القصة: He can't find the library."
-     },
-     {
-      "type": "choice",
-      "prompt": "لماذا لم يستخدم هاتفه؟",
-      "options": [
-       "كان مطفأ",
-       "ضاع",
-       "نسيه"
-      ],
-      "answer": 0,
-      "why": "من القصة: His phone is off."
-     },
-     {
-      "type": "choice",
-      "prompt": "أين المكتبة؟",
-      "options": [
-       "بجانب المسجد",
-       "عند المطار",
-       "مقابل الحديقة"
-      ],
-      "answer": 0,
-      "why": "من القصة: “It is next to the mosque.”"
-     },
-     {
-      "type": "choice",
-      "prompt": "أين عبر عمر الطريق؟",
-      "options": [
-       "عند الجسر",
-       "عند الإشارة",
-       "عند الموقف"
-      ],
-      "answer": 1,
-      "why": "من القصة: ⁦He crosses the road at the traffic light.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 11,
-    "passage": [
-     "On Saturday Omar plays football with Adam and Jack.",
-     "The other team is very good.",
-     "Emma and Lina are watching.",
-     "At the end, the score is one to one.",
-     "Then Omar runs fast and kicks the ball.",
-     "“Goal!”",
-     "Everyone shouts his name.",
-     "The coach is happy with the team.",
-     "Omar is a new member of the club.",
-     "He wants to improve.",
-     "He also likes chess and drawing.",
-     "After the match, they have a picnic."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "في أي يوم المباراة؟",
-      "options": [
-       "الجمعة",
-       "السبت",
-       "الأحد"
-      ],
-      "answer": 1,
-      "why": "من القصة: On Saturday Omar plays football with Adam and Jack."
-     },
-     {
-      "type": "choice",
-      "prompt": "من يشاهد؟",
-      "options": [
-       "إيما ولينا",
-       "سارة",
-       "جاك وآدم"
-      ],
-      "answer": 0,
-      "why": "من القصة: Emma and Lina are watching."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا حدث في النهاية؟",
-      "options": [
-       "سجل عمر هدفاً",
-       "خسر الفريق",
-       "توقفت المباراة"
-      ],
-      "answer": 0,
-      "why": "من القصة: Then Omar runs fast and kicks the ball."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا فعلوا بعد المباراة؟",
-      "options": [
-       "ناموا",
-       "خرجوا في نزهة",
-       "لعبوا الشطرنج"
-      ],
-      "answer": 1,
-      "why": "من القصة: ⁦After the match, they have a picnic.⁩",
-      "added": true
-     }
-    ]
-   },
-   {
-    "unit": 12,
-    "passage": [
-     "Yesterday was Omar's last day of class.",
-     "Emma gave him a book.",
-     "He remembered his first week in Boston.",
-     "Then everything was new and difficult.",
-     "Now he has friends, a job and a home.",
-     "“You were very quiet,” Emma says.",
-     "“Now I am ready for the next level.”",
-     "Last night there was a small dinner party.",
-     "Many guests came.",
-     "Adam made a cake, and Lina took photos.",
-     "Omar was surprised and very happy.",
-     "It was an amazing moment."
-    ],
-    "questions": [
-     {
-      "type": "choice",
-      "prompt": "ماذا أعطته إيما؟",
-      "options": [
-       "سترة",
-       "هاتفاً",
-       "كتاباً"
-      ],
-      "answer": 2,
-      "why": "من القصة: Emma gave him a book."
-     },
-     {
-      "type": "choice",
-      "prompt": "كيف كان أسبوعه الأول؟",
-      "options": [
-       "مملاً",
-       "صعباً",
-       "سهلاً"
-      ],
-      "answer": 1,
-      "why": "من القصة: Then everything was new and difficult."
-     },
-     {
-      "type": "choice",
-      "prompt": "ماذا عنده الآن؟",
-      "options": [
-       "لا شيء",
-       "أصدقاء ووظيفة وبيت",
-       "سيارة"
-      ],
-      "answer": 1,
-      "why": "من القصة: Now he has friends, a job and a home."
-     },
-     {
-      "type": "choice",
-      "prompt": "من صنع الكعكة؟",
-      "options": [
-       "إيما",
-       "لينا",
-       "آدم"
-      ],
-      "answer": 2,
-      "why": "من القصة: ⁦Adam made a cake, and Lina took photos.⁩",
-      "added": true
-     }
-    ]
-   }
-  ],
   "vocabulary": [
    {
     "unit": 1,
@@ -44175,6 +43286,743 @@
     "ar": "",
     "voice": "female"
    }
+  ],
+  "reading": [
+   {
+    "unit": 1,
+    "passage": [
+     "Omar is new in Boston.",
+     "He is a student from Jeddah.",
+     "Today is his first day in the English class.",
+     "The people in the class are new to him.",
+     "A woman says, “Hello! My name is Emma.”",
+     "She is the teacher, and she is very nice.",
+     "“Where are you from?” Emma asks.",
+     "“I am from Jeddah,” Omar says. “My language is Arabic.”",
+     "The man next to Omar is Adam.",
+     "Adam is an engineer, and he is friendly.",
+     "“Welcome to the class!” Adam says.",
+     "Omar is not alone now."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "من أين عمر؟",
+      "options": [
+       "من جدة",
+       "من بوسطن",
+       "من الرياض"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦He is a student from Jeddah.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "من هي Emma؟",
+      "options": [
+       "جارة",
+       "طالبة",
+       "المعلمة"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦She is the teacher, and she is very nice.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ما عمل Adam؟",
+      "options": [
+       "مهندس",
+       "سائق",
+       "طبيب"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦Adam is an engineer, and he is friendly.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ما لغة عمر؟",
+      "options": [
+       "العربية",
+       "الفرنسية",
+       "الإنجليزية"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“I am from Jeddah,” Omar says. “My language is Arabic.”⁩"
+     }
+    ]
+   },
+   {
+    "unit": 2,
+    "passage": [
+     "Tonight Omar is in his room.",
+     "A photo of his family is on his phone.",
+     "His father and mother are in the photo.",
+     "His sister Sara is next to them. She is ten years old.",
+     "His grandfather is seventy, and he is very funny.",
+     "His uncle and his aunt are in the photo, too.",
+     "The tall boy is his cousin Ali.",
+     "The family is in Jeddah, and Omar is in Boston.",
+     "His mother's birthday is in March.",
+     "Omar calls her. “I am fine, Mom,” he says.",
+     "She is very happy."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "كم عمر أخت عمر؟",
+      "options": [
+       "عشر",
+       "سبع",
+       "خمس"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦His sister Sara is next to them. She is ten years old.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "من هو الولد الطويل؟",
+      "options": [
+       "عمه",
+       "أخوه",
+       "ابن عمه علي"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦The tall boy is his cousin Ali.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "متى عيد ميلاد أمه؟",
+      "options": [
+       "في أبريل",
+       "في يونيو",
+       "في مارس"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦His mother's birthday is in March.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "بمن يتصل عمر؟",
+      "options": [
+       "بأخته",
+       "بجده",
+       "بأمه"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Omar calls her. “I am fine, Mom,” he says.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 3,
+    "passage": [
+     "Adam shows Omar a small apartment.",
+     "There is one bedroom, a living room and a kitchen.",
+     "There is a new fridge in the kitchen.",
+     "There is a sofa in the living room, and the carpet is clean.",
+     "In the bedroom there is a bed and a desk.",
+     "The desk is next to the window.",
+     "The window is big, and the river is beautiful from here.",
+     "“The key is on the table,” Adam says.",
+     "Omar puts the family picture on the wall.",
+     "Now this apartment is his home."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "أين المكتب؟",
+      "options": [
+       "بجانب النافذة",
+       "تحت السرير",
+       "في المطبخ"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦The desk is next to the window.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ما الجديد في المطبخ؟",
+      "options": [
+       "الموقد",
+       "الثلاجة",
+       "الفرن"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦There is a new fridge in the kitchen.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "أين المفتاح؟",
+      "options": [
+       "في الصندوق",
+       "على الطاولة",
+       "على الجدار"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦“The key is on the table,” Adam says.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا وضع عمر على الجدار؟",
+      "options": [
+       "مرآة",
+       "ساعة",
+       "صورة العائلة"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Omar puts the family picture on the wall.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 4,
+    "passage": [
+     "Omar wakes up at six every day.",
+     "He prays, takes a shower and eats breakfast.",
+     "He leaves home early and takes the bus to school.",
+     "His class starts at eight.",
+     "He listens to Emma and writes in his notebook.",
+     "In the afternoon he works in a small cafe.",
+     "His boss is Jack. He is a kind man.",
+     "They take a break at five and drink coffee.",
+     "At night Omar does his homework.",
+     "He is tired, but he is happy."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "متى يستيقظ عمر؟",
+      "options": [
+       "السابعة",
+       "الخامسة",
+       "السادسة"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Omar wakes up at six every day.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "أين يعمل؟",
+      "options": [
+       "في بنك",
+       "في مكتبة",
+       "في مقهى"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦In the afternoon he works in a small cafe.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "من رئيسه؟",
+      "options": [
+       "بن",
+       "جاك",
+       "آدم"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦His boss is Jack. He is a kind man.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا يفعل في الليل؟",
+      "options": [
+       "يزور آدم",
+       "يطبخ",
+       "يحل واجبه"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦At night Omar does his homework.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 5,
+    "passage": [
+     "Today the cafe is busy.",
+     "A woman says, “I would like tea and a cheese sandwich, please.”",
+     "Omar brings her coffee.",
+     "“Excuse me, this is not my order,” she says.",
+     "“Sorry!” Omar says.",
+     "He brings the tea and the sandwich.",
+     "He gives her a small cake, too, because he is sorry.",
+     "She likes it very much.",
+     "“The food here is fresh and delicious,” she says.",
+     "Jack sees this and smiles."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "ماذا طلبت المرأة؟",
+      "options": [
+       "قهوة وكعكة",
+       "شوربة وخبزاً",
+       "شاياً وشطيرة جبن"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦A woman says, “I would like tea and a cheese sandwich, please.”⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا أحضر لها عمر أولاً؟",
+      "options": [
+       "ماء",
+       "عصيراً",
+       "قهوة"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Omar brings her coffee.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "لماذا أعطاها كعكة؟",
+      "options": [
+       "لأن المقهى مزدحم",
+       "لأنها جائعة",
+       "لأنه آسف"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦He gives her a small cake, too, because he is sorry.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كيف الأكل هنا حسب المرأة؟",
+      "options": [
+       "طازج ولذيذ",
+       "حامض",
+       "مالح"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“The food here is fresh and delicious,” she says.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 6,
+    "passage": [
+     "On Friday Omar usually sleeps late.",
+     "His calendar says, “Class trip, ten o'clock.”",
+     "Omar looks at the clock. It is half past nine.",
+     "“Oh no, I am late!”",
+     "He washes quickly and runs to the bus.",
+     "He is at the school at ten, but the door is closed.",
+     "Emma calls him. “Omar, the trip is tomorrow, on Saturday.”",
+     "Omar laughs. The date on his calendar is not right.",
+     "Now he has a free day.",
+     "He visits Jack's cafe and drinks coffee slowly."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "كم كانت الساعة حين نظر إليها؟",
+      "options": [
+       "الثامنة",
+       "التاسعة والنصف",
+       "العاشرة"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦Omar looks at the clock. It is half past nine.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كيف كان باب المدرسة؟",
+      "options": [
+       "مفتوحاً",
+       "مكسوراً",
+       "مغلقاً"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦He is at the school at ten, but the door is closed.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "في أي يوم الرحلة؟",
+      "options": [
+       "السبت",
+       "الأحد",
+       "الجمعة"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦Emma calls him. “Omar, the trip is tomorrow, on Saturday.”⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا فعل عمر في يومه الفارغ؟",
+      "options": [
+       "زار مقهى جاك",
+       "نام",
+       "ذهب إلى السوق"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦He visits Jack's cafe and drinks coffee slowly.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 7,
+    "passage": [
+     "It is Monday morning, and it is cold.",
+     "Omar is wearing a white shirt and black pants.",
+     "He is not wearing a coat.",
+     "He is waiting at the bus stop, and it is raining.",
+     "Emma is standing there too. She is wearing a red scarf.",
+     "“Are you cold?” she asks.",
+     "“Yes, I am. My hands are very cold!”",
+     "Emma has her brother's old jacket in her bag.",
+     "Omar is putting it on. It is big and loose.",
+     "“It is big, but it is warm,” he says. “Thank you.”"
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "ماذا كان عمر يلبس؟",
+      "options": [
+       "قميصاً أبيض وبنطالاً أسود",
+       "معطفاً",
+       "قميصاً أزرق"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦Omar is wearing a white shirt and black pants.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا كانت إيما تلبس؟",
+      "options": [
+       "وشاحاً أحمر",
+       "قبعة",
+       "معطفاً بنياً"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦Emma is standing there too. She is wearing a red scarf.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "لمن السترة؟",
+      "options": [
+       "لأبي عمر",
+       "لأخي إيما",
+       "لآدم"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦Emma has her brother's old jacket in her bag.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كيف كانت السترة؟",
+      "options": [
+       "واسعة ودافئة",
+       "جديدة",
+       "ضيقة"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“It is big, but it is warm,” he says. “Thank you.”⁩"
+     }
+    ]
+   },
+   {
+    "unit": 8,
+    "passage": [
+     "It is winter in Boston.",
+     "Omar looks out the window. Everything is white.",
+     "It is snowing! He can't believe it.",
+     "He never sees snow in the desert at home.",
+     "He calls Adam. “Can you come to the park?”",
+     "“Yes, I can, but wear a warm coat and boots!”",
+     "In the park, a dog is jumping in the snow.",
+     "Omar and Adam play like children.",
+     "Omar can't walk fast, and he falls two times.",
+     "Then they drink hot chocolate at home."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "ما الفصل؟",
+      "options": [
+       "الشتاء",
+       "الصيف",
+       "الربيع"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦It is winter in Boston.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "بمن يتصل عمر؟",
+      "options": [
+       "بأمه",
+       "بإيما",
+       "بآدم"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦He calls Adam. “Can you come to the park?”⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا كان يقفز في الثلج؟",
+      "options": [
+       "طائر",
+       "قطة",
+       "كلب"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦In the park, a dog is jumping in the snow.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا شربا في البيت؟",
+      "options": [
+       "شاياً",
+       "شوكولاتة ساخنة",
+       "قهوة"
+      ],
+      "answer": 1,
+      "why": "من القصة: ⁦Then they drink hot chocolate at home.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 9,
+    "passage": [
+     "Omar wants a gift for his mother.",
+     "He goes to the mall with Lina.",
+     "First they look at perfume. “How much is this bottle?”",
+     "It is ninety dollars, and that is too expensive.",
+     "Omar has only fifty dollars in his wallet.",
+     "Then Lina sees a blue scarf.",
+     "It is on sale for thirty dollars.",
+     "“I want it,” Omar says. “Blue is her favorite color.”",
+     "He pays and keeps the receipt.",
+     "With the rest of the money, he buys some dates for Lina."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "بكم زجاجة العطر؟",
+      "options": [
+       "خمسون دولاراً",
+       "ثلاثون دولاراً",
+       "تسعون دولاراً"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦It is ninety dollars, and that is too expensive.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كم مع عمر؟",
+      "options": [
+       "مئة دولار",
+       "أربعون دولاراً",
+       "خمسون دولاراً"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Omar has only fifty dollars in his wallet.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا اشترى لأمه؟",
+      "options": [
+       "وشاحاً أزرق",
+       "لعبة",
+       "عطراً"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“I want it,” Omar says. “Blue is her favorite color.”⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا اشترى للينا؟",
+      "options": [
+       "تمراً",
+       "كعكة",
+       "وشاحاً"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦With the rest of the money, he buys some dates for Lina.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 10,
+    "passage": [
+     "Today Omar is in a new part of the city.",
+     "He wants to send the gift from the post office.",
+     "He can't find it, and his phone is off.",
+     "He sees an old man at the bus stop.",
+     "“Excuse me, where is the post office?” Omar asks.",
+     "“Go straight and turn left at the traffic light,” the man says.",
+     "“Cross the road. It is next to the bank, across from the mosque.”",
+     "Omar walks two blocks and finds it.",
+     "The gift is on its way to Jeddah.",
+     "Then he takes the metro home."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "عمّ يبحث عمر؟",
+      "options": [
+       "عن المتحف",
+       "عن البنك",
+       "عن مكتب البريد"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦“Excuse me, where is the post office?” Omar asks.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "لماذا لم يستخدم هاتفه؟",
+      "options": [
+       "لأنه مطفأ",
+       "نسيه",
+       "ضاع"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦He can't find it, and his phone is off.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "أين مكتب البريد؟",
+      "options": [
+       "بجانب البنك",
+       "أمام الفندق",
+       "عند المطار"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“Cross the road. It is next to the bank, across from the mosque.”⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كيف رجع إلى البيت؟",
+      "options": [
+       "بالمترو",
+       "مشياً",
+       "بالحافلة"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦Then he takes the metro home.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 11,
+    "passage": [
+     "Omar is a new member of a football club.",
+     "He likes playing football, but he is not very good at it.",
+     "The coach is a kind man. He teaches Omar every Friday.",
+     "On Saturday there is a big match.",
+     "Omar plays with Adam and Jack.",
+     "Emma and Lina are watching.",
+     "At the end, the score is one to one.",
+     "Then Omar runs fast and kicks the ball.",
+     "“Goal!” Everyone shouts his name.",
+     "After the match, they enjoy a picnic in the park."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "من يعلّم عمر كل جمعة؟",
+      "options": [
+       "المدرب",
+       "آدم",
+       "إيما"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦The coach is a kind man. He teaches Omar every Friday.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "في أي يوم المباراة؟",
+      "options": [
+       "الجمعة",
+       "الأحد",
+       "السبت"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦On Saturday there is a big match.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا حدث في النهاية؟",
+      "options": [
+       "سجل عمر هدفاً",
+       "توقفت المباراة",
+       "خسر الفريق"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦“Goal!” Everyone shouts his name.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا فعلوا بعد المباراة؟",
+      "options": [
+       "خرجوا في نزهة",
+       "ناموا",
+       "ذهبوا إلى المجمع"
+      ],
+      "answer": 0,
+      "why": "من القصة: ⁦After the match, they enjoy a picnic in the park.⁩"
+     }
+    ]
+   },
+   {
+    "unit": 12,
+    "passage": [
+     "Yesterday was the last day of the class.",
+     "There was a small party, and Adam made a cake.",
+     "Emma gave Omar a book.",
+     "Omar remembered his first week in Boston.",
+     "Then everything was new and difficult.",
+     "He was quiet, and he missed his family.",
+     "Now he has friends, a job and a home.",
+     "Last night his mother called. She loved the blue scarf.",
+     "“We are proud of you,” she said.",
+     "Omar was very happy. He is ready for the next level."
+    ],
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "من صنع الكعكة؟",
+      "options": [
+       "إيما",
+       "لينا",
+       "آدم"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦There was a small party, and Adam made a cake.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا أعطته إيما؟",
+      "options": [
+       "سترة",
+       "هاتفاً",
+       "كتاباً"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Emma gave Omar a book.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "كيف كان أسبوعه الأول؟",
+      "options": [
+       "سهلاً",
+       "مملاً",
+       "صعباً"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Then everything was new and difficult.⁩"
+     },
+     {
+      "type": "choice",
+      "prompt": "ماذا أعجب أمه؟",
+      "options": [
+       "العطر",
+       "الساعة",
+       "الوشاح الأزرق"
+      ],
+      "answer": 2,
+      "why": "من القصة: ⁦Last night his mother called. She loved the blue scarf.⁩"
+     }
+    ]
+   }
   ]
  },
  "topics": [
@@ -46635,22 +46483,22 @@
     },
     {
      "audio": "ls1_7",
-     "en": "What is your job?",
-     "ar": "ما وظيفتك؟",
+     "en": "Great, I am from Jeddah too. What is your job?",
+     "ar": "رائع، وأنا من جدة أيضاً. ما وظيفتك؟",
      "voice": "male",
      "speaker": "Omar"
     },
     {
      "audio": "ls1_8",
-     "en": "I am a nurse. My last name is Ali.",
-     "ar": "أنا ممرضة. واسم عائلتي علي.",
+     "en": "I am a nurse, and I am a student here.",
+     "ar": "أنا ممرضة، وطالبة هنا.",
      "voice": "female",
      "speaker": "Mia"
     },
     {
      "audio": "ls1_9",
-     "en": "Great. Welcome to Boston.",
-     "ar": "رائع. أهلاً بك في بوسطن.",
+     "en": "Welcome to the class, Mia.",
+     "ar": "أهلاً بك في الفصل يا ميا.",
      "voice": "male",
      "speaker": "Omar"
     }
@@ -46691,14 +46539,14 @@
     },
     {
      "type": "choice",
-     "prompt": "ما وظيفة ميا؟",
+     "prompt": "ما وظيفتها؟",
      "options": [
+      "A nurse",
       "A doctor",
-      "A chef",
-      "A nurse"
+      "A chef"
      ],
-     "answer": 2,
-     "why": "سمعت: ⁦I am a nurse. My last name is Ali.⁩"
+     "answer": 0,
+     "why": "سمعت: ⁦I am a nurse, and I am a student here.⁩"
     }
    ]
   },
@@ -46743,29 +46591,22 @@
     },
     {
      "audio": "ls2_6",
-     "en": "What a happy family!",
-     "ar": "يا لها من عائلة سعيدة!",
+     "en": "Is the little boy your brother?",
+     "ar": "هل الولد الصغير أخوك؟",
      "voice": "female",
      "speaker": "Sara"
     },
     {
      "audio": "ls2_7",
-     "en": "Is the boy your cousin?",
-     "ar": "هل الولد ابن عمك؟",
-     "voice": "female",
-     "speaker": "Sara"
-    },
-    {
-     "audio": "ls2_8",
-     "en": "No, he is my nephew. He is six.",
-     "ar": "لا، هو ابن أخي. عمره ست.",
+     "en": "No, he is my nephew. He is six, and he is very funny.",
+     "ar": "لا، هو ابن أخي. عمره ست، وهو مضحك جداً.",
      "voice": "male",
      "speaker": "Adam"
     },
     {
-     "audio": "ls2_9",
-     "en": "He is a smart boy!",
-     "ar": "إنه ولد ذكي!",
+     "audio": "ls2_8",
+     "en": "What a happy family!",
+     "ar": "يا لها من عائلة سعيدة!",
      "voice": "female",
      "speaker": "Sara"
     }
@@ -46775,11 +46616,11 @@
      "type": "choice",
      "prompt": "من الرجل الطويل؟",
      "options": [
-      "Adam's father",
       "Adam's brother",
+      "Adam's father",
       "Sara's father"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "سمعت: ⁦He is my father. He is forty-five years old.⁩"
     },
     {
@@ -46787,33 +46628,33 @@
      "prompt": "كم عمر الأب؟",
      "options": [
       "54",
-      "45",
-      "40"
+      "40",
+      "45"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "سمعت: ⁦He is my father. He is forty-five years old.⁩"
     },
     {
      "type": "choice",
      "prompt": "كم عمر لينا؟",
      "options": [
-      "30",
+      "13",
       "3",
-      "13"
+      "30"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "سمعت: ⁦She is my sister, Lina. She is thirteen.⁩"
     },
     {
      "type": "choice",
-     "prompt": "ما قرابة الولد من آدم؟",
+     "prompt": "ما قرابة الولد الصغير من آدم؟",
      "options": [
-      "His son",
+      "His cousin",
       "His nephew",
-      "His cousin"
+      "His brother"
      ],
      "answer": 1,
-     "why": "سمعت: ⁦No, he is my nephew. He is six.⁩"
+     "why": "سمعت: ⁦No, he is my nephew. He is six, and he is very funny.⁩"
     }
    ]
   },
@@ -46851,38 +46692,31 @@
     },
     {
      "audio": "ls3_5",
-     "en": "Where is your desk?",
-     "ar": "أين مكتبك؟",
-     "voice": "male",
-     "speaker": "Jack"
-    },
-    {
-     "audio": "ls3_6",
-     "en": "It is in the bedroom, next to the window.",
-     "ar": "في غرفة النوم بجانب النافذة.",
-     "voice": "female",
-     "speaker": "Emma"
-    },
-    {
-     "audio": "ls3_7",
      "en": "Is there a fridge in the kitchen?",
      "ar": "هل في المطبخ ثلاجة؟",
      "voice": "male",
      "speaker": "Jack"
     },
     {
-     "audio": "ls3_8",
-     "en": "Yes, and there is a new stove.",
-     "ar": "نعم، وهناك موقد جديد.",
+     "audio": "ls3_6",
+     "en": "Yes, there is a fridge and a new stove.",
+     "ar": "نعم، فيه ثلاجة وموقد جديد.",
      "voice": "female",
      "speaker": "Emma"
     },
     {
-     "audio": "ls3_9",
-     "en": "Great. Your apartment is nice.",
-     "ar": "رائع. شقتك جميلة.",
+     "audio": "ls3_7",
+     "en": "Where is your desk?",
+     "ar": "أين مكتبك؟",
      "voice": "male",
      "speaker": "Jack"
+    },
+    {
+     "audio": "ls3_8",
+     "en": "It is in the bedroom, next to the window.",
+     "ar": "في غرفة النوم بجانب النافذة.",
+     "voice": "female",
+     "speaker": "Emma"
     }
    ],
    "questions": [
@@ -46890,45 +46724,45 @@
      "type": "choice",
      "prompt": "كيف هي الشقة؟",
      "options": [
+      "Big and old",
       "Small but nice",
-      "Big but not nice",
-      "Big and old"
+      "Big but not nice"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "سمعت: ⁦No, it is small, but it is nice.⁩"
     },
     {
      "type": "choice",
      "prompt": "كم غرفة نوم فيها؟",
      "options": [
+      "Three",
       "Four",
-      "One",
-      "Three"
+      "One"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "سمعت: ⁦There is one bedroom and a big kitchen.⁩"
-    },
-    {
-     "type": "choice",
-     "prompt": "أين المكتب؟",
-     "options": [
-      "In the kitchen",
-      "Next to the window",
-      "Under the bed"
-     ],
-     "answer": 1,
-     "why": "سمعت: ⁦It is in the bedroom, next to the window.⁩"
     },
     {
      "type": "choice",
      "prompt": "ما الجديد في المطبخ؟",
      "options": [
-      "The oven",
       "The sink",
-      "The stove"
+      "The stove",
+      "The table"
      ],
-     "answer": 2,
-     "why": "سمعت: ⁦Yes, and there is a new stove.⁩"
+     "answer": 1,
+     "why": "سمعت: ⁦Yes, there is a fridge and a new stove.⁩"
+    },
+    {
+     "type": "choice",
+     "prompt": "أين المكتب؟",
+     "options": [
+      "Next to the window",
+      "Under the bed",
+      "In the kitchen"
+     ],
+     "answer": 0,
+     "why": "سمعت: ⁦It is in the bedroom, next to the window.⁩"
     }
    ]
   },
@@ -46959,50 +46793,36 @@
     },
     {
      "audio": "ls4_4",
-     "en": "No. I drink coffee at work.",
-     "ar": "لا. أشرب القهوة في العمل.",
+     "en": "No, I don't. I leave early and drink coffee at work.",
+     "ar": "لا. أغادر مبكرة وأشرب القهوة في العمل.",
      "voice": "female",
      "speaker": "Sara"
     },
     {
      "audio": "ls4_5",
-     "en": "When do you go home?",
-     "ar": "متى تعودين إلى البيت؟",
+     "en": "What do you do at the office?",
+     "ar": "ماذا تفعلين في المكتب؟",
      "voice": "male",
      "speaker": "Tom"
     },
     {
      "audio": "ls4_6",
-     "en": "I go home at five.",
-     "ar": "أعود الساعة الخامسة.",
+     "en": "I read my email, and we have a meeting at ten.",
+     "ar": "أقرأ بريدي، وعندنا اجتماع في العاشرة.",
      "voice": "female",
      "speaker": "Sara"
     },
     {
      "audio": "ls4_7",
-     "en": "Do you have a meeting at work?",
-     "ar": "هل عندك اجتماع في العمل؟",
-     "voice": "male",
-     "speaker": "Tom"
-    },
-    {
-     "audio": "ls4_8",
-     "en": "Yes, I arrive early and read my email.",
-     "ar": "نعم، أصل مبكرة وأقرأ بريدي.",
-     "voice": "female",
-     "speaker": "Sara"
-    },
-    {
-     "audio": "ls4_9",
      "en": "Do you take a break?",
      "ar": "هل تأخذين استراحة؟",
      "voice": "male",
      "speaker": "Tom"
     },
     {
-     "audio": "ls4_10",
-     "en": "Yes, at noon.",
-     "ar": "نعم، في الظهر.",
+     "audio": "ls4_8",
+     "en": "Yes, at noon. I go home at five.",
+     "ar": "نعم، في الظهر. وأعود إلى البيت في الخامسة.",
      "voice": "female",
      "speaker": "Sara"
     }
@@ -47013,44 +46833,44 @@
      "prompt": "متى تستيقظ سارة؟",
      "options": [
       "At five",
-      "At seven",
-      "At six"
+      "At six",
+      "At seven"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "سمعت: ⁦I wake up at six every day.⁩"
     },
     {
      "type": "choice",
      "prompt": "أين تشرب القهوة؟",
      "options": [
-      "At home",
       "At work",
+      "At home",
       "At school"
      ],
-     "answer": 1,
-     "why": "سمعت: ⁦No. I drink coffee at work.⁩"
+     "answer": 0,
+     "why": "سمعت: ⁦No, I don't. I leave early and drink coffee at work.⁩"
+    },
+    {
+     "type": "choice",
+     "prompt": "متى الاجتماع؟",
+     "options": [
+      "At ten",
+      "At nine",
+      "At noon"
+     ],
+     "answer": 0,
+     "why": "سمعت: ⁦I read my email, and we have a meeting at ten.⁩"
     },
     {
      "type": "choice",
      "prompt": "متى تعود إلى البيت؟",
      "options": [
-      "At five",
+      "At six",
       "At nine",
-      "At six"
+      "At five"
      ],
-     "answer": 0,
-     "why": "سمعت: ⁦I go home at five.⁩"
-    },
-    {
-     "type": "choice",
-     "prompt": "متى تأخذ سارة استراحة؟",
-     "options": [
-      "At midnight",
-      "At noon",
-      "At eight"
-     ],
-     "answer": 1,
-     "why": "سمعت: ⁦Yes, at noon.⁩"
+     "answer": 2,
+     "why": "سمعت: ⁦Yes, at noon. I go home at five.⁩"
     }
    ]
   },
@@ -47088,43 +46908,29 @@
     },
     {
      "audio": "ls5_5",
+     "en": "Do you want cake after your meal?",
+     "ar": "هل تريدين كعكاً بعد الوجبة؟",
+     "voice": "male",
+     "speaker": "Ben"
+    },
+    {
+     "audio": "ls5_6",
+     "en": "No, thanks. I am full. The bill, please.",
+     "ar": "لا شكراً، أنا شبعانة. الحساب من فضلك.",
+     "voice": "female",
+     "speaker": "Noor"
+    },
+    {
+     "audio": "ls5_7",
      "en": "Sure. It is ten dollars.",
      "ar": "أكيد. الحساب عشرة دولارات.",
      "voice": "male",
      "speaker": "Ben"
     },
     {
-     "audio": "ls5_6",
-     "en": "Here is the money. Thanks.",
-     "ar": "تفضل النقود. شكراً.",
-     "voice": "female",
-     "speaker": "Noor"
-    },
-    {
-     "audio": "ls5_7",
-     "en": "Do you want cake or ice cream?",
-     "ar": "هل تريدين كعكاً أم مثلجات؟",
-     "voice": "male",
-     "speaker": "Ben"
-    },
-    {
      "audio": "ls5_8",
-     "en": "Chocolate cake, please, with tea.",
-     "ar": "كعك الشوكولاتة من فضلك، مع شاي.",
-     "voice": "female",
-     "speaker": "Noor"
-    },
-    {
-     "audio": "ls5_9",
-     "en": "Do you like honey in your tea?",
-     "ar": "هل تحبين العسل في الشاي؟",
-     "voice": "male",
-     "speaker": "Ben"
-    },
-    {
-     "audio": "ls5_10",
-     "en": "No, I like lemon.",
-     "ar": "لا، أحب الليمون.",
+     "en": "Here is the money. The food is delicious.",
+     "ar": "تفضل النقود. الطعام لذيذ.",
      "voice": "female",
      "speaker": "Noor"
     }
@@ -47135,10 +46941,10 @@
      "prompt": "ماذا طلبت نور للأكل؟",
      "options": [
       "Fish and salad",
-      "Chicken and rice",
-      "Soup and bread"
+      "Soup and bread",
+      "Chicken and rice"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "سمعت: ⁦I would like the chicken and some rice, please.⁩"
     },
     {
@@ -47146,33 +46952,33 @@
      "prompt": "ماذا تشرب؟",
      "options": [
       "Orange juice",
-      "Soda",
-      "Milk"
+      "Milk",
+      "Soda"
      ],
      "answer": 0,
      "why": "سمعت: ⁦Orange juice, please. I don't like soda.⁩"
     },
     {
      "type": "choice",
-     "prompt": "كم الحساب؟",
+     "prompt": "لماذا لم تطلب الكعك؟",
      "options": [
-      "Ten dollars",
-      "Two dollars",
-      "Twenty dollars"
+      "She doesn't like cake.",
+      "It is expensive.",
+      "She is full."
      ],
-     "answer": 0,
-     "why": "سمعت: ⁦Sure. It is ten dollars.⁩"
+     "answer": 2,
+     "why": "سمعت: ⁦No, thanks. I am full. The bill, please.⁩"
     },
     {
      "type": "choice",
-     "prompt": "ماذا تحب نور في الشاي؟",
+     "prompt": "كم الحساب؟",
      "options": [
-      "Lemon",
-      "Honey",
-      "Milk"
+      "Twenty dollars",
+      "Two dollars",
+      "Ten dollars"
      ],
-     "answer": 0,
-     "why": "سمعت: ⁦No, I like lemon.⁩"
+     "answer": 2,
+     "why": "سمعت: ⁦Sure. It is ten dollars.⁩"
     }
    ]
   },
@@ -47196,52 +47002,45 @@
     },
     {
      "audio": "ls6_3",
+     "en": "Is it this month?",
+     "ar": "هل هي هذا الشهر؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls6_4",
+     "en": "Yes, the first Saturday in October. It is on my calendar.",
+     "ar": "نعم، أول سبت في أكتوبر. هي في تقويمي.",
+     "voice": "female",
+     "speaker": "Lina"
+    },
+    {
+     "audio": "ls6_5",
      "en": "What time does it start?",
      "ar": "متى تبدأ؟",
      "voice": "male",
      "speaker": "Ali"
     },
     {
-     "audio": "ls6_4",
+     "audio": "ls6_6",
      "en": "It starts at four in the afternoon.",
      "ar": "تبدأ الساعة الرابعة عصراً.",
      "voice": "female",
      "speaker": "Lina"
     },
     {
-     "audio": "ls6_5",
+     "audio": "ls6_7",
      "en": "Great. I am never busy on Saturday.",
      "ar": "ممتاز. لا أكون مشغولاً أبداً يوم السبت.",
      "voice": "male",
      "speaker": "Ali"
     },
     {
-     "audio": "ls6_6",
-     "en": "Good. See everyone there!",
-     "ar": "جيد. أرى الجميع هناك!",
-     "voice": "female",
-     "speaker": "Lina"
-    },
-    {
-     "audio": "ls6_7",
-     "en": "Wait! Is the game in October or November?",
-     "ar": "انتظري! المباراة في أكتوبر أم نوفمبر؟",
-     "voice": "male",
-     "speaker": "Ali"
-    },
-    {
      "audio": "ls6_8",
-     "en": "It is in October. It is on my calendar.",
-     "ar": "في أكتوبر. هي على تقويمي.",
+     "en": "Good. Please be on time!",
+     "ar": "جيد. كن في الموعد من فضلك!",
      "voice": "female",
      "speaker": "Lina"
-    },
-    {
-     "audio": "ls6_9",
-     "en": "OK. See you there.",
-     "ar": "حسناً. أراكِ هناك.",
-     "voice": "male",
-     "speaker": "Ali"
     }
    ],
    "questions": [
@@ -47249,22 +47048,33 @@
      "type": "choice",
      "prompt": "في أي يوم المباراة؟",
      "options": [
-      "Friday",
       "Sunday",
-      "Saturday"
+      "Saturday",
+      "Friday"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "سمعت: ⁦It is on Saturday, not on Friday.⁩"
+    },
+    {
+     "type": "choice",
+     "prompt": "في أي شهر؟",
+     "options": [
+      "October",
+      "November",
+      "August"
+     ],
+     "answer": 0,
+     "why": "سمعت: ⁦Yes, the first Saturday in October. It is on my calendar.⁩"
     },
     {
      "type": "choice",
      "prompt": "متى تبدأ؟",
      "options": [
       "At five",
-      "At two",
-      "At four"
+      "At four",
+      "At two"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "سمعت: ⁦It starts at four in the afternoon.⁩"
     },
     {
@@ -47272,28 +47082,17 @@
      "prompt": "هل علي مشغول يوم السبت؟",
      "options": [
       "No, he is never busy.",
-      "Yes, he is at work.",
-      "Yes, he is always busy."
+      "Yes, he is always busy.",
+      "Yes, he is at work."
      ],
      "answer": 0,
      "why": "سمعت: ⁦Great. I am never busy on Saturday.⁩"
-    },
-    {
-     "type": "choice",
-     "prompt": "في أي شهر المباراة؟",
-     "options": [
-      "October",
-      "November",
-      "August"
-     ],
-     "answer": 0,
-     "why": "سمعت: ⁦It is in October. It is on my calendar.⁩"
     }
    ]
   },
   {
    "unit": 7,
-   "title": "ماذا تلبس؟",
+   "title": "ماذا تلبسين؟",
    "lines": [
     {
      "audio": "ls7_1",
@@ -47332,40 +47131,33 @@
     },
     {
      "audio": "ls7_6",
-     "en": "Great! Now I am ready.",
-     "ar": "ممتاز! الآن أنا جاهزة.",
+     "en": "Great! And where is my scarf?",
+     "ar": "ممتاز! وأين وشاحي؟",
      "voice": "female",
      "speaker": "Mia"
     },
     {
      "audio": "ls7_7",
-     "en": "Do you want your scarf too?",
-     "ar": "هل تريدين وشاحك أيضاً؟",
+     "en": "The purple scarf is next to your skirt.",
+     "ar": "الوشاح البنفسجي بجانب تنورتك.",
      "voice": "male",
      "speaker": "Sam"
     },
     {
      "audio": "ls7_8",
-     "en": "Yes, the purple scarf, please.",
-     "ar": "نعم، الوشاح البنفسجي من فضلك.",
+     "en": "Thanks. Now I am ready.",
+     "ar": "شكراً. الآن أنا جاهزة.",
      "voice": "female",
      "speaker": "Mia"
-    },
-    {
-     "audio": "ls7_9",
-     "en": "Here it is. It is next to your skirt.",
-     "ar": "تفضلي. كان بجانب تنورتك.",
-     "voice": "male",
-     "speaker": "Sam"
     }
    ],
    "questions": [
     {
      "type": "choice",
-     "prompt": "عن ماذا تبحث ميا؟",
+     "prompt": "عن ماذا تبحث ميا أولاً؟",
      "options": [
-      "Her black shoes",
       "Her white shirt",
+      "Her black shoes",
       "Her blue jacket"
      ],
      "answer": 2,
@@ -47387,22 +47179,22 @@
      "prompt": "أين السترة؟",
      "options": [
       "Under the bed",
-      "Behind the door",
-      "On the chair"
+      "On the chair",
+      "Behind the door"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "سمعت: ⁦Look! It is behind the door.⁩"
     },
     {
      "type": "choice",
      "prompt": "ما لون الوشاح؟",
      "options": [
-      "Pink",
       "Purple",
-      "Yellow"
+      "Yellow",
+      "Pink"
      ],
-     "answer": 1,
-     "why": "سمعت: ⁦Yes, the purple scarf, please.⁩"
+     "answer": 0,
+     "why": "سمعت: ⁦The purple scarf is next to your skirt.⁩"
     }
    ]
   },
@@ -47440,38 +47232,31 @@
     },
     {
      "audio": "ls8_5",
+     "en": "Can your cat play outside?",
+     "ar": "هل تقدر قطتك تلعب في الخارج؟",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls8_6",
+     "en": "No, she can't. She doesn't like rain.",
+     "ar": "لا تقدر. لا تحب المطر.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls8_7",
      "en": "Let's watch a movie at home.",
      "ar": "لنشاهد فيلماً في البيت.",
      "voice": "male",
      "speaker": "Omar"
     },
     {
-     "audio": "ls8_6",
+     "audio": "ls8_8",
      "en": "Good idea! I can make hot tea.",
      "ar": "فكرة جيدة! أقدر أعمل شاياً ساخناً.",
      "voice": "female",
      "speaker": "Emma"
-    },
-    {
-     "audio": "ls8_7",
-     "en": "Can your cat go outside?",
-     "ar": "هل تخرج قطتك؟",
-     "voice": "male",
-     "speaker": "Omar"
-    },
-    {
-     "audio": "ls8_8",
-     "en": "No, she can't. She doesn't like wet days.",
-     "ar": "لا. لا تحب الأيام المبللة.",
-     "voice": "female",
-     "speaker": "Emma"
-    },
-    {
-     "audio": "ls8_9",
-     "en": "My bird doesn't like them, too.",
-     "ar": "وطائري لا يحبها أيضاً.",
-     "voice": "male",
-     "speaker": "Omar"
     }
    ],
    "questions": [
@@ -47479,45 +47264,45 @@
      "type": "choice",
      "prompt": "كيف الجو؟",
      "options": [
-      "Cold and rainy",
+      "Warm and windy",
       "Hot and sunny",
-      "Warm and windy"
+      "Cold and rainy"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "سمعت: ⁦It is cold and it is raining.⁩"
     },
     {
      "type": "choice",
      "prompt": "لماذا لا يلعبان؟",
      "options": [
-      "It is very hot.",
       "The park is very wet.",
+      "It is very hot.",
       "They are busy."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "سمعت: ⁦No, we can't. The park is very wet.⁩"
+    },
+    {
+     "type": "choice",
+     "prompt": "ماذا لا تحب القطة؟",
+     "options": [
+      "Snow",
+      "Tea",
+      "Rain"
+     ],
+     "answer": 2,
+     "why": "سمعت: ⁦No, she can't. She doesn't like rain.⁩"
     },
     {
      "type": "choice",
      "prompt": "ماذا سيفعلان؟",
      "options": [
-      "Watch a movie",
+      "Go shopping",
       "Play soccer",
-      "Go shopping"
+      "Watch a movie"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "سمعت: ⁦Let's watch a movie at home.⁩"
-    },
-    {
-     "type": "choice",
-     "prompt": "أي حيوان عند إيما؟",
-     "options": [
-      "A cat",
-      "A bird",
-      "A dog"
-     ],
-     "answer": 0,
-     "why": "سمعت: ⁦Can your cat go outside?⁩"
     }
    ]
   },
@@ -47541,8 +47326,8 @@
     },
     {
      "audio": "ls9_3",
-     "en": "They are thirty dollars.",
-     "ar": "سعره ثلاثون دولاراً.",
+     "en": "They are thirty dollars. They are on sale.",
+     "ar": "سعره ثلاثون دولاراً. هو في التخفيضات.",
      "voice": "male",
      "speaker": "Jack"
     },
@@ -47580,13 +47365,6 @@
      "ar": "نعم من فضلك. والإيصال.",
      "voice": "female",
      "speaker": "Sara"
-    },
-    {
-     "audio": "ls9_9",
-     "en": "Here you are. Come to our sale on Friday.",
-     "ar": "تفضلي. تعالي لتخفيضاتنا يوم الجمعة.",
-     "voice": "male",
-     "speaker": "Jack"
     }
    ],
    "questions": [
@@ -47594,42 +47372,42 @@
      "type": "choice",
      "prompt": "ماذا تشتري سارة؟",
      "options": [
-      "A jacket",
+      "Shoes",
       "A bag",
-      "Shoes"
+      "A jacket"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "سمعت: ⁦Yes. How much are these shoes?⁩"
     },
     {
      "type": "choice",
      "prompt": "كم السعر؟",
      "options": [
-      "Fifty dollars",
       "Thirteen dollars",
-      "Thirty dollars"
+      "Thirty dollars",
+      "Fifty dollars"
      ],
-     "answer": 2,
-     "why": "سمعت: ⁦They are thirty dollars.⁩"
+     "answer": 1,
+     "why": "سمعت: ⁦They are thirty dollars. They are on sale.⁩"
     },
     {
      "type": "choice",
      "prompt": "ما اللون الذي طلبته؟",
      "options": [
-      "Blue",
       "Black",
-      "White"
+      "White",
+      "Blue"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "سمعت: ⁦Can I see them in white?⁩"
     },
     {
      "type": "choice",
-     "prompt": "ماذا طلبت سارة مع الكيس؟",
+     "prompt": "ماذا طلبت مع الكيس؟",
      "options": [
       "The receipt",
-      "A coin",
-      "A box"
+      "A box",
+      "A coin"
      ],
      "answer": 0,
      "why": "سمعت: ⁦Yes, please. And the receipt.⁩"
@@ -47684,24 +47462,17 @@
     },
     {
      "audio": "ls10_7",
-     "en": "Is there a metro near the pharmacy?",
-     "ar": "هل هناك مترو قرب الصيدلية؟",
+     "en": "And how do I get to the museum later?",
+     "ar": "وكيف أصل إلى المتحف بعدها؟",
      "voice": "male",
      "speaker": "Ali"
     },
     {
      "audio": "ls10_8",
-     "en": "No, but there is a bus stop.",
-     "ar": "لا، لكن هناك موقف حافلة.",
+     "en": "Take the metro. The station is across from the pharmacy.",
+     "ar": "اركب المترو. المحطة مقابل الصيدلية.",
      "voice": "female",
      "speaker": "Noor"
-    },
-    {
-     "audio": "ls10_9",
-     "en": "Thank you. I want to go to the museum later.",
-     "ar": "شكراً. أريد الذهاب إلى المتحف لاحقاً.",
-     "voice": "male",
-     "speaker": "Ali"
     }
    ],
    "questions": [
@@ -47709,11 +47480,11 @@
      "type": "choice",
      "prompt": "أين الصيدلية؟",
      "options": [
-      "Next to the bank",
+      "Behind the school",
       "Across from the park",
-      "Behind the school"
+      "Next to the bank"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "سمعت: ⁦It is on Park Street, next to the bank.⁩"
     },
     {
@@ -47721,33 +47492,33 @@
      "prompt": "إلى أي جهة ينعطف؟",
      "options": [
       "Back",
-      "Right",
-      "Left"
+      "Left",
+      "Right"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "سمعت: ⁦No. Go straight and turn left.⁩"
     },
     {
      "type": "choice",
      "prompt": "كم تبعد مشياً؟",
      "options": [
-      "Five minutes",
       "Fifteen minutes",
-      "One hour"
+      "One hour",
+      "Five minutes"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "سمعت: ⁦Yes, it is five minutes on foot.⁩"
     },
     {
      "type": "choice",
-     "prompt": "ماذا يوجد قرب الصيدلية؟",
+     "prompt": "كيف يذهب إلى المتحف؟",
      "options": [
-      "A gas station",
-      "A metro",
-      "A bus stop"
+      "On foot",
+      "By metro",
+      "By taxi"
      ],
-     "answer": 2,
-     "why": "سمعت: ⁦No, but there is a bus stop.⁩"
+     "answer": 1,
+     "why": "سمعت: ⁦Take the metro. The station is across from the pharmacy.⁩"
     }
    ]
   },
@@ -47785,38 +47556,31 @@
     },
     {
      "audio": "ls11_5",
-     "en": "Do you want to play with us on Friday?",
-     "ar": "هل تريدين اللعب معنا يوم الجمعة؟",
+     "en": "We have a volleyball club. Do you want to join?",
+     "ar": "عندنا نادي طائرة. هل تنضمين؟",
      "voice": "male",
      "speaker": "Adam"
     },
     {
      "audio": "ls11_6",
-     "en": "Yes! That is a great idea.",
-     "ar": "نعم! فكرة رائعة.",
-     "voice": "female",
-     "speaker": "Lina"
-    },
-    {
-     "audio": "ls11_7",
-     "en": "We have a new coach. Do you want to join the club?",
-     "ar": "عندنا مدرب جديد. هل تنضمين إلى النادي؟",
-     "voice": "male",
-     "speaker": "Adam"
-    },
-    {
-     "audio": "ls11_8",
      "en": "Yes, I want to improve my volleyball.",
      "ar": "نعم، أريد تحسين لعبي للطائرة.",
      "voice": "female",
      "speaker": "Lina"
     },
     {
-     "audio": "ls11_9",
-     "en": "Great. You can try it on Sunday.",
-     "ar": "رائع. جربيها يوم الأحد.",
+     "audio": "ls11_7",
+     "en": "Great. Come and play with us on Friday.",
+     "ar": "رائع. تعالي العبي معنا يوم الجمعة.",
      "voice": "male",
      "speaker": "Adam"
+    },
+    {
+     "audio": "ls11_8",
+     "en": "That is a great idea.",
+     "ar": "فكرة رائعة.",
+     "voice": "female",
+     "speaker": "Lina"
     }
    ],
    "questions": [
@@ -47824,38 +47588,27 @@
      "type": "choice",
      "prompt": "ماذا تحب لينا؟",
      "options": [
+      "Painting and swimming",
       "Cooking and reading",
-      "Tennis and soccer",
-      "Painting and swimming"
+      "Tennis and soccer"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "سمعت: ⁦I love painting, and I like swimming.⁩"
     },
     {
      "type": "choice",
      "prompt": "ما الذي لا تعرفه؟",
      "options": [
-      "Painting",
+      "Playing tennis",
       "Swimming",
-      "Playing tennis"
+      "Painting"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "سمعت: ⁦Yes, I swim well. But I can't play tennis.⁩"
     },
     {
      "type": "choice",
-     "prompt": "متى سيلعبون؟",
-     "options": [
-      "On Friday",
-      "On Saturday",
-      "On Monday"
-     ],
-     "answer": 0,
-     "why": "سمعت: ⁦Do you want to play with us on Friday?⁩"
-    },
-    {
-     "type": "choice",
-     "prompt": "ماذا تريد لينا أن تحسن؟",
+     "prompt": "ماذا تريد أن تحسن؟",
      "options": [
       "Her painting",
       "Her volleyball",
@@ -47863,6 +47616,17 @@
      ],
      "answer": 1,
      "why": "سمعت: ⁦Yes, I want to improve my volleyball.⁩"
+    },
+    {
+     "type": "choice",
+     "prompt": "متى سيلعبون؟",
+     "options": [
+      "On Friday",
+      "On Monday",
+      "On Saturday"
+     ],
+     "answer": 0,
+     "why": "سمعت: ⁦Great. Come and play with us on Friday.⁩"
     }
    ]
   },
@@ -47921,17 +47685,10 @@
     },
     {
      "audio": "ls12_8",
-     "en": "Yes, I took many photos. The beach was not crowded.",
-     "ar": "نعم، التقطت صوراً كثيرة. الشاطئ لم يكن مزدحماً.",
+     "en": "Yes, I took many photos of the beach.",
+     "ar": "نعم، التقطت صوراً كثيرة للشاطئ.",
      "voice": "female",
      "speaker": "Emma"
-    },
-    {
-     "audio": "ls12_9",
-     "en": "You were lucky.",
-     "ar": "كنتِ محظوظة.",
-     "voice": "male",
-     "speaker": "Tom"
     }
    ],
    "questions": [
@@ -47939,45 +47696,45 @@
      "type": "choice",
      "prompt": "أين كانت إيما؟",
      "options": [
-      "In Riyadh",
       "In Jeddah",
+      "In Riyadh",
       "In Boston"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "سمعت: ⁦I was in Jeddah with my family.⁩"
     },
     {
      "type": "choice",
      "prompt": "كيف كان الجو؟",
      "options": [
+      "Rainy",
       "Cold",
-      "Warm",
-      "Rainy"
+      "Warm"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "سمعت: ⁦Yes, it was warm. We swam in the sea.⁩"
     },
     {
      "type": "choice",
      "prompt": "ماذا أكلوا؟",
      "options": [
+      "Chicken",
       "Fish",
-      "Pizza",
-      "Chicken"
+      "Pizza"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "سمعت: ⁦We ate fresh fish. It was very good.⁩"
     },
     {
      "type": "choice",
-     "prompt": "كيف كان الشاطئ؟",
+     "prompt": "ماذا صورت؟",
      "options": [
-      "Closed",
-      "Very crowded",
-      "Not crowded"
+      "The park",
+      "The city",
+      "The beach"
      ],
      "answer": 2,
-     "why": "سمعت: ⁦Yes, I took many photos. The beach was not crowded.⁩"
+     "why": "سمعت: ⁦Yes, I took many photos of the beach.⁩"
     }
    ]
   }

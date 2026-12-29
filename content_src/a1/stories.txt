@@ -1,0 +1,198 @@
+# The unit stories: one continuing story about Omar. "= unit|title"
+# t/t! english|arabic (t! is read by the male voice); gl meanings; q question|a;b;c|right|sentence that answers.
+= 1|اليوم الأول
+gl across=مقابل; ali=علي (اسم); bag=حقيبة; bank=بنك; because=لأن; bed=سرير; birthday=عيد ميلاد; black=أسود; blocks=مربعات سكنية; bottle=زجاجة; breakfast=فطور; busy=مزدحم / مشغول; buys=يشتري; clean=نظيف; closed=مغلق; dates=تمر; does=يفعل (يحل); door=باب; drink=يشربون; early=مبكراً; eats=يأكل; enjoy=يستمتعون; excuse=(لو) سمحت; expensive=غالٍ; fifty=خمسون; fine=بخير; five=خمسة; grandfather=جد; half=نصف; hands=يدان; hot=ساخن; jumping=يقفز; leaves=يغادر; light=خفيف; listens=يستمع; living=المعيشة (الجلوس); look=ينظران; me=لي / أنا; money=مال; mother's=الخاص بأمه; pants=بنطال; park=حديقة; party=حفلة; playing=لعب; post=البريد; prays=يصلي; putting=يلبس; raining=تمطر; right=صحيح; room=غرفة; sofa=أريكة; starts=تبدأ; teaches=يعلّم; that=هذا / أن; tomorrow=غداً; traffic=المرور; two=اثنان; usually=عادة; visits=يزور; walk=يمشي; walks=يمشي; we=نحن; writes=يكتب
+t Omar is new in Boston.|عمر جديد في بوسطن.
+t He is a student from Jeddah.|هو طالب من جدة.
+t Today is his first day in the English class.|اليوم هو يومه الأول في فصل الإنجليزية.
+t The people in the class are new to him.|الناس في الفصل جدد عليه.
+t A woman says, “Hello! My name is Emma.”|امرأة تقول: «أهلاً! اسمي إيما».
+t She is the teacher, and she is very nice.|هي المعلمة، وهي لطيفة جداً.
+t! “Where are you from?” Emma asks.|تسأل إيما: «من أين أنت؟».
+t! “I am from Jeddah,” Omar says. “My language is Arabic.”|يقول عمر: «أنا من جدة. لغتي العربية».
+t The man next to Omar is Adam.|الرجل الذي بجانب عمر هو آدم.
+t Adam is an engineer, and he is friendly.|آدم مهندس، وهو ودود.
+t! “Welcome to the class!” Adam says.|يقول آدم: «أهلاً بك في الفصل!».
+t Omar is not alone now.|عمر ليس وحيداً الآن.
+gl and=و; alone=وحيد; asks=تسأل; friendly=ودود
+q من أين عمر؟|من الرياض;من جدة;من بوسطن|1|2
+q من هي Emma؟|طالبة;المعلمة;جارة|1|6
+q ما عمل Adam؟|مهندس;طبيب;سائق|0|10
+q ما لغة عمر؟|الإنجليزية;العربية;الفرنسية|1|8
+= 2|صورة من البيت
+t Tonight Omar is in his room.|الليلة عمر في غرفته.
+t A photo of his family is on his phone.|صورة عائلته في هاتفه.
+t His father and mother are in the photo.|أبوه وأمه في الصورة.
+t His sister Sara is next to them. She is ten years old.|أخته سارة بجانبهم. عمرها عشر سنوات.
+t His grandfather is seventy, and he is very funny.|جده عمره سبعون، وهو مضحك جداً.
+t His uncle and his aunt are in the photo, too.|عمه وعمته في الصورة أيضاً.
+t The tall boy is his cousin Ali.|الولد الطويل ابن عمه علي.
+t The family is in Jeddah, and Omar is in Boston.|العائلة في جدة، وعمر في بوسطن.
+t His mother's birthday is in March.|عيد ميلاد أمه في مارس.
+t Omar calls her. “I am fine, Mom,” he says.|يتصل بها عمر ويقول: «أنا بخير يا أمي».
+t She is very happy.|هي سعيدة جداً.
+gl too=أيضاً; mom=أمي; calls=يتصل; her=ها
+q كم عمر أخت عمر؟|خمس;عشر;سبع|1|4
+q من هو الولد الطويل؟|ابن عمه علي;أخوه;عمه|0|7
+q متى عيد ميلاد أمه؟|في أبريل;في مارس;في يونيو|1|9
+q بمن يتصل عمر؟|بأمه;بأخته;بجده|0|10
+= 3|الشقة الجديدة
+t Adam shows Omar a small apartment.|آدم يُري عمر شقة صغيرة.
+t There is one bedroom, a living room and a kitchen.|فيها غرفة نوم وغرفة جلوس ومطبخ.
+t There is a new fridge in the kitchen.|في المطبخ ثلاجة جديدة.
+t There is a sofa in the living room, and the carpet is clean.|في غرفة الجلوس أريكة، والسجادة نظيفة.
+t In the bedroom there is a bed and a desk.|في غرفة النوم سرير ومكتب.
+t The desk is next to the window.|المكتب بجانب النافذة.
+t The window is big, and the river is beautiful from here.|النافذة كبيرة، والنهر جميل من هنا.
+t! “The key is on the table,” Adam says.|يقول آدم: «المفتاح على الطاولة».
+t Omar puts the family picture on the wall.|يعلق عمر صورة العائلة على الجدار.
+t Now this apartment is his home.|الآن هذه الشقة هي بيته.
+gl shows=يُري; puts=يضع; river=نهر
+q أين المكتب؟|بجانب النافذة;في المطبخ;تحت السرير|0|6
+q ما الجديد في المطبخ؟|الموقد;الثلاجة;الفرن|1|3
+q أين المفتاح؟|على الجدار;على الطاولة;في الصندوق|1|8
+q ماذا وضع عمر على الجدار؟|مرآة;ساعة;صورة العائلة|2|9
+= 4|أول أسبوع
+t Omar wakes up at six every day.|يستيقظ عمر السادسة كل يوم.
+t He prays, takes a shower and eats breakfast.|يصلي ويستحم ويفطر.
+t He leaves home early and takes the bus to school.|يغادر البيت مبكراً ويركب الحافلة إلى المدرسة.
+t His class starts at eight.|تبدأ حصته في الثامنة.
+t He listens to Emma and writes in his notebook.|يستمع إلى إيما ويكتب في دفتره.
+t In the afternoon he works in a small cafe.|بعد الظهر يعمل في مقهى صغير.
+t His boss is Jack. He is a kind man.|رئيسه جاك. هو رجل طيب.
+t They take a break at five and drink coffee.|يأخذان استراحة في الخامسة ويشربان القهوة.
+t At night Omar does his homework.|في الليل يحل عمر واجبه.
+t He is tired, but he is happy.|هو متعب، لكنه سعيد.
+gl tired=متعب; but=لكن; takes=يأخذ
+q متى يستيقظ عمر؟|الخامسة;السادسة;السابعة|1|1
+q أين يعمل؟|في مقهى;في بنك;في مكتبة|0|6
+q من رئيسه؟|آدم;بن;جاك|2|7
+q ماذا يفعل في الليل؟|يحل واجبه;يزور آدم;يطبخ|0|9
+= 5|يوم في المقهى
+t Today the cafe is busy.|اليوم المقهى مزدحم.
+t A woman says, “I would like tea and a cheese sandwich, please.”|تقول امرأة: «أريد شاياً وشطيرة جبن من فضلك».
+t Omar brings her coffee.|يُحضر لها عمر قهوة.
+t! “Excuse me, this is not my order,” she says.|تقول: «لو سمحت، هذا ليس طلبي».
+t! “Sorry!” Omar says.|يقول عمر: «آسف!».
+t He brings the tea and the sandwich.|يُحضر الشاي والشطيرة.
+t He gives her a small cake, too, because he is sorry.|ويعطيها كعكة صغيرة أيضاً لأنه آسف.
+t She likes it very much.|تعجبها كثيراً.
+t! “The food here is fresh and delicious,” she says.|تقول: «الأكل هنا طازج ولذيذ».
+t Jack sees this and smiles.|يرى جاك هذا ويبتسم.
+gl would=أود; brings=يُحضر; gives=يعطي; smiles=يبتسم; sorry=آسف
+q ماذا طلبت المرأة؟|قهوة وكعكة;شاياً وشطيرة جبن;شوربة وخبزاً|1|2
+q ماذا أحضر لها عمر أولاً؟|قهوة;عصيراً;ماء|0|3
+q لماذا أعطاها كعكة؟|لأنها جائعة;لأنه آسف;لأن المقهى مزدحم|1|7
+q كيف الأكل هنا حسب المرأة؟|مالح;طازج ولذيذ;حامض|1|9
+= 6|موعد يوم الجمعة
+t On Friday Omar usually sleeps late.|يوم الجمعة ينام عمر عادة إلى وقت متأخر.
+t His calendar says, “Class trip, ten o'clock.”|في تقويمه: «رحلة الفصل، الساعة العاشرة».
+t Omar looks at the clock. It is half past nine.|ينظر عمر إلى الساعة. إنها التاسعة والنصف.
+t! “Oh no, I am late!”|«أوه لا، تأخرت!»
+t He washes quickly and runs to the bus.|يغتسل بسرعة ويركض إلى الحافلة.
+t He is at the school at ten, but the door is closed.|يصل المدرسة في العاشرة، لكن الباب مغلق.
+t Emma calls him. “Omar, the trip is tomorrow, on Saturday.”|تتصل به إيما: «يا عمر، الرحلة غداً يوم السبت».
+t Omar laughs. The date on his calendar is not right.|يضحك عمر. التاريخ في تقويمه ليس صحيحاً.
+t Now he has a free day.|الآن عنده يوم فارغ.
+t He visits Jack's cafe and drinks coffee slowly.|يزور مقهى جاك ويشرب القهوة على مهل.
+gl past=بعد; quickly=بسرعة; laughs=يضحك; washes=يغتسل; says=يقول; o'clock=الساعة (تماماً); trip=رحلة; slowly=ببطء; calls=يتصل; jack's=خاص بجاك
+q كم كانت الساعة حين نظر إليها؟|التاسعة والنصف;العاشرة;الثامنة|0|3
+q كيف كان باب المدرسة؟|مفتوحاً;مغلقاً;مكسوراً|1|6
+q في أي يوم الرحلة؟|الجمعة;السبت;الأحد|1|7
+q ماذا فعل عمر في يومه الفارغ؟|نام;زار مقهى جاك;ذهب إلى السوق|1|10
+= 7|المطر والسترة
+t It is Monday morning, and it is cold.|صباح الاثنين والجو بارد.
+t Omar is wearing a white shirt and black pants.|عمر يلبس قميصاً أبيض وبنطالاً أسود.
+t He is not wearing a coat.|لا يلبس معطفاً.
+t He is waiting at the bus stop, and it is raining.|ينتظر في موقف الحافلة، والمطر ينزل.
+t Emma is standing there too. She is wearing a red scarf.|إيما واقفة هناك أيضاً. تلبس وشاحاً أحمر.
+t! “Are you cold?” she asks.|تسأل: «هل تشعر بالبرد؟».
+t! “Yes, I am. My hands are very cold!”|«نعم. يداي باردتان جداً!»
+t Emma has her brother's old jacket in her bag.|مع إيما في حقيبتها سترة أخيها القديمة.
+t Omar is putting it on. It is big and loose.|عمر يلبسها الآن. هي كبيرة وواسعة.
+t! “It is big, but it is warm,” he says. “Thank you.”|يقول: «هي كبيرة لكنها دافئة. شكراً».
+gl standing=واقفة; asks=تسأل; has=عندها; their=لهم
+q ماذا كان عمر يلبس؟|معطفاً;قميصاً أبيض وبنطالاً أسود;قميصاً أزرق|1|2
+q ماذا كانت إيما تلبس؟|وشاحاً أحمر;قبعة;معطفاً بنياً|0|5
+q لمن السترة؟|لأبي عمر;لأخي إيما;لآدم|1|8
+q كيف كانت السترة؟|ضيقة;واسعة ودافئة;جديدة|1|10
+= 8|أول ثلج
+t It is winter in Boston.|الوقت شتاء في بوسطن.
+t Omar looks out the window. Everything is white.|ينظر عمر من النافذة. كل شيء أبيض.
+t It is snowing! He can't believe it.|إنها تثلج! لا يصدق.
+t He never sees snow in the desert at home.|لا يرى الثلج أبداً في صحراء بلده.
+t He calls Adam. “Can you come to the park?”|يتصل بآدم: «تقدر تجي الحديقة؟».
+t! “Yes, I can, but wear a warm coat and boots!”|«نعم أقدر، لكن البس معطفاً دافئاً وحذاءً طويلاً!»
+t In the park, a dog is jumping in the snow.|في الحديقة كلب يقفز في الثلج.
+t Omar and Adam play like children.|يلعب عمر وآدم مثل الأطفال.
+t Omar can't walk fast, and he falls two times.|لا يستطيع عمر المشي بسرعة، ويسقط مرتين.
+t Then they drink hot chocolate at home.|ثم يشربان شوكولاتة ساخنة في البيت.
+gl believe=يصدق; falls=يسقط; times=مرات; everything=كل شيء; never=أبداً
+q ما الفصل؟|الصيف;الشتاء;الربيع|1|1
+q بمن يتصل عمر؟|بآدم;بإيما;بأمه|0|5
+q ماذا كان يقفز في الثلج؟|قطة;كلب;طائر|1|7
+q ماذا شربا في البيت؟|شاياً;قهوة;شوكولاتة ساخنة|2|10
+= 9|هدية لأمي
+t Omar wants a gift for his mother.|يريد عمر هدية لأمه.
+t He goes to the mall with Lina.|يذهب إلى المجمع مع لينا.
+t First they look at perfume. “How much is this bottle?”|أولاً ينظران إلى العطور: «بكم هذه الزجاجة؟».
+t It is ninety dollars, and that is too expensive.|سعرها تسعون دولاراً، وهذا غالٍ جداً.
+t Omar has only fifty dollars in his wallet.|مع عمر خمسون دولاراً فقط في محفظته.
+t Then Lina sees a blue scarf.|ثم ترى لينا وشاحاً أزرق.
+t It is on sale for thirty dollars.|هو في التخفيضات بثلاثين دولاراً.
+t! “I want it,” Omar says. “Blue is her favorite color.”|يقول عمر: «أريده. الأزرق لونها المفضل».
+t He pays and keeps the receipt.|يدفع ويحتفظ بالإيصال.
+t With the rest of the money, he buys some dates for Lina.|وبباقي المال يشتري بعض التمر للينا.
+gl keeps=يحتفظ; rest=باقي; ninety=تسعون; only=فقط; pays=يدفع
+q بكم زجاجة العطر؟|خمسون دولاراً;تسعون دولاراً;ثلاثون دولاراً|1|4
+q كم مع عمر؟|خمسون دولاراً;مئة دولار;أربعون دولاراً|0|5
+q ماذا اشترى لأمه؟|عطراً;وشاحاً أزرق;لعبة|1|8
+q ماذا اشترى للينا؟|تمراً;كعكة;وشاحاً|0|10
+= 10|الضياع
+t Today Omar is in a new part of the city.|اليوم عمر في حي جديد من المدينة.
+t He wants to send the gift from the post office.|يريد إرسال الهدية من مكتب البريد.
+t He can't find it, and his phone is off.|لا يجده، وهاتفه مطفأ.
+t He sees an old man at the bus stop.|يرى رجلاً كبير السن في موقف الحافلة.
+t! “Excuse me, where is the post office?” Omar asks.|يسأل عمر: «لو سمحت، أين مكتب البريد؟».
+t! “Go straight and turn left at the traffic light,” the man says.|يقول الرجل: «امشِ على طول ثم انعطف يساراً عند الإشارة».
+t! “Cross the road. It is next to the bank, across from the mosque.”|«اعبر الطريق. هو بجانب البنك، مقابل المسجد».
+t Omar walks two blocks and finds it.|يمشي عمر مربعين فيجده.
+t The gift is on its way to Jeddah.|الهدية في طريقها إلى جدة.
+t Then he takes the metro home.|ثم يركب المترو إلى البيت.
+gl send=يرسل; way=طريق; its=ها; finds=يجد; off=مطفأ; asks=يسأل; part=جزء
+q عمّ يبحث عمر؟|عن البنك;عن مكتب البريد;عن المتحف|1|5
+q لماذا لم يستخدم هاتفه؟|نسيه;لأنه مطفأ;ضاع|1|3
+q أين مكتب البريد؟|بجانب البنك;أمام الفندق;عند المطار|0|7
+q كيف رجع إلى البيت؟|بالحافلة;بالمترو;مشياً|1|10
+= 11|المباراة
+t Omar is a new member of a football club.|عمر عضو جديد في نادي كرة قدم.
+t He likes playing football, but he is not very good at it.|يحب لعب الكرة، لكنه لا يجيدها كثيراً.
+t The coach is a kind man. He teaches Omar every Friday.|المدرب رجل طيب. يعلّم عمر كل جمعة.
+t On Saturday there is a big match.|يوم السبت مباراة كبيرة.
+t Omar plays with Adam and Jack.|يلعب عمر مع آدم وجاك.
+t Emma and Lina are watching.|إيما ولينا تشاهدان.
+t At the end, the score is one to one.|في النهاية النتيجة واحد لواحد.
+t Then Omar runs fast and kicks the ball.|ثم يركض عمر بسرعة ويركل الكرة.
+t! “Goal!” Everyone shouts his name.|«هدف!» يهتف الجميع باسمه.
+t After the match, they enjoy a picnic in the park.|بعد المباراة يستمتعون بنزهة في الحديقة.
+gl score=النتيجة; kicks=يركل; goal=هدف; shouts=يهتف; everyone=الجميع; end=النهاية
+q من يعلّم عمر كل جمعة؟|المدرب;آدم;إيما|0|3
+q في أي يوم المباراة؟|الجمعة;السبت;الأحد|1|4
+q ماذا حدث في النهاية؟|خسر الفريق;سجل عمر هدفاً;توقفت المباراة|1|9
+q ماذا فعلوا بعد المباراة؟|ناموا;خرجوا في نزهة;ذهبوا إلى المجمع|1|10
+= 12|بعد سنة
+t Yesterday was the last day of the class.|أمس كان آخر يوم في الفصل.
+t There was a small party, and Adam made a cake.|كانت هناك حفلة صغيرة، وآدم صنع كعكة.
+t Emma gave Omar a book.|أعطت إيما عمر كتاباً.
+t Omar remembered his first week in Boston.|تذكر عمر أسبوعه الأول في بوسطن.
+t Then everything was new and difficult.|آنذاك كان كل شيء جديداً وصعباً.
+t He was quiet, and he missed his family.|كان هادئاً، واشتاق إلى عائلته.
+t Now he has friends, a job and a home.|الآن عنده أصدقاء ووظيفة وبيت.
+t Last night his mother called. She loved the blue scarf.|اتصلت أمه الليلة الماضية. أعجبها الوشاح الأزرق كثيراً.
+t! “We are proud of you,” she said.|قالت: «نحن فخورون بك».
+t Omar was very happy. He is ready for the next level.|كان عمر سعيداً جداً. هو جاهز للمستوى التالي.
+gl proud=فخور; level=مستوى; gave=أعطى; remembered=تذكر; missed=اشتاق; called=اتصل; loved=أحب; said=قال; everything=كل شيء; has=عنده
+q من صنع الكعكة؟|إيما;آدم;لينا|1|2
+q ماذا أعطته إيما؟|هاتفاً;كتاباً;سترة|1|3
+q كيف كان أسبوعه الأول؟|سهلاً;صعباً;مملاً|1|5
+q ماذا أعجب أمه؟|الوشاح الأزرق;العطر;الساعة|0|8
