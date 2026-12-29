@@ -46,6 +46,15 @@ val LOCAL_NAMES = listOf(
     "Ramadan", "Eid", "Quran", "Hajj", "Umrah", "kabsa", "mandi",
 )
 
+/** Everyday spellings the dictionary lacks. */
+private val ALSO_WORDS = listOf("ok")
+
+/** Words that are said twice on purpose, as when reading out a phone number. */
+private val MAY_REPEAT = setOf(
+    "had", "that", "very", "so", "no", "bye", "oh", "zero", "one", "two", "three", "four", "five", "six",
+    "seven", "eight", "nine",
+)
+
 private val VERBS = mapOf(
     "like" to "likes", "love" to "loves", "want" to "wants", "need" to "needs", "go" to "goes", "work" to "works",
     "live" to "lives", "play" to "plays", "study" to "studies", "eat" to "eats", "drink" to "drinks",
@@ -81,7 +90,7 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
             if (!hidden && (word == low || low !in suggestable)) suggestable[low] = word
         }
         dictionary.filter { it.isNotEmpty() }.forEach { add(it.removePrefix("!"), it.startsWith("!")) }
-        LOCAL_NAMES.forEach { add(it, false) }
+        (LOCAL_NAMES + ALSO_WORDS).forEach { add(it, false) }
         studied.forEach {
             preferred += it.lowercase()
             if (it.lowercase() !in lowercase && it.lowercase() !in capitalOnly) add(it, false)
@@ -240,7 +249,7 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
                 if (first.lower == "an" && plain && !vowel && !soundsVowel) {
                     add(Note(first.start, first.end, "قبل ${en(next.word)} نقول ${en("a")}.", listOf(cased("a", first.word))))
                 }
-                if (first.lower == next.lower && first.lower !in setOf("had", "that", "very", "so", "no", "bye")) {
+                if (first.lower == next.lower && first.lower !in MAY_REPEAT) {
                     add(Note(first.end, next.end, "${en(next.word)} مكررة.", listOf("")))
                 }
             }
