@@ -4,7 +4,7 @@
 d Omar|m|Hi! Are you a new student?|أهلاً! هل أنت طالبة جديدة؟
 d Mia|f|Yes, I am. My name is Mia.|نعم. اسمي ميا.
 d Omar|m|Nice to meet you, Mia. I am Omar.|تشرفت بمعرفتك يا ميا. أنا عمر.
-d Mia|f|Nice to meet Omar at last!|سعدت بلقاء عمر أخيراً!
+d Mia|f|It is nice to meet a classmate.|من الجميل أن ألتقي بزميل في الفصل.
 d Omar|m|Are you from Boston?|هل أنت من بوسطن؟
 d Mia|f|No, I am not. I am from Jeddah.|لا. أنا من جدة.
 d Omar|m|Great, I am from Jeddah too. What is your job?|رائع، وأنا من جدة أيضاً. ما وظيفتك؟
