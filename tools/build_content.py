@@ -107,7 +107,7 @@ def explain(data):
         if word and right == word["ar"]:
             q["why"] = f"{word['en']} تعني «{right}». مثال: {word['example']['en']}"
         elif q.get("audio") in heard and (right == heard[q["audio"]]["ar"] or right == heard[q["audio"]]["en"]):
-            q["why"] = f"سمعت: {q['en']} ومعناها: {heard[q['audio']]['ar']}"
+            q["why"] = f"سمعت: \u2066{q['en']}\u2069 ومعناها: {heard[q['audio']]['ar']}"
         else:
             q["why"] = written.get((q.get("show") or q.get("en") or q["prompt"], right), "")
 
@@ -253,7 +253,7 @@ def exam_bank(units):
             add("communication", choice(rng, "اختر الرد المناسب", right, [w1, w2], why, said), said)
         for i, ((en, ar, w1, w2), _) in enumerate(found["l"], 1):
             heard = clip(f"e{number}l{i}", en, ar, "male" if (number + i) % 2 else "female")
-            why = f"سمعت: {en} ومعناها: {ar}"
+            why = f"سمعت: \u2066{en}\u2069 ومعناها: {ar}"
             add("listening", choice(rng, "استمع واختر المعنى.", ar, [w1, w2], why, heard=heard), en)
         for parts, _ in found["o"]:
             add("writing", {**order(parts), "why": f"معنى الجملة: {parts[0]}"}, parts[1])
@@ -374,7 +374,7 @@ def listening_tasks(units):
         else:
             question, right, w1, w2, at = fields
             heard = tasks[-1]["lines"][int(at) - 1]["en"]
-            tasks[-1]["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: {heard}"))
+            tasks[-1]["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: \u2066{heard}\u2069"))
     assert [t["unit"] for t in tasks] == [u["id"] for u in units], "one conversation a unit, in order"
     return tasks
 

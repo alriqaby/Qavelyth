@@ -944,7 +944,7 @@
           "No, they are not new. They are my friends."
          ],
          "answer": 0,
-         "why": "سمعت: Are Adam and Jack new here? ومعناها: هل آدم وجاك جديدان هنا؟",
+         "why": "سمعت: ⁦Are Adam and Jack new here?⁩ ومعناها: هل آدم وجاك جديدان هنا؟",
          "audio": "u1l6d1",
          "en": "Are Adam and Jack new here?",
          "voice": "female"
@@ -1016,7 +1016,7 @@
           "لا، ليسا جديدين. هما صديقاي."
          ],
          "answer": 1,
-         "why": "سمعت: Yes, and we are happy. ومعناها: نعم، ونحن سعداء.",
+         "why": "سمعت: ⁦Yes, and we are happy.⁩ ومعناها: نعم، ونحن سعداء.",
          "audio": "u1l6d4",
          "en": "Yes, and we are happy.",
          "voice": "male"
@@ -2043,7 +2043,7 @@
           "I am fine, but a little tired."
          ],
          "answer": 0,
-         "why": "سمعت: Okay. See you later. ومعناها: حسناً. أراك لاحقاً.",
+         "why": "سمعت: ⁦Okay. See you later.⁩ ومعناها: حسناً. أراك لاحقاً.",
          "audio": "u1l7d4",
          "en": "Okay. See you later.",
          "voice": "male"
@@ -2115,7 +2115,7 @@
           "حسناً. أراك لاحقاً."
          ],
          "answer": 1,
-         "why": "سمعت: I am fine, but a little tired. ومعناها: أنا بخير، لكني متعب قليلاً.",
+         "why": "سمعت: ⁦I am fine, but a little tired.⁩ ومعناها: أنا بخير، لكني متعب قليلاً.",
          "audio": "u1l7d3",
          "en": "I am fine, but a little tired.",
          "voice": "male"
@@ -2404,7 +2404,7 @@
           "What is the name, please?"
          ],
          "answer": 1,
-         "why": "سمعت: Sure. A, L, I. ومعناها: أكيد: A, L, I.",
+         "why": "سمعت: ⁦Sure. A, L, I.⁩ ومعناها: أكيد: A, L, I.",
          "audio": "u1l8d4",
          "en": "Sure. A, L, I.",
          "voice": "male"
@@ -2476,7 +2476,7 @@
           "عفواً، مرة ثانية؟"
          ],
          "answer": 1,
-         "why": "سمعت: My name is Ali. A, L, I. ومعناها: اسمي علي: A, L, I.",
+         "why": "سمعت: ⁦My name is Ali. A, L, I.⁩ ومعناها: اسمي علي: A, L, I.",
          "audio": "u1l8d2",
          "en": "My name is Ali. A, L, I.",
          "voice": "male"
@@ -3052,7 +3052,7 @@
           "Are your parents in Boston?"
          ],
          "answer": 0,
-         "why": "سمعت: Do you have a big family? ومعناها: هل عندك عائلة كبيرة؟",
+         "why": "سمعت: ⁦Do you have a big family?⁩ ومعناها: هل عندك عائلة كبيرة؟",
          "audio": "u2l1d1",
          "en": "Do you have a big family?",
          "voice": "male"
@@ -3124,7 +3124,7 @@
           "هل عندك عائلة كبيرة؟"
          ],
          "answer": 1,
-         "why": "سمعت: Are your parents in Boston? ومعناها: هل والداك في بوسطن؟",
+         "why": "سمعت: ⁦Are your parents in Boston?⁩ ومعناها: هل والداك في بوسطن؟",
          "audio": "u2l1d3",
          "en": "Are your parents in Boston?",
          "voice": "male"
@@ -3399,7 +3399,7 @@
           "And who is the young woman?"
          ],
          "answer": 2,
-         "why": "سمعت: And who is the young woman? ومعناها: ومن المرأة الشابة؟",
+         "why": "سمعت: ⁦And who is the young woman?⁩ ومعناها: ومن المرأة الشابة؟",
          "audio": "u2l2d3",
          "en": "And who is the young woman?",
          "voice": "female"
@@ -3471,7 +3471,7 @@
           "هي ابنة عمي."
          ],
          "answer": 2,
-         "why": "سمعت: She is my uncle's daughter. ومعناها: هي ابنة عمي.",
+         "why": "سمعت: ⁦She is my uncle's daughter.⁩ ومعناها: هي ابنة عمي.",
          "audio": "u2l2d4",
          "en": "She is my uncle's daughter.",
          "voice": "male"
@@ -3760,7 +3760,7 @@
           "He is twelve."
          ],
          "answer": 2,
-         "why": "سمعت: He is twelve. ومعناها: عمره اثنتا عشرة سنة.",
+         "why": "سمعت: ⁦He is twelve.⁩ ومعناها: عمره اثنتا عشرة سنة.",
          "audio": "u2l3d2",
          "en": "He is twelve.",
          "voice": "male"
@@ -3832,7 +3832,7 @@
           "وأنت كم عمرك؟"
          ],
          "answer": 1,
-         "why": "سمعت: How old is your brother? ومعناها: كم عمر أخيك؟",
+         "why": "سمعت: ⁦How old is your brother?⁩ ومعناها: كم عمر أخيك؟",
          "audio": "u2l3d1",
          "en": "How old is your brother?",
          "voice": "male"
@@ -4106,7 +4106,7 @@
           "He is seventy-two years old."
          ],
          "answer": 0,
-         "why": "سمعت: And your grandmother? ومعناها: وجدتك؟",
+         "why": "سمعت: ⁦And your grandmother?⁩ ومعناها: وجدتك؟",
          "audio": "u2l5d3",
          "en": "And your grandmother?",
          "voice": "male"
@@ -4178,7 +4178,7 @@
           "كم عمر جدك؟"
          ],
          "answer": 0,
-         "why": "سمعت: He is seventy-two years old. ومعناها: عمره اثنتان وسبعون سنة.",
+         "why": "سمعت: ⁦He is seventy-two years old.⁩ ومعناها: عمره اثنتان وسبعون سنة.",
          "audio": "u2l5d2",
          "en": "He is seventy-two years old.",
          "voice": "male"
@@ -4451,7 +4451,7 @@
           "What is the address, please?"
          ],
          "answer": 0,
-         "why": "سمعت: And the phone number? ومعناها: ورقم الهاتف؟",
+         "why": "سمعت: ⁦And the phone number?⁩ ومعناها: ورقم الهاتف؟",
          "audio": "u2l6d3",
          "en": "And the phone number?",
          "voice": "female"
@@ -4523,7 +4523,7 @@
           "ما العنوان من فضلك؟"
          ],
          "answer": 2,
-         "why": "سمعت: What is the address, please? ومعناها: ما العنوان من فضلك؟",
+         "why": "سمعت: ⁦What is the address, please?⁩ ومعناها: ما العنوان من فضلك؟",
          "audio": "u2l6d1",
          "en": "What is the address, please?",
          "voice": "female"
@@ -4795,7 +4795,7 @@
           "It is in October."
          ],
          "answer": 1,
-         "why": "سمعت: What day is it today? ومعناها: ما اليوم؟",
+         "why": "سمعت: ⁦What day is it today?⁩ ومعناها: ما اليوم؟",
          "audio": "u2l7d3",
          "en": "What day is it today?",
          "voice": "male"
@@ -4867,7 +4867,7 @@
           "السبت."
          ],
          "answer": 1,
-         "why": "سمعت: It is in October. ومعناها: في أكتوبر.",
+         "why": "سمعت: ⁦It is in October.⁩ ومعناها: في أكتوبر.",
          "audio": "u2l7d2",
          "en": "It is in October.",
          "voice": "male"
@@ -5109,7 +5109,7 @@
           "هل عندك عائلة كبيرة؟"
          ],
          "answer": 0,
-         "why": "سمعت: Yes. I have two brothers and one sister. ومعناها: نعم. عندي أخوان وأخت.",
+         "why": "سمعت: ⁦Yes. I have two brothers and one sister.⁩ ومعناها: نعم. عندي أخوان وأخت.",
          "audio": "u2l1d2",
          "en": "Yes. I have two brothers and one sister.",
          "voice": "male"
@@ -5423,7 +5423,7 @@
           "Yes. There are three bedrooms."
          ],
          "answer": 2,
-         "why": "سمعت: Yes. There are three bedrooms. ومعناها: نعم. فيه ثلاث غرف نوم.",
+         "why": "سمعت: ⁦Yes. There are three bedrooms.⁩ ومعناها: نعم. فيه ثلاث غرف نوم.",
          "audio": "u3l1d2",
          "en": "Yes. There are three bedrooms.",
          "voice": "male"
@@ -5495,7 +5495,7 @@
           "هل توجد حديقة؟"
          ],
          "answer": 0,
-         "why": "سمعت: Is your new house big? ومعناها: هل بيتكم الجديد كبير؟",
+         "why": "سمعت: ⁦Is your new house big?⁩ ومعناها: هل بيتكم الجديد كبير؟",
          "audio": "u3l1d1",
          "en": "Is your new house big?",
          "voice": "female"
@@ -5826,7 +5826,7 @@
           "Where is my key?"
          ],
          "answer": 2,
-         "why": "سمعت: Where is my key? ومعناها: أين مفتاحي؟",
+         "why": "سمعت: ⁦Where is my key?⁩ ومعناها: أين مفتاحي؟",
          "audio": "u3l2d1",
          "en": "Where is my key?",
          "voice": "male"
@@ -5898,7 +5898,7 @@
           "أين مفتاحي؟"
          ],
          "answer": 0,
-         "why": "سمعت: Is it on the table? ومعناها: هل هو على الطاولة؟",
+         "why": "سمعت: ⁦Is it on the table?⁩ ومعناها: هل هو على الطاولة؟",
          "audio": "u3l2d2",
          "en": "Is it on the table?",
          "voice": "female"
@@ -6197,7 +6197,7 @@
           "Is this your room?"
          ],
          "answer": 0,
-         "why": "سمعت: And are these your books? ومعناها: وهل هذه كتبك؟",
+         "why": "سمعت: ⁦And are these your books?⁩ ومعناها: وهل هذه كتبك؟",
          "audio": "u3l3d3",
          "en": "And are these your books?",
          "voice": "female"
@@ -6269,7 +6269,7 @@
           "نعم."
          ],
          "answer": 1,
-         "why": "سمعت: No, that is my room over there. ومعناها: لا، تلك غرفتي هناك.",
+         "why": "سمعت: ⁦No, that is my room over there.⁩ ومعناها: لا، تلك غرفتي هناك.",
          "audio": "u3l3d2",
          "en": "No, that is my room over there.",
          "voice": "male"
@@ -6513,7 +6513,7 @@
           "لا، لكن يوجد مطبخ كبير."
          ],
          "answer": 2,
-         "why": "سمعت: No, but there is a big kitchen. ومعناها: لا، لكن يوجد مطبخ كبير.",
+         "why": "سمعت: ⁦No, but there is a big kitchen.⁩ ومعناها: لا، لكن يوجد مطبخ كبير.",
          "audio": "u3l1d4",
          "en": "No, but there is a big kitchen.",
          "voice": "male"
@@ -6843,7 +6843,7 @@
           "Do you eat breakfast?"
          ],
          "answer": 2,
-         "why": "سمعت: Do you eat breakfast? ومعناها: هل تفطر؟",
+         "why": "سمعت: ⁦Do you eat breakfast?⁩ ومعناها: هل تفطر؟",
          "audio": "u4l1d3",
          "en": "Do you eat breakfast?",
          "voice": "male"
@@ -6915,7 +6915,7 @@
           "نعم. آكل البيض وأشرب القهوة."
          ],
          "answer": 0,
-         "why": "سمعت: When do you wake up? ومعناها: متى تستيقظ؟",
+         "why": "سمعت: ⁦When do you wake up?⁩ ومعناها: متى تستيقظ؟",
          "audio": "u4l1d1",
          "en": "When do you wake up?",
          "voice": "male"
@@ -7205,7 +7205,7 @@
           "No, he takes the bus."
          ],
          "answer": 2,
-         "why": "سمعت: No, he takes the bus. ومعناها: لا، يركب الحافلة.",
+         "why": "سمعت: ⁦No, he takes the bus.⁩ ومعناها: لا، يركب الحافلة.",
          "audio": "u4l2d4",
          "en": "No, he takes the bus.",
          "voice": "male"
@@ -7277,7 +7277,7 @@
           "هل يذهب بالسيارة؟"
          ],
          "answer": 0,
-         "why": "سمعت: What does your brother do? ومعناها: ماذا يعمل أخوك؟",
+         "why": "سمعت: ⁦What does your brother do?⁩ ومعناها: ماذا يعمل أخوك؟",
          "audio": "u4l2d1",
          "en": "What does your brother do?",
          "voice": "female"
@@ -7564,7 +7564,7 @@
           "Does your brother read too?"
          ],
          "answer": 1,
-         "why": "سمعت: No, I don't. I read. ومعناها: لا. أقرأ.",
+         "why": "سمعت: ⁦No, I don't. I read.⁩ ومعناها: لا. أقرأ.",
          "audio": "u4l3d2",
          "en": "No, I don't. I read.",
          "voice": "female"
@@ -7636,7 +7636,7 @@
           "هل تشاهدين التلفاز في المساء؟"
          ],
          "answer": 0,
-         "why": "سمعت: No, he doesn't. He sleeps early. ومعناها: لا. ينام مبكراً.",
+         "why": "سمعت: ⁦No, he doesn't. He sleeps early.⁩ ومعناها: لا. ينام مبكراً.",
          "audio": "u4l3d4",
          "en": "No, he doesn't. He sleeps early.",
          "voice": "female"
@@ -7884,7 +7884,7 @@
           "متى تستيقظ؟"
          ],
          "answer": 2,
-         "why": "سمعت: When do you wake up? ومعناها: متى تستيقظ؟",
+         "why": "سمعت: ⁦When do you wake up?⁩ ومعناها: متى تستيقظ؟",
          "audio": "u4l1d1",
          "en": "When do you wake up?",
          "voice": "male"
@@ -8222,7 +8222,7 @@
           "Are you hungry?"
          ],
          "answer": 1,
-         "why": "سمعت: Yes, I am. What do we have? ومعناها: نعم. ماذا عندنا؟",
+         "why": "سمعت: ⁦Yes, I am. What do we have?⁩ ومعناها: نعم. ماذا عندنا؟",
          "audio": "u5l1d2",
          "en": "Yes, I am. What do we have?",
          "voice": "male"
@@ -8294,7 +8294,7 @@
           "رائع. ممكن ماء أيضاً؟"
          ],
          "answer": 0,
-         "why": "سمعت: Are you hungry? ومعناها: هل أنت جائع؟",
+         "why": "سمعت: ⁦Are you hungry?⁩ ومعناها: هل أنت جائع؟",
          "audio": "u5l1d1",
          "en": "Are you hungry?",
          "voice": "male"
@@ -8583,7 +8583,7 @@
           "Do you like fish?"
          ],
          "answer": 1,
-         "why": "سمعت: Try this salad. It is delicious. ومعناها: جرّب هذه السلطة. إنها لذيذة.",
+         "why": "سمعت: ⁦Try this salad. It is delicious.⁩ ومعناها: جرّب هذه السلطة. إنها لذيذة.",
          "audio": "u5l2d3",
          "en": "Try this salad. It is delicious.",
          "voice": "male"
@@ -8655,7 +8655,7 @@
           "جرّب هذه السلطة. إنها لذيذة."
          ],
          "answer": 1,
-         "why": "سمعت: Thank you. I love salad. ومعناها: شكراً. أنا أحب السلطة.",
+         "why": "سمعت: ⁦Thank you. I love salad.⁩ ومعناها: شكراً. أنا أحب السلطة.",
          "audio": "u5l2d4",
          "en": "Thank you. I love salad.",
          "voice": "male"
@@ -8942,7 +8942,7 @@
           "Do Adam and Jack like fish?"
          ],
          "answer": 0,
-         "why": "سمعت: And Lina? I don't see her. ومعناها: ولينا؟ لا أراها.",
+         "why": "سمعت: ⁦And Lina? I don't see her.⁩ ومعناها: ولينا؟ لا أراها.",
          "audio": "u5l5d3",
          "en": "And Lina? I don't see her.",
          "voice": "female"
@@ -9014,7 +9014,7 @@
           "هل يحب آدم وجاك السمك؟"
          ],
          "answer": 0,
-         "why": "سمعت: Yes, they love it. ومعناها: نعم، يحبانه كثيراً.",
+         "why": "سمعت: ⁦Yes, they love it.⁩ ومعناها: نعم، يحبانه كثيراً.",
          "audio": "u5l5d2",
          "en": "Yes, they love it.",
          "voice": "male"
@@ -9287,7 +9287,7 @@
           "Why don't you eat meat?"
          ],
          "answer": 2,
-         "why": "سمعت: Why don't you eat meat? ومعناها: لماذا لا تأكل اللحم؟",
+         "why": "سمعت: ⁦Why don't you eat meat?⁩ ومعناها: لماذا لا تأكل اللحم؟",
          "audio": "u5l6d1",
          "en": "Why don't you eat meat?",
          "voice": "male"
@@ -9359,7 +9359,7 @@
           "لأني لا أحبه."
          ],
          "answer": 2,
-         "why": "سمعت: Because I don't like it. ومعناها: لأني لا أحبه.",
+         "why": "سمعت: ⁦Because I don't like it.⁩ ومعناها: لأني لا أحبه.",
          "audio": "u5l6d2",
          "en": "Because I don't like it.",
          "voice": "male"
@@ -9667,7 +9667,7 @@
           "What would you like?"
          ],
          "answer": 2,
-         "why": "سمعت: What would you like? ومعناها: ماذا تحب أن تطلب؟",
+         "why": "سمعت: ⁦What would you like?⁩ ومعناها: ماذا تحب أن تطلب؟",
          "audio": "u5l3d1",
          "en": "What would you like?",
          "voice": "male"
@@ -9739,7 +9739,7 @@
           "عصير برتقال من فضلك."
          ],
          "answer": 0,
-         "why": "سمعت: I'd like the soup, please. ومعناها: أريد الشوربة من فضلك.",
+         "why": "سمعت: ⁦I'd like the soup, please.⁩ ومعناها: أريد الشوربة من فضلك.",
          "audio": "u5l3d2",
          "en": "I'd like the soup, please.",
          "voice": "female"
@@ -9981,7 +9981,7 @@
           "نعم. ماذا عندنا؟"
          ],
          "answer": 2,
-         "why": "سمعت: Yes, I am. What do we have? ومعناها: نعم. ماذا عندنا؟",
+         "why": "سمعت: ⁦Yes, I am. What do we have?⁩ ومعناها: نعم. ماذا عندنا؟",
          "audio": "u5l1d2",
          "en": "Yes, I am. What do we have?",
          "voice": "male"
@@ -10312,7 +10312,7 @@
           "It is a quarter past three."
          ],
          "answer": 1,
-         "why": "سمعت: What time is the bus? ومعناها: متى الحافلة؟",
+         "why": "سمعت: ⁦What time is the bus?⁩ ومعناها: متى الحافلة؟",
          "audio": "u6l1d3",
          "en": "What time is the bus?",
          "voice": "female"
@@ -10384,7 +10384,7 @@
           "الثالثة والربع."
          ],
          "answer": 2,
-         "why": "سمعت: It is a quarter past three. ومعناها: الثالثة والربع.",
+         "why": "سمعت: ⁦It is a quarter past three.⁩ ومعناها: الثالثة والربع.",
          "audio": "u6l1d2",
          "en": "It is a quarter past three.",
          "voice": "male"
@@ -10676,7 +10676,7 @@
           "Saturday is good. See you then."
          ],
          "answer": 2,
-         "why": "سمعت: Saturday is good. See you then. ومعناها: السبت مناسب. أراك حينها.",
+         "why": "سمعت: ⁦Saturday is good. See you then.⁩ ومعناها: السبت مناسب. أراك حينها.",
          "audio": "u6l2d4",
          "en": "Saturday is good. See you then.",
          "voice": "male"
@@ -10748,7 +10748,7 @@
           "السبت مناسب. أراك حينها."
          ],
          "answer": 1,
-         "why": "سمعت: Are you free on Friday? ومعناها: هل أنت متفرغ يوم الجمعة؟",
+         "why": "سمعت: ⁦Are you free on Friday?⁩ ومعناها: هل أنت متفرغ يوم الجمعة؟",
          "audio": "u6l2d1",
          "en": "Are you free on Friday?",
          "voice": "male"
@@ -11032,7 +11032,7 @@
           "Are you always busy?"
          ],
          "answer": 1,
-         "why": "سمعت: Sometimes, on the weekend. ومعناها: أحياناً في العطلة.",
+         "why": "سمعت: ⁦Sometimes, on the weekend.⁩ ومعناها: أحياناً في العطلة.",
          "audio": "u6l3d4",
          "en": "Sometimes, on the weekend.",
          "voice": "male"
@@ -11104,7 +11104,7 @@
           "عادة أنشغل بعد الظهر."
          ],
          "answer": 1,
-         "why": "سمعت: Are you always busy? ومعناها: هل أنت مشغول دائماً؟",
+         "why": "سمعت: ⁦Are you always busy?⁩ ومعناها: هل أنت مشغول دائماً؟",
          "audio": "u6l3d1",
          "en": "Are you always busy?",
          "voice": "male"
@@ -11353,7 +11353,7 @@
           "متى الحافلة؟"
          ],
          "answer": 0,
-         "why": "سمعت: Excuse me, what time is it? ومعناها: عفواً، كم الساعة؟",
+         "why": "سمعت: ⁦Excuse me, what time is it?⁩ ومعناها: عفواً، كم الساعة؟",
          "audio": "u6l1d1",
          "en": "Excuse me, what time is it?",
          "voice": "female"
@@ -11656,7 +11656,7 @@
           "They are white."
          ],
          "answer": 0,
-         "why": "سمعت: It is dark blue. ومعناها: أزرق غامق.",
+         "why": "سمعت: ⁦It is dark blue.⁩ ومعناها: أزرق غامق.",
          "audio": "u7l1d2",
          "en": "It is dark blue.",
          "voice": "male"
@@ -11728,7 +11728,7 @@
           "ما لون سترتك الجديدة؟"
          ],
          "answer": 2,
-         "why": "سمعت: What color is your new jacket? ومعناها: ما لون سترتك الجديدة؟",
+         "why": "سمعت: ⁦What color is your new jacket?⁩ ومعناها: ما لون سترتك الجديدة؟",
          "audio": "u7l1d1",
          "en": "What color is your new jacket?",
          "voice": "female"
@@ -12054,7 +12054,7 @@
           "What is she wearing?"
          ],
          "answer": 1,
-         "why": "سمعت: She is wearing a red jacket. ومعناها: تلبس سترة حمراء.",
+         "why": "سمعت: ⁦She is wearing a red jacket.⁩ ومعناها: تلبس سترة حمراء.",
          "audio": "u7l2d4",
          "en": "She is wearing a red jacket.",
          "voice": "female"
@@ -12126,7 +12126,7 @@
           "تلبس سترة حمراء."
          ],
          "answer": 0,
-         "why": "سمعت: What is she wearing? ومعناها: ماذا تلبس؟",
+         "why": "سمعت: ⁦What is she wearing?⁩ ومعناها: ماذا تلبس؟",
          "audio": "u7l2d3",
          "en": "What is she wearing?",
          "voice": "male"
@@ -12415,7 +12415,7 @@
           "Medium. Oh, it is too long."
          ],
          "answer": 1,
-         "why": "سمعت: Try this one. It is shorter. ومعناها: جرّبي هذا. إنه أقصر.",
+         "why": "سمعت: ⁦Try this one. It is shorter.⁩ ومعناها: جرّبي هذا. إنه أقصر.",
          "audio": "u7l3d4",
          "en": "Try this one. It is shorter.",
          "voice": "male"
@@ -12487,7 +12487,7 @@
           "بالتأكيد. ما مقاسك؟"
          ],
          "answer": 0,
-         "why": "سمعت: Can I try this dress on? ومعناها: ممكن أجرّب هذا الفستان؟",
+         "why": "سمعت: ⁦Can I try this dress on?⁩ ومعناها: ممكن أجرّب هذا الفستان؟",
          "audio": "u7l3d1",
          "en": "Can I try this dress on?",
          "voice": "female"
@@ -12734,7 +12734,7 @@
           "أبيض."
          ],
          "answer": 2,
-         "why": "سمعت: They are white. ومعناها: أبيض.",
+         "why": "سمعت: ⁦They are white.⁩ ومعناها: أبيض.",
          "audio": "u7l1d4",
          "en": "They are white.",
          "voice": "male"
@@ -13036,7 +13036,7 @@
           "It is very hot here."
          ],
          "answer": 1,
-         "why": "سمعت: It is cold and cloudy. ومعناها: بارد وغائم.",
+         "why": "سمعت: ⁦It is cold and cloudy.⁩ ومعناها: بارد وغائم.",
          "audio": "u8l1d2",
          "en": "It is cold and cloudy.",
          "voice": "male"
@@ -13108,7 +13108,7 @@
           "هنا حار جداً."
          ],
          "answer": 0,
-         "why": "سمعت: Lucky you! ومعناها: يا حظك!",
+         "why": "سمعت: ⁦Lucky you!⁩ ومعناها: يا حظك!",
          "audio": "u8l1d4",
          "en": "Lucky you!",
          "voice": "male"
@@ -13420,7 +13420,7 @@
           "Sure, but I can't run fast."
          ],
          "answer": 2,
-         "why": "سمعت: Sure, but I can't run fast. ومعناها: أكيد، لكني لا أركض بسرعة.",
+         "why": "سمعت: ⁦Sure, but I can't run fast.⁩ ومعناها: أكيد، لكني لا أركض بسرعة.",
          "audio": "u8l2d3",
          "en": "Sure, but I can't run fast.",
          "voice": "male"
@@ -13492,7 +13492,7 @@
           "نعم. نقدر نلعب كرة القدم؟"
          ],
          "answer": 1,
-         "why": "سمعت: It is sunny. Can you come to the park? ومعناها: الجو مشمس. تقدر تجي الحديقة؟",
+         "why": "سمعت: ⁦It is sunny. Can you come to the park?⁩ ومعناها: الجو مشمس. تقدر تجي الحديقة؟",
          "audio": "u8l2d1",
          "en": "It is sunny. Can you come to the park?",
          "voice": "male"
@@ -13775,7 +13775,7 @@
           "In Boston it snows a lot."
          ],
          "answer": 0,
-         "why": "سمعت: I like winter. It isn't too hot. ومعناها: أحب الشتاء. ليس حاراً.",
+         "why": "سمعت: ⁦I like winter. It isn't too hot.⁩ ومعناها: أحب الشتاء. ليس حاراً.",
          "audio": "u8l3d2",
          "en": "I like winter. It isn't too hot.",
          "voice": "male"
@@ -13847,7 +13847,7 @@
           "في بوسطن تثلج كثيراً."
          ],
          "answer": 2,
-         "why": "سمعت: In Boston it snows a lot. ومعناها: في بوسطن تثلج كثيراً.",
+         "why": "سمعت: ⁦In Boston it snows a lot.⁩ ومعناها: في بوسطن تثلج كثيراً.",
          "audio": "u8l3d3",
          "en": "In Boston it snows a lot.",
          "voice": "female"
@@ -14093,7 +14093,7 @@
           "يا حظك!"
          ],
          "answer": 1,
-         "why": "سمعت: How is the weather there? ومعناها: كيف الطقس عندكم؟",
+         "why": "سمعت: ⁦How is the weather there?⁩ ومعناها: كيف الطقس عندكم؟",
          "audio": "u8l1d1",
          "en": "How is the weather there?",
          "voice": "male"
@@ -14394,7 +14394,7 @@
           "Excuse me, how much is this jacket?"
          ],
          "answer": 2,
-         "why": "سمعت: Excuse me, how much is this jacket? ومعناها: عفواً، بكم هذه السترة؟",
+         "why": "سمعت: ⁦Excuse me, how much is this jacket?⁩ ومعناها: عفواً، بكم هذه السترة؟",
          "audio": "u9l1d1",
          "en": "Excuse me, how much is this jacket?",
          "voice": "male"
@@ -14466,7 +14466,7 @@
           "عفواً، بكم هذه السترة؟"
          ],
          "answer": 0,
-         "why": "سمعت: It is fifty dollars. ومعناها: بخمسين دولاراً.",
+         "why": "سمعت: ⁦It is fifty dollars.⁩ ومعناها: بخمسين دولاراً.",
          "audio": "u9l1d2",
          "en": "It is fifty dollars.",
          "voice": "female"
@@ -14752,7 +14752,7 @@
           "Two kilos, please. Do you have any sugar?"
          ],
          "answer": 0,
-         "why": "سمعت: Can I help you? ومعناها: أقدر أساعدك؟",
+         "why": "سمعت: ⁦Can I help you?⁩ ومعناها: أقدر أساعدك؟",
          "audio": "u9l2d1",
          "en": "Can I help you?",
          "voice": "male"
@@ -14824,7 +14824,7 @@
           "نعم، أحتاج بطاطس."
          ],
          "answer": 1,
-         "why": "سمعت: Two kilos, please. Do you have any sugar? ومعناها: كيلوين من فضلك. عندكم سكر؟",
+         "why": "سمعت: ⁦Two kilos, please. Do you have any sugar?⁩ ومعناها: كيلوين من فضلك. عندكم سكر؟",
          "audio": "u9l2d4",
          "en": "Two kilos, please. Do you have any sugar?",
          "voice": "male"
@@ -15106,7 +15106,7 @@
           "Who is it for?"
          ],
          "answer": 1,
-         "why": "سمعت: For my father. Can I see that watch? ومعناها: لأبي. ممكن أرى تلك الساعة؟",
+         "why": "سمعت: ⁦For my father. Can I see that watch?⁩ ومعناها: لأبي. ممكن أرى تلك الساعة؟",
          "audio": "u9l3d3",
          "en": "For my father. Can I see that watch?",
          "voice": "female"
@@ -15178,7 +15178,7 @@
           "لأبي. ممكن أرى تلك الساعة؟"
          ],
          "answer": 0,
-         "why": "سمعت: Hello. I want to buy a gift. ومعناها: مرحباً. أريد شراء هدية.",
+         "why": "سمعت: ⁦Hello. I want to buy a gift.⁩ ومعناها: مرحباً. أريد شراء هدية.",
          "audio": "u9l3d1",
          "en": "Hello. I want to buy a gift.",
          "voice": "female"
@@ -15426,7 +15426,7 @@
           "عفواً، بكم هذه السترة؟"
          ],
          "answer": 1,
-         "why": "سمعت: This one is thirty dollars. ومعناها: هذه بثلاثين دولاراً.",
+         "why": "سمعت: ⁦This one is thirty dollars.⁩ ومعناها: هذه بثلاثين دولاراً.",
          "audio": "u9l1d4",
          "en": "This one is thirty dollars.",
          "voice": "female"
@@ -15729,7 +15729,7 @@
           "Yes, there is one on Main Street."
          ],
          "answer": 2,
-         "why": "سمعت: Yes, there is one on Main Street. ومعناها: نعم، يوجد واحد في الشارع الرئيسي.",
+         "why": "سمعت: ⁦Yes, there is one on Main Street.⁩ ومعناها: نعم، يوجد واحد في الشارع الرئيسي.",
          "audio": "u10l1d2",
          "en": "Yes, there is one on Main Street.",
          "voice": "female"
@@ -15801,7 +15801,7 @@
           "نعم، يوجد واحد في الشارع الرئيسي."
          ],
          "answer": 0,
-         "why": "سمعت: Excuse me, is there a bank near here? ومعناها: عفواً، هل يوجد بنك قريب؟",
+         "why": "سمعت: ⁦Excuse me, is there a bank near here?⁩ ومعناها: عفواً، هل يوجد بنك قريب؟",
          "audio": "u10l1d1",
          "en": "Excuse me, is there a bank near here?",
          "voice": "male"
@@ -16091,7 +16091,7 @@
           "Is it far?"
          ],
          "answer": 1,
-         "why": "سمعت: Go straight and turn left at the corner. ومعناها: امشي على طول وانعطفي يساراً عند الزاوية.",
+         "why": "سمعت: ⁦Go straight and turn left at the corner.⁩ ومعناها: امشي على طول وانعطفي يساراً عند الزاوية.",
          "audio": "u10l2d2",
          "en": "Go straight and turn left at the corner.",
          "voice": "male"
@@ -16163,7 +16163,7 @@
           "امشي على طول وانعطفي يساراً عند الزاوية."
          ],
          "answer": 1,
-         "why": "سمعت: Is it far? ومعناها: هل هي بعيدة؟",
+         "why": "سمعت: ⁦Is it far?⁩ ومعناها: هل هي بعيدة؟",
          "audio": "u10l2d3",
          "en": "Is it far?",
          "voice": "female"
@@ -16444,7 +16444,7 @@
           "The train. The ticket is three dollars."
          ],
          "answer": 2,
-         "why": "سمعت: The train. The ticket is three dollars. ومعناها: القطار. التذكرة بثلاثة دولارات.",
+         "why": "سمعت: ⁦The train. The ticket is three dollars.⁩ ومعناها: القطار. التذكرة بثلاثة دولارات.",
          "audio": "u10l3d4",
          "en": "The train. The ticket is three dollars.",
          "voice": "male"
@@ -16516,7 +16516,7 @@
           "كيف أروح المطار؟"
          ],
          "answer": 2,
-         "why": "سمعت: How can I go to the airport? ومعناها: كيف أروح المطار؟",
+         "why": "سمعت: ⁦How can I go to the airport?⁩ ومعناها: كيف أروح المطار؟",
          "audio": "u10l3d1",
          "en": "How can I go to the airport?",
          "voice": "male"
@@ -16761,7 +16761,7 @@
           "عفواً، هل يوجد بنك قريب؟"
          ],
          "answer": 1,
-         "why": "سمعت: Where on Main Street? ومعناها: أين في الشارع؟",
+         "why": "سمعت: ⁦Where on Main Street?⁩ ومعناها: أين في الشارع؟",
          "audio": "u10l1d3",
          "en": "Where on Main Street?",
          "voice": "male"
@@ -17071,7 +17071,7 @@
           "Not really. I enjoy cooking."
          ],
          "answer": 1,
-         "why": "سمعت: I like playing football. ومعناها: أحب لعب كرة القدم.",
+         "why": "سمعت: ⁦I like playing football.⁩ ومعناها: أحب لعب كرة القدم.",
          "audio": "u11l1d2",
          "en": "I like playing football.",
          "voice": "male"
@@ -17143,7 +17143,7 @@
           "ليس كثيراً. أستمتع بالطبخ."
          ],
          "answer": 0,
-         "why": "سمعت: What do you like doing in your free time? ومعناها: ماذا تحب أن تفعل في فراغك؟",
+         "why": "سمعت: ⁦What do you like doing in your free time?⁩ ومعناها: ماذا تحب أن تفعل في فراغك؟",
          "audio": "u11l1d1",
          "en": "What do you like doing in your free time?",
          "voice": "male"
@@ -17425,7 +17425,7 @@
           "Yes! Let's play together."
          ],
          "answer": 2,
-         "why": "سمعت: Yes! Let's play together. ومعناها: نعم! هيا نلعب معاً.",
+         "why": "سمعت: ⁦Yes! Let's play together.⁩ ومعناها: نعم! هيا نلعب معاً.",
          "audio": "u11l2d4",
          "en": "Yes! Let's play together.",
          "voice": "male"
@@ -17497,7 +17497,7 @@
           "عندنا مباراة السبت."
          ],
          "answer": 1,
-         "why": "سمعت: Jack and Omar. Do you want to join? ومعناها: جاك وعمر. تبغى تنضم؟",
+         "why": "سمعت: ⁦Jack and Omar. Do you want to join?⁩ ومعناها: جاك وعمر. تبغى تنضم؟",
          "audio": "u11l2d3",
          "en": "Jack and Omar. Do you want to join?",
          "voice": "male"
@@ -17779,7 +17779,7 @@
           "Thank you. I practice every week."
          ],
          "answer": 0,
-         "why": "سمعت: You paint very well! ومعناها: رسمك ممتاز!",
+         "why": "سمعت: ⁦You paint very well!⁩ ومعناها: رسمك ممتاز!",
          "audio": "u11l3d1",
          "en": "You paint very well!",
          "voice": "male"
@@ -17851,7 +17851,7 @@
           "شكراً. أتمرن كل أسبوع."
          ],
          "answer": 2,
-         "why": "سمعت: Thank you. I practice every week. ومعناها: شكراً. أتمرن كل أسبوع.",
+         "why": "سمعت: ⁦Thank you. I practice every week.⁩ ومعناها: شكراً. أتمرن كل أسبوع.",
          "audio": "u11l3d2",
          "en": "Thank you. I practice every week.",
          "voice": "male"
@@ -18097,7 +18097,7 @@
           "ليس كثيراً. أستمتع بالطبخ."
          ],
          "answer": 2,
-         "why": "سمعت: Not really. I enjoy cooking. ومعناها: ليس كثيراً. أستمتع بالطبخ.",
+         "why": "سمعت: ⁦Not really. I enjoy cooking.⁩ ومعناها: ليس كثيراً. أستمتع بالطبخ.",
          "audio": "u11l1d4",
          "en": "Not really. I enjoy cooking.",
          "voice": "male"
@@ -18429,7 +18429,7 @@
           "Are you OK now?"
          ],
          "answer": 0,
-         "why": "سمعت: Yes, thanks. I was just tired. ومعناها: نعم، شكراً. كنت متعباً فقط.",
+         "why": "سمعت: ⁦Yes, thanks. I was just tired.⁩ ومعناها: نعم، شكراً. كنت متعباً فقط.",
          "audio": "u12l1d4",
          "en": "Yes, thanks. I was just tired.",
          "voice": "male"
@@ -18501,7 +18501,7 @@
           "هل أنت بخير الآن؟"
          ],
          "answer": 2,
-         "why": "سمعت: Are you OK now? ومعناها: هل أنت بخير الآن؟",
+         "why": "سمعت: ⁦Are you OK now?⁩ ومعناها: هل أنت بخير الآن؟",
          "audio": "u12l1d3",
          "en": "Are you OK now?",
          "voice": "male"
@@ -18790,7 +18790,7 @@
           "Was the weather good?"
          ],
          "answer": 0,
-         "why": "سمعت: It was great. It wasn't expensive. ومعناها: رائعة. ولم تكن مكلفة.",
+         "why": "سمعت: ⁦It was great. It wasn't expensive.⁩ ومعناها: رائعة. ولم تكن مكلفة.",
          "audio": "u12l2d2",
          "en": "It was great. It wasn't expensive.",
          "voice": "male"
@@ -18862,7 +18862,7 @@
           "هل كان الجو جيداً؟"
          ],
          "answer": 0,
-         "why": "سمعت: How was your trip? ومعناها: كيف كانت رحلتك؟",
+         "why": "سمعت: ⁦How was your trip?⁩ ومعناها: كيف كانت رحلتك؟",
          "audio": "u12l2d1",
          "en": "How was your trip?",
          "voice": "female"
@@ -19165,7 +19165,7 @@
           "Yes, and then we ate pizza."
          ],
          "answer": 2,
-         "why": "سمعت: Yes, and then we ate pizza. ومعناها: نعم، ثم أكلنا البيتزا.",
+         "why": "سمعت: ⁦Yes, and then we ate pizza.⁩ ومعناها: نعم، ثم أكلنا البيتزا.",
          "audio": "u12l3d4",
          "en": "Yes, and then we ate pizza.",
          "voice": "male"
@@ -19237,7 +19237,7 @@
           "نعم، ثم أكلنا البيتزا."
          ],
          "answer": 1,
-         "why": "سمعت: What did you do on the weekend? ومعناها: ماذا فعلت في العطلة؟",
+         "why": "سمعت: ⁦What did you do on the weekend?⁩ ومعناها: ماذا فعلت في العطلة؟",
          "audio": "u12l3d1",
          "en": "What did you do on the weekend?",
          "voice": "male"
@@ -19490,7 +19490,7 @@
           "نعم، شكراً. كنت متعباً فقط."
          ],
          "answer": 1,
-         "why": "سمعت: Are you OK now? ومعناها: هل أنت بخير الآن؟",
+         "why": "سمعت: ⁦Are you OK now?⁩ ومعناها: هل أنت بخير الآن؟",
          "audio": "u12l1d3",
          "en": "Are you OK now?",
          "voice": "male"
@@ -21290,7 +21290,7 @@
      "هو معلّم جديد هنا."
     ],
     "answer": 0,
-    "why": "سمعت: I am a new student here. ومعناها: أنا طالب جديد هنا.",
+    "why": "سمعت: ⁦I am a new student here.⁩ ومعناها: أنا طالب جديد هنا.",
     "audio": "e1l1",
     "en": "I am a new student here.",
     "voice": "female"
@@ -21305,7 +21305,7 @@
      "مدينته الرياض."
     ],
     "answer": 1,
-    "why": "سمعت: Her city is Riyadh. ومعناها: مدينتها الرياض.",
+    "why": "سمعت: ⁦Her city is Riyadh.⁩ ومعناها: مدينتها الرياض.",
     "audio": "e1l2",
     "en": "Her city is Riyadh.",
     "voice": "male"
@@ -21320,7 +21320,7 @@
      "هم ليسوا أصدقاءك."
     ],
     "answer": 1,
-    "why": "سمعت: Are they your friends? ومعناها: هل هم أصدقاؤك؟",
+    "why": "سمعت: ⁦Are they your friends?⁩ ومعناها: هل هم أصدقاؤك؟",
     "audio": "e1l3",
     "en": "Are they your friends?",
     "voice": "female"
@@ -21335,7 +21335,7 @@
      "أراك في المساء."
     ],
     "answer": 2,
-    "why": "سمعت: See you in the evening. ومعناها: أراك في المساء.",
+    "why": "سمعت: ⁦See you in the evening.⁩ ومعناها: أراك في المساء.",
     "audio": "e1l4",
     "en": "See you in the evening.",
     "voice": "male"
@@ -21350,7 +21350,7 @@
      "من فضلك لا تقل الحرف."
     ],
     "answer": 0,
-    "why": "سمعت: Please say the letter again. ومعناها: من فضلك قل الحرف مرة أخرى.",
+    "why": "سمعت: ⁦Please say the letter again.⁩ ومعناها: من فضلك قل الحرف مرة أخرى.",
     "audio": "e1l5",
     "en": "Please say the letter again.",
     "voice": "female"
@@ -21365,7 +21365,7 @@
      "عمر أختي ثلاث سنوات."
     ],
     "answer": 0,
-    "why": "سمعت: My brother is three years old. ومعناها: عمر أخي ثلاث سنوات.",
+    "why": "سمعت: ⁦My brother is three years old.⁩ ومعناها: عمر أخي ثلاث سنوات.",
     "audio": "e2l1",
     "en": "My brother is three years old.",
     "voice": "male"
@@ -21380,7 +21380,7 @@
      "بيتنا صغير."
     ],
     "answer": 0,
-    "why": "سمعت: We are a small family. ومعناها: نحن عائلة صغيرة.",
+    "why": "سمعت: ⁦We are a small family.⁩ ومعناها: نحن عائلة صغيرة.",
     "audio": "e2l2",
     "en": "We are a small family.",
     "voice": "female"
@@ -21395,7 +21395,7 @@
      "زوجها معلّم شاب."
     ],
     "answer": 2,
-    "why": "سمعت: Her husband is a young teacher. ومعناها: زوجها معلّم شاب.",
+    "why": "سمعت: ⁦Her husband is a young teacher.⁩ ومعناها: زوجها معلّم شاب.",
     "audio": "e2l3",
     "en": "Her husband is a young teacher.",
     "voice": "male"
@@ -21410,7 +21410,7 @@
      "عنوانه 12 شارع قرين."
     ],
     "answer": 0,
-    "why": "سمعت: My address is twelve Green Street. ومعناها: عنواني 12 شارع قرين.",
+    "why": "سمعت: ⁦My address is twelve Green Street.⁩ ومعناها: عنواني 12 شارع قرين.",
     "audio": "e2l4",
     "en": "My address is twelve Green Street.",
     "voice": "female"
@@ -21425,7 +21425,7 @@
      "عيد ميلادها يوم الثلاثاء."
     ],
     "answer": 2,
-    "why": "سمعت: Her birthday is on Tuesday. ومعناها: عيد ميلادها يوم الثلاثاء.",
+    "why": "سمعت: ⁦Her birthday is on Tuesday.⁩ ومعناها: عيد ميلادها يوم الثلاثاء.",
     "audio": "e2l5",
     "en": "Her birthday is on Tuesday.",
     "voice": "male"
@@ -21440,7 +21440,7 @@
      "الكرسي في الصندوق."
     ],
     "answer": 1,
-    "why": "سمعت: The box is behind the chair. ومعناها: الصندوق خلف الكرسي.",
+    "why": "سمعت: ⁦The box is behind the chair.⁩ ومعناها: الصندوق خلف الكرسي.",
     "audio": "e3l1",
     "en": "The box is behind the chair.",
     "voice": "female"
@@ -21455,7 +21455,7 @@
      "يوجد حمام بجانب المطبخ."
     ],
     "answer": 2,
-    "why": "سمعت: There is a bathroom next to the kitchen. ومعناها: يوجد حمام بجانب المطبخ.",
+    "why": "سمعت: ⁦There is a bathroom next to the kitchen.⁩ ومعناها: يوجد حمام بجانب المطبخ.",
     "audio": "e3l2",
     "en": "There is a bathroom next to the kitchen.",
     "voice": "male"
@@ -21470,7 +21470,7 @@
      "تلك البيوت كبيرة."
     ],
     "answer": 1,
-    "why": "سمعت: Those cars are very clean. ومعناها: تلك السيارات نظيفة جداً.",
+    "why": "سمعت: ⁦Those cars are very clean.⁩ ومعناها: تلك السيارات نظيفة جداً.",
     "audio": "e3l3",
     "en": "Those cars are very clean.",
     "voice": "female"
@@ -21485,7 +21485,7 @@
      "يذهب إلى العمل بالحافلة."
     ],
     "answer": 2,
-    "why": "سمعت: He takes the bus to work. ومعناها: يذهب إلى العمل بالحافلة.",
+    "why": "سمعت: ⁦He takes the bus to work.⁩ ومعناها: يذهب إلى العمل بالحافلة.",
     "audio": "e4l1",
     "en": "He takes the bus to work.",
     "voice": "male"
@@ -21500,7 +21500,7 @@
      "لا نأكل متأخرين."
     ],
     "answer": 2,
-    "why": "سمعت: We don't eat late. ومعناها: لا نأكل متأخرين.",
+    "why": "سمعت: ⁦We don't eat late.⁩ ومعناها: لا نأكل متأخرين.",
     "audio": "e4l2",
     "en": "We don't eat late.",
     "voice": "female"
@@ -21515,7 +21515,7 @@
      "تنهي أختي العمل الساعة الرابعة."
     ],
     "answer": 2,
-    "why": "سمعت: My sister finishes work at four. ومعناها: تنهي أختي العمل الساعة الرابعة.",
+    "why": "سمعت: ⁦My sister finishes work at four.⁩ ومعناها: تنهي أختي العمل الساعة الرابعة.",
     "audio": "e4l3",
     "en": "My sister finishes work at four.",
     "voice": "male"
@@ -21530,7 +21530,7 @@
      "عندي ماء كثير."
     ],
     "answer": 0,
-    "why": "سمعت: I would like some water. ومعناها: أريد بعض الماء.",
+    "why": "سمعت: ⁦I would like some water.⁩ ومعناها: أريد بعض الماء.",
     "audio": "e5l1",
     "en": "I would like some water.",
     "voice": "female"
@@ -21545,7 +21545,7 @@
      "الحساء لذيذ."
     ],
     "answer": 2,
-    "why": "سمعت: The soup is delicious. ومعناها: الحساء لذيذ.",
+    "why": "سمعت: ⁦The soup is delicious.⁩ ومعناها: الحساء لذيذ.",
     "audio": "e5l2",
     "en": "The soup is delicious.",
     "voice": "male"
@@ -21560,7 +21560,7 @@
      "هي لا تأكل اللحم."
     ],
     "answer": 2,
-    "why": "سمعت: She doesn't eat meat. ومعناها: هي لا تأكل اللحم.",
+    "why": "سمعت: ⁦She doesn't eat meat.⁩ ومعناها: هي لا تأكل اللحم.",
     "audio": "e5l3",
     "en": "She doesn't eat meat.",
     "voice": "female"
@@ -21575,7 +21575,7 @@
      "انتظرني من فضلك."
     ],
     "answer": 2,
-    "why": "سمعت: Wait for me, please. ومعناها: انتظرني من فضلك.",
+    "why": "سمعت: ⁦Wait for me, please.⁩ ومعناها: انتظرني من فضلك.",
     "audio": "e5l4",
     "en": "Wait for me, please.",
     "voice": "male"
@@ -21590,7 +21590,7 @@
      "هو ليس غنياً لكنه سعيد."
     ],
     "answer": 1,
-    "why": "سمعت: He is rich but not happy. ومعناها: هو غني لكنه ليس سعيداً.",
+    "why": "سمعت: ⁦He is rich but not happy.⁩ ومعناها: هو غني لكنه ليس سعيداً.",
     "audio": "e5l5",
     "en": "He is rich but not happy.",
     "voice": "female"
@@ -21605,7 +21605,7 @@
      "الساعة الرابعة إلا ربعاً."
     ],
     "answer": 0,
-    "why": "سمعت: It is a quarter past seven. ومعناها: الساعة السابعة والربع.",
+    "why": "سمعت: ⁦It is a quarter past seven.⁩ ومعناها: الساعة السابعة والربع.",
     "audio": "e6l1",
     "en": "It is a quarter past seven.",
     "voice": "male"
@@ -21620,7 +21620,7 @@
      "أكون مشغولاً أحياناً في نهاية الأسبوع."
     ],
     "answer": 2,
-    "why": "سمعت: I am sometimes busy at the weekend. ومعناها: أكون مشغولاً أحياناً في نهاية الأسبوع.",
+    "why": "سمعت: ⁦I am sometimes busy at the weekend.⁩ ومعناها: أكون مشغولاً أحياناً في نهاية الأسبوع.",
     "audio": "e6l2",
     "en": "I am sometimes busy at the weekend.",
     "voice": "female"
@@ -21635,7 +21635,7 @@
      "رأيتك أمس."
     ],
     "answer": 0,
-    "why": "سمعت: See you again tomorrow. ومعناها: أراك غداً مرة أخرى.",
+    "why": "سمعت: ⁦See you again tomorrow.⁩ ومعناها: أراك غداً مرة أخرى.",
     "audio": "e6l3",
     "en": "See you again tomorrow.",
     "voice": "male"
@@ -21650,7 +21650,7 @@
      "هو يلبس قبعة كبيرة."
     ],
     "answer": 0,
-    "why": "سمعت: He is carrying a big bag. ومعناها: هو يحمل حقيبة كبيرة.",
+    "why": "سمعت: ⁦He is carrying a big bag.⁩ ومعناها: هو يحمل حقيبة كبيرة.",
     "audio": "e7l1",
     "en": "He is carrying a big bag.",
     "voice": "female"
@@ -21665,7 +21665,7 @@
      "هذه الجوارب قصيرة."
     ],
     "answer": 0,
-    "why": "سمعت: These pants are too short. ومعناها: هذا البنطال قصير جداً.",
+    "why": "سمعت: ⁦These pants are too short.⁩ ومعناها: هذا البنطال قصير جداً.",
     "audio": "e7l2",
     "en": "These pants are too short.",
     "voice": "male"
@@ -21680,7 +21680,7 @@
      "أحتاج جوارب سوداء."
     ],
     "answer": 2,
-    "why": "سمعت: I need black socks. ومعناها: أحتاج جوارب سوداء.",
+    "why": "سمعت: ⁦I need black socks.⁩ ومعناها: أحتاج جوارب سوداء.",
     "audio": "e7l3",
     "en": "I need black socks.",
     "voice": "female"
@@ -21695,7 +21695,7 @@
      "نستطيع اللعب في الحديقة."
     ],
     "answer": 0,
-    "why": "سمعت: We can swim at the beach. ومعناها: نستطيع السباحة في الشاطئ.",
+    "why": "سمعت: ⁦We can swim at the beach.⁩ ومعناها: نستطيع السباحة في الشاطئ.",
     "audio": "e8l1",
     "en": "We can swim at the beach.",
     "voice": "male"
@@ -21710,7 +21710,7 @@
      "الشتاء دافئ في مدينتي."
     ],
     "answer": 1,
-    "why": "سمعت: Winter is very cold in my city. ومعناها: الشتاء بارد جداً في مدينتي.",
+    "why": "سمعت: ⁦Winter is very cold in my city.⁩ ومعناها: الشتاء بارد جداً في مدينتي.",
     "audio": "e8l2",
     "en": "Winter is very cold in my city.",
     "voice": "female"
@@ -21725,7 +21725,7 @@
      "لا يوجد ثلج هذا العام."
     ],
     "answer": 0,
-    "why": "سمعت: There is a lot of snow outside. ومعناها: يوجد ثلج كثير في الخارج.",
+    "why": "سمعت: ⁦There is a lot of snow outside.⁩ ومعناها: يوجد ثلج كثير في الخارج.",
     "audio": "e8l3",
     "en": "There is a lot of snow outside.",
     "voice": "male"
@@ -21740,7 +21740,7 @@
      "الحقيبة غالية جداً."
     ],
     "answer": 1,
-    "why": "سمعت: The watch is too expensive. ومعناها: الساعة غالية جداً.",
+    "why": "سمعت: ⁦The watch is too expensive.⁩ ومعناها: الساعة غالية جداً.",
     "audio": "e9l1",
     "en": "The watch is too expensive.",
     "voice": "female"
@@ -21755,7 +21755,7 @@
      "لا أريد أي شيء."
     ],
     "answer": 0,
-    "why": "سمعت: I don't have any money. ومعناها: ليس معي أي مال.",
+    "why": "سمعت: ⁦I don't have any money.⁩ ومعناها: ليس معي أي مال.",
     "audio": "e9l2",
     "en": "I don't have any money.",
     "voice": "male"
@@ -21770,7 +21770,7 @@
      "يشترون الطماطم هنا."
     ],
     "answer": 0,
-    "why": "سمعت: They sell fresh potatoes here. ومعناها: يبيعون بطاطس طازجة هنا.",
+    "why": "سمعت: ⁦They sell fresh potatoes here.⁩ ومعناها: يبيعون بطاطس طازجة هنا.",
     "audio": "e9l3",
     "en": "They sell fresh potatoes here.",
     "voice": "female"
@@ -21785,7 +21785,7 @@
      "المطعم بجانب البنك."
     ],
     "answer": 2,
-    "why": "سمعت: The restaurant is next to the bank. ومعناها: المطعم بجانب البنك.",
+    "why": "سمعت: ⁦The restaurant is next to the bank.⁩ ومعناها: المطعم بجانب البنك.",
     "audio": "e10l1",
     "en": "The restaurant is next to the bank.",
     "voice": "male"
@@ -21800,7 +21800,7 @@
      "انعطف يميناً وستراه."
     ],
     "answer": 0,
-    "why": "سمعت: Turn left and you will see it. ومعناها: انعطف يساراً وستراه.",
+    "why": "سمعت: ⁦Turn left and you will see it.⁩ ومعناها: انعطف يساراً وستراه.",
     "audio": "e10l2",
     "en": "Turn left and you will see it.",
     "voice": "male"
@@ -21815,7 +21815,7 @@
      "القطار بعيد والحافلة قريبة."
     ],
     "answer": 1,
-    "why": "سمعت: The bus is slow but the train is fast. ومعناها: الحافلة بطيئة لكن القطار سريع.",
+    "why": "سمعت: ⁦The bus is slow but the train is fast.⁩ ومعناها: الحافلة بطيئة لكن القطار سريع.",
     "audio": "e10l3",
     "en": "The bus is slow but the train is fast.",
     "voice": "male"
@@ -21830,7 +21830,7 @@
      "أنا أتعلم الطبخ."
     ],
     "answer": 2,
-    "why": "سمعت: I am learning to cook. ومعناها: أنا أتعلم الطبخ.",
+    "why": "سمعت: ⁦I am learning to cook.⁩ ومعناها: أنا أتعلم الطبخ.",
     "audio": "e11l1",
     "en": "I am learning to cook.",
     "voice": "female"
@@ -21845,7 +21845,7 @@
      "يركضون معاً كل يوم."
     ],
     "answer": 1,
-    "why": "سمعت: They sing together every week. ومعناها: يغنون معاً كل أسبوع.",
+    "why": "سمعت: ⁦They sing together every week.⁩ ومعناها: يغنون معاً كل أسبوع.",
     "audio": "e11l2",
     "en": "They sing together every week.",
     "voice": "male"
@@ -21860,7 +21860,7 @@
      "تشاهد أفلاماً جميلة."
     ],
     "answer": 0,
-    "why": "سمعت: She takes beautiful photos with her camera. ومعناها: تلتقط صوراً جميلة بكاميرتها.",
+    "why": "سمعت: ⁦She takes beautiful photos with her camera.⁩ ومعناها: تلتقط صوراً جميلة بكاميرتها.",
     "audio": "e11l3",
     "en": "She takes beautiful photos with her camera.",
     "voice": "female"
@@ -21875,7 +21875,7 @@
      "سأشاهد فيلماً الأسبوع القادم."
     ],
     "answer": 0,
-    "why": "سمعت: I saw a good movie last week. ومعناها: شاهدت فيلماً جيداً الأسبوع الماضي.",
+    "why": "سمعت: ⁦I saw a good movie last week.⁩ ومعناها: شاهدت فيلماً جيداً الأسبوع الماضي.",
     "audio": "e12l1",
     "en": "I saw a good movie last week.",
     "voice": "male"
@@ -21890,7 +21890,7 @@
      "اتصلت بصديقتها قبل ساعة."
     ],
     "answer": 2,
-    "why": "سمعت: She called her friend an hour ago. ومعناها: اتصلت بصديقتها قبل ساعة.",
+    "why": "سمعت: ⁦She called her friend an hour ago.⁩ ومعناها: اتصلت بصديقتها قبل ساعة.",
     "audio": "e12l2",
     "en": "She called her friend an hour ago.",
     "voice": "female"
@@ -21905,7 +21905,7 @@
      "كنا متعبين جداً بعد المباراة."
     ],
     "answer": 2,
-    "why": "سمعت: We were very tired after the game. ومعناها: كنا متعبين جداً بعد المباراة.",
+    "why": "سمعت: ⁦We were very tired after the game.⁩ ومعناها: كنا متعبين جداً بعد المباراة.",
     "audio": "e12l3",
     "en": "We were very tired after the game.",
     "voice": "male"
@@ -25150,7 +25150,7 @@
       "Sara"
      ],
      "answer": 0,
-     "why": "سمعت: Yes, I am. My name is Mia."
+     "why": "سمعت: ⁦Yes, I am. My name is Mia.⁩"
     },
     {
      "type": "choice",
@@ -25161,7 +25161,7 @@
       "Boston"
      ],
      "answer": 1,
-     "why": "سمعت: No, I am not. I am from Jeddah."
+     "why": "سمعت: ⁦No, I am not. I am from Jeddah.⁩"
     },
     {
      "type": "choice",
@@ -25172,7 +25172,7 @@
       "Yes, she is."
      ],
      "answer": 0,
-     "why": "سمعت: No, I am not. I am from Jeddah."
+     "why": "سمعت: ⁦No, I am not. I am from Jeddah.⁩"
     }
    ]
   },
@@ -25233,7 +25233,7 @@
       "Sara's father"
      ],
      "answer": 0,
-     "why": "سمعت: He is my father. He is forty-five years old."
+     "why": "سمعت: ⁦He is my father. He is forty-five years old.⁩"
     },
     {
      "type": "choice",
@@ -25244,7 +25244,7 @@
       "40"
      ],
      "answer": 1,
-     "why": "سمعت: He is my father. He is forty-five years old."
+     "why": "سمعت: ⁦He is my father. He is forty-five years old.⁩"
     },
     {
      "type": "choice",
@@ -25255,7 +25255,7 @@
       "13"
      ],
      "answer": 2,
-     "why": "سمعت: She is my sister, Lina. She is thirteen."
+     "why": "سمعت: ⁦She is my sister, Lina. She is thirteen.⁩"
     }
    ]
   },
@@ -25316,7 +25316,7 @@
       "Big and old"
      ],
      "answer": 0,
-     "why": "سمعت: No, it is small, but it is nice."
+     "why": "سمعت: ⁦No, it is small, but it is nice.⁩"
     },
     {
      "type": "choice",
@@ -25327,7 +25327,7 @@
       "Three"
      ],
      "answer": 1,
-     "why": "سمعت: There is one bedroom and a big kitchen."
+     "why": "سمعت: ⁦There is one bedroom and a big kitchen.⁩"
     },
     {
      "type": "choice",
@@ -25338,7 +25338,7 @@
       "Under the bed"
      ],
      "answer": 1,
-     "why": "سمعت: It is in the bedroom, next to the window."
+     "why": "سمعت: ⁦It is in the bedroom, next to the window.⁩"
     }
    ]
   },
@@ -25399,7 +25399,7 @@
       "At six"
      ],
      "answer": 2,
-     "why": "سمعت: I wake up at six every day."
+     "why": "سمعت: ⁦I wake up at six every day.⁩"
     },
     {
      "type": "choice",
@@ -25410,7 +25410,7 @@
       "At school"
      ],
      "answer": 1,
-     "why": "سمعت: No. I drink coffee at work."
+     "why": "سمعت: ⁦No. I drink coffee at work.⁩"
     },
     {
      "type": "choice",
@@ -25421,7 +25421,7 @@
       "At six"
      ],
      "answer": 0,
-     "why": "سمعت: I go home at five."
+     "why": "سمعت: ⁦I go home at five.⁩"
     }
    ]
   },
@@ -25482,7 +25482,7 @@
       "Soup and bread"
      ],
      "answer": 1,
-     "why": "سمعت: I would like the chicken and some rice, please."
+     "why": "سمعت: ⁦I would like the chicken and some rice, please.⁩"
     },
     {
      "type": "choice",
@@ -25493,7 +25493,7 @@
       "Milk"
      ],
      "answer": 0,
-     "why": "سمعت: Orange juice, please. I don't like soda."
+     "why": "سمعت: ⁦Orange juice, please. I don't like soda.⁩"
     },
     {
      "type": "choice",
@@ -25504,7 +25504,7 @@
       "Twenty dollars"
      ],
      "answer": 0,
-     "why": "سمعت: Sure. It is ten dollars."
+     "why": "سمعت: ⁦Sure. It is ten dollars.⁩"
     }
    ]
   },
@@ -25565,7 +25565,7 @@
       "Saturday"
      ],
      "answer": 2,
-     "why": "سمعت: It is on Saturday, not on Friday."
+     "why": "سمعت: ⁦It is on Saturday, not on Friday.⁩"
     },
     {
      "type": "choice",
@@ -25576,7 +25576,7 @@
       "At four"
      ],
      "answer": 2,
-     "why": "سمعت: It starts at four in the afternoon."
+     "why": "سمعت: ⁦It starts at four in the afternoon.⁩"
     },
     {
      "type": "choice",
@@ -25587,7 +25587,7 @@
       "Yes, he is always busy."
      ],
      "answer": 0,
-     "why": "سمعت: Great. I am never busy on Saturday."
+     "why": "سمعت: ⁦Great. I am never busy on Saturday.⁩"
     }
    ]
   },
@@ -25648,7 +25648,7 @@
       "Her blue jacket"
      ],
      "answer": 2,
-     "why": "سمعت: I am looking for my blue jacket."
+     "why": "سمعت: ⁦I am looking for my blue jacket.⁩"
     },
     {
      "type": "choice",
@@ -25659,7 +25659,7 @@
       "A black sweater"
      ],
      "answer": 2,
-     "why": "سمعت: No, that is my black sweater."
+     "why": "سمعت: ⁦No, that is my black sweater.⁩"
     },
     {
      "type": "choice",
@@ -25670,7 +25670,7 @@
       "On the chair"
      ],
      "answer": 1,
-     "why": "سمعت: Look! It is behind the door."
+     "why": "سمعت: ⁦Look! It is behind the door.⁩"
     }
    ]
   },
@@ -25731,7 +25731,7 @@
       "Warm and windy"
      ],
      "answer": 0,
-     "why": "سمعت: It is cold and it is raining."
+     "why": "سمعت: ⁦It is cold and it is raining.⁩"
     },
     {
      "type": "choice",
@@ -25742,7 +25742,7 @@
       "They are busy."
      ],
      "answer": 1,
-     "why": "سمعت: No, we can't. The park is very wet."
+     "why": "سمعت: ⁦No, we can't. The park is very wet.⁩"
     },
     {
      "type": "choice",
@@ -25753,7 +25753,7 @@
       "Go shopping"
      ],
      "answer": 0,
-     "why": "سمعت: Let's watch a movie at home."
+     "why": "سمعت: ⁦Let's watch a movie at home.⁩"
     }
    ]
   },
@@ -25814,7 +25814,7 @@
       "Shoes"
      ],
      "answer": 2,
-     "why": "سمعت: Yes. How much are these shoes?"
+     "why": "سمعت: ⁦Yes. How much are these shoes?⁩"
     },
     {
      "type": "choice",
@@ -25825,7 +25825,7 @@
       "Thirty dollars"
      ],
      "answer": 2,
-     "why": "سمعت: They are thirty dollars."
+     "why": "سمعت: ⁦They are thirty dollars.⁩"
     },
     {
      "type": "choice",
@@ -25836,7 +25836,7 @@
       "White"
      ],
      "answer": 2,
-     "why": "سمعت: Can I see them in white?"
+     "why": "سمعت: ⁦Can I see them in white?⁩"
     }
    ]
   },
@@ -25897,7 +25897,7 @@
       "Behind the school"
      ],
      "answer": 0,
-     "why": "سمعت: It is on Park Street, next to the bank."
+     "why": "سمعت: ⁦It is on Park Street, next to the bank.⁩"
     },
     {
      "type": "choice",
@@ -25908,7 +25908,7 @@
       "Left"
      ],
      "answer": 2,
-     "why": "سمعت: No. Go straight and turn left."
+     "why": "سمعت: ⁦No. Go straight and turn left.⁩"
     },
     {
      "type": "choice",
@@ -25919,7 +25919,7 @@
       "One hour"
      ],
      "answer": 0,
-     "why": "سمعت: Yes, it is five minutes on foot."
+     "why": "سمعت: ⁦Yes, it is five minutes on foot.⁩"
     }
    ]
   },
@@ -25980,7 +25980,7 @@
       "Painting and swimming"
      ],
      "answer": 2,
-     "why": "سمعت: I love painting, and I like swimming."
+     "why": "سمعت: ⁦I love painting, and I like swimming.⁩"
     },
     {
      "type": "choice",
@@ -25991,7 +25991,7 @@
       "Playing tennis"
      ],
      "answer": 2,
-     "why": "سمعت: Yes, I swim well. But I can't play tennis."
+     "why": "سمعت: ⁦Yes, I swim well. But I can't play tennis.⁩"
     },
     {
      "type": "choice",
@@ -26002,7 +26002,7 @@
       "On Monday"
      ],
      "answer": 0,
-     "why": "سمعت: Do you want to play with us on Friday?"
+     "why": "سمعت: ⁦Do you want to play with us on Friday?⁩"
     }
    ]
   },
@@ -26063,7 +26063,7 @@
       "In Boston"
      ],
      "answer": 1,
-     "why": "سمعت: I was in Jeddah with my family."
+     "why": "سمعت: ⁦I was in Jeddah with my family.⁩"
     },
     {
      "type": "choice",
@@ -26074,7 +26074,7 @@
       "Rainy"
      ],
      "answer": 1,
-     "why": "سمعت: Yes, it was warm. We swam in the sea."
+     "why": "سمعت: ⁦Yes, it was warm. We swam in the sea.⁩"
     },
     {
      "type": "choice",
@@ -26085,7 +26085,7 @@
       "Chicken"
      ],
      "answer": 0,
-     "why": "سمعت: We ate fresh fish. It was very good."
+     "why": "سمعت: ⁦We ate fresh fish. It was very good.⁩"
     }
    ]
   }
