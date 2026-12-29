@@ -8,7 +8,7 @@ import org.junit.Test
 class SpellerTest {
     private val content = File("src/main/assets/content/a1.json").readText()
     private val speller = File("src/main/assets/spell/words.txt").useLines {
-        Speller(it, Speller.studiedWords(content))
+        Speller(it, Speller.studiedWords(content.lineSequence()))
     }
 
     private fun fixes(text: String) = speller.check(text).flatMap { it.fixes }

@@ -255,19 +255,30 @@ class Speller(dictionary: Sequence<String>, studied: Collection<String> = emptyL
     }
 
     companion object {
-        /** The words of every correct English sentence in the content; question options are left out. */
-        fun studiedWords(content: String): Set<String> =
-            Regex("\"(?:en|model)\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"").findAll(content)
-                .flatMap { m -> Regex("[A-Za-z]+").findAll(m.groupValues[1].replace("\\n", " ")).map { it.value } }
-                .toSet()
+        private val SENTENCE = Regex("\"(?:en|model)\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"")
+        private val WORD = Regex("[A-Za-z]+")
+
+        /**
+         * The words of every correct English sentence in the content; question options are left out.
+         * One line at a time: matching against the whole file exhausts the memory of an Android 8 phone.
+         */
+        fun studiedWords(content: Sequence<String>): Set<String> {
+            val words = HashSet<String>()
+            content.filter { "\"en\"" in it || "\"model\"" in it }.forEach { line ->
+                SENTENCE.findAll(line).forEach { m ->
+                    WORD.findAll(m.groupValues[1].replace("\\n", " ")).forEach { words += it.value }
+                }
+            }
+            return words
+        }
 
         @Volatile private var loaded: Speller? = null
 
         /** Reading the dictionary takes a moment; call it off the main thread. */
         @Synchronized
         fun get(context: Context): Speller = loaded ?: run {
-            val content = context.assets.open("content/a1.json").bufferedReader().use { it.readText() }
-            context.assets.open("spell/words.txt").bufferedReader().useLines { Speller(it, studiedWords(content)) }
+            val studied = context.assets.open("content/a1.json").bufferedReader().useLines { studiedWords(it) }
+            context.assets.open("spell/words.txt").bufferedReader().useLines { Speller(it, studied) }
         }.also { loaded = it }
     }
 }
