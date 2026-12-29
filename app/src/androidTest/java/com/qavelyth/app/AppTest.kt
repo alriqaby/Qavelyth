@@ -93,7 +93,7 @@ class AppTest {
     /** Walks a whole exam, answering the first option, and checks that a failed attempt is reported. */
     @Test fun examCanBeFinishedAndKeepsItsPlace() {
         clearProgress()
-        completeLessons(100)
+        completeLessons(Int.MAX_VALUE)
         examStore(context).edit().clear().commit()
         app.onNodeWithTag("level_A1").performScrollTo().performClick()
         app.onNodeWithTag("exam").performScrollTo().performClick()
@@ -219,7 +219,7 @@ class AppTest {
         shot("10_rule_new")
         back()
         back()
-        completeLessons(100)
+        completeLessons(Int.MAX_VALUE)
         app.activityRule.scenario.recreate()
         app.onNodeWithTag("grammar").performScrollTo().performClick()
         app.onNodeWithTag("topic_age").performScrollTo().performClick()
@@ -307,7 +307,7 @@ class AppTest {
             shot("night_3_grammar")
             back()
             back()
-            completeLessons(7)
+            completeLessons(loadA1(context).units[0].lessons.size - 1)
             app.onNodeWithTag("unit_1").performClick()
             app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
             shot("night_4_story")

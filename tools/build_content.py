@@ -318,6 +318,57 @@ def add_extra_lessons(unit, first_number, after):
     unit["lessons"] = lessons
 
 
+def word_lessons(units):
+    """Short lessons of new words at the end of each unit, before its review, from words.txt."""
+    taught = {w["en"].lower() for u in units for les in u["lessons"] if int(les["id"].split("l")[-1]) < 20
+              for s in les["steps"] if s["type"] == "vocab" for w in s["items"]}
+    added = {}
+    for block in (SRC / "words.txt").read_text(encoding="utf-8").split("\n= ")[1:]:
+        head, *lines = block.strip().splitlines()
+        number, title = head.split("|")
+        unit = added.setdefault(int(number), [])
+        n = 20 + len(unit)
+        prefix, rng = f"u{number}l{n}", random.Random(1000 * int(number) + n)
+        words = []
+        for i, line in enumerate(lines, 1):
+            w, ar, pos, example, exar = line.split("|")
+            assert w.lower() not in taught, f"word taught twice: {w}"
+            taught.add(w.lower())
+            words.append(clip(f"{prefix}w{i}", w, ar, pos=pos, example=clip(f"{prefix}x{i}", example, exar)))
+        assert len({w["ar"] for w in words}) == len(words) == 8, f"eight different meanings: {title}"
+
+        def meaning(word):
+            others = [w["ar"] for w in words if w is not word]
+            return choice(rng, f"ما معنى {word['en']}؟", word["ar"], rng.sample(others, 2),
+                          f"{word['en']} تعني «{word['ar']}»")
+
+        def reverse(word):
+            others = [w["en"] for w in words if w is not word]
+            return choice(rng, f"كيف تقول «{word['ar']}»؟", word["en"], rng.sample(others, 2),
+                          f"«{word['ar']}» هي \u2066{word['en']}\u2069")
+
+        def heard(word):
+            line = word["example"]
+            others = [w["example"]["ar"] for w in words if w is not word]
+            return choice(rng, "استمع واختر المعنى.", line["ar"], rng.sample(others, 2),
+                          f"سمعت: \u2066{line['en']}\u2069", heard=line)
+
+        mixed = rng.sample(words, 8)
+        practice = [meaning(w) for w in mixed[:4]] + [reverse(w) for w in mixed[4:]]
+        quiz = [heard(w) for w in mixed[:4]] + [reverse(w) for w in mixed[:2]] + [meaning(w) for w in mixed[4:6]]
+        unit.append({"id": f"a1u{number}l{n}", "title": title, "steps": [
+            {"type": "text", "title": "ماذا ستتعلم؟", "points": ["ثماني كلمات جديدة مع مثال لكل كلمة"]},
+            {"type": "vocab", "title": "كلمات الدرس", "items": words},
+            {"type": "practice", "title": "تدرّب", "questions": practice},
+            {"type": "quiz", "title": "اختبار قصير", "questions": quiz},
+            {"type": "summary", "title": "ملخص الدرس", "points": ["الكلمات: " + "، ".join(w["en"] for w in words)]},
+        ]})
+    for unit in units:
+        new = added[unit["id"]]
+        lessons = [les for les in unit["lessons"] if les["id"] not in {x["id"] for x in new}]
+        unit["lessons"] = lessons[:-1] + new + lessons[-1:]
+
+
 def place_rules_first(units, topics):
     """A lesson teaches its rule before the words and talk that use it, and the first lesson of a
     rule that runs over several lessons opens with all of it, so no form comes as a surprise."""
@@ -427,6 +478,7 @@ def main():
     add_extra_lessons(units[1], [5, 6, 7], ["a1u2l3", "a1u2l5", "a1u2l6"])
     five = next(u for u in units if u["id"] == 5)
     add_extra_lessons(five, [5, 6], ["a1u5l2", "a1u5l5"])
+    word_lessons(units)
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     place_rules_first(units, data["topics"])

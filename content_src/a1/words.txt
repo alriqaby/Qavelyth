@@ -1,0 +1,433 @@
+# Word lessons added at the end of each unit, before its review. "= unit|title", then word|ar|kind|example|translation.
+= 1|كلمات: الناس
+man|رجل|اسم|He is a tall man.|هو رجل طويل.
+woman|امرأة|اسم|She is a nice woman.|هي امرأة لطيفة.
+boy|ولد|اسم|The boy is happy.|الولد سعيد.
+girl|بنت|اسم|This girl is my friend.|هذه البنت صديقتي.
+people|ناس|اسم|These people are new.|هؤلاء الناس جدد.
+child|طفل|اسم|The child is fine.|الطفل بخير.
+baby|رضيع|اسم|The baby is happy.|الرضيع سعيد.
+neighbor|جار|اسم|Ali is my neighbor.|علي جاري.
+= 1|كلمات: المهن
+doctor|طبيب|اسم|My friend is a doctor.|صديقي طبيب.
+engineer|مهندس|اسم|He is an engineer.|هو مهندس.
+nurse|ممرض|اسم|She is a nurse.|هي ممرضة.
+driver|سائق|اسم|I am a driver.|أنا سائق.
+police officer|شرطي|اسم|He is a police officer.|هو شرطي.
+manager|مدير|اسم|Sara is the manager.|سارة هي المديرة.
+chef|طبّاخ|اسم|Adam is a chef.|آدم طبّاخ.
+farmer|مزارع|اسم|He is a farmer.|هو مزارع.
+= 1|كلمات: عني
+first name|الاسم الأول|اسم|My first name is Omar.|اسمي الأول عمر.
+last name|اسم العائلة|اسم|What is your last name?|ما اسم عائلتك؟
+single|أعزب|صفة|He is single.|هو أعزب.
+married|متزوج|صفة|She is married.|هي متزوجة.
+language|لغة|اسم|Arabic is my language.|العربية لغتي.
+English|الإنجليزية|اسم|English is not hard.|الإنجليزية ليست صعبة.
+Arabic|العربية|اسم|My book is in Arabic.|كتابي بالعربية.
+nationality|الجنسية|اسم|My nationality is Saudi.|جنسيتي سعودية.
+= 1|كلمات: المجاملة
+welcome|أهلاً وسهلاً|عبارة|Welcome to Jeddah.|أهلاً بك في جدة.
+sorry|آسف|صفة|I am sorry.|أنا آسف.
+excuse me|لو سمحت|عبارة|Excuse me, are you Ben?|لو سمحت، هل أنت بن؟
+OK|حسناً|عبارة|I am OK.|أنا بخير.
+great|رائع|صفة|This is great.|هذا رائع.
+ready|مستعد|صفة|Is the bus ready?|هل الحافلة جاهزة؟
+wrong|مخطئ|صفة|You are not wrong.|أنت لست مخطئاً.
+sure|متأكد|صفة|Are you sure?|هل أنت متأكد؟
+= 2|كلمات: أقارب
+uncle|العم أو الخال|اسم|My uncle is a farmer.|عمي مزارع.
+aunt|العمة أو الخالة|اسم|My aunt is a nurse.|خالتي ممرضة.
+cousin|ابن العم أو الخال|اسم|This is my cousin Sam.|هذا ابن عمي سام.
+grandson|حفيد|اسم|Ali is her grandson.|علي حفيدها.
+granddaughter|حفيدة|اسم|Noor is his granddaughter.|نور حفيدته.
+nephew|ابن الأخ أو الأخت|اسم|My nephew is six.|ابن أخي عمره ست سنوات.
+niece|بنت الأخ أو الأخت|اسم|My niece is a student.|بنت أختي طالبة.
+relative|قريب|اسم|He is my relative.|هو قريبي.
+= 2|كلمات: الأوصاف
+tall|طويل القامة|صفة|My brother is tall.|أخي طويل.
+kind|طيب|صفة|My grandmother is kind.|جدتي طيبة.
+funny|مضحك|صفة|My uncle is funny.|عمي مضحك.
+quiet|هادئ|صفة|The baby is quiet.|الرضيع هادئ.
+smart|ذكي|صفة|Her daughter is smart.|ابنتها ذكية.
+strong|قوي|صفة|His father is strong.|أبوه قوي.
+pretty|جميلة|صفة|The girl is pretty.|البنت جميلة.
+handsome|وسيم|صفة|Her husband is handsome.|زوجها وسيم.
+= 2|كلمات: أعداد أخرى
+four|أربعة|عدد|The boy is four.|الولد عمره أربع.
+six|ستة|عدد|My son is six.|ابني عمره ست.
+seven|سبعة|عدد|The girl is seven.|البنت عمرها سبع.
+eight|ثمانية|عدد|My cousin is eight.|ابن عمي عمره ثمان.
+nine|تسعة|عدد|Her brother is nine.|أخوها عمره تسع.
+eleven|أحد عشر|عدد|His sister is eleven.|أخته عمرها إحدى عشرة.
+seventy|سبعون|عدد|My grandfather is seventy.|جدي عمره سبعون.
+thousand|ألف|عدد|The number is one thousand.|العدد ألف.
+= 2|كلمات: أشهر وأيام
+February|فبراير|اسم|My birthday is in February.|عيد ميلادي في فبراير.
+March|مارس|اسم|Her birthday is in March.|عيد ميلادها في مارس.
+April|أبريل|اسم|April is a nice month.|أبريل شهر لطيف.
+June|يونيو|اسم|The month is June.|الشهر يونيو.
+September|سبتمبر|اسم|My trip is in September.|رحلتي في سبتمبر.
+December|ديسمبر|اسم|December is the last month.|ديسمبر آخر شهر.
+Tuesday|الثلاثاء|اسم|Today is Tuesday.|اليوم الثلاثاء.
+Thursday|الخميس|اسم|Today is not Thursday.|اليوم ليس الخميس.
+= 3|كلمات: أثاث البيت
+wall|جدار|اسم|The picture is on the wall.|الصورة على الجدار.
+floor|أرضية|اسم|The bag is on the floor.|الحقيبة على الأرض.
+desk|مكتب|اسم|The book is on the desk.|الكتاب على المكتب.
+shelf|رف|اسم|The box is on the shelf.|الصندوق على الرف.
+closet|خزانة ملابس|اسم|The bag is in the closet.|الحقيبة في الخزانة.
+mirror|مرآة|اسم|This mirror is new.|هذه المرآة جديدة.
+carpet|سجادة|اسم|The carpet is clean.|السجادة نظيفة.
+curtain|ستارة|اسم|The curtain is white.|الستارة بيضاء.
+= 3|كلمات: المطبخ
+fridge|ثلاجة|اسم|The milk is in the fridge.|الحليب في الثلاجة.
+stove|موقد|اسم|The pot is on the stove.|القدر على الموقد.
+oven|فرن|اسم|The oven is hot.|الفرن حار.
+sink|حوض|اسم|The cup is in the sink.|الكوب في الحوض.
+cup|كوب|اسم|This is my cup.|هذا كوبي.
+plate|صحن|اسم|The plate is on the table.|الصحن على الطاولة.
+spoon|ملعقة|اسم|That spoon is small.|تلك الملعقة صغيرة.
+knife|سكين|اسم|The knife is in the box.|السكين في الصندوق.
+= 3|كلمات: أشياء حولي
+book|كتاب|اسم|This is a good book.|هذا كتاب جيد.
+pen|قلم|اسم|My pen is on the floor.|قلمي على الأرض.
+phone|هاتف|اسم|Your phone is on the sofa.|هاتفك على الأريكة.
+computer|حاسوب|اسم|The computer is on the desk.|الحاسوب على المكتب.
+television|تلفاز|اسم|The television is big.|التلفاز كبير.
+picture|صورة|اسم|That picture is beautiful.|تلك الصورة جميلة.
+towel|منشفة|اسم|The towel is in the bathroom.|المنشفة في الحمام.
+pillow|وسادة|اسم|The pillow is on the bed.|الوسادة على السرير.
+= 3|كلمات: البيت من الخارج
+apartment|شقة|اسم|My apartment is small.|شقتي صغيرة.
+stairs|درج|اسم|The cat is on the stairs.|القطة على الدرج.
+roof|سطح|اسم|The roof is red.|السطح أحمر.
+yard|فناء|اسم|The boy is in the yard.|الولد في الفناء.
+garage|كراج|اسم|The car is in the garage.|السيارة في الكراج.
+living room|غرفة الجلوس|اسم|The sofa is in the living room.|الأريكة في غرفة الجلوس.
+dining room|غرفة الطعام|اسم|The dining room is nice.|غرفة الطعام جميلة.
+upstairs|في الطابق العلوي|ظرف|My bedroom is upstairs.|غرفة نومي في الأعلى.
+= 4|كلمات: أفعال يومية
+brush|ينظف بالفرشاة|فعل|I brush my teeth.|أنظف أسناني.
+shower|يستحم|فعل|I shower in the morning.|أستحم في الصباح.
+iron|يكوي|فعل|I iron my shirt.|أكوي قميصي.
+pray|يصلي|فعل|We pray at the mosque.|نصلي في المسجد.
+start|يبدأ|فعل|I start work at eight.|أبدأ العمل في الثامنة.
+leave|يغادر|فعل|He leaves home early.|يغادر البيت مبكراً.
+arrive|يصل|فعل|She arrives at seven.|تصل في السابعة.
+return|يعود|فعل|They return at night.|يعودون في الليل.
+= 4|كلمات: المدرسة
+class|حصة|اسم|My class starts at nine.|حصتي تبدأ في التاسعة.
+lesson|درس|اسم|This lesson is easy.|هذا الدرس سهل.
+homework|واجب|اسم|I do my homework at night.|أحل واجبي في الليل.
+exam|اختبار|اسم|The exam is on Sunday.|الاختبار يوم الأحد.
+notebook|دفتر|اسم|I write in my notebook.|أكتب في دفتري.
+pencil|قلم رصاص|اسم|She writes with a pencil.|تكتب بقلم رصاص.
+write|يكتب|فعل|I write every day.|أكتب كل يوم.
+listen|يستمع|فعل|We listen to the teacher.|نستمع إلى المعلم.
+= 4|كلمات: العمل
+office|مكتب العمل|اسم|He works in an office.|يعمل في مكتب.
+company|شركة|اسم|She works for a company.|تعمل في شركة.
+meeting|اجتماع|اسم|The meeting starts at ten.|الاجتماع يبدأ في العاشرة.
+email|بريد إلكتروني|اسم|I read my email in the morning.|أقرأ بريدي في الصباح.
+boss|رئيس العمل|اسم|My boss is kind.|رئيسي طيب.
+break|استراحة|اسم|We take a break at noon.|نأخذ استراحة في الظهر.
+take|يأخذ|فعل|I take the bus to work.|أركب الحافلة إلى العمل.
+make|يصنع|فعل|I make coffee every morning.|أعمل القهوة كل صباح.
+= 4|كلمات: وقت الراحة
+rest|يرتاح|فعل|I rest in the afternoon.|أرتاح بعد الظهر.
+exercise|يتمرن|فعل|He exercises every day.|يتمرن كل يوم.
+visit|يزور|فعل|We visit my aunt on Friday.|نزور خالتي يوم الجمعة.
+speak|يتحدث|فعل|I speak Arabic at home.|أتحدث العربية في البيت.
+switch on|يشغّل|فعل|I switch on the light.|أشغّل النور.
+close|يغلق|فعل|She closes the door at night.|تغلق الباب في الليل.
+afternoon|بعد الظهر|اسم|I study in the afternoon.|أذاكر بعد الظهر.
+midnight|منتصف الليل|اسم|He sleeps at midnight.|ينام في منتصف الليل.
+= 5|كلمات: الفواكه والخضار
+fruit|فاكهة|اسم|I eat fruit every day.|آكل الفاكهة كل يوم.
+vegetable|خضار|اسم|This vegetable is good for you.|هذا الخضار مفيد لك.
+grape|عنب|اسم|This grape is sweet.|هذه العنبة حلوة.
+date|تمر|اسم|I eat a date with coffee.|آكل تمرة مع القهوة.
+onion|بصل|اسم|I don't like onion.|لا أحب البصل.
+carrot|جزر|اسم|The girl likes carrot juice.|البنت تحب عصير الجزر.
+cucumber|خيار|اسم|There is cucumber in the salad.|في السلطة خيار.
+lemon|ليمون|اسم|She likes lemon in her tea.|تحب الليمون في شايها.
+= 5|كلمات: أطعمة
+cheese|جبن|اسم|I like cheese with bread.|أحب الجبن مع الخبز.
+butter|زبدة|اسم|We need butter and milk.|نحتاج زبدة وحليباً.
+honey|عسل|اسم|The honey is very sweet.|العسل حلو جداً.
+meal|وجبة|اسم|Lunch is a big meal.|الغداء وجبة كبيرة.
+cake|كعكة|اسم|This cake is delicious.|هذه الكعكة لذيذة.
+chocolate|شوكولاتة|اسم|The children love chocolate.|الأطفال يحبون الشوكولاتة.
+ice cream|مثلجات|اسم|I like ice cream but not cake.|أحب المثلجات لا الكعك.
+yogurt|زبادي|اسم|He eats yogurt for breakfast.|يأكل الزبادي في الفطور.
+= 5|كلمات: المذاق
+salt|ملح|اسم|This soup needs salt.|هذه الشوربة تحتاج ملحاً.
+pepper|فلفل|اسم|I don't like pepper.|لا أحب الفلفل.
+oil|زيت|اسم|We cook with oil.|نطبخ بالزيت.
+sour|حامض|صفة|The lemon is sour.|الليمون حامض.
+salty|مالح|صفة|The fish is salty.|السمك مالح.
+spicy|حار المذاق|صفة|I like spicy food.|أحب الأكل الحار.
+fresh|طازج|صفة|This bread is fresh.|هذا الخبز طازج.
+food|طعام|اسم|The food is delicious.|الطعام لذيذ.
+= 5|كلمات: على السفرة
+fork|شوكة|اسم|I need a fork, please.|أحتاج شوكة من فضلك.
+glass|كأس|اسم|A glass of water, please.|كأس ماء من فضلك.
+napkin|منديل المائدة|اسم|The napkin is next to the plate.|المنديل بجانب الصحن.
+order|يطلب|فعل|We order chicken and rice.|نطلب دجاجاً ورزاً.
+waiter|نادل|اسم|The waiter is very nice.|النادل لطيف جداً.
+thirsty|عطشان|صفة|I am thirsty.|أنا عطشان.
+full|شبعان|صفة|No, thanks. I am full.|لا شكراً، أنا شبعان.
+enough|كافٍ|صفة|That is enough for me.|هذا يكفيني.
+= 6|كلمات: باقي الأشهر
+May|مايو|اسم|The exam is in May.|الاختبار في مايو.
+July|يوليو|اسم|We travel in July.|نسافر في يوليو.
+August|أغسطس|اسم|It is hot in August.|الجو حار في أغسطس.
+October|أكتوبر|اسم|School is busy in October.|المدرسة مزدحمة في أكتوبر.
+November|نوفمبر|اسم|My birthday is in November.|عيد ميلادي في نوفمبر.
+midterm|منتصف الفصل الدراسي|اسم|The midterm is in October.|اختبار المنتصف في أكتوبر.
+Wednesday|الأربعاء|اسم|I have a class on Wednesday.|عندي حصة يوم الأربعاء.
+year|سنة|اسم|A year is twelve months.|السنة اثنا عشر شهراً.
+= 6|كلمات: الترتيب
+first|الأول|صفة|January is the first month.|يناير أول شهر.
+second|الثاني|صفة|This is my second class.|هذه حصتي الثانية.
+third|الثالث|صفة|March is the third month.|مارس ثالث شهر.
+next|التالي|صفة|The next bus is at nine.|الحافلة التالية في التاسعة.
+before|قبل|حرف جر|I pray before breakfast.|أصلي قبل الفطور.
+after|بعد|حرف جر|I rest after work.|أرتاح بعد العمل.
+every|كل|أداة|He runs every morning.|يجري كل صباح.
+once|مرة واحدة|ظرف|I visit them once a week.|أزورهم مرة في الأسبوع.
+= 6|كلمات: المواعيد
+date of birth|تاريخ الميلاد|اسم|What is your date of birth?|ما تاريخ ميلادك؟
+appointment|موعد|اسم|I have an appointment at ten.|عندي موعد في العاشرة.
+schedule|جدول|اسم|My schedule is busy.|جدولي مزدحم.
+calendar|تقويم|اسم|The date is on the calendar.|التاريخ على التقويم.
+holiday|إجازة|اسم|Friday is a holiday.|الجمعة إجازة.
+vacation|عطلة طويلة|اسم|Our vacation is in July.|عطلتنا في يوليو.
+soon|قريباً|ظرف|The bus is coming soon.|الحافلة قادمة قريباً.
+early bird|المبكر في الاستيقاظ|عبارة|My father is an early bird.|أبي يصحو مبكراً دائماً.
+= 6|كلمات: كم مرة
+twice|مرتين|ظرف|I exercise twice a week.|أتمرن مرتين في الأسبوع.
+daily|يومياً|ظرف|She reads daily.|تقرأ يومياً.
+weekly|أسبوعياً|ظرف|We meet weekly.|نجتمع أسبوعياً.
+monthly|شهرياً|ظرف|I pay the bill monthly.|أدفع الفاتورة شهرياً.
+during|خلال|حرف جر|I don't sleep during the day.|لا أنام خلال النهار.
+until|حتى|حرف جر|I work until five.|أعمل حتى الخامسة.
+all day|طوال اليوم|عبارة|I am busy all day.|أنا مشغول طوال اليوم.
+on time|في الموعد|عبارة|He is always on time.|هو دائماً في الموعد.
+= 7|كلمات: ملابس
+skirt|تنورة|اسم|Her skirt is new.|تنورتها جديدة.
+coat|معطف|اسم|He is wearing a coat.|هو يلبس معطفاً.
+sweater|كنزة|اسم|This sweater is warm.|هذه الكنزة دافئة.
+boots|حذاء طويل|اسم|I am wearing boots.|أنا ألبس حذاء طويلاً.
+belt|حزام|اسم|His belt is black.|حزامه أسود.
+scarf|وشاح|اسم|She is wearing a scarf.|هي تلبس وشاحاً.
+watch band|سوار الساعة|اسم|My watch band is old.|سوار ساعتي قديم.
+uniform|زي موحد|اسم|The students are wearing a uniform.|الطلاب يلبسون زياً موحداً.
+= 7|كلمات: الألوان
+red|أحمر|صفة|She is wearing a red dress.|هي تلبس فستاناً أحمر.
+green|أخضر|صفة|The hat is green.|القبعة خضراء.
+yellow|أصفر|صفة|That is a yellow taxi.|تلك سيارة أجرة صفراء.
+brown|بني|صفة|I like the brown shoes.|يعجبني الحذاء البني.
+gray|رمادي|صفة|His pants are gray.|بنطاله رمادي.
+pink|وردي|صفة|The girl likes pink.|البنت تحب الوردي.
+purple|بنفسجي|صفة|Her bag is purple.|حقيبتها بنفسجية.
+color|لون|اسم|What color is your shirt?|ما لون قميصك؟
+= 7|كلمات: الجسم
+head|رأس|اسم|The hat is on his head.|القبعة على رأسه.
+hair|شعر|اسم|She is brushing her hair.|هي تمشط شعرها.
+face|وجه|اسم|He is washing his face.|هو يغسل وجهه.
+eye|عين|اسم|My left eye is red.|عيني اليسرى حمراء.
+ear|أذن|اسم|The phone is at her ear.|الهاتف على أذنها.
+hand|يد|اسم|What is in your hand?|ماذا في يدك؟
+leg|ساق|اسم|His leg is long.|ساقه طويلة.
+arm|ذراع|اسم|The coat is on his arm.|المعطف على ذراعه.
+= 7|كلمات: المقاس واللبس
+tight|ضيق|صفة|These pants are too tight.|هذا البنطال ضيق جداً.
+loose|واسع|صفة|This shirt is loose.|هذا القميص واسع.
+medium|وسط|صفة|I need a medium size.|أحتاج مقاساً وسطاً.
+large|كبير المقاس|صفة|Is this a large shirt?|هل هذا قميص كبير؟
+fit|يناسب المقاس|فعل|These shoes fit me.|هذا الحذاء على مقاسي.
+put on|يلبس|فعل|He is putting on his jacket.|هو يلبس سترته.
+take off|يخلع|فعل|Please take off your shoes.|اخلع حذاءك من فضلك.
+pocket|جيب|اسم|The key is in my pocket.|المفتاح في جيبي.
+= 8|كلمات: الطبيعة
+sun|شمس|اسم|The sun is hot today.|الشمس حارة اليوم.
+moon|قمر|اسم|The moon is beautiful.|القمر جميل.
+star|نجمة|اسم|I can see a star.|أرى نجمة.
+sky|سماء|اسم|The sky is blue.|السماء زرقاء.
+cloud|سحابة|اسم|There is a big cloud.|هناك سحابة كبيرة.
+sea|بحر|اسم|We can swim in the sea.|نستطيع السباحة في البحر.
+mountain|جبل|اسم|That mountain is high.|ذلك الجبل عالٍ.
+desert|صحراء|اسم|The desert is hot in summer.|الصحراء حارة في الصيف.
+= 8|كلمات: الحيوانات
+animal|حيوان|اسم|What is your favorite animal?|ما حيوانك المفضل؟
+cat|قطة|اسم|The cat can jump.|القطة تستطيع القفز.
+dog|كلب|اسم|The dog can run fast.|الكلب يجري بسرعة.
+bird|طائر|اسم|The bird can fly.|الطائر يستطيع الطيران.
+horse|حصان|اسم|I can ride a horse.|أستطيع ركوب الحصان.
+camel|جمل|اسم|The camel likes the desert.|الجمل يحب الصحراء.
+sheep|خروف|اسم|The sheep is eating.|الخروف يأكل.
+cow|بقرة|اسم|The cow gives milk.|البقرة تعطي الحليب.
+= 8|كلمات: أفعال الحركة
+fly|يطير|فعل|I can't fly.|لا أستطيع الطيران.
+jump|يقفز|فعل|The boy can jump high.|الولد يقفز عالياً.
+ride|يركب|فعل|Can you ride a bike?|هل تستطيع ركوب الدراجة؟
+climb|يتسلق|فعل|We can climb the hill.|نستطيع تسلق التل.
+hike|يتنزه مشياً|فعل|We like to hike in winter.|نحب المشي في الطبيعة في الشتاء.
+travel|يسافر|فعل|They travel in summer.|يسافرون في الصيف.
+camp|يخيّم|فعل|We camp in the desert.|نخيّم في الصحراء.
+stay|يبقى|فعل|I stay home on rainy days.|أبقى في البيت في أيام المطر.
+= 8|كلمات: حالة الجو
+storm|عاصفة|اسم|There is a storm today.|هناك عاصفة اليوم.
+fog|ضباب|اسم|I can't see in the fog.|لا أرى في الضباب.
+dust|غبار|اسم|There is dust in the air.|في الهواء غبار.
+ice|ثلج متجمد|اسم|There is ice on the road.|على الطريق جليد.
+degree|درجة حرارة|اسم|It is one degree today.|الحرارة اليوم درجة واحدة.
+dry|جاف|صفة|The air is dry.|الهواء جاف.
+wet|مبلل|صفة|My shoes are wet.|حذائي مبلل.
+season|فصل|اسم|Winter is my favorite season.|الشتاء فصلي المفضل.
+= 9|كلمات: المحلات
+store|متجر|اسم|The store is closed.|المتجر مغلق.
+market|سوق|اسم|We buy fruit at the market.|نشتري الفاكهة من السوق.
+mall|مجمع تجاري|اسم|The mall is very big.|المجمع كبير جداً.
+supermarket|سوبرماركت|اسم|I shop at the supermarket.|أتسوق في السوبرماركت.
+bakery|مخبز|اسم|The bakery sells fresh bread.|المخبز يبيع خبزاً طازجاً.
+pharmacy|صيدلية|اسم|The pharmacy is open now.|الصيدلية مفتوحة الآن.
+bookstore|مكتبة بيع|اسم|I buy books at the bookstore.|أشتري الكتب من المكتبة.
+customer|زبون|اسم|The customer is paying.|الزبون يدفع.
+= 9|كلمات: الدفع
+receipt|إيصال|اسم|Here is your receipt.|هذا إيصالك.
+sale|تخفيضات|اسم|There is a sale today.|اليوم فيه تخفيضات.
+discount|خصم|اسم|Is there a discount?|هل هناك خصم؟
+total|المجموع|اسم|The total is ten dollars.|المجموع عشرة دولارات.
+coin|قطعة نقدية|اسم|I need one coin.|أحتاج قطعة نقدية واحدة.
+wallet|محفظة|اسم|My wallet is in my bag.|محفظتي في حقيبتي.
+tax|ضريبة|اسم|The price is with tax.|السعر شامل الضريبة.
+cost|يكلّف|فعل|How much does it cost?|كم يكلف؟
+= 9|كلمات: الكميات
+bag of|كيس من|عبارة|I want a bag of rice.|أريد كيس رز.
+box of|علبة من|عبارة|She is buying a box of dates.|هي تشتري علبة تمر.
+can of|عبوة معدنية من|عبارة|A can of juice, please.|عبوة عصير من فضلك.
+piece|قطعة|اسم|I want a piece of cake.|أريد قطعة كعك.
+half a kilo|نصف كيلو|عبارة|Half a kilo of meat, please.|نصف كيلو لحم من فضلك.
+dozen|اثنا عشر|عدد|I need a dozen eggs.|أحتاج اثنتي عشرة بيضة.
+some|بعض|أداة|I need some bread.|أحتاج بعض الخبز.
+a lot of|كثير من|عبارة|There are a lot of people.|هناك كثير من الناس.
+= 9|كلمات: ماذا أريد؟
+want|يريد|فعل|I want this one.|أريد هذا.
+choose|يختار|فعل|You can choose a color.|يمكنك اختيار لون.
+exchange|يستبدل|فعل|Can I exchange it?|هل أستطيع استبداله؟
+order online|يطلب عبر الإنترنت|عبارة|I sometimes order online.|أحياناً أطلب عبر الإنترنت.
+perfume|عطر|اسم|This perfume is expensive.|هذا العطر غالٍ.
+toy|لعبة أطفال|اسم|The child wants a toy.|الطفل يريد لعبة.
+soap|صابون|اسم|We need soap.|نحتاج صابوناً.
+quality|جودة|اسم|The quality is good.|الجودة جيدة.
+= 10|كلمات: أماكن
+embassy|سفارة|اسم|The embassy is in Riyadh.|السفارة في الرياض.
+clinic|عيادة|اسم|The clinic is near the bank.|العيادة قرب البنك.
+post office|مكتب البريد|اسم|Where is the post office?|أين مكتب البريد؟
+museum|متحف|اسم|The museum is closed today.|المتحف مغلق اليوم.
+hotel|فندق|اسم|Our hotel is next to the mall.|فندقنا بجانب المجمع.
+university|جامعة|اسم|The university is far.|الجامعة بعيدة.
+gas station|محطة وقود|اسم|There is a gas station here.|هنا محطة وقود.
+police station|مركز الشرطة|اسم|The police station is straight ahead.|مركز الشرطة أمامك مباشرة.
+= 10|كلمات: الطريق
+road|طريق|اسم|This road is long.|هذا الطريق طويل.
+bridge|جسر|اسم|Go over the bridge.|اعبر الجسر.
+traffic light|إشارة المرور|اسم|Turn right at the traffic light.|انعطف يميناً عند الإشارة.
+block|مربع سكني|اسم|Walk two blocks.|امشِ مربعين.
+cross|يعبر|فعل|Cross the street here.|اعبر الشارع هنا.
+in front of|أمام|حرف جر|The car is in front of the hotel.|السيارة أمام الفندق.
+across from|مقابل|حرف جر|The clinic is across from the park.|العيادة مقابل الحديقة.
+sign|لافتة|اسم|Read the sign.|اقرأ اللافتة.
+= 10|كلمات: وسائل النقل
+plane|طائرة|اسم|The plane is very fast.|الطائرة سريعة جداً.
+ship|سفينة|اسم|That ship is slow.|تلك السفينة بطيئة.
+bike|دراجة|اسم|I go to the park by bike.|أذهب إلى الحديقة بالدراجة.
+truck|شاحنة|اسم|The truck is on the road.|الشاحنة على الطريق.
+metro|قطار الأنفاق|اسم|The metro is near my house.|المترو قرب بيتي.
+bus stop|موقف الحافلة|اسم|The bus stop is over there.|موقف الحافلة هناك.
+passenger|راكب|اسم|The passenger has a ticket.|الراكب معه تذكرة.
+parking lot|موقف سيارات|اسم|The parking lot is full.|موقف السيارات ممتلئ.
+= 10|كلمات: السفر
+passport|جواز سفر|اسم|Your passport, please.|جوازك من فضلك.
+suitcase|حقيبة سفر|اسم|My suitcase is heavy.|حقيبة سفري ثقيلة.
+flight|رحلة طيران|اسم|The flight is at six.|الرحلة في السادسة.
+gate|بوابة|اسم|Go to gate nine.|اذهب إلى البوابة تسعة.
+tourist|سائح|اسم|The tourist has a map.|السائح معه خريطة.
+north|شمال|اسم|The airport is north of the city.|المطار شمال المدينة.
+south|جنوب|اسم|My house is south of the station.|بيتي جنوب المحطة.
+center|وسط|اسم|The market is in the city center.|السوق في وسط المدينة.
+= 11|كلمات: الرياضة
+basketball|كرة السلة|اسم|He plays basketball well.|يلعب كرة السلة جيداً.
+volleyball|كرة الطائرة|اسم|They play volleyball on the beach.|يلعبون الطائرة على الشاطئ.
+ball|كرة|اسم|The ball is under the car.|الكرة تحت السيارة.
+player|لاعب|اسم|He is a good player.|هو لاعب جيد.
+match|مباراة|اسم|The match starts at eight.|المباراة تبدأ في الثامنة.
+win|يفوز|فعل|I want my team to win.|أريد أن يفوز فريقي.
+gym|نادٍ رياضي|اسم|I go to the gym twice a week.|أذهب إلى النادي مرتين أسبوعياً.
+horse riding|ركوب الخيل|اسم|She enjoys horse riding.|تستمتع بركوب الخيل.
+= 11|كلمات: الفنون
+art|فن|اسم|I love art.|أحب الفن.
+song|أغنية|اسم|This song is beautiful.|هذه الأغنية جميلة.
+piano|بيانو|اسم|She can play the piano.|تستطيع العزف على البيانو.
+photo|صورة فوتوغرافية|اسم|This photo is very good.|هذه الصورة جيدة جداً.
+draw|يرسم|فعل|The child likes to draw.|الطفل يحب الرسم.
+dance|يرقص|فعل|The children dance and sing.|الأطفال يرقصون ويغنون.
+sew|يخيط|فعل|My grandmother can sew.|جدتي تعرف الخياطة.
+poetry|الشعر|اسم|My father likes poetry.|أبي يحب الشعر.
+= 11|كلمات: وقت ممتع
+story|قصة|اسم|I read a story at night.|أقرأ قصة في الليل.
+magazine|مجلة|اسم|This magazine is about cars.|هذه المجلة عن السيارات.
+video game|لعبة إلكترونية|اسم|He plays a video game after school.|يلعب لعبة إلكترونية بعد المدرسة.
+chess|شطرنج|اسم|Can you play chess?|هل تلعب الشطرنج؟
+garden work|العمل في الحديقة|عبارة|My mother enjoys garden work.|أمي تستمتع بالعمل في الحديقة.
+picnic|نزهة|اسم|We have a picnic on Friday.|نخرج في نزهة يوم الجمعة.
+collect|يجمع|فعل|I collect old coins.|أجمع العملات القديمة.
+relax|يسترخي|فعل|I relax with a book.|أسترخي مع كتاب.
+= 11|كلمات: التعلم والمشاركة
+club|نادٍ|اسم|Join our reading club.|انضم إلى نادي القراءة.
+member|عضو|اسم|I am a member of the team.|أنا عضو في الفريق.
+coach|مدرب|اسم|Our coach is very good.|مدربنا ممتاز.
+try out|يجرّب|فعل|I want to try out tennis.|أريد تجربة التنس.
+teach|يعلّم|فعل|Can you teach me?|هل تعلمني؟
+improve|يتحسن|فعل|I want to improve my English.|أريد تحسين إنجليزيتي.
+interesting|مثير للاهتمام|صفة|This hobby is interesting.|هذه الهواية ممتعة.
+prefer|يفضّل|فعل|I prefer swimming to running.|أفضل السباحة على الجري.
+= 12|كلمات: أحداث
+wedding|زفاف|اسم|The wedding was last week.|كان الزفاف الأسبوع الماضي.
+gift shop|محل الهدايا|اسم|The gift shop was closed.|كان محل الهدايا مغلقاً.
+guest|ضيف|اسم|We had a guest yesterday.|جاءنا ضيف أمس.
+dinner party|عشاء ضيوف|عبارة|The dinner party was fun.|كان عشاء الضيوف ممتعاً.
+graduation|تخرج|اسم|Her graduation was in June.|كان تخرجها في يونيو.
+news|أخبار|اسم|The news was good.|كانت الأخبار جيدة.
+memory|ذكرى|اسم|That was a nice memory.|كانت ذكرى جميلة.
+moment|لحظة|اسم|I was happy at that moment.|كنت سعيداً في تلك اللحظة.
+= 12|كلمات: كيف كان؟
+amazing|مذهل|صفة|The trip was amazing.|كانت الرحلة مذهلة.
+terrible|سيئ جداً|صفة|The weather was terrible.|كان الجو سيئاً جداً.
+excited|متحمس|صفة|The children were excited.|كان الأطفال متحمسين.
+angry|غاضب|صفة|He was not angry.|لم يكن غاضباً.
+sad|حزين|صفة|She was sad yesterday.|كانت حزينة أمس.
+scared|خائف|صفة|I was scared of the dog.|كنت خائفاً من الكلب.
+surprised|متفاجئ|صفة|We were surprised.|كنا متفاجئين.
+crowded|مزدحم|صفة|The market was crowded.|كان السوق مزدحماً.
+= 12|كلمات: أفعال في الماضي
+met|قابل|فعل ماضٍ|I met my friend yesterday.|قابلت صديقي أمس.
+bought|اشترى|فعل ماضٍ|She bought a new dress.|اشترت فستاناً جديداً.
+came|جاء|فعل ماضٍ|My uncle came last night.|جاء عمي الليلة الماضية.
+took|أخذ|فعل ماضٍ|We took many photos.|التقطنا صوراً كثيرة.
+made|صنع|فعل ماضٍ|My mother made a cake.|أمي صنعت كعكة.
+got|حصل على|فعل ماضٍ|He got a nice gift.|حصل على هدية جميلة.
+studied|ذاكر|فعل ماضٍ|I studied for the exam.|ذاكرت للاختبار.
+watched|شاهد|فعل ماضٍ|They watched the match.|شاهدوا المباراة.
+= 12|كلمات: متى حدث؟
+tonight|الليلة|ظرف|I was busy, but I am free tonight.|كنت مشغولاً، لكني متفرغ الليلة.
+last night|الليلة الماضية|عبارة|I slept early last night.|نمت مبكراً الليلة الماضية.
+last month|الشهر الماضي|عبارة|We traveled last month.|سافرنا الشهر الماضي.
+last year|السنة الماضية|عبارة|I visited Riyadh last year.|زرت الرياض السنة الماضية.
+two days ago|قبل يومين|عبارة|He called me two days ago.|اتصل بي قبل يومين.
+then|ثم|ظرف|I ate, then I slept.|أكلت ثم نمت.
+later|لاحقاً|ظرف|She came later.|جاءت لاحقاً.
+finally|أخيراً|ظرف|We finally arrived.|وصلنا أخيراً.
