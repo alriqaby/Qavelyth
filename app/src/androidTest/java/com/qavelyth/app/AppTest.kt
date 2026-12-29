@@ -1,5 +1,9 @@
 package com.qavelyth.app
 
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.hasSetTextAction
+import android.content.Context
 import android.graphics.Bitmap
 import android.media.MediaPlayer
 import android.os.Build
@@ -276,6 +280,25 @@ class AppTest {
     @Test fun everyUnitHasItsLessons() {
         val level = loadA1(context)
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
+    }
+
+    @Test fun writingIsSpellCheckedAndAFixCanBeTapped() {
+        completeLessons(loadA1(context).units[0].lessons.size - 1)
+        val store = ProgressStore(context)
+        store.save("a1u1l5", Progress(step = 1))
+        store.close()
+        context.getSharedPreferences("writing", Context.MODE_PRIVATE).edit().clear().commit()
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("level_A1").performScrollTo().performClick()
+        app.onNodeWithTag("unit_1").performClick()
+        app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
+        app.onNode(hasSetTextAction()).performScrollTo().performTextInput("I am a studnet.")
+        app.onNodeWithText("افحص كتابتي").performScrollTo().performClick()
+        app.waitUntil(20_000) { app.onAllNodesWithTag("spell_notes").fetchSemanticsNodes().isNotEmpty() }
+        app.onNodeWithText("student").performScrollTo()
+        shot("13_spelling")
+        app.onNodeWithText("student").performClick()
+        app.waitUntil(20_000) { app.onAllNodesWithTag("spell_ok").fetchSemanticsNodes().isNotEmpty() }
     }
 
     /** The same screens in night mode, plus the story and writing pages. */

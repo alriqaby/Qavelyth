@@ -1,10 +1,14 @@
 package com.qavelyth.app
 
 import android.content.Context
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -18,7 +22,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextDirection
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import org.json.JSONObject
 
 private fun sentences(text: String): List<String> =
@@ -39,6 +47,35 @@ fun writingProblems(text: String, minSentences: Int): List<String> {
     }
 }
 
+/** What the offline checker noticed. Tapping a suggestion puts it into the text. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun Spelling(text: String, notes: List<Note>?, write: (String) -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    when {
+        notes == null -> Text("أفحص الإملاء…", color = colors.onSurfaceVariant)
+        notes.isEmpty() -> Panel(color = GoodBg) {
+            Text("لم أجد أخطاء إملائية ✓", Modifier.testTag("spell_ok"), color = Good)
+        }
+        else -> Panel(color = BadBg) {
+            Text("راجع هذه (${notes.size}):", Modifier.testTag("spell_notes"), color = Bad)
+            notes.take(10).forEach { note ->
+                Text(note.message, color = Bad)
+                English {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        note.fixes.forEach { fix ->
+                            OutlinedButton(
+                                onClick = { write(text.replaceRange(note.start, note.end, fix)) },
+                                modifier = Modifier.testTag("fix"),
+                            ) { Text(fix.ifEmpty { "✕ ${text.substring(note.start, note.end).trim()}" }) }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 /** Free writing. It is self-assessed and never scored. The text stays on the device. */
 @Composable
 fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Unit = {}) {
@@ -46,10 +83,20 @@ fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Uni
     val saved = remember { context.getSharedPreferences("writing", Context.MODE_PRIVATE) }
     var text by rememberSaveable { mutableStateOf(saved.getString(lessonId, "").orEmpty()) }
     var checked by rememberSaveable { mutableStateOf(false) }
+    var notes by remember { mutableStateOf<List<Note>?>(null) }
     val colors = MaterialTheme.colorScheme
 
     val complete = writingComplete(text, step.getInt("minSentences"))
     LaunchedEffect(complete) { onComplete(complete) }
+
+    fun write(new: String) {
+        text = new
+        notes = null
+        saved.edit().putString(lessonId, new).apply()
+    }
+    LaunchedEffect(checked, text) {
+        if (checked) notes = withContext(Dispatchers.Default) { Speller.get(context).check(text) }
+    }
 
     Panel(color = colors.primaryContainer) {
         Text(step.getString("ar"), color = colors.onPrimaryContainer)
@@ -60,9 +107,8 @@ fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Uni
             OutlinedTextField(
                 value = text,
                 onValueChange = {
-                    text = it
                     checked = false
-                    saved.edit().putString(lessonId, it).apply()
+                    write(it)
                 },
                 modifier = Modifier.fillMaxWidth(),
                 minLines = 4,
@@ -77,7 +123,11 @@ fun WritingTask(lessonId: String, step: JSONObject, onComplete: (Boolean) -> Uni
             if (problems.isEmpty()) Text("الشكل العام سليم ✓", color = Good)
             problems.forEach { Text(it, color = Bad) }
         }
-        Text("هذا الفحص للشكل فقط، ولا يصحح القواعد أو المعنى. قارن بالنموذج:", color = colors.onSurfaceVariant)
+        Spelling(text, notes, ::write)
+        Text(
+            "الفحص يعرف الإملاء وبعض أخطاء القواعد الشائعة، ولا يفهم المعنى. قارن بالنموذج:",
+            color = colors.onSurfaceVariant,
+        )
         English { Panel { Text(step.getString("model"), style = MaterialTheme.typography.titleMedium) } }
         Panel {
             Text("قيّم نفسك", style = MaterialTheme.typography.titleSmall)

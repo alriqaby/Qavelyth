@@ -138,7 +138,9 @@ fun Question(q: JSONObject, audio: AudioPlayer, exam: Boolean = false, onAnswer:
             if (result == null) {
                 MainButton("تحقق", enabled = picked.size == words.size) {
                     val built = picked.map { words[it] }
-                    answer(built == words, built.joinToString(" "))
+                    val sentence = built.joinToString(" ")
+                    val also = q.optJSONArray("also")?.strings().orEmpty()
+                    answer(built == words || sentence in also, sentence)
                 }
                 if (picked.isNotEmpty()) TextButton(onClick = { picked = emptyList() }) { Text("مسح") }
             }

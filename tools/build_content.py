@@ -80,6 +80,48 @@ def assign_voices(data):
             n["voice"] = "male"
 
 
+# Other orders of the same words that are also right English for the Arabic sentence.
+# Tiles keep their capitals, so the app accepts these exactly as written here.
+ALSO = {
+    "I sometimes cook": ["sometimes I cook", "I cook sometimes"],
+    "We sometimes cook together": ["sometimes We cook together", "We cook together sometimes"],
+    "I went home yesterday": ["yesterday I went home"],
+    "We went to the park yesterday": ["yesterday We went to the park"],
+    "He was at work yesterday": ["yesterday He was at work"],
+    "Today is Thursday": ["Thursday is Today"],
+    "Today is Monday": ["Monday is Today"],
+    "It is Saturday today": ["today It is Saturday"],
+    "It is hot today": ["today It is hot"],
+    "It is not hot today": ["today It is not hot"],
+    "It is cloudy and cold today": ["It is cold and cloudy today", "today It is cloudy and cold",
+                                    "today It is cold and cloudy"],
+    "Let's play together today": ["Let's play today together"],
+    "My room is small and clean": ["My room is clean and small"],
+    "I like rice and chicken": ["I like chicken and rice"],
+    "I am happy because you are here": ["because you are here I am happy"],
+    "I would like apple juice please": ["please I would like apple juice"],
+    "I would like a sandwich please": ["please I would like a sandwich"],
+    "Please speak slowly": ["speak slowly Please"],
+    "See you tomorrow in the morning": ["See you in the morning tomorrow"],
+    "I work on Sunday": ["on Sunday I work"],
+    "She studies in the morning": ["in the morning She studies"],
+    "Winter is my favorite season": ["my favorite season is Winter"],
+    "My favorite season is fall": ["fall is My favorite season"],
+    "It doesn't snow in Riyadh": ["in Riyadh It doesn't snow"],
+    "We see them every week": ["every week We see them"],
+    "He likes swimming very much": ["He very much likes swimming"],
+}
+
+
+def accept_other_orders(data):
+    used = set()
+    for q in [n for n in nodes(data) if n.get("type") == "order" and n["answer"] in ALSO]:
+        q["also"] = ALSO[q["answer"]]
+        used.add(q["answer"])
+        assert all(sorted(a.split()) == sorted(q["answer"].split()) for a in q["also"]), q["answer"]
+    assert used == set(ALSO), f"no such sentence: {set(ALSO) - used}"
+
+
 def explain(data):
     """Gives every question without a reason one that is taken from the lesson's own material."""
     words = {w["en"]: w for w in nodes(data) if "pos" in w}
@@ -543,6 +585,7 @@ def main():
     data["listening"] = listening_tasks(units)
     assign_voices(data)
     explain(data)
+    accept_other_orders(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(units), "units,", sum(len(u["lessons"]) for u in units), "lessons,",
           sum(len(v) for v in bank.values()), "exam questions")

@@ -2413,7 +2413,10 @@
          "type": "order",
          "prompt": "رتّب: تكلم ببطء من فضلك",
          "answer": "Please speak slowly",
-         "why": "معنى الجملة: تكلم ببطء من فضلك"
+         "why": "معنى الجملة: تكلم ببطء من فضلك",
+         "also": [
+          "speak slowly Please"
+         ]
         },
         {
          "type": "choice",
@@ -6467,7 +6470,10 @@
          "type": "order",
          "prompt": "رتّب: اليوم يوم الخميس",
          "answer": "Today is Thursday",
-         "why": "معنى الجملة: اليوم يوم الخميس"
+         "why": "معنى الجملة: اليوم يوم الخميس",
+         "also": [
+          "Thursday is Today"
+         ]
         },
         {
          "type": "choice",
@@ -15948,7 +15954,10 @@
          "type": "order",
          "prompt": "رتّب: أنا سعيد لأنك هنا",
          "answer": "I am happy because you are here",
-         "why": "معنى الجملة: أنا سعيد لأنك هنا"
+         "why": "معنى الجملة: أنا سعيد لأنك هنا",
+         "also": [
+          "because you are here I am happy"
+         ]
         },
         {
          "type": "choice",
@@ -18997,7 +19006,10 @@
          "type": "order",
          "prompt": "رتّب: أراك غداً في الصباح",
          "answer": "See you tomorrow in the morning",
-         "why": "معنى الجملة: أراك غداً في الصباح"
+         "why": "معنى الجملة: أراك غداً في الصباح",
+         "also": [
+          "See you in the morning tomorrow"
+         ]
         },
         {
          "type": "choice",
@@ -19069,7 +19081,10 @@
          "type": "order",
          "prompt": "رتّب: أعمل يوم الأحد",
          "answer": "I work on Sunday",
-         "why": "معنى الجملة: أعمل يوم الأحد"
+         "why": "معنى الجملة: أعمل يوم الأحد",
+         "also": [
+          "on Sunday I work"
+         ]
         }
        ]
       },
@@ -19425,7 +19440,11 @@
          "type": "order",
          "prompt": "رتّب: أنا أحياناً أطبخ",
          "answer": "I sometimes cook",
-         "why": "معنى الجملة: أنا أحياناً أطبخ"
+         "why": "معنى الجملة: أنا أحياناً أطبخ",
+         "also": [
+          "sometimes I cook",
+          "I cook sometimes"
+         ]
         }
        ]
       },
@@ -24685,7 +24704,10 @@
          "type": "order",
          "prompt": "رتّب: الجو حار اليوم",
          "answer": "It is hot today",
-         "why": "معنى الجملة: الجو حار اليوم"
+         "why": "معنى الجملة: الجو حار اليوم",
+         "also": [
+          "today It is hot"
+         ]
         },
         {
          "type": "choice",
@@ -25424,7 +25446,10 @@
          "type": "order",
          "prompt": "رتّب: الشتاء فصلي المفضل",
          "answer": "Winter is my favorite season",
-         "why": "معنى الجملة: الشتاء فصلي المفضل"
+         "why": "معنى الجملة: الشتاء فصلي المفضل",
+         "also": [
+          "my favorite season is Winter"
+         ]
         },
         {
          "type": "choice",
@@ -25496,7 +25521,10 @@
          "type": "order",
          "prompt": "رتّب: لا تثلج في الرياض",
          "answer": "It doesn't snow in Riyadh",
-         "why": "معنى الجملة: لا تثلج في الرياض"
+         "why": "معنى الجملة: لا تثلج في الرياض",
+         "also": [
+          "in Riyadh It doesn't snow"
+         ]
         }
        ]
       },
@@ -27370,7 +27398,10 @@
          "type": "order",
          "prompt": "رتّب: الشتاء فصلي المفضل",
          "answer": "Winter is my favorite season",
-         "why": "معنى الجملة: الشتاء فصلي المفضل"
+         "why": "معنى الجملة: الشتاء فصلي المفضل",
+         "also": [
+          "my favorite season is Winter"
+         ]
         },
         {
          "type": "choice",
@@ -34078,7 +34109,10 @@
          "type": "order",
          "prompt": "رتّب: هيا نلعب معاً اليوم",
          "answer": "Let's play together today",
-         "why": "معنى الجملة: هيا نلعب معاً اليوم"
+         "why": "معنى الجملة: هيا نلعب معاً اليوم",
+         "also": [
+          "Let's play today together"
+         ]
         },
         {
          "type": "choice",
@@ -37487,7 +37521,10 @@
          "type": "order",
          "prompt": "رتّب: ذهبت إلى البيت أمس",
          "answer": "I went home yesterday",
-         "why": "معنى الجملة: ذهبت إلى البيت أمس"
+         "why": "معنى الجملة: ذهبت إلى البيت أمس",
+         "also": [
+          "yesterday I went home"
+         ]
         },
         {
          "type": "choice",
@@ -39437,7 +39474,10 @@
          "type": "order",
          "prompt": "رتّب: ذهبت إلى البيت أمس",
          "answer": "I went home yesterday",
-         "why": "معنى الجملة: ذهبت إلى البيت أمس"
+         "why": "معنى الجملة: ذهبت إلى البيت أمس",
+         "also": [
+          "yesterday I went home"
+         ]
         },
         {
          "type": "choice",
@@ -43105,14 +43145,20 @@
     "type": "order",
     "prompt": "رتّب: اليوم هو يوم السبت",
     "answer": "It is Saturday today",
-    "why": "معنى الجملة: اليوم هو يوم السبت"
+    "why": "معنى الجملة: اليوم هو يوم السبت",
+    "also": [
+     "today It is Saturday"
+    ]
    },
    {
     "unit": 3,
     "type": "order",
     "prompt": "رتّب: غرفتي صغيرة ونظيفة",
     "answer": "My room is small and clean",
-    "why": "معنى الجملة: غرفتي صغيرة ونظيفة"
+    "why": "معنى الجملة: غرفتي صغيرة ونظيفة",
+    "also": [
+     "My room is clean and small"
+    ]
    },
    {
     "unit": 3,
@@ -43126,7 +43172,10 @@
     "type": "order",
     "prompt": "رتّب: هي تدرس في الصباح",
     "answer": "She studies in the morning",
-    "why": "معنى الجملة: هي تدرس في الصباح"
+    "why": "معنى الجملة: هي تدرس في الصباح",
+    "also": [
+     "in the morning She studies"
+    ]
    },
    {
     "unit": 4,
@@ -43140,14 +43189,20 @@
     "type": "order",
     "prompt": "رتّب: أنا أحب الأرز والدجاج",
     "answer": "I like rice and chicken",
-    "why": "معنى الجملة: أنا أحب الأرز والدجاج"
+    "why": "معنى الجملة: أنا أحب الأرز والدجاج",
+    "also": [
+     "I like chicken and rice"
+    ]
    },
    {
     "unit": 5,
     "type": "order",
     "prompt": "رتّب: أود عصير تفاح من فضلك",
     "answer": "I would like apple juice please",
-    "why": "معنى الجملة: أود عصير تفاح من فضلك"
+    "why": "معنى الجملة: أود عصير تفاح من فضلك",
+    "also": [
+     "please I would like apple juice"
+    ]
    },
    {
     "unit": 6,
@@ -43161,7 +43216,10 @@
     "type": "order",
     "prompt": "رتّب: اليوم هو الاثنين",
     "answer": "Today is Monday",
-    "why": "معنى الجملة: اليوم هو الاثنين"
+    "why": "معنى الجملة: اليوم هو الاثنين",
+    "also": [
+     "Monday is Today"
+    ]
    },
    {
     "unit": 7,
@@ -43189,7 +43247,12 @@
     "type": "order",
     "prompt": "رتّب: الجو غائم وبارد اليوم",
     "answer": "It is cloudy and cold today",
-    "why": "معنى الجملة: الجو غائم وبارد اليوم"
+    "why": "معنى الجملة: الجو غائم وبارد اليوم",
+    "also": [
+     "It is cold and cloudy today",
+     "today It is cloudy and cold",
+     "today It is cold and cloudy"
+    ]
    },
    {
     "unit": 9,
@@ -43224,7 +43287,10 @@
     "type": "order",
     "prompt": "رتّب: هو يحب السباحة كثيراً",
     "answer": "He likes swimming very much",
-    "why": "معنى الجملة: هو يحب السباحة كثيراً"
+    "why": "معنى الجملة: هو يحب السباحة كثيراً",
+    "also": [
+     "He very much likes swimming"
+    ]
    },
    {
     "unit": 11,
@@ -43238,7 +43304,10 @@
     "type": "order",
     "prompt": "رتّب: ذهبنا إلى الحديقة أمس",
     "answer": "We went to the park yesterday",
-    "why": "معنى الجملة: ذهبنا إلى الحديقة أمس"
+    "why": "معنى الجملة: ذهبنا إلى الحديقة أمس",
+    "also": [
+     "yesterday We went to the park"
+    ]
    },
    {
     "unit": 12,
@@ -45047,7 +45116,11 @@
        "type": "order",
        "prompt": "رتّب: نحن أحياناً نطبخ معاً",
        "answer": "We sometimes cook together",
-       "why": "معنى الجملة: نحن أحياناً نطبخ معاً"
+       "why": "معنى الجملة: نحن أحياناً نطبخ معاً",
+       "also": [
+        "sometimes We cook together",
+        "We cook together sometimes"
+       ]
       }
      ]
     }
@@ -45113,7 +45186,10 @@
        "type": "order",
        "prompt": "رتّب: نحن نراهم كل أسبوع",
        "answer": "We see them every week",
-       "why": "معنى الجملة: نحن نراهم كل أسبوع"
+       "why": "معنى الجملة: نحن نراهم كل أسبوع",
+       "also": [
+        "every week We see them"
+       ]
       }
      ]
     }
@@ -45425,7 +45501,10 @@
        "type": "order",
        "prompt": "رتّب: أود شطيرة من فضلك",
        "answer": "I would like a sandwich please",
-       "why": "معنى الجملة: أود شطيرة من فضلك"
+       "why": "معنى الجملة: أود شطيرة من فضلك",
+       "also": [
+        "please I would like a sandwich"
+       ]
       }
      ]
     },
@@ -45699,7 +45778,10 @@
        "type": "order",
        "prompt": "رتّب: فصلي المفضل هو الخريف",
        "answer": "My favorite season is fall",
-       "why": "معنى الجملة: فصلي المفضل هو الخريف"
+       "why": "معنى الجملة: فصلي المفضل هو الخريف",
+       "also": [
+        "fall is My favorite season"
+       ]
       }
      ]
     }
@@ -45764,7 +45846,10 @@
        "type": "order",
        "prompt": "رتّب: الجو ليس حاراً اليوم",
        "answer": "It is not hot today",
-       "why": "معنى الجملة: الجو ليس حاراً اليوم"
+       "why": "معنى الجملة: الجو ليس حاراً اليوم",
+       "also": [
+        "today It is not hot"
+       ]
       }
      ]
     }
@@ -46310,7 +46395,10 @@
        "type": "order",
        "prompt": "رتّب: هو كان في العمل أمس",
        "answer": "He was at work yesterday",
-       "why": "معنى الجملة: هو كان في العمل أمس"
+       "why": "معنى الجملة: هو كان في العمل أمس",
+       "also": [
+        "yesterday He was at work"
+       ]
       }
      ]
     },
