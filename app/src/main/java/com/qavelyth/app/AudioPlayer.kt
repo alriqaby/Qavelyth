@@ -25,6 +25,14 @@ class AudioPlayer(private val context: Context) {
         }.onFailure { Log.e("Qavelyth", "Cannot play $id", it) }.isSuccess
     }
 
+    /** Plays recordings one after another, as a conversation. Any other sound, or release, ends it. */
+    fun playAll(ids: List<String>, speed: Float = 1f): Boolean {
+        val first = ids.firstOrNull() ?: return true
+        if (!play(first, speed)) return false
+        player?.setOnCompletionListener { playAll(ids.drop(1), speed) }
+        return true
+    }
+
     fun release() {
         player?.release()
         player = null

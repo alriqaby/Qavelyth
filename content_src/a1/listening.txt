@@ -1,0 +1,122 @@
+# One longer conversation a unit, heard before it is read.
+# = unit|title   d name|m/f|english|arabic   q question|right|wrong|wrong|line that answers
+= 1|طالبة جديدة
+d Omar|m|Hi! Are you a new student?|أهلاً! هل أنت طالبة جديدة؟
+d Mia|f|Yes, I am. My name is Mia.|نعم. اسمي ميا.
+d Omar|m|Nice to meet you, Mia. I am Omar.|تشرفت بمعرفتك يا ميا. أنا عمر.
+d Mia|f|Nice to meet Omar at last!|سعدت بلقاء عمر أخيراً!
+d Omar|m|Are you from Boston?|هل أنت من بوسطن؟
+d Mia|f|No, I am not. I am from Jeddah.|لا. أنا من جدة.
+q ما اسم الطالبة الجديدة؟|Mia|Lina|Sara|2
+q من أين هي؟|Jeddah|Boston|Riyadh|6
+q هل هي من بوسطن؟|No, she is not.|Yes, she is.|Yes, they are.|6
+= 2|صورة العائلة
+d Adam|m|This is a photo of my family.|هذه صورة لعائلتي.
+d Sara|f|Nice photo. Who is the tall man?|صورة جميلة. من الرجل الطويل؟
+d Adam|m|He is my father. He is forty-five years old.|هو أبي. عمره خمس وأربعون سنة.
+d Sara|f|And the girl next to him?|والبنت التي بجانبه؟
+d Adam|m|She is my sister, Lina. She is thirteen.|هي أختي لينا. عمرها ثلاث عشرة.
+d Sara|f|What a happy family!|يا لها من عائلة سعيدة!
+q من الرجل الطويل؟|Adam's father|Adam's brother|Sara's father|3
+q كم عمر الأب؟|45|54|40|3
+q كم عمر لينا؟|13|30|3|5
+= 3|الشقة الجديدة
+d Jack|m|Is your new apartment big?|هل شقتك الجديدة كبيرة؟
+d Emma|f|No, it is small, but it is nice.|لا، هي صغيرة لكنها جميلة.
+d Jack|m|How many bedrooms are there?|كم غرفة نوم فيها؟
+d Emma|f|There is one bedroom and a big kitchen.|فيها غرفة نوم واحدة ومطبخ كبير.
+d Jack|m|Where is your desk?|أين مكتبك؟
+d Emma|f|It is in the bedroom, next to the window.|في غرفة النوم بجانب النافذة.
+q كيف هي الشقة؟|Small but nice|Big and old|Big but not nice|2
+q كم غرفة نوم فيها؟|One|Three|Four|4
+q أين المكتب؟|Next to the window|In the kitchen|Under the bed|6
+= 4|يوم سارة
+d Tom|m|What time do you wake up?|متى تستيقظين؟
+d Sara|f|I wake up at six every day.|أستيقظ الساعة السادسة كل يوم.
+d Tom|m|Do you eat breakfast at home?|هل تفطرين في البيت؟
+d Sara|f|No. I drink coffee at work.|لا. أشرب القهوة في العمل.
+d Tom|m|When do you go home?|متى تعودين إلى البيت؟
+d Sara|f|I go home at five.|أعود الساعة الخامسة.
+q متى تستيقظ سارة؟|At six|At five|At seven|2
+q أين تشرب القهوة؟|At work|At home|At school|4
+q متى تعود إلى البيت؟|At five|At six|At nine|6
+= 5|في المطعم
+d Ben|m|Good evening. What would you like?|مساء الخير. ماذا تطلبين؟
+d Noor|f|I would like the chicken and some rice, please.|أود الدجاج وبعض الأرز من فضلك.
+d Ben|m|Would you like something to drink?|هل تودين شيئاً للشرب؟
+d Noor|f|Orange juice, please. I don't like soda.|عصير برتقال من فضلك. لا أحب المشروبات الغازية.
+d Ben|m|Sure. It is ten dollars.|أكيد. الحساب عشرة دولارات.
+d Noor|f|Here is the money. Thanks.|تفضل النقود. شكراً.
+q ماذا طلبت نور للأكل؟|Chicken and rice|Fish and salad|Soup and bread|2
+q ماذا تشرب؟|Orange juice|Soda|Milk|4
+q كم الحساب؟|Ten dollars|Two dollars|Twenty dollars|5
+= 6|موعد المباراة
+d Ali|m|When is the game?|متى المباراة؟
+d Lina|f|It is on Saturday, not on Friday.|يوم السبت وليس الجمعة.
+d Ali|m|What time does it start?|متى تبدأ؟
+d Lina|f|It starts at four in the afternoon.|تبدأ الساعة الرابعة عصراً.
+d Ali|m|Great. I am never busy on Saturday.|ممتاز. لا أكون مشغولاً أبداً يوم السبت.
+d Lina|f|Good. See everyone there!|جيد. أرى الجميع هناك!
+q في أي يوم المباراة؟|Saturday|Friday|Sunday|2
+q متى تبدأ؟|At four|At five|At two|4
+q هل علي مشغول يوم السبت؟|No, he is never busy.|Yes, he is always busy.|Yes, he is at work.|5
+= 7|ماذا تلبس؟
+d Sam|m|What are you doing, Mia?|ماذا تفعلين يا ميا؟
+d Mia|f|I am looking for my blue jacket.|أبحث عن سترتي الزرقاء.
+d Sam|m|Is it on the chair?|هل هي على الكرسي؟
+d Mia|f|No, that is my black sweater.|لا، تلك كنزتي السوداء.
+d Sam|m|Look! It is behind the door.|انظري! إنها خلف الباب.
+d Mia|f|Great! Now I am ready.|ممتاز! الآن أنا جاهزة.
+q عن ماذا تبحث ميا؟|Her blue jacket|Her black shoes|Her white shirt|2
+q ما الذي على الكرسي؟|A black sweater|A blue jacket|A red hat|4
+q أين السترة؟|Behind the door|On the chair|Under the bed|5
+= 8|الطقس في الخارج
+d Omar|m|How is the weather today?|كيف الجو اليوم؟
+d Emma|f|It is cold and it is raining.|الجو بارد وتمطر.
+d Omar|m|Can we play soccer?|هل نقدر نلعب كرة القدم؟
+d Emma|f|No, we can't. The park is very wet.|لا نقدر. الحديقة مبللة جداً.
+d Omar|m|Let's watch a movie at home.|لنشاهد فيلماً في البيت.
+d Emma|f|Good idea! I can make hot tea.|فكرة جيدة! أقدر أعمل شاياً ساخناً.
+q كيف الجو؟|Cold and rainy|Hot and sunny|Warm and windy|2
+q لماذا لا يلعبان؟|The park is very wet.|It is very hot.|They are busy.|4
+q ماذا سيفعلان؟|Watch a movie|Play soccer|Go shopping|5
+= 9|شراء حذاء
+d Jack|m|Can I help you?|هل أساعدك؟
+d Sara|f|Yes. How much are these shoes?|نعم. كم سعر هذا الحذاء؟
+d Jack|m|They are thirty dollars.|سعره ثلاثون دولاراً.
+d Sara|f|Can I see them in white?|هل أراه باللون الأبيض؟
+d Jack|m|Sure. What size do you need?|أكيد. ما المقاس الذي تحتاجينه؟
+d Sara|f|Size seven. I'll take them.|المقاس سبعة. سآخذه.
+q ماذا تشتري سارة؟|Shoes|A bag|A jacket|2
+q كم السعر؟|Thirty dollars|Thirteen dollars|Fifty dollars|3
+q ما اللون الذي طلبته؟|White|Black|Blue|4
+= 10|أين الصيدلية؟
+d Ali|m|Excuse me. Where is the pharmacy?|عفواً. أين الصيدلية؟
+d Noor|f|It is on Park Street, next to the bank.|في شارع بارك، بجانب البنك.
+d Ali|m|Is it far from here?|هل هي بعيدة من هنا؟
+d Noor|f|No. Go straight and turn left.|لا. امش للأمام ثم انعطف يساراً.
+d Ali|m|Can I walk there?|هل أقدر أمشي إلى هناك؟
+d Noor|f|Yes, it is five minutes on foot.|نعم، خمس دقائق مشياً.
+q أين الصيدلية؟|Next to the bank|Behind the school|Across from the park|2
+q إلى أي جهة ينعطف؟|Left|Right|Back|4
+q كم تبعد مشياً؟|Five minutes|Fifteen minutes|One hour|6
+= 11|وقت الفراغ
+d Adam|m|What do you like doing on the weekend?|ماذا تحبين أن تفعلي في نهاية الأسبوع؟
+d Lina|f|I love painting, and I like swimming.|أحب الرسم، وأحب السباحة.
+d Adam|m|Are you good at swimming?|هل تجيدين السباحة؟
+d Lina|f|Yes, I swim well. But I can't play tennis.|نعم، أسبح جيداً. لكني لا أعرف التنس.
+d Adam|m|Do you want to play with us on Friday?|هل تريدين اللعب معنا يوم الجمعة؟
+d Lina|f|Yes! That is a great idea.|نعم! فكرة رائعة.
+q ماذا تحب لينا؟|Painting and swimming|Cooking and reading|Tennis and soccer|2
+q ما الذي لا تعرفه؟|Playing tennis|Swimming|Painting|4
+q متى سيلعبون؟|On Friday|On Saturday|On Monday|5
+= 12|عطلة الأسبوع الماضي
+d Tom|m|Where were you last weekend?|أين كنت في عطلة الأسبوع الماضي؟
+d Emma|f|I was in Jeddah with my family.|كنت في جدة مع عائلتي.
+d Tom|m|Was the weather nice?|هل كان الجو جميلاً؟
+d Emma|f|Yes, it was warm. We swam in the sea.|نعم، كان دافئاً. سبحنا في البحر.
+d Tom|m|What did you eat there?|ماذا أكلتم هناك؟
+d Emma|f|We ate fresh fish. It was very good.|أكلنا سمكاً طازجاً. كان لذيذاً جداً.
+q أين كانت إيما؟|In Jeddah|In Riyadh|In Boston|2
+q كيف كان الجو؟|Warm|Cold|Rainy|4
+q ماذا أكلوا؟|Fish|Chicken|Pizza|6

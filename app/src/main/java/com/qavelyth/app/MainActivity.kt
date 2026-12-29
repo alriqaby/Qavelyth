@@ -63,6 +63,7 @@ class MainActivity : ComponentActivity() {
                                 "test" -> "topic/${parts[1]}"
                                 "topic" -> "grammar"
                                 "unit" -> "units"
+                                "listen" -> "listening"
                                 else -> "home"
                             }
                         }
@@ -73,13 +74,24 @@ class MainActivity : ComponentActivity() {
                         val locked = when (parts[0]) {
                             "lesson" -> remember(route) { !course.canOpen(parts[2]) }
                             "exam" -> remember(route) { !course.examOpen() }
+                            // A unit's conversation waits for all of its lessons.
+                            "listen" -> remember(route) {
+                                val done = course.completed()
+                                !units.first { it.id == parts[1].toInt() }.lessons.all { it.id in done }
+                            }
                             "test" -> remember(route) {
                                 val done = course.completed()
                                 !topic!!.parts.all { Topics.learned(it, done) }
                             }
                             else -> false
                         }
-                        if (locked) LaunchedEffect(route) { route = if (topic == null) "units" else "topic/${topic.id}" }
+                        if (locked) LaunchedEffect(route) {
+                            route = when {
+                                topic != null -> "topic/${topic.id}"
+                                parts[0] == "listen" -> "listening"
+                                else -> "units"
+                            }
+                        }
                         else when (parts[0]) {
                             "units" -> UnitsScreen(units, course, ::goBack, { route = "exam" }) { route = "unit/$it" }
                             "exam" -> ExamScreen(level, audio, ::goBack)
@@ -95,6 +107,8 @@ class MainActivity : ComponentActivity() {
                             "test" -> TopicTestScreen(topic!!, course, audio, ::goBack)
                             "review" -> ReviewScreen(units, course, audio, ::goBack)
                             "speaking" -> SpeakingScreen(units, course, audio, ::goBack)
+                            "listening" -> ListeningListScreen(level.listening, units, course, ::goBack) { route = "listen/$it" }
+                            "listen" -> ListeningScreen(level.listening.first { it.getInt("unit") == parts[1].toInt() }, audio, ::goBack)
                             "lesson" -> {
                                 val lesson = remember(route) { unit!!.lessons.first { it.id == parts[2] } }
                                 LessonScreen(lesson, level.topics, course, audio, settings.translate, ::goBack)
@@ -108,6 +122,7 @@ class MainActivity : ComponentActivity() {
                                 mistakes = { route = "mistakes" },
                                 review = { route = "review" },
                                 speaking = { route = "speaking" },
+                                listening = { route = "listening" },
                             ) { route = "units" }
                         }
                     }

@@ -13,7 +13,7 @@ fun JSONArray.strings(): List<String> = List(length()) { getString(it) }
 data class CourseUnit(val id: Int, val title: String, val lessons: List<Lesson>)
 data class Lesson(val id: String, val title: String, val steps: List<JSONObject>)
 
-class Level(val units: List<CourseUnit>, val exam: JSONObject, val topics: List<Topic>)
+class Level(val units: List<CourseUnit>, val exam: JSONObject, val topics: List<Topic>, val listening: List<JSONObject>)
 
 fun loadA1(context: Context): Level {
     val text = context.assets.open("content/a1.json").bufferedReader().use { it.readText() }
@@ -43,7 +43,7 @@ fun loadA1(context: Context): Level {
             },
         )
     }
-    return Level(units, root.getJSONObject("exam"), topics)
+    return Level(units, root.getJSONObject("exam"), topics, root.getJSONArray("listening").map { it })
 }
 
 data class Progress(val step: Int = 0, val completed: Boolean = false, val bestScore: Int? = null)

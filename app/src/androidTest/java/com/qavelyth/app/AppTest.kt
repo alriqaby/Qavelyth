@@ -259,6 +259,31 @@ class AppTest {
         app.onNodeWithTag("speak_mine").assertDoesNotExist()
     }
 
+    @Test fun aUnitsConversationIsHeardBeforeItIsRead() {
+        clearProgress()
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("listening").performScrollTo().performClick()
+        app.onNodeWithTag("listen_1").assertHasNoClickAction()
+        back()
+        completeLessons(loadA1(context).units[0].lessons.size)
+        app.activityRule.scenario.recreate()
+        app.onNodeWithTag("listening").performScrollTo().performClick()
+        app.onNodeWithTag("listen_1").performClick()
+        app.onNodeWithTag("play_all").performClick()
+        shot("12_listening")
+        val task = loadA1(context).listening.first()
+        val first = task.getJSONArray("lines").getJSONObject(0).getString("en")
+        app.onNodeWithText(first).assertDoesNotExist()
+        val questions = task.getJSONArray("questions")
+        for (i in 0 until questions.length()) {
+            val q = questions.getJSONObject(i)
+            app.onNodeWithText(q.getJSONArray("options").getString(q.getInt("answer"))).performScrollTo().performClick()
+        }
+        app.onNodeWithText(first).performScrollTo()
+        shot("12_listening_text")
+        assertTrue(listeningStore(context).getInt("unit_1", 0) == 100)
+    }
+
     @Test fun everyUnitHasItsLessons() {
         val level = loadA1(context)
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })

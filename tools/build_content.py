@@ -355,6 +355,30 @@ def place_rules_first(units, topics):
         lesson["steps"] = rest[:1] + opening + grammar + rest[1:]
 
 
+def listening_tasks(units):
+    """A longer conversation for each unit, with what was understood from it."""
+    rng = random.Random(300)
+    tasks = []
+    for line in (SRC / "listening.txt").read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        key, rest = line.split(" ", 1)
+        fields = rest.split("|")
+        if key == "=":
+            tasks.append({"unit": int(fields[0]), "title": fields[1], "lines": [], "questions": []})
+        elif key == "d":
+            task = tasks[-1]
+            name, v, en, ar = fields
+            audio = f"ls{task['unit']}_{len(task['lines']) + 1}"
+            task["lines"].append(clip(audio, en, ar, voice(v), speaker=name))
+        else:
+            question, right, w1, w2, at = fields
+            heard = tasks[-1]["lines"][int(at) - 1]["en"]
+            tasks[-1]["questions"].append(choice(rng, question, right, [w1, w2], f"سمعت: {heard}"))
+    assert [t["unit"] for t in tasks] == [u["id"] for u in units], "one conversation a unit, in order"
+    return tasks
+
+
 def main():
     data = json.loads(JSON.read_text(encoding="utf-8"))
     first = data["units"][0]
@@ -406,6 +430,7 @@ def main():
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     place_rules_first(units, data["topics"])
+    data["listening"] = listening_tasks(units)
     assign_voices(data)
     explain(data)
     JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

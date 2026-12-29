@@ -69,6 +69,7 @@ fun HomeScreen(
     review: () -> Unit,
     grammar: () -> Unit,
     speaking: () -> Unit,
+    listening: () -> Unit,
     topics: List<Topic>,
     openA1: () -> Unit,
 ) = Page {
@@ -161,6 +162,15 @@ fun HomeScreen(
         Text("تدريب التحدث", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
         Text(
             if (completed.isEmpty()) "يبدأ بعد إكمال أول درس" else "استمع، سجّل، وقارن بصوتك",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+
+    Panel(Modifier.testTag("listening"), onClick = listening) {
+        Text("تدريب الاستماع", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Text(
+            "محادثة أطول لكل وحدة مع أسئلة فهم",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

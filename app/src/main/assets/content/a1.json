@@ -25091,5 +25091,1003 @@
     "أقول ماذا فعلت أمس"
    ]
   }
+ ],
+ "listening": [
+  {
+   "unit": 1,
+   "title": "طالبة جديدة",
+   "lines": [
+    {
+     "audio": "ls1_1",
+     "en": "Hi! Are you a new student?",
+     "ar": "أهلاً! هل أنت طالبة جديدة؟",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls1_2",
+     "en": "Yes, I am. My name is Mia.",
+     "ar": "نعم. اسمي ميا.",
+     "voice": "female",
+     "speaker": "Mia"
+    },
+    {
+     "audio": "ls1_3",
+     "en": "Nice to meet you, Mia. I am Omar.",
+     "ar": "تشرفت بمعرفتك يا ميا. أنا عمر.",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls1_4",
+     "en": "Nice to meet Omar at last!",
+     "ar": "سعدت بلقاء عمر أخيراً!",
+     "voice": "female",
+     "speaker": "Mia"
+    },
+    {
+     "audio": "ls1_5",
+     "en": "Are you from Boston?",
+     "ar": "هل أنت من بوسطن؟",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls1_6",
+     "en": "No, I am not. I am from Jeddah.",
+     "ar": "لا. أنا من جدة.",
+     "voice": "female",
+     "speaker": "Mia"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ما اسم الطالبة الجديدة؟",
+     "options": [
+      "Mia",
+      "Lina",
+      "Sara"
+     ],
+     "answer": 0,
+     "why": "سمعت: Yes, I am. My name is Mia."
+    },
+    {
+     "type": "choice",
+     "prompt": "من أين هي؟",
+     "options": [
+      "Riyadh",
+      "Jeddah",
+      "Boston"
+     ],
+     "answer": 1,
+     "why": "سمعت: No, I am not. I am from Jeddah."
+    },
+    {
+     "type": "choice",
+     "prompt": "هل هي من بوسطن؟",
+     "options": [
+      "No, she is not.",
+      "Yes, they are.",
+      "Yes, she is."
+     ],
+     "answer": 0,
+     "why": "سمعت: No, I am not. I am from Jeddah."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "صورة العائلة",
+   "lines": [
+    {
+     "audio": "ls2_1",
+     "en": "This is a photo of my family.",
+     "ar": "هذه صورة لعائلتي.",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls2_2",
+     "en": "Nice photo. Who is the tall man?",
+     "ar": "صورة جميلة. من الرجل الطويل؟",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls2_3",
+     "en": "He is my father. He is forty-five years old.",
+     "ar": "هو أبي. عمره خمس وأربعون سنة.",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls2_4",
+     "en": "And the girl next to him?",
+     "ar": "والبنت التي بجانبه؟",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls2_5",
+     "en": "She is my sister, Lina. She is thirteen.",
+     "ar": "هي أختي لينا. عمرها ثلاث عشرة.",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls2_6",
+     "en": "What a happy family!",
+     "ar": "يا لها من عائلة سعيدة!",
+     "voice": "female",
+     "speaker": "Sara"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "من الرجل الطويل؟",
+     "options": [
+      "Adam's father",
+      "Adam's brother",
+      "Sara's father"
+     ],
+     "answer": 0,
+     "why": "سمعت: He is my father. He is forty-five years old."
+    },
+    {
+     "type": "choice",
+     "prompt": "كم عمر الأب؟",
+     "options": [
+      "54",
+      "45",
+      "40"
+     ],
+     "answer": 1,
+     "why": "سمعت: He is my father. He is forty-five years old."
+    },
+    {
+     "type": "choice",
+     "prompt": "كم عمر لينا؟",
+     "options": [
+      "30",
+      "3",
+      "13"
+     ],
+     "answer": 2,
+     "why": "سمعت: She is my sister, Lina. She is thirteen."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "الشقة الجديدة",
+   "lines": [
+    {
+     "audio": "ls3_1",
+     "en": "Is your new apartment big?",
+     "ar": "هل شقتك الجديدة كبيرة؟",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls3_2",
+     "en": "No, it is small, but it is nice.",
+     "ar": "لا، هي صغيرة لكنها جميلة.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls3_3",
+     "en": "How many bedrooms are there?",
+     "ar": "كم غرفة نوم فيها؟",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls3_4",
+     "en": "There is one bedroom and a big kitchen.",
+     "ar": "فيها غرفة نوم واحدة ومطبخ كبير.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls3_5",
+     "en": "Where is your desk?",
+     "ar": "أين مكتبك؟",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls3_6",
+     "en": "It is in the bedroom, next to the window.",
+     "ar": "في غرفة النوم بجانب النافذة.",
+     "voice": "female",
+     "speaker": "Emma"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "كيف هي الشقة؟",
+     "options": [
+      "Small but nice",
+      "Big but not nice",
+      "Big and old"
+     ],
+     "answer": 0,
+     "why": "سمعت: No, it is small, but it is nice."
+    },
+    {
+     "type": "choice",
+     "prompt": "كم غرفة نوم فيها؟",
+     "options": [
+      "Four",
+      "One",
+      "Three"
+     ],
+     "answer": 1,
+     "why": "سمعت: There is one bedroom and a big kitchen."
+    },
+    {
+     "type": "choice",
+     "prompt": "أين المكتب؟",
+     "options": [
+      "In the kitchen",
+      "Next to the window",
+      "Under the bed"
+     ],
+     "answer": 1,
+     "why": "سمعت: It is in the bedroom, next to the window."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "يوم سارة",
+   "lines": [
+    {
+     "audio": "ls4_1",
+     "en": "What time do you wake up?",
+     "ar": "متى تستيقظين؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls4_2",
+     "en": "I wake up at six every day.",
+     "ar": "أستيقظ الساعة السادسة كل يوم.",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls4_3",
+     "en": "Do you eat breakfast at home?",
+     "ar": "هل تفطرين في البيت؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls4_4",
+     "en": "No. I drink coffee at work.",
+     "ar": "لا. أشرب القهوة في العمل.",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls4_5",
+     "en": "When do you go home?",
+     "ar": "متى تعودين إلى البيت؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls4_6",
+     "en": "I go home at five.",
+     "ar": "أعود الساعة الخامسة.",
+     "voice": "female",
+     "speaker": "Sara"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "متى تستيقظ سارة؟",
+     "options": [
+      "At five",
+      "At seven",
+      "At six"
+     ],
+     "answer": 2,
+     "why": "سمعت: I wake up at six every day."
+    },
+    {
+     "type": "choice",
+     "prompt": "أين تشرب القهوة؟",
+     "options": [
+      "At home",
+      "At work",
+      "At school"
+     ],
+     "answer": 1,
+     "why": "سمعت: No. I drink coffee at work."
+    },
+    {
+     "type": "choice",
+     "prompt": "متى تعود إلى البيت؟",
+     "options": [
+      "At five",
+      "At nine",
+      "At six"
+     ],
+     "answer": 0,
+     "why": "سمعت: I go home at five."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "في المطعم",
+   "lines": [
+    {
+     "audio": "ls5_1",
+     "en": "Good evening. What would you like?",
+     "ar": "مساء الخير. ماذا تطلبين؟",
+     "voice": "male",
+     "speaker": "Ben"
+    },
+    {
+     "audio": "ls5_2",
+     "en": "I would like the chicken and some rice, please.",
+     "ar": "أود الدجاج وبعض الأرز من فضلك.",
+     "voice": "female",
+     "speaker": "Noor"
+    },
+    {
+     "audio": "ls5_3",
+     "en": "Would you like something to drink?",
+     "ar": "هل تودين شيئاً للشرب؟",
+     "voice": "male",
+     "speaker": "Ben"
+    },
+    {
+     "audio": "ls5_4",
+     "en": "Orange juice, please. I don't like soda.",
+     "ar": "عصير برتقال من فضلك. لا أحب المشروبات الغازية.",
+     "voice": "female",
+     "speaker": "Noor"
+    },
+    {
+     "audio": "ls5_5",
+     "en": "Sure. It is ten dollars.",
+     "ar": "أكيد. الحساب عشرة دولارات.",
+     "voice": "male",
+     "speaker": "Ben"
+    },
+    {
+     "audio": "ls5_6",
+     "en": "Here is the money. Thanks.",
+     "ar": "تفضل النقود. شكراً.",
+     "voice": "female",
+     "speaker": "Noor"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ماذا طلبت نور للأكل؟",
+     "options": [
+      "Fish and salad",
+      "Chicken and rice",
+      "Soup and bread"
+     ],
+     "answer": 1,
+     "why": "سمعت: I would like the chicken and some rice, please."
+    },
+    {
+     "type": "choice",
+     "prompt": "ماذا تشرب؟",
+     "options": [
+      "Orange juice",
+      "Soda",
+      "Milk"
+     ],
+     "answer": 0,
+     "why": "سمعت: Orange juice, please. I don't like soda."
+    },
+    {
+     "type": "choice",
+     "prompt": "كم الحساب؟",
+     "options": [
+      "Ten dollars",
+      "Two dollars",
+      "Twenty dollars"
+     ],
+     "answer": 0,
+     "why": "سمعت: Sure. It is ten dollars."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "موعد المباراة",
+   "lines": [
+    {
+     "audio": "ls6_1",
+     "en": "When is the game?",
+     "ar": "متى المباراة؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls6_2",
+     "en": "It is on Saturday, not on Friday.",
+     "ar": "يوم السبت وليس الجمعة.",
+     "voice": "female",
+     "speaker": "Lina"
+    },
+    {
+     "audio": "ls6_3",
+     "en": "What time does it start?",
+     "ar": "متى تبدأ؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls6_4",
+     "en": "It starts at four in the afternoon.",
+     "ar": "تبدأ الساعة الرابعة عصراً.",
+     "voice": "female",
+     "speaker": "Lina"
+    },
+    {
+     "audio": "ls6_5",
+     "en": "Great. I am never busy on Saturday.",
+     "ar": "ممتاز. لا أكون مشغولاً أبداً يوم السبت.",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls6_6",
+     "en": "Good. See everyone there!",
+     "ar": "جيد. أرى الجميع هناك!",
+     "voice": "female",
+     "speaker": "Lina"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "في أي يوم المباراة؟",
+     "options": [
+      "Friday",
+      "Sunday",
+      "Saturday"
+     ],
+     "answer": 2,
+     "why": "سمعت: It is on Saturday, not on Friday."
+    },
+    {
+     "type": "choice",
+     "prompt": "متى تبدأ؟",
+     "options": [
+      "At five",
+      "At two",
+      "At four"
+     ],
+     "answer": 2,
+     "why": "سمعت: It starts at four in the afternoon."
+    },
+    {
+     "type": "choice",
+     "prompt": "هل علي مشغول يوم السبت؟",
+     "options": [
+      "No, he is never busy.",
+      "Yes, he is at work.",
+      "Yes, he is always busy."
+     ],
+     "answer": 0,
+     "why": "سمعت: Great. I am never busy on Saturday."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "ماذا تلبس؟",
+   "lines": [
+    {
+     "audio": "ls7_1",
+     "en": "What are you doing, Mia?",
+     "ar": "ماذا تفعلين يا ميا؟",
+     "voice": "male",
+     "speaker": "Sam"
+    },
+    {
+     "audio": "ls7_2",
+     "en": "I am looking for my blue jacket.",
+     "ar": "أبحث عن سترتي الزرقاء.",
+     "voice": "female",
+     "speaker": "Mia"
+    },
+    {
+     "audio": "ls7_3",
+     "en": "Is it on the chair?",
+     "ar": "هل هي على الكرسي؟",
+     "voice": "male",
+     "speaker": "Sam"
+    },
+    {
+     "audio": "ls7_4",
+     "en": "No, that is my black sweater.",
+     "ar": "لا، تلك كنزتي السوداء.",
+     "voice": "female",
+     "speaker": "Mia"
+    },
+    {
+     "audio": "ls7_5",
+     "en": "Look! It is behind the door.",
+     "ar": "انظري! إنها خلف الباب.",
+     "voice": "male",
+     "speaker": "Sam"
+    },
+    {
+     "audio": "ls7_6",
+     "en": "Great! Now I am ready.",
+     "ar": "ممتاز! الآن أنا جاهزة.",
+     "voice": "female",
+     "speaker": "Mia"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "عن ماذا تبحث ميا؟",
+     "options": [
+      "Her black shoes",
+      "Her white shirt",
+      "Her blue jacket"
+     ],
+     "answer": 2,
+     "why": "سمعت: I am looking for my blue jacket."
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الذي على الكرسي؟",
+     "options": [
+      "A red hat",
+      "A blue jacket",
+      "A black sweater"
+     ],
+     "answer": 2,
+     "why": "سمعت: No, that is my black sweater."
+    },
+    {
+     "type": "choice",
+     "prompt": "أين السترة؟",
+     "options": [
+      "Under the bed",
+      "Behind the door",
+      "On the chair"
+     ],
+     "answer": 1,
+     "why": "سمعت: Look! It is behind the door."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "الطقس في الخارج",
+   "lines": [
+    {
+     "audio": "ls8_1",
+     "en": "How is the weather today?",
+     "ar": "كيف الجو اليوم؟",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls8_2",
+     "en": "It is cold and it is raining.",
+     "ar": "الجو بارد وتمطر.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls8_3",
+     "en": "Can we play soccer?",
+     "ar": "هل نقدر نلعب كرة القدم؟",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls8_4",
+     "en": "No, we can't. The park is very wet.",
+     "ar": "لا نقدر. الحديقة مبللة جداً.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls8_5",
+     "en": "Let's watch a movie at home.",
+     "ar": "لنشاهد فيلماً في البيت.",
+     "voice": "male",
+     "speaker": "Omar"
+    },
+    {
+     "audio": "ls8_6",
+     "en": "Good idea! I can make hot tea.",
+     "ar": "فكرة جيدة! أقدر أعمل شاياً ساخناً.",
+     "voice": "female",
+     "speaker": "Emma"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "كيف الجو؟",
+     "options": [
+      "Cold and rainy",
+      "Hot and sunny",
+      "Warm and windy"
+     ],
+     "answer": 0,
+     "why": "سمعت: It is cold and it is raining."
+    },
+    {
+     "type": "choice",
+     "prompt": "لماذا لا يلعبان؟",
+     "options": [
+      "It is very hot.",
+      "The park is very wet.",
+      "They are busy."
+     ],
+     "answer": 1,
+     "why": "سمعت: No, we can't. The park is very wet."
+    },
+    {
+     "type": "choice",
+     "prompt": "ماذا سيفعلان؟",
+     "options": [
+      "Watch a movie",
+      "Play soccer",
+      "Go shopping"
+     ],
+     "answer": 0,
+     "why": "سمعت: Let's watch a movie at home."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "شراء حذاء",
+   "lines": [
+    {
+     "audio": "ls9_1",
+     "en": "Can I help you?",
+     "ar": "هل أساعدك؟",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls9_2",
+     "en": "Yes. How much are these shoes?",
+     "ar": "نعم. كم سعر هذا الحذاء؟",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls9_3",
+     "en": "They are thirty dollars.",
+     "ar": "سعره ثلاثون دولاراً.",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls9_4",
+     "en": "Can I see them in white?",
+     "ar": "هل أراه باللون الأبيض؟",
+     "voice": "female",
+     "speaker": "Sara"
+    },
+    {
+     "audio": "ls9_5",
+     "en": "Sure. What size do you need?",
+     "ar": "أكيد. ما المقاس الذي تحتاجينه؟",
+     "voice": "male",
+     "speaker": "Jack"
+    },
+    {
+     "audio": "ls9_6",
+     "en": "Size seven. I'll take them.",
+     "ar": "المقاس سبعة. سآخذه.",
+     "voice": "female",
+     "speaker": "Sara"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ماذا تشتري سارة؟",
+     "options": [
+      "A jacket",
+      "A bag",
+      "Shoes"
+     ],
+     "answer": 2,
+     "why": "سمعت: Yes. How much are these shoes?"
+    },
+    {
+     "type": "choice",
+     "prompt": "كم السعر؟",
+     "options": [
+      "Fifty dollars",
+      "Thirteen dollars",
+      "Thirty dollars"
+     ],
+     "answer": 2,
+     "why": "سمعت: They are thirty dollars."
+    },
+    {
+     "type": "choice",
+     "prompt": "ما اللون الذي طلبته؟",
+     "options": [
+      "Blue",
+      "Black",
+      "White"
+     ],
+     "answer": 2,
+     "why": "سمعت: Can I see them in white?"
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "أين الصيدلية؟",
+   "lines": [
+    {
+     "audio": "ls10_1",
+     "en": "Excuse me. Where is the pharmacy?",
+     "ar": "عفواً. أين الصيدلية؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls10_2",
+     "en": "It is on Park Street, next to the bank.",
+     "ar": "في شارع بارك، بجانب البنك.",
+     "voice": "female",
+     "speaker": "Noor"
+    },
+    {
+     "audio": "ls10_3",
+     "en": "Is it far from here?",
+     "ar": "هل هي بعيدة من هنا؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls10_4",
+     "en": "No. Go straight and turn left.",
+     "ar": "لا. امش للأمام ثم انعطف يساراً.",
+     "voice": "female",
+     "speaker": "Noor"
+    },
+    {
+     "audio": "ls10_5",
+     "en": "Can I walk there?",
+     "ar": "هل أقدر أمشي إلى هناك؟",
+     "voice": "male",
+     "speaker": "Ali"
+    },
+    {
+     "audio": "ls10_6",
+     "en": "Yes, it is five minutes on foot.",
+     "ar": "نعم، خمس دقائق مشياً.",
+     "voice": "female",
+     "speaker": "Noor"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أين الصيدلية؟",
+     "options": [
+      "Next to the bank",
+      "Across from the park",
+      "Behind the school"
+     ],
+     "answer": 0,
+     "why": "سمعت: It is on Park Street, next to the bank."
+    },
+    {
+     "type": "choice",
+     "prompt": "إلى أي جهة ينعطف؟",
+     "options": [
+      "Back",
+      "Right",
+      "Left"
+     ],
+     "answer": 2,
+     "why": "سمعت: No. Go straight and turn left."
+    },
+    {
+     "type": "choice",
+     "prompt": "كم تبعد مشياً؟",
+     "options": [
+      "Five minutes",
+      "Fifteen minutes",
+      "One hour"
+     ],
+     "answer": 0,
+     "why": "سمعت: Yes, it is five minutes on foot."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "وقت الفراغ",
+   "lines": [
+    {
+     "audio": "ls11_1",
+     "en": "What do you like doing on the weekend?",
+     "ar": "ماذا تحبين أن تفعلي في نهاية الأسبوع؟",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls11_2",
+     "en": "I love painting, and I like swimming.",
+     "ar": "أحب الرسم، وأحب السباحة.",
+     "voice": "female",
+     "speaker": "Lina"
+    },
+    {
+     "audio": "ls11_3",
+     "en": "Are you good at swimming?",
+     "ar": "هل تجيدين السباحة؟",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls11_4",
+     "en": "Yes, I swim well. But I can't play tennis.",
+     "ar": "نعم، أسبح جيداً. لكني لا أعرف التنس.",
+     "voice": "female",
+     "speaker": "Lina"
+    },
+    {
+     "audio": "ls11_5",
+     "en": "Do you want to play with us on Friday?",
+     "ar": "هل تريدين اللعب معنا يوم الجمعة؟",
+     "voice": "male",
+     "speaker": "Adam"
+    },
+    {
+     "audio": "ls11_6",
+     "en": "Yes! That is a great idea.",
+     "ar": "نعم! فكرة رائعة.",
+     "voice": "female",
+     "speaker": "Lina"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ماذا تحب لينا؟",
+     "options": [
+      "Cooking and reading",
+      "Tennis and soccer",
+      "Painting and swimming"
+     ],
+     "answer": 2,
+     "why": "سمعت: I love painting, and I like swimming."
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الذي لا تعرفه؟",
+     "options": [
+      "Painting",
+      "Swimming",
+      "Playing tennis"
+     ],
+     "answer": 2,
+     "why": "سمعت: Yes, I swim well. But I can't play tennis."
+    },
+    {
+     "type": "choice",
+     "prompt": "متى سيلعبون؟",
+     "options": [
+      "On Friday",
+      "On Saturday",
+      "On Monday"
+     ],
+     "answer": 0,
+     "why": "سمعت: Do you want to play with us on Friday?"
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "عطلة الأسبوع الماضي",
+   "lines": [
+    {
+     "audio": "ls12_1",
+     "en": "Where were you last weekend?",
+     "ar": "أين كنت في عطلة الأسبوع الماضي؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls12_2",
+     "en": "I was in Jeddah with my family.",
+     "ar": "كنت في جدة مع عائلتي.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls12_3",
+     "en": "Was the weather nice?",
+     "ar": "هل كان الجو جميلاً؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls12_4",
+     "en": "Yes, it was warm. We swam in the sea.",
+     "ar": "نعم، كان دافئاً. سبحنا في البحر.",
+     "voice": "female",
+     "speaker": "Emma"
+    },
+    {
+     "audio": "ls12_5",
+     "en": "What did you eat there?",
+     "ar": "ماذا أكلتم هناك؟",
+     "voice": "male",
+     "speaker": "Tom"
+    },
+    {
+     "audio": "ls12_6",
+     "en": "We ate fresh fish. It was very good.",
+     "ar": "أكلنا سمكاً طازجاً. كان لذيذاً جداً.",
+     "voice": "female",
+     "speaker": "Emma"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أين كانت إيما؟",
+     "options": [
+      "In Riyadh",
+      "In Jeddah",
+      "In Boston"
+     ],
+     "answer": 1,
+     "why": "سمعت: I was in Jeddah with my family."
+    },
+    {
+     "type": "choice",
+     "prompt": "كيف كان الجو؟",
+     "options": [
+      "Cold",
+      "Warm",
+      "Rainy"
+     ],
+     "answer": 1,
+     "why": "سمعت: Yes, it was warm. We swam in the sea."
+    },
+    {
+     "type": "choice",
+     "prompt": "ماذا أكلوا؟",
+     "options": [
+      "Fish",
+      "Pizza",
+      "Chicken"
+     ],
+     "answer": 0,
+     "why": "سمعت: We ate fresh fish. It was very good."
+    }
+   ]
+  }
  ]
 }
