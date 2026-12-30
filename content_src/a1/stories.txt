@@ -86,15 +86,16 @@ q لماذا أعطاها كعكة؟|لأنها جائعة;لأنه آسف;لأ�
 q كيف الأكل هنا حسب المرأة؟|مالح;طازج ولذيذ;حامض|1|9
 = 6|موعد يوم الجمعة
 t On Friday Omar usually sleeps late.|يوم الجمعة ينام عمر عادة إلى وقت متأخر.
-t His calendar says, “Class trip, ten o'clock.”|في تقويمه: «رحلة الفصل، الساعة العاشرة».
+t His phone says, “Class trip, ten o'clock.”|في جواله: «رحلة الفصل، الساعة العاشرة».
 t Omar looks at the clock. It is half past nine.|ينظر عمر إلى الساعة. إنها التاسعة والنصف.
 t! “Oh no, I am late!”|«أوه لا، تأخرت!»
 t He washes quickly and runs to the bus.|يغتسل بسرعة ويركض إلى الحافلة.
 t He is at the school at ten, but the door is closed.|يصل المدرسة في العاشرة، لكن الباب مغلق.
 t Emma calls him. “Omar, the trip is tomorrow, on Saturday.”|تتصل به إيما: «يا عمر، الرحلة غداً يوم السبت».
-t Omar laughs. The date on his calendar is not right.|يضحك عمر. التاريخ في تقويمه ليس صحيحاً.
+t Omar laughs. The date on his phone is not right.|يضحك عمر. التاريخ في جواله ليس صحيحاً.
 t Now he has a free day.|الآن عنده يوم فارغ.
 t He visits Jack's cafe and drinks coffee slowly.|يزور مقهى جاك ويشرب القهوة على مهل.
+t Tomorrow seventeen people go on the trip, and Omar is one of them.|غداً يذهب سبعة عشر شخصاً إلى الرحلة، وعمر واحد منهم.
 gl past=بعد; quickly=بسرعة; laughs=يضحك; washes=يغتسل; says=يقول; o'clock=الساعة (تماماً); trip=رحلة; slowly=ببطء; calls=يتصل; jack's=خاص بجاك
 q كم كانت الساعة حين نظر إليها؟|التاسعة والنصف;العاشرة;الثامنة|0|3
 q كيف كان باب المدرسة؟|مفتوحاً;مغلقاً;مكسوراً|1|6
@@ -111,6 +112,7 @@ t! “Yes, I am. My hands are very cold!”|«نعم. يداي باردتان ج
 t Emma has her brother's old jacket in her bag.|مع إيما في حقيبتها سترة أخيها القديمة.
 t Omar is putting it on. It is big and loose.|عمر يلبسها الآن. هي كبيرة وواسعة.
 t! “It is big, but it is warm,” he says. “Thank you.”|يقول: «هي كبيرة لكنها دافئة. شكراً».
+t! “Now my back and my neck are warm,” he says.|يقول: «الآن ظهري ورقبتي دافئان».
 gl standing=واقفة; asks=تسأل; has=عندها; their=لهم
 q ماذا كان عمر يلبس؟|معطفاً;قميصاً أبيض وبنطالاً أسود;قميصاً أزرق|1|2
 q ماذا كانت إيما تلبس؟|وشاحاً أحمر;قبعة;معطفاً بنياً|0|5
@@ -158,7 +160,7 @@ t! “Go straight and turn left at the traffic light,” the man says.|يقول 
 t! “Cross the road. It is next to the bank, across from the mosque.”|«اعبر الطريق. هو بجانب البنك، مقابل المسجد».
 t Omar walks two blocks and finds it.|يمشي عمر مربعين فيجده.
 t The gift is on its way to Jeddah.|الهدية في طريقها إلى جدة.
-t Then he takes the metro home.|ثم يركب المترو إلى البيت.
+t Then he takes the subway home.|ثم يركب المترو إلى البيت.
 gl send=يرسل; way=طريق; its=ها; finds=يجد; off=مطفأ; asks=يسأل; part=جزء
 q عمّ يبحث عمر؟|عن البنك;عن مكتب البريد;عن المتحف|1|5
 q لماذا لم يستخدم هاتفه؟|نسيه;لأنه مطفأ;ضاع|1|3
@@ -191,6 +193,7 @@ t Now he has friends, a job and a home.|الآن عنده أصدقاء ووظي�
 t Last night his mother called. She loved the blue scarf.|اتصلت أمه الليلة الماضية. أعجبها الوشاح الأزرق كثيراً.
 t! “We are proud of you,” she said.|قالت: «نحن فخورون بك».
 t Omar was very happy. He is ready for the next level.|كان عمر سعيداً جداً. هو جاهز للمستوى التالي.
+t Boston is different for him now. It is not a bad city.|بوسطن مختلفة عنده الآن. ليست مدينة سيئة.
 gl proud=فخور; level=مستوى; gave=أعطى; remembered=تذكر; missed=اشتاق; called=اتصل; loved=أحب; said=قال; everything=كل شيء; has=عنده
 q من صنع الكعكة؟|إيما;آدم;لينا|1|2
 q ماذا أعطته إيما؟|هاتفاً;كتاباً;سترة|1|3

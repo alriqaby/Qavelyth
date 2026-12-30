@@ -70,11 +70,11 @@ q كم الحساب؟|Ten dollars|Two dollars|Twenty dollars|7
 d Ali|m|When is the game?|متى المباراة؟
 d Lina|f|It is on Saturday, not on Friday.|يوم السبت وليس الجمعة.
 d Ali|m|Is it this month?|هل هي هذا الشهر؟
-d Lina|f|Yes, the first Saturday in October. It is on my calendar.|نعم، أول سبت في أكتوبر. هي في تقويمي.
+d Lina|f|Yes, the first Saturday in October. It is on my phone.|نعم، أول سبت في أكتوبر. هي في جوالي.
 d Ali|m|What time does it start?|متى تبدأ؟
 d Lina|f|It starts at four in the afternoon.|تبدأ الساعة الرابعة عصراً.
 d Ali|m|Great. I am never busy on Saturday.|ممتاز. لا أكون مشغولاً أبداً يوم السبت.
-d Lina|f|Good. Please be on time!|جيد. كن في الموعد من فضلك!
+d Lina|f|Good. Please do not be late!|جيد. لا تتأخر من فضلك!
 q في أي يوم المباراة؟|Saturday|Friday|Sunday|2
 q في أي شهر؟|October|November|August|4
 q متى تبدأ؟|At four|At five|At two|6
@@ -126,11 +126,11 @@ d Noor|f|No. Go straight and turn left.|لا. امش للأمام ثم انعط�
 d Ali|m|Can I walk there?|هل أقدر أمشي إلى هناك؟
 d Noor|f|Yes, it is five minutes on foot.|نعم، خمس دقائق مشياً.
 d Ali|m|And how do I get to the museum later?|وكيف أصل إلى المتحف بعدها؟
-d Noor|f|Take the metro. The station is across from the pharmacy.|اركب المترو. المحطة مقابل الصيدلية.
+d Noor|f|Take the subway. The station is across from the pharmacy.|اركب المترو. المحطة مقابل الصيدلية.
 q أين الصيدلية؟|Next to the bank|Behind the school|Across from the park|2
 q إلى أي جهة ينعطف؟|Left|Right|Back|4
 q كم تبعد مشياً؟|Five minutes|Fifteen minutes|One hour|6
-q كيف يذهب إلى المتحف؟|By metro|By taxi|On foot|8
+q كيف يذهب إلى المتحف؟|By subway|By taxi|On foot|8
 = 11|وقت الفراغ
 d Adam|m|What do you like doing on the weekend?|ماذا تحبين أن تفعلي في نهاية الأسبوع؟
 d Lina|f|I love painting, and I like swimming.|أحب الرسم، وأحب السباحة.

@@ -139,7 +139,7 @@ l The vegetables are very fresh.|الخضار طازجة جداً.|الفاكه�
 = 6
 v Sixty minutes make one ___.|hour|week|noon|الساعة ستون دقيقة.
 v The day after Saturday is ___.|Sunday|Friday|Monday|بعد السبت الأحد.
-v He is never late. He is ___ on time.|always|never|again|always تعني دائماً.
+v She wakes up at six every day. She ___ sleeps late.|never|always|again|never تعني أبداً.
 c The class starts ___ nine o'clock.|at|on|in|مع الساعة نستخدم at.
 c We visit my grandmother ___ Friday.|on|at|in|مع اليوم نستخدم on.
 c I ___ drink tea in the morning.|usually|usual|am usually|الظرف يأتي قبل الفعل العادي.
@@ -153,8 +153,9 @@ o أخي لا ينام مبكراً أبداً|My brother never sleeps early
 o اليوم هو الاثنين|Today is Monday
 v@20 The month after June is ___.|July|August|May|بعد يونيو يأتي يوليو.
 v@21 Monday is the ___ day after Sunday.|next|third|once|next تعني التالي.
-v@23 She runs on Sunday and on Monday only. She runs ___ a week.|twice|once|daily|twice تعني مرتين.
-v@22 There is no school today. It is a ___.|holiday|schedule|calendar|holiday تعني إجازة.
+v@22 She runs on Sunday and on Monday only. She runs ___ a week.|twice|once|again|twice تعني مرتين.
+v@23 Thirteen, fourteen, ___.|fifteen|fifty|five|بعد أربعة عشر يأتي خمسة عشر.
+v@22 There is no school today. It is a ___.|holiday|schedule|meeting|holiday تعني إجازة.
 v@21 I wash my hands ___ I eat.|before|third|every|before تعني قبل.
 l I have an appointment on Wednesday.|عندي موعد يوم الأربعاء.|عندي حصة يوم الأربعاء.|عندي موعد يوم الثلاثاء.
 l We meet twice a month.|نلتقي مرتين في الشهر.|نلتقي مرة في الشهر.|نلتقي مرتين في الأسبوع.
@@ -176,6 +177,7 @@ o نحن لا ننتظر أحداً|We are not waiting for anyone
 v@20 It is very cold. Wear your ___.|coat|belt|skirt|coat تعني معطف.
 v@21 Grass is ___.|green|pink|purple|العشب أخضر.
 v@22 I see with my ___.|eyes|ears|arms|نرى بالعين.
+v@24 I eat with my ___.|mouth|neck|shoulder|نأكل بالفم.
 v@22 We hear with our ___.|ears|hands|hair|نسمع بالأذن.
 v@23 These shoes are small. They are too ___.|tight|loose|large|tight تعني ضيق.
 l My sweater is yellow and gray.|كنزتي صفراء ورمادية.|تنورتي صفراء ورمادية.|كنزتي خضراء وبنية.
@@ -220,7 +222,7 @@ o هل المتجر مفتوح اليوم؟|Is the shop open today
 v@20 We buy medicine at the ___.|pharmacy|bakery|bookstore|الدواء من الصيدلية.
 v@20 We buy bread at the ___.|bakery|pharmacy|mall|الخبز من المخبز.
 v@21 I put my money and cards in my ___.|wallet|receipt|total|wallet تعني محفظة.
-v@22 Twelve eggs are a ___.|dozen|piece|kilo|dozen تعني اثنا عشر.
+v@22 I am still hungry. I want ___ rice.|more|many|a|more تعني المزيد.
 v@23 We wash our hands with ___.|soap|perfume|toy|soap تعني صابون.
 l The supermarket has a big sale.|في السوبرماركت تخفيضات كبيرة.|السوبرماركت مغلق اليوم.|في المخبز تخفيضات كبيرة.
 l I want to exchange this perfume.|أريد استبدال هذا العطر.|أريد شراء هذا العطر.|أريد استبدال هذه اللعبة.
@@ -240,11 +242,11 @@ l The bus is slow but the train is fast.|الحافلة بطيئة لكن الق
 o المكتبة في هذا الشارع|The library is on this street
 o أنا أذهب مشياً|I go on foot
 v@20 Sick people go to the ___.|clinic|museum|hotel|المرضى يذهبون إلى العيادة.
-v@22 A ___ goes on the sea.|ship|truck|metro|السفينة في البحر.
+v@22 A ___ goes on the sea.|ship|truck|subway|السفينة في البحر.
 v@23 You need a ___ to travel to a new country.|passport|sign|gate|passport تعني جواز سفر.
 v@21 The red ___ says stop.|traffic light|bridge|block|إشارة المرور.
 v@23 Jazan is in the ___ of Saudi Arabia.|south|gate|flight|south تعني جنوب.
-l The embassy is across from the university.|السفارة مقابل الجامعة.|السفارة بجانب الجامعة.|المتحف مقابل الجامعة.
+l The building is across from the university.|المبنى مقابل الجامعة.|المبنى بجانب الجامعة.|المتحف مقابل الجامعة.
 l My suitcase is in the truck.|حقيبة سفري في الشاحنة.|جوازي في الشاحنة.|حقيبة سفري في الطائرة.
 = 11
 v He can play the ___. It has strings.|guitar|team|camera|guitar تعني الجيتار.
@@ -262,12 +264,12 @@ l She takes beautiful photos with her camera.|تلتقط صوراً جميلة �
 o هو يحب السباحة كثيراً|He likes swimming very much
 o هل تريد أن تنضم إلى فريقنا؟|Do you want to join our team
 v@20 Football is played with a ___.|ball|gym|match|ball تعني كرة.
-v@21 He plays the ___ with his hands.|piano|song|poetry|piano تعني بيانو.
-v@23 The ___ trains our team.|coach|member|club|coach تعني مدرب.
-v@22 We eat outside in the park. It is a ___.|picnic|magazine|story|picnic تعني نزهة.
-v@23 I want to ___ my English, so I study every day.|improve|teach|join|improve تعني يحسّن.
+v@21 They ___ to the music at the wedding.|dance|draw|teach|dance تعني يرقص.
+v@20 The ___ trains our team.|coach|member|club|coach تعني مدرب.
+v@22 We eat outside in the park. It is a ___.|picnic|story|song|picnic تعني نزهة.
+v@22 I want to ___ my English, so I study every day.|improve|teach|join|improve تعني يحسّن.
 l Our team won the match.|فاز فريقنا بالمباراة.|خسر فريقنا المباراة.|فاز مدربنا بالمباراة.
-l She reads a magazine to relax.|تقرأ مجلة لتسترخي.|تقرأ قصة لتنام.|ترسم صورة لتسترخي.
+l She reads a story to relax.|تقرأ قصة لتسترخي.|تقرأ قصة لتنام.|ترسم صورة لتسترخي.
 = 12
 v Today is Monday, so ___ was Sunday.|yesterday|tomorrow|ago|yesterday تعني أمس.
 v The test was not difficult. It was ___.|easy|boring|sick|easy تعني سهل.
@@ -285,8 +287,9 @@ o ذهبنا إلى الحديقة أمس|We went to the park yesterday
 o هل كان الدرس سهلاً؟|Was the lesson easy
 v@20 A man and a woman got married. We went to their ___.|wedding|news|memory|wedding تعني زفاف.
 v@21 He lost his phone, so he was ___.|sad|amazing|excited|sad تعني حزين.
+v@21 The movie was not good. It was ___.|bad|excited|angry|bad تعني سيئ.
 v@22 The past of buy is ___.|bought|brought|came|ماضي buy هو bought.
 v@22 The past of take is ___.|took|made|got|ماضي take هو took.
 v@23 I waited and waited, and ___ the bus came.|finally|tonight|last year|finally تعني أخيراً.
-l We were scared during the storm.|كنا خائفين أثناء العاصفة.|كنا متفاجئين من العاصفة.|كانوا خائفين أثناء العاصفة.
+l This city is different from my city.|هذه المدينة مختلفة عن مدينتي.|هذه المدينة بعيدة عن مدينتي.|هذه المدينة مثل مدينتي.
 l She met her aunt two days ago.|قابلت خالتها قبل يومين.|زارت خالتها أمس.|قابلت خالتها قبل أسبوعين.

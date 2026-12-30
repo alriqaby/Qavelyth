@@ -12898,14 +12898,14 @@
         },
         {
          "audio": "u4l20w3",
-         "en": "iron",
-         "ar": "يكوي",
+         "en": "forget",
+         "ar": "ينسى",
          "voice": "male",
          "pos": "فعل",
          "example": {
           "audio": "u4l20x3",
-          "en": "I iron my shirt.",
-          "ar": "أكوي قميصي.",
+          "en": "Don't forget your keys.",
+          "ar": "لا تنس مفاتيحك.",
           "voice": "male"
          }
         },
@@ -13019,7 +13019,7 @@
          "prompt": "ما معنى pray؟",
          "options": [
           "يغادر",
-          "يكوي",
+          "ينسى",
           "يصلي"
          ],
          "answer": 2,
@@ -13040,7 +13040,7 @@
          "type": "choice",
          "prompt": "ما معنى return؟",
          "options": [
-          "يكوي",
+          "ينسى",
           "يصلي",
           "يعود"
          ],
@@ -13049,14 +13049,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى iron؟",
+         "prompt": "ما معنى forget؟",
          "options": [
           "ينظف بالفرشاة",
           "يعود",
-          "يكوي"
+          "ينسى"
          ],
          "answer": 2,
-         "why": "iron تعني «يكوي»"
+         "why": "forget تعني «ينسى»"
         },
         {
          "type": "choice",
@@ -13075,7 +13075,7 @@
          "options": [
           "start",
           "leave",
-          "iron"
+          "forget"
          ],
          "answer": 0,
          "why": "«يبدأ» هي ⁦start⁩"
@@ -13084,7 +13084,7 @@
          "type": "choice",
          "prompt": "كيف تقول «ينظف بالفرشاة»؟",
          "options": [
-          "iron",
+          "forget",
           "brush",
           "start"
          ],
@@ -13142,7 +13142,7 @@
          "options": [
           "يغادر البيت مبكراً.",
           "تصل في السابعة.",
-          "أكوي قميصي."
+          "لا تنس مفاتيحك."
          ],
          "answer": 0,
          "why": "سمعت: ⁦He leaves home early.⁩",
@@ -13170,12 +13170,12 @@
          "options": [
           "أنظف أسناني.",
           "تصل في السابعة.",
-          "أكوي قميصي."
+          "لا تنس مفاتيحك."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦I iron my shirt.⁩",
+         "why": "سمعت: ⁦Don't forget your keys.⁩",
          "audio": "u4l20x3",
-         "en": "I iron my shirt.",
+         "en": "Don't forget your keys.",
          "voice": "male"
         },
         {
@@ -13194,7 +13194,7 @@
          "prompt": "كيف تقول «يغادر»؟",
          "options": [
           "leave",
-          "iron",
+          "forget",
           "brush"
          ],
          "answer": 0,
@@ -13242,7 +13242,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: brush، shower، iron، pray، start، leave، arrive، return"
+        "الكلمات: brush، shower، forget، pray، start، leave، arrive، return"
        ]
       }
      ]
@@ -19882,14 +19882,14 @@
         },
         {
          "audio": "u6l20w6",
-         "en": "midterm",
-         "ar": "منتصف الفصل الدراسي",
+         "en": "vacation",
+         "ar": "عطلة طويلة",
          "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u6l20x6",
-          "en": "The midterm is in October.",
-          "ar": "اختبار المنتصف في أكتوبر.",
+          "en": "Our vacation is in July.",
+          "ar": "عطلتنا في يوليو.",
           "voice": "male"
          }
         },
@@ -19941,15 +19941,15 @@
         },
         {
          "audio": "u6l20d3",
-         "en": "Is the midterm in October?",
-         "ar": "هل اختبار المنتصف في أكتوبر؟",
+         "en": "Is your vacation in October?",
+         "ar": "هل عطلتك في أكتوبر؟",
          "voice": "male",
          "speaker": "Omar"
         },
         {
          "audio": "u6l20d4",
-         "en": "No, it is in November, on a Wednesday.",
-         "ar": "لا، في نوفمبر، يوم أربعاء.",
+         "en": "No, it starts in November, on a Wednesday.",
+         "ar": "لا، تبدأ في نوفمبر، يوم أربعاء.",
          "voice": "female",
          "speaker": "Sara"
         }
@@ -19965,7 +19965,7 @@
          "options": [
           "الأربعاء",
           "أغسطس",
-          "منتصف الفصل الدراسي"
+          "عطلة طويلة"
          ],
          "answer": 1,
          "why": "August تعني «أغسطس»"
@@ -19986,7 +19986,7 @@
          "prompt": "ما معنى July؟",
          "options": [
           "يوليو",
-          "منتصف الفصل الدراسي",
+          "عطلة طويلة",
           "أغسطس"
          ],
          "answer": 0,
@@ -20020,7 +20020,7 @@
          "options": [
           "October",
           "year",
-          "midterm"
+          "vacation"
          ],
          "answer": 0,
          "why": "«أكتوبر» هي ⁦October⁩"
@@ -20038,21 +20038,21 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «منتصف الفصل الدراسي»؟",
+         "prompt": "كيف تقول «عطلة طويلة»؟",
          "options": [
           "Wednesday",
-          "midterm",
+          "vacation",
           "July"
          ],
          "answer": 1,
-         "why": "«منتصف الفصل الدراسي» هي ⁦midterm⁩"
+         "why": "«عطلة طويلة» هي ⁦vacation⁩"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لا، في نوفمبر، يوم أربعاء.",
-          "هل اختبار المنتصف في أكتوبر؟",
+          "لا، تبدأ في نوفمبر، يوم أربعاء.",
+          "هل عطلتك في أكتوبر؟",
           "لا، نسافر في أغسطس."
          ],
          "answer": 2,
@@ -20072,7 +20072,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "السنة اثنا عشر شهراً.",
-          "اختبار المنتصف في أكتوبر.",
+          "عطلتنا في يوليو.",
           "الجو حار في أغسطس."
          ],
          "answer": 2,
@@ -20114,7 +20114,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "نسافر في يوليو.",
-          "اختبار المنتصف في أكتوبر.",
+          "عطلتنا في يوليو.",
           "الاختبار في مايو."
          ],
          "answer": 2,
@@ -20139,7 +20139,7 @@
          "prompt": "كيف تقول «نوفمبر»؟",
          "options": [
           "August",
-          "midterm",
+          "vacation",
           "November"
          ],
          "answer": 2,
@@ -20151,7 +20151,7 @@
          "options": [
           "سنة",
           "أكتوبر",
-          "منتصف الفصل الدراسي"
+          "عطلة طويلة"
          ],
          "answer": 0,
          "why": "year تعني «سنة»"
@@ -20171,14 +20171,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل اختبار المنتصف في أكتوبر؟",
+          "هل عطلتك في أكتوبر؟",
           "هل تسافرين في يوليو؟",
           "لا، نسافر في أغسطس."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Is the midterm in October?⁩",
+         "why": "سمعت: ⁦Is your vacation in October?⁩",
          "audio": "u6l20d3",
-         "en": "Is the midterm in October?",
+         "en": "Is your vacation in October?",
          "voice": "male"
         }
        ]
@@ -20187,7 +20187,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: May، July، August، October، November، midterm، Wednesday، year"
+        "الكلمات: May، July، August، October، November، vacation، Wednesday، year"
        ]
       }
      ]
@@ -20640,66 +20640,66 @@
         },
         {
          "audio": "u6l22w4",
-         "en": "calendar",
-         "ar": "تقويم",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "u6l22x4",
-          "en": "The date is on the calendar.",
-          "ar": "التاريخ على التقويم.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u6l22w5",
          "en": "holiday",
          "ar": "إجازة",
          "voice": "female",
          "pos": "اسم",
          "example": {
-          "audio": "u6l22x5",
+          "audio": "u6l22x4",
           "en": "Friday is a holiday.",
           "ar": "الجمعة إجازة.",
           "voice": "female"
          }
         },
         {
-         "audio": "u6l22w6",
-         "en": "vacation",
-         "ar": "عطلة طويلة",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "u6l22x6",
-          "en": "Our vacation is in July.",
-          "ar": "عطلتنا في يوليو.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u6l22w7",
+         "audio": "u6l22w5",
          "en": "soon",
          "ar": "قريباً",
          "voice": "female",
          "pos": "ظرف",
          "example": {
-          "audio": "u6l22x7",
+          "audio": "u6l22x5",
           "en": "The bus is coming soon.",
           "ar": "الحافلة قادمة قريباً.",
           "voice": "female"
          }
         },
         {
-         "audio": "u6l22w8",
-         "en": "early bird",
-         "ar": "المبكر في الاستيقاظ",
+         "audio": "u6l22w6",
+         "en": "twice",
+         "ar": "مرتين",
+         "voice": "male",
+         "pos": "ظرف",
+         "example": {
+          "audio": "u6l22x6",
+          "en": "I exercise twice a week.",
+          "ar": "أتمرن مرتين في الأسبوع.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u6l22w7",
+         "en": "during",
+         "ar": "خلال",
          "voice": "female",
-         "pos": "عبارة",
+         "pos": "حرف جر",
+         "example": {
+          "audio": "u6l22x7",
+          "en": "I don't sleep during the day.",
+          "ar": "لا أنام خلال النهار.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u6l22w8",
+         "en": "until",
+         "ar": "حتى",
+         "voice": "female",
+         "pos": "حرف جر",
          "example": {
           "audio": "u6l22x8",
-          "en": "My father is an early bird.",
-          "ar": "أبي يصحو مبكراً دائماً.",
+          "en": "I work until five.",
+          "ar": "أعمل حتى الخامسة.",
           "voice": "female"
          }
         }
@@ -20725,15 +20725,15 @@
         },
         {
          "audio": "u6l22d3",
-         "en": "When is your vacation?",
-         "ar": "متى عطلتك؟",
+         "en": "Is there a holiday soon?",
+         "ar": "هل هناك إجازة قريباً؟",
          "voice": "male",
          "speaker": "Tom"
         },
         {
          "audio": "u6l22d4",
-         "en": "It is soon. It is on my calendar.",
-         "ar": "قريباً. هي على تقويمي.",
+         "en": "Yes, but I work until Thursday.",
+         "ar": "نعم، لكني أعمل حتى الخميس.",
          "voice": "female",
          "speaker": "Mia"
         }
@@ -20748,44 +20748,44 @@
          "prompt": "ما معنى appointment؟",
          "options": [
           "موعد",
-          "عطلة طويلة",
-          "قريباً"
+          "مرتين",
+          "خلال"
          ],
          "answer": 0,
          "why": "appointment تعني «موعد»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى calendar؟",
-         "options": [
-          "المبكر في الاستيقاظ",
-          "تقويم",
-          "قريباً"
-         ],
-         "answer": 1,
-         "why": "calendar تعني «تقويم»"
-        },
-        {
-         "type": "choice",
          "prompt": "ما معنى holiday؟",
          "options": [
-          "قريباً",
-          "تاريخ الميلاد",
-          "إجازة"
+          "حتى",
+          "إجازة",
+          "خلال"
          ],
-         "answer": 2,
+         "answer": 1,
          "why": "holiday تعني «إجازة»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى early bird؟",
+         "prompt": "ما معنى soon؟",
          "options": [
-          "تقويم",
-          "موعد",
-          "المبكر في الاستيقاظ"
+          "خلال",
+          "تاريخ الميلاد",
+          "قريباً"
          ],
          "answer": 2,
-         "why": "early bird تعني «المبكر في الاستيقاظ»"
+         "why": "soon تعني «قريباً»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى until؟",
+         "options": [
+          "إجازة",
+          "موعد",
+          "حتى"
+         ],
+         "answer": 2,
+         "why": "until تعني «حتى»"
         },
         {
          "type": "choice",
@@ -20793,56 +20793,56 @@
          "options": [
           "appointment",
           "date of birth",
-          "vacation"
+          "twice"
          ],
          "answer": 1,
          "why": "«تاريخ الميلاد» هي ⁦date of birth⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «قريباً»؟",
+         "prompt": "كيف تقول «خلال»؟",
          "options": [
-          "soon",
-          "early bird",
+          "during",
+          "until",
           "schedule"
          ],
          "answer": 0,
-         "why": "«قريباً» هي ⁦soon⁩"
+         "why": "«خلال» هي ⁦during⁩"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «جدول»؟",
          "options": [
-          "calendar",
+          "holiday",
           "schedule",
-          "vacation"
+          "twice"
          ],
          "answer": 1,
          "why": "«جدول» هي ⁦schedule⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «عطلة طويلة»؟",
+         "prompt": "كيف تقول «مرتين»؟",
          "options": [
-          "soon",
-          "vacation",
-          "holiday"
+          "during",
+          "twice",
+          "soon"
          ],
          "answer": 1,
-         "why": "«عطلة طويلة» هي ⁦vacation⁩"
+         "why": "«مرتين» هي ⁦twice⁩"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "قريباً. هي على تقويمي.",
-          "متى عطلتك؟",
+          "نعم، لكني أعمل حتى الخميس.",
+          "هل هناك إجازة قريباً؟",
           "هل جدولك مزدحم؟"
          ],
          "answer": 0,
-         "why": "سمعت: ⁦It is soon. It is on my calendar.⁩",
+         "why": "سمعت: ⁦Yes, but I work until Thursday.⁩",
          "audio": "u6l22d4",
-         "en": "It is soon. It is on my calendar.",
+         "en": "Yes, but I work until Thursday.",
          "voice": "female"
         }
        ]
@@ -20855,9 +20855,9 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "الجمعة إجازة.",
+          "الحافلة قادمة قريباً.",
           "عندي موعد في العاشرة.",
-          "أبي يصحو مبكراً دائماً."
+          "أعمل حتى الخامسة."
          ],
          "answer": 1,
          "why": "سمعت: ⁦I have an appointment at ten.⁩",
@@ -20869,27 +20869,13 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "التاريخ على التقويم.",
+          "الجمعة إجازة.",
           "ما تاريخ ميلادك؟",
-          "أبي يصحو مبكراً دائماً."
+          "أعمل حتى الخامسة."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦The date is on the calendar.⁩",
-         "audio": "u6l22x4",
-         "en": "The date is on the calendar.",
-         "voice": "female"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "عندي موعد في العاشرة.",
-          "الجمعة إجازة.",
-          "التاريخ على التقويم."
-         ],
-         "answer": 1,
          "why": "سمعت: ⁦Friday is a holiday.⁩",
-         "audio": "u6l22x5",
+         "audio": "u6l22x4",
          "en": "Friday is a holiday.",
          "voice": "female"
         },
@@ -20897,22 +20883,36 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "التاريخ على التقويم.",
+          "عندي موعد في العاشرة.",
+          "الحافلة قادمة قريباً.",
+          "الجمعة إجازة."
+         ],
+         "answer": 1,
+         "why": "سمعت: ⁦The bus is coming soon.⁩",
+         "audio": "u6l22x5",
+         "en": "The bus is coming soon.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "الجمعة إجازة.",
           "جدولي مزدحم.",
-          "أبي يصحو مبكراً دائماً."
+          "أعمل حتى الخامسة."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦My father is an early bird.⁩",
+         "why": "سمعت: ⁦I work until five.⁩",
          "audio": "u6l22x8",
-         "en": "My father is an early bird.",
+         "en": "I work until five.",
          "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «موعد»؟",
          "options": [
-          "soon",
-          "early bird",
+          "during",
+          "until",
           "appointment"
          ],
          "answer": 2,
@@ -20920,14 +20920,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «تقويم»؟",
+         "prompt": "كيف تقول «إجازة»؟",
          "options": [
           "appointment",
-          "holiday",
-          "calendar"
+          "soon",
+          "holiday"
          ],
          "answer": 2,
-         "why": "«تقويم» هي ⁦calendar⁩"
+         "why": "«إجازة» هي ⁦holiday⁩"
         },
         {
          "type": "choice",
@@ -20935,21 +20935,21 @@
          "options": [
           "تاريخ الميلاد",
           "موعد",
-          "عطلة طويلة"
+          "مرتين"
          ],
          "answer": 0,
          "why": "date of birth تعني «تاريخ الميلاد»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى soon؟",
+         "prompt": "ما معنى during؟",
          "options": [
-          "قريباً",
+          "خلال",
           "موعد",
-          "عطلة طويلة"
+          "مرتين"
          ],
          "answer": 0,
-         "why": "soon تعني «قريباً»"
+         "why": "during تعني «خلال»"
         },
         {
          "type": "choice",
@@ -20957,7 +20957,7 @@
          "options": [
           "هل جدولك مزدحم؟",
           "نعم، عندي موعد اليوم.",
-          "متى عطلتك؟"
+          "هل هناك إجازة قريباً؟"
          ],
          "answer": 1,
          "why": "سمعت: ⁦Yes, I have an appointment today.⁩",
@@ -20971,14 +20971,14 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: date of birth، appointment، schedule، calendar، holiday، vacation، soon، early bird"
+        "الكلمات: date of birth، appointment، schedule، holiday، soon، twice، during، until"
        ]
       }
      ]
     },
     {
      "id": "a1u6l23",
-     "title": "كلمات: كم مرة",
+     "title": "كلمات: الأعداد",
      "steps": [
       {
        "type": "text",
@@ -20993,105 +20993,105 @@
        "items": [
         {
          "audio": "u6l23w1",
-         "en": "twice",
-         "ar": "مرتين",
+         "en": "fourteen",
+         "ar": "أربعة عشر",
          "voice": "female",
-         "pos": "ظرف",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x1",
-          "en": "I exercise twice a week.",
-          "ar": "أتمرن مرتين في الأسبوع.",
+          "en": "My cousin is fourteen.",
+          "ar": "ابن عمي عمره أربع عشرة.",
           "voice": "female"
          }
         },
         {
          "audio": "u6l23w2",
-         "en": "daily",
-         "ar": "يومياً",
+         "en": "fifteen",
+         "ar": "خمسة عشر",
          "voice": "female",
-         "pos": "ظرف",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x2",
-          "en": "She reads daily.",
-          "ar": "تقرأ يومياً.",
+          "en": "The bus comes in fifteen minutes.",
+          "ar": "تأتي الحافلة بعد خمس عشرة دقيقة.",
           "voice": "female"
          }
         },
         {
          "audio": "u6l23w3",
-         "en": "weekly",
-         "ar": "أسبوعياً",
+         "en": "sixteen",
+         "ar": "ستة عشر",
          "voice": "male",
-         "pos": "ظرف",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x3",
-          "en": "We meet weekly.",
-          "ar": "نجتمع أسبوعياً.",
+          "en": "She is sixteen years old.",
+          "ar": "عمرها ست عشرة سنة.",
           "voice": "male"
          }
         },
         {
          "audio": "u6l23w4",
-         "en": "monthly",
-         "ar": "شهرياً",
+         "en": "seventeen",
+         "ar": "سبعة عشر",
          "voice": "female",
-         "pos": "ظرف",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x4",
-          "en": "I pay the bill monthly.",
-          "ar": "أدفع الفاتورة شهرياً.",
+          "en": "There are seventeen students in my class.",
+          "ar": "في صفي سبعة عشر طالباً.",
           "voice": "female"
          }
         },
         {
          "audio": "u6l23w5",
-         "en": "during",
-         "ar": "خلال",
+         "en": "eighteen",
+         "ar": "ثمانية عشر",
          "voice": "female",
-         "pos": "حرف جر",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x5",
-          "en": "I don't sleep during the day.",
-          "ar": "لا أنام خلال النهار.",
+          "en": "The bus number is eighteen.",
+          "ar": "رقم الحافلة ثمانية عشر.",
           "voice": "female"
          }
         },
         {
          "audio": "u6l23w6",
-         "en": "until",
-         "ar": "حتى",
+         "en": "nineteen",
+         "ar": "تسعة عشر",
          "voice": "male",
-         "pos": "حرف جر",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x6",
-          "en": "I work until five.",
-          "ar": "أعمل حتى الخامسة.",
+          "en": "This shirt is nineteen dollars.",
+          "ar": "هذا القميص بتسعة عشر دولاراً.",
           "voice": "male"
          }
         },
         {
          "audio": "u6l23w7",
-         "en": "all day",
-         "ar": "طوال اليوم",
+         "en": "eighty",
+         "ar": "ثمانون",
          "voice": "female",
-         "pos": "عبارة",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x7",
-          "en": "I am busy all day.",
-          "ar": "أنا مشغول طوال اليوم.",
+          "en": "My grandmother is eighty.",
+          "ar": "جدتي عمرها ثمانون.",
           "voice": "female"
          }
         },
         {
          "audio": "u6l23w8",
-         "en": "on time",
-         "ar": "في الموعد",
+         "en": "ninety",
+         "ar": "تسعون",
          "voice": "female",
-         "pos": "عبارة",
+         "pos": "عدد",
          "example": {
           "audio": "u6l23x8",
-          "en": "He is always on time.",
-          "ar": "هو دائماً في الموعد.",
+          "en": "That bag is ninety dollars.",
+          "ar": "تلك الحقيبة بتسعين دولاراً.",
           "voice": "female"
          }
         }
@@ -21099,33 +21099,33 @@
       },
       {
        "type": "dialogue",
-       "title": "محادثة: كم مرة",
+       "title": "محادثة: الأعداد",
        "lines": [
         {
          "audio": "u6l23d1",
-         "en": "Do you exercise daily?",
-         "ar": "هل تتمرنين يومياً؟",
+         "en": "How old is your brother?",
+         "ar": "كم عمر أخيك؟",
          "voice": "male",
          "speaker": "Ben"
         },
         {
          "audio": "u6l23d2",
-         "en": "No, twice a week.",
-         "ar": "لا، مرتين في الأسبوع.",
+         "en": "He is seventeen, and my sister is fourteen.",
+         "ar": "عمره سبع عشرة، وأختي عمرها أربع عشرة.",
          "voice": "female",
          "speaker": "Emma"
         },
         {
          "audio": "u6l23d3",
-         "en": "Do you work until five?",
-         "ar": "هل تعملين حتى الخامسة؟",
+         "en": "Is that bag ninety dollars?",
+         "ar": "هل تلك الحقيبة بتسعين دولاراً؟",
          "voice": "male",
          "speaker": "Ben"
         },
         {
          "audio": "u6l23d4",
-         "en": "Yes, and I am always on time.",
-         "ar": "نعم، وأنا دائماً في الموعد.",
+         "en": "No, it is nineteen dollars.",
+         "ar": "لا، بتسعة عشر دولاراً.",
          "voice": "female",
          "speaker": "Emma"
         }
@@ -21137,104 +21137,104 @@
        "questions": [
         {
          "type": "choice",
-         "prompt": "ما معنى daily؟",
+         "prompt": "ما معنى fifteen؟",
          "options": [
-          "حتى",
-          "يومياً",
-          "طوال اليوم"
+          "تسعة عشر",
+          "خمسة عشر",
+          "ثمانون"
          ],
          "answer": 1,
-         "why": "daily تعني «يومياً»"
+         "why": "fifteen تعني «خمسة عشر»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى on time؟",
+         "prompt": "ما معنى ninety؟",
          "options": [
-          "في الموعد",
-          "مرتين",
-          "أسبوعياً"
+          "تسعون",
+          "أربعة عشر",
+          "ستة عشر"
          ],
          "answer": 0,
-         "why": "on time تعني «في الموعد»"
+         "why": "ninety تعني «تسعون»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى twice؟",
+         "prompt": "ما معنى fourteen؟",
          "options": [
-          "في الموعد",
-          "أسبوعياً",
-          "مرتين"
+          "تسعون",
+          "ستة عشر",
+          "أربعة عشر"
          ],
          "answer": 2,
-         "why": "twice تعني «مرتين»"
+         "why": "fourteen تعني «أربعة عشر»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى during؟",
+         "prompt": "ما معنى eighteen؟",
          "options": [
-          "شهرياً",
-          "خلال",
-          "في الموعد"
+          "سبعة عشر",
+          "ثمانية عشر",
+          "تسعون"
          ],
          "answer": 1,
-         "why": "during تعني «خلال»"
+         "why": "eighteen تعني «ثمانية عشر»"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «حتى»؟",
+         "prompt": "كيف تقول «تسعة عشر»؟",
          "options": [
-          "during",
-          "monthly",
-          "until"
+          "eighteen",
+          "seventeen",
+          "nineteen"
          ],
          "answer": 2,
-         "why": "«حتى» هي ⁦until⁩"
+         "why": "«تسعة عشر» هي ⁦nineteen⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «طوال اليوم»؟",
+         "prompt": "كيف تقول «ثمانون»؟",
          "options": [
-          "daily",
-          "during",
-          "all day"
+          "fifteen",
+          "eighteen",
+          "eighty"
          ],
          "answer": 2,
-         "why": "«طوال اليوم» هي ⁦all day⁩"
+         "why": "«ثمانون» هي ⁦eighty⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «أسبوعياً»؟",
+         "prompt": "كيف تقول «ستة عشر»؟",
          "options": [
-          "weekly",
-          "monthly",
-          "until"
+          "sixteen",
+          "seventeen",
+          "nineteen"
          ],
          "answer": 0,
-         "why": "«أسبوعياً» هي ⁦weekly⁩"
+         "why": "«ستة عشر» هي ⁦sixteen⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «شهرياً»؟",
+         "prompt": "كيف تقول «سبعة عشر»؟",
          "options": [
-          "monthly",
-          "twice",
-          "until"
+          "seventeen",
+          "fourteen",
+          "nineteen"
          ],
          "answer": 0,
-         "why": "«شهرياً» هي ⁦monthly⁩"
+         "why": "«سبعة عشر» هي ⁦seventeen⁩"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لا، مرتين في الأسبوع.",
-          "هل تتمرنين يومياً؟",
-          "نعم، وأنا دائماً في الموعد."
+          "عمره سبع عشرة، وأختي عمرها أربع عشرة.",
+          "كم عمر أخيك؟",
+          "لا، بتسعة عشر دولاراً."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦Yes, and I am always on time.⁩",
+         "why": "سمعت: ⁦No, it is nineteen dollars.⁩",
          "audio": "u6l23d4",
-         "en": "Yes, and I am always on time.",
+         "en": "No, it is nineteen dollars.",
          "voice": "female"
         }
        ]
@@ -21247,114 +21247,114 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "نجتمع أسبوعياً.",
-          "تقرأ يومياً.",
-          "أتمرن مرتين في الأسبوع."
+          "عمرها ست عشرة سنة.",
+          "تأتي الحافلة بعد خمس عشرة دقيقة.",
+          "ابن عمي عمره أربع عشرة."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦She reads daily.⁩",
+         "why": "سمعت: ⁦The bus comes in fifteen minutes.⁩",
          "audio": "u6l23x2",
-         "en": "She reads daily.",
+         "en": "The bus comes in fifteen minutes.",
          "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لا أنام خلال النهار.",
-          "نجتمع أسبوعياً.",
-          "هو دائماً في الموعد."
+          "رقم الحافلة ثمانية عشر.",
+          "عمرها ست عشرة سنة.",
+          "تلك الحقيبة بتسعين دولاراً."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦He is always on time.⁩",
+         "why": "سمعت: ⁦That bag is ninety dollars.⁩",
          "audio": "u6l23x8",
-         "en": "He is always on time.",
+         "en": "That bag is ninety dollars.",
          "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هو دائماً في الموعد.",
-          "لا أنام خلال النهار.",
-          "أتمرن مرتين في الأسبوع."
+          "تلك الحقيبة بتسعين دولاراً.",
+          "رقم الحافلة ثمانية عشر.",
+          "ابن عمي عمره أربع عشرة."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦I exercise twice a week.⁩",
+         "why": "سمعت: ⁦My cousin is fourteen.⁩",
          "audio": "u6l23x1",
-         "en": "I exercise twice a week.",
+         "en": "My cousin is fourteen.",
          "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "لا أنام خلال النهار.",
-          "نجتمع أسبوعياً.",
-          "أعمل حتى الخامسة."
+          "رقم الحافلة ثمانية عشر.",
+          "عمرها ست عشرة سنة.",
+          "هذا القميص بتسعة عشر دولاراً."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦I don't sleep during the day.⁩",
+         "why": "سمعت: ⁦The bus number is eighteen.⁩",
          "audio": "u6l23x5",
-         "en": "I don't sleep during the day.",
+         "en": "The bus number is eighteen.",
          "voice": "female"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «يومياً»؟",
+         "prompt": "كيف تقول «خمسة عشر»؟",
          "options": [
-          "weekly",
-          "all day",
-          "daily"
+          "sixteen",
+          "eighty",
+          "fifteen"
          ],
          "answer": 2,
-         "why": "«يومياً» هي ⁦daily⁩"
+         "why": "«خمسة عشر» هي ⁦fifteen⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «في الموعد»؟",
+         "prompt": "كيف تقول «تسعون»؟",
          "options": [
-          "on time",
-          "monthly",
-          "until"
+          "ninety",
+          "seventeen",
+          "nineteen"
          ],
          "answer": 0,
-         "why": "«في الموعد» هي ⁦on time⁩"
+         "why": "«تسعون» هي ⁦ninety⁩"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى until؟",
+         "prompt": "ما معنى nineteen؟",
          "options": [
-          "شهرياً",
-          "حتى",
-          "يومياً"
+          "سبعة عشر",
+          "تسعة عشر",
+          "خمسة عشر"
          ],
          "answer": 1,
-         "why": "until تعني «حتى»"
+         "why": "nineteen تعني «تسعة عشر»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى all day؟",
+         "prompt": "ما معنى eighty؟",
          "options": [
-          "طوال اليوم",
-          "في الموعد",
-          "شهرياً"
+          "ثمانون",
+          "تسعون",
+          "سبعة عشر"
          ],
          "answer": 0,
-         "why": "all day تعني «طوال اليوم»"
+         "why": "eighty تعني «ثمانون»"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل تتمرنين يومياً؟",
-          "نعم، وأنا دائماً في الموعد.",
-          "لا، مرتين في الأسبوع."
+          "كم عمر أخيك؟",
+          "لا، بتسعة عشر دولاراً.",
+          "عمره سبع عشرة، وأختي عمرها أربع عشرة."
          ],
          "answer": 2,
-         "why": "سمعت: ⁦No, twice a week.⁩",
+         "why": "سمعت: ⁦He is seventeen, and my sister is fourteen.⁩",
          "audio": "u6l23d2",
-         "en": "No, twice a week.",
+         "en": "He is seventeen, and my sister is fourteen.",
          "voice": "female"
         }
        ]
@@ -21363,7 +21363,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: twice، daily، weekly، monthly، during، until، all day، on time"
+        "الكلمات: fourteen، fifteen، sixteen، seventeen، eighteen، nineteen، eighty، ninety"
        ]
       }
      ]
@@ -21385,8 +21385,8 @@
         },
         {
          "audio": "st6s2",
-         "en": "His calendar says, “Class trip, ten o'clock.”",
-         "ar": "في تقويمه: «رحلة الفصل، الساعة العاشرة».",
+         "en": "His phone says, “Class trip, ten o'clock.”",
+         "ar": "في جواله: «رحلة الفصل، الساعة العاشرة».",
          "voice": "female"
         },
         {
@@ -21421,8 +21421,8 @@
         },
         {
          "audio": "st6s8",
-         "en": "Omar laughs. The date on his calendar is not right.",
-         "ar": "يضحك عمر. التاريخ في تقويمه ليس صحيحاً.",
+         "en": "Omar laughs. The date on his phone is not right.",
+         "ar": "يضحك عمر. التاريخ في جواله ليس صحيحاً.",
          "voice": "female"
         },
         {
@@ -21435,6 +21435,12 @@
          "audio": "st6s10",
          "en": "He visits Jack's cafe and drinks coffee slowly.",
          "ar": "يزور مقهى جاك ويشرب القهوة على مهل.",
+         "voice": "female"
+        },
+        {
+         "audio": "st6s11",
+         "en": "Tomorrow seventeen people go on the trip, and Omar is one of them.",
+         "ar": "غداً يذهب سبعة عشر شخصاً إلى الرحلة، وعمر واحد منهم.",
          "voice": "female"
         }
        ],
@@ -21492,7 +21498,6 @@
         "bus": "حافلة",
         "but": "لكن",
         "cafe": "مقهى",
-        "calendar": "تقويم",
         "calls": "يتصل بـ",
         "class": "الصف",
         "clock": "الساعة",
@@ -21505,6 +21510,7 @@
         "emma": "إيما",
         "free": "متفرغ",
         "friday": "الجمعة",
+        "go": "اذهب",
         "half": "نصف",
         "has": "عنده",
         "he": "هو",
@@ -21522,20 +21528,26 @@
         "not": "لست",
         "now": "الآن",
         "o'clock": "الساعة (تماماً)",
+        "of": "من",
         "oh": "أوه",
         "omar": "عمر",
         "on": "يوم",
+        "one": "واحد",
         "past": "بعد",
+        "people": "ناس",
+        "phone": "هاتف",
         "quickly": "بسرعة",
         "right": "صحيح",
         "runs": "يركض",
         "saturday": "السبت",
         "says": "تقول",
         "school": "مدرسة",
+        "seventeen": "سبعة عشر",
         "sleeps": "ينام",
         "slowly": "ببطء",
         "ten": "العاشرة",
         "the": "الـ",
+        "them": "هم",
         "to": "إلى",
         "tomorrow": "غداً",
         "trip": "رحلة",
@@ -21762,26 +21774,26 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى holiday؟",
+         "prompt": "ما معنى soon؟",
          "options": [
-          "إجازة",
+          "قريباً",
           "جدول",
           "تاريخ الميلاد"
          ],
          "answer": 0,
-         "why": "holiday تعني «إجازة»",
+         "why": "soon تعني «قريباً»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى on time؟",
+         "prompt": "ما معنى ninety؟",
          "options": [
-          "يومياً",
-          "في الموعد",
-          "حتى"
+          "خمسة عشر",
+          "تسعون",
+          "تسعة عشر"
          ],
          "answer": 1,
-         "why": "on time تعني «في الموعد»",
+         "why": "ninety تعني «تسعون»",
          "added": true
         }
        ]
@@ -22773,8 +22785,8 @@
         },
         {
          "audio": "u7l3d3",
-         "en": "Medium. Oh, it is too long.",
-         "ar": "متوسط. أوه، إنه طويل.",
+         "en": "Large. Oh, it is too long.",
+         "ar": "كبير. أوه، إنه طويل.",
          "voice": "female",
          "speaker": "Sara"
         },
@@ -22820,7 +22832,7 @@
          "options": [
           "Can I try this dress on?",
           "Try this one. It is shorter.",
-          "Medium. Oh, it is too long."
+          "Large. Oh, it is too long."
          ],
          "answer": 1,
          "why": "سمعت: ⁦Try this one. It is shorter.⁩ ومعناها: جرّبي هذا. إنه أقصر.",
@@ -22891,7 +22903,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "ممكن أجرّب هذا الفستان؟",
-          "متوسط. أوه، إنه طويل.",
+          "كبير. أوه، إنه طويل.",
           "بالتأكيد. ما مقاسك؟"
          ],
          "answer": 0,
@@ -23013,14 +23025,14 @@
         },
         {
          "audio": "u7l20w7",
-         "en": "watch band",
-         "ar": "سوار الساعة",
+         "en": "jeans",
+         "ar": "بنطال جينز",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u7l20x7",
-          "en": "My watch band is old.",
-          "ar": "سوار ساعتي قديم.",
+          "en": "He is wearing blue jeans.",
+          "ar": "هو يلبس بنطال جينز أزرق.",
           "voice": "female"
          }
         },
@@ -23112,14 +23124,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى watch band؟",
+         "prompt": "ما معنى jeans؟",
          "options": [
           "حذاء طويل",
-          "سوار الساعة",
+          "بنطال جينز",
           "كنزة"
          ],
          "answer": 1,
-         "why": "watch band تعني «سوار الساعة»"
+         "why": "jeans تعني «بنطال جينز»"
         },
         {
          "type": "choice",
@@ -23158,7 +23170,7 @@
          "type": "choice",
          "prompt": "كيف تقول «وشاح»؟",
          "options": [
-          "watch band",
+          "jeans",
           "uniform",
           "scarf"
          ],
@@ -23205,7 +23217,7 @@
          "options": [
           "الطلاب يلبسون زياً موحداً.",
           "أنا ألبس حذاء طويلاً.",
-          "سوار ساعتي قديم."
+          "هو يلبس بنطال جينز أزرق."
          ],
          "answer": 1,
          "why": "سمعت: ⁦I am wearing boots.⁩",
@@ -23218,7 +23230,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "هو يلبس معطفاً.",
-          "سوار ساعتي قديم.",
+          "هو يلبس بنطال جينز أزرق.",
           "تنورتها جديدة."
          ],
          "answer": 2,
@@ -23231,14 +23243,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "سوار ساعتي قديم.",
+          "هو يلبس بنطال جينز أزرق.",
           "تنورتها جديدة.",
           "هذه الكنزة دافئة."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦My watch band is old.⁩",
+         "why": "سمعت: ⁦He is wearing blue jeans.⁩",
          "audio": "u7l20x7",
-         "en": "My watch band is old.",
+         "en": "He is wearing blue jeans.",
          "voice": "female"
         },
         {
@@ -23246,7 +23258,7 @@
          "prompt": "كيف تقول «كنزة»؟",
          "options": [
           "coat",
-          "watch band",
+          "jeans",
           "sweater"
          ],
          "answer": 2,
@@ -23305,7 +23317,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: skirt، coat، sweater، boots، belt، scarf، watch band، uniform"
+        "الكلمات: skirt، coat، sweater، boots، belt، scarf، jeans، uniform"
        ]
       }
      ]
@@ -24137,14 +24149,14 @@
         },
         {
          "audio": "u7l23w3",
-         "en": "medium",
-         "ar": "وسط",
+         "en": "dirty",
+         "ar": "متسخ",
          "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u7l23x3",
-          "en": "I need a medium size.",
-          "ar": "أحتاج مقاساً وسطاً.",
+          "en": "My shirt is dirty.",
+          "ar": "قميصي متسخ.",
           "voice": "male"
          }
         },
@@ -24235,8 +24247,8 @@
         },
         {
          "audio": "u7l23d3",
-         "en": "Do you need a medium size?",
-         "ar": "هل تحتاجين مقاساً وسطاً؟",
+         "en": "Is this one dirty?",
+         "ar": "هل هذه متسخة؟",
          "voice": "male",
          "speaker": "Omar"
         },
@@ -24259,7 +24271,7 @@
          "options": [
           "ضيق",
           "يخلع",
-          "وسط"
+          "متسخ"
          ],
          "answer": 1,
          "why": "take off تعني «يخلع»"
@@ -24269,7 +24281,7 @@
          "prompt": "ما معنى fit؟",
          "options": [
           "كبير المقاس",
-          "وسط",
+          "متسخ",
           "يناسب المقاس"
          ],
          "answer": 2,
@@ -24280,7 +24292,7 @@
          "prompt": "ما معنى tight؟",
          "options": [
           "ضيق",
-          "وسط",
+          "متسخ",
           "يلبس"
          ],
          "answer": 0,
@@ -24321,14 +24333,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «وسط»؟",
+         "prompt": "كيف تقول «متسخ»؟",
          "options": [
           "take off",
           "fit",
-          "medium"
+          "dirty"
          ],
          "answer": 2,
-         "why": "«وسط» هي ⁦medium⁩"
+         "why": "«متسخ» هي ⁦dirty⁩"
         },
         {
          "type": "choice",
@@ -24345,14 +24357,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل تحتاجين مقاساً وسطاً؟",
+          "هل هذه متسخة؟",
           "نعم. سأخلع هذه الكبيرة.",
           "هل هذه السترة على مقاسك؟"
          ],
          "answer": 0,
-         "why": "سمعت: ⁦Do you need a medium size?⁩",
+         "why": "سمعت: ⁦Is this one dirty?⁩",
          "audio": "u7l23d3",
-         "en": "Do you need a medium size?",
+         "en": "Is this one dirty?",
          "voice": "male"
         }
        ]
@@ -24393,7 +24405,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "أحتاج مقاساً وسطاً.",
+          "قميصي متسخ.",
           "هذا البنطال ضيق جداً.",
           "هل هذا قميص كبير؟"
          ],
@@ -24444,7 +24456,7 @@
          "prompt": "ما معنى loose؟",
          "options": [
           "يخلع",
-          "وسط",
+          "متسخ",
           "واسع"
          ],
          "answer": 2,
@@ -24481,7 +24493,399 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: tight، loose، medium، large، fit، put on، take off، pocket"
+        "الكلمات: tight، loose، dirty، large، fit، put on، take off، pocket"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1u7l24",
+     "title": "كلمات: المزيد من الجسم",
+     "steps": [
+      {
+       "type": "text",
+       "title": "ماذا ستتعلم؟",
+       "points": [
+        "ثماني كلمات جديدة مع مثال لكل كلمة"
+       ]
+      },
+      {
+       "type": "vocab",
+       "title": "كلمات الدرس",
+       "items": [
+        {
+         "audio": "u7l24w1",
+         "en": "nose",
+         "ar": "أنف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x1",
+          "en": "The baby has a small nose.",
+          "ar": "للرضيع أنف صغير.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u7l24w2",
+         "en": "mouth",
+         "ar": "فم",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x2",
+          "en": "Open your mouth, please.",
+          "ar": "افتح فمك من فضلك.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u7l24w3",
+         "en": "tooth",
+         "ar": "سن",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x3",
+          "en": "This tooth is very white.",
+          "ar": "هذا السن أبيض جداً.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u7l24w4",
+         "en": "neck",
+         "ar": "رقبة",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x4",
+          "en": "The camel has a long neck.",
+          "ar": "للجمل رقبة طويلة.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u7l24w5",
+         "en": "shoulder",
+         "ar": "كتف",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x5",
+          "en": "The bag is on my shoulder.",
+          "ar": "الحقيبة على كتفي.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u7l24w6",
+         "en": "back",
+         "ar": "ظهر",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x6",
+          "en": "My back is fine.",
+          "ar": "ظهري بخير.",
+          "voice": "male"
+         }
+        },
+        {
+         "audio": "u7l24w7",
+         "en": "finger",
+         "ar": "إصبع",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x7",
+          "en": "He has a long finger.",
+          "ar": "إصبعه طويل.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u7l24w8",
+         "en": "stomach",
+         "ar": "بطن",
+         "voice": "female",
+         "pos": "اسم",
+         "example": {
+          "audio": "u7l24x8",
+          "en": "My stomach is full.",
+          "ar": "بطني ممتلئ.",
+          "voice": "female"
+         }
+        }
+       ]
+      },
+      {
+       "type": "dialogue",
+       "title": "محادثة: المزيد من الجسم",
+       "lines": [
+        {
+         "audio": "u7l24d1",
+         "en": "Is your back OK?",
+         "ar": "هل ظهرك بخير؟",
+         "voice": "male",
+         "speaker": "Ben"
+        },
+        {
+         "audio": "u7l24d2",
+         "en": "My back is fine, but my neck is not.",
+         "ar": "ظهري بخير لكن رقبتي لا.",
+         "voice": "female",
+         "speaker": "Mia"
+        },
+        {
+         "audio": "u7l24d3",
+         "en": "And your shoulder?",
+         "ar": "وكتفك؟",
+         "voice": "male",
+         "speaker": "Ben"
+        },
+        {
+         "audio": "u7l24d4",
+         "en": "My shoulder is OK. It is my tooth!",
+         "ar": "كتفي بخير. المشكلة في سني!",
+         "voice": "female",
+         "speaker": "Mia"
+        }
+       ]
+      },
+      {
+       "type": "practice",
+       "title": "تدرّب",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "ما معنى mouth؟",
+         "options": [
+          "كتف",
+          "رقبة",
+          "فم"
+         ],
+         "answer": 2,
+         "why": "mouth تعني «فم»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى back؟",
+         "options": [
+          "ظهر",
+          "سن",
+          "بطن"
+         ],
+         "answer": 0,
+         "why": "back تعني «ظهر»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى nose؟",
+         "options": [
+          "أنف",
+          "بطن",
+          "كتف"
+         ],
+         "answer": 0,
+         "why": "nose تعني «أنف»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى stomach؟",
+         "options": [
+          "رقبة",
+          "إصبع",
+          "بطن"
+         ],
+         "answer": 2,
+         "why": "stomach تعني «بطن»"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «سن»؟",
+         "options": [
+          "tooth",
+          "back",
+          "mouth"
+         ],
+         "answer": 0,
+         "why": "«سن» هي ⁦tooth⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «كتف»؟",
+         "options": [
+          "back",
+          "shoulder",
+          "nose"
+         ],
+         "answer": 1,
+         "why": "«كتف» هي ⁦shoulder⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «إصبع»؟",
+         "options": [
+          "tooth",
+          "finger",
+          "nose"
+         ],
+         "answer": 1,
+         "why": "«إصبع» هي ⁦finger⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «رقبة»؟",
+         "options": [
+          "shoulder",
+          "mouth",
+          "neck"
+         ],
+         "answer": 2,
+         "why": "«رقبة» هي ⁦neck⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "كتفي بخير. المشكلة في سني!",
+          "ظهري بخير لكن رقبتي لا.",
+          "وكتفك؟"
+         ],
+         "answer": 0,
+         "why": "سمعت: ⁦My shoulder is OK. It is my tooth!⁩",
+         "audio": "u7l24d4",
+         "en": "My shoulder is OK. It is my tooth!",
+         "voice": "female"
+        }
+       ]
+      },
+      {
+       "type": "quiz",
+       "title": "اختبار قصير",
+       "questions": [
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "افتح فمك من فضلك.",
+          "الحقيبة على كتفي.",
+          "للجمل رقبة طويلة."
+         ],
+         "answer": 0,
+         "why": "سمعت: ⁦Open your mouth, please.⁩",
+         "audio": "u7l24x2",
+         "en": "Open your mouth, please.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "ظهري بخير.",
+          "الحقيبة على كتفي.",
+          "هذا السن أبيض جداً."
+         ],
+         "answer": 0,
+         "why": "سمعت: ⁦My back is fine.⁩",
+         "audio": "u7l24x6",
+         "en": "My back is fine.",
+         "voice": "male"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "للرضيع أنف صغير.",
+          "ظهري بخير.",
+          "هذا السن أبيض جداً."
+         ],
+         "answer": 0,
+         "why": "سمعت: ⁦The baby has a small nose.⁩",
+         "audio": "u7l24x1",
+         "en": "The baby has a small nose.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "الحقيبة على كتفي.",
+          "للجمل رقبة طويلة.",
+          "بطني ممتلئ."
+         ],
+         "answer": 2,
+         "why": "سمعت: ⁦My stomach is full.⁩",
+         "audio": "u7l24x8",
+         "en": "My stomach is full.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «فم»؟",
+         "options": [
+          "tooth",
+          "mouth",
+          "neck"
+         ],
+         "answer": 1,
+         "why": "«فم» هي ⁦mouth⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «ظهر»؟",
+         "options": [
+          "back",
+          "tooth",
+          "nose"
+         ],
+         "answer": 0,
+         "why": "«ظهر» هي ⁦back⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى tooth؟",
+         "options": [
+          "رقبة",
+          "سن",
+          "أنف"
+         ],
+         "answer": 1,
+         "why": "tooth تعني «سن»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى shoulder؟",
+         "options": [
+          "إصبع",
+          "كتف",
+          "أنف"
+         ],
+         "answer": 1,
+         "why": "shoulder تعني «كتف»"
+        },
+        {
+         "type": "choice",
+         "prompt": "استمع واختر المعنى.",
+         "options": [
+          "كتفي بخير. المشكلة في سني!",
+          "هل ظهرك بخير؟",
+          "وكتفك؟"
+         ],
+         "answer": 1,
+         "why": "سمعت: ⁦Is your back OK?⁩",
+         "audio": "u7l24d1",
+         "en": "Is your back OK?",
+         "voice": "male"
+        }
+       ]
+      },
+      {
+       "type": "summary",
+       "title": "ملخص الدرس",
+       "points": [
+        "الكلمات: nose، mouth، tooth، neck، shoulder، back، finger، stomach"
        ]
       }
      ]
@@ -24554,6 +24958,12 @@
          "en": "“It is big, but it is warm,” he says. “Thank you.”",
          "ar": "يقول: «هي كبيرة لكنها دافئة. شكراً».",
          "voice": "male"
+        },
+        {
+         "audio": "st7s11",
+         "en": "“Now my back and my neck are warm,” he says.",
+         "ar": "يقول: «الآن ظهري ورقبتي دافئان».",
+         "voice": "male"
         }
        ],
        "questions": [
@@ -24609,6 +25019,7 @@
         "are": "تكون",
         "asks": "يسأل",
         "at": "عند",
+        "back": "ظهر",
         "bag": "حقيبة",
         "big": "كبير",
         "black": "أسود",
@@ -24631,7 +25042,9 @@
         "monday": "الاثنين",
         "morning": "صباح",
         "my": "ـي",
+        "neck": "رقبة",
         "not": "لست",
+        "now": "الآن",
         "old": "كبير السن",
         "omar": "عمر",
         "on": "يوم",
@@ -24845,7 +25258,7 @@
          "options": [
           "حزام",
           "تنورة",
-          "سوار الساعة"
+          "بنطال جينز"
          ],
          "answer": 1,
          "why": "skirt تعني «تنورة»",
@@ -24885,6 +25298,18 @@
          ],
          "answer": 1,
          "why": "take off تعني «يخلع»",
+         "added": true
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى neck؟",
+         "options": [
+          "أنف",
+          "رقبة",
+          "سن"
+         ],
+         "answer": 1,
+         "why": "neck تعني «رقبة»",
          "added": true
         }
        ]
@@ -27946,50 +28371,50 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى sky؟",
+         "prompt": "ما معنى moon؟",
          "options": [
+          "قمر",
           "شمس",
-          "سماء",
-          "نجمة"
-         ],
-         "answer": 1,
-         "why": "sky تعني «سماء»",
-         "added": true
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى cat؟",
-         "options": [
-          "قطة",
-          "حيوان",
-          "جمل"
+          "بحر"
          ],
          "answer": 0,
-         "why": "cat تعني «قطة»",
+         "why": "moon تعني «قمر»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى fly؟",
+         "prompt": "ما معنى animal؟",
          "options": [
-          "يركب",
-          "يقفز",
-          "يطير"
+          "كلب",
+          "قطة",
+          "حيوان"
          ],
          "answer": 2,
-         "why": "fly تعني «يطير»",
+         "why": "animal تعني «حيوان»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى wet؟",
+         "prompt": "ما معنى camp؟",
          "options": [
-          "مبلل",
+          "يخيّم",
+          "يطير",
+          "يسافر"
+         ],
+         "answer": 0,
+         "why": "camp تعني «يخيّم»",
+         "added": true
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى dry؟",
+         "options": [
+          "فصل",
           "عاصفة",
           "جاف"
          ],
-         "answer": 0,
-         "why": "wet تعني «مبلل»",
+         "answer": 2,
+         "why": "dry تعني «جاف»",
          "added": true
         }
        ]
@@ -29943,14 +30368,14 @@
         },
         {
          "audio": "u9l22w6",
-         "en": "dozen",
-         "ar": "اثنا عشر",
+         "en": "more",
+         "ar": "المزيد",
          "voice": "male",
-         "pos": "عدد",
+         "pos": "أداة",
          "example": {
           "audio": "u9l22x6",
-          "en": "I need a dozen eggs.",
-          "ar": "أحتاج اثنتي عشرة بيضة.",
+          "en": "I want more bread.",
+          "ar": "أريد المزيد من الخبز.",
           "voice": "male"
          }
         },
@@ -30002,15 +30427,15 @@
         },
         {
          "audio": "u9l22d3",
-         "en": "How many eggs do you need?",
-         "ar": "كم بيضة تحتاجين؟",
+         "en": "Do you need more eggs?",
+         "ar": "هل تحتاجين بيضاً أكثر؟",
          "voice": "male",
          "speaker": "Omar"
         },
         {
          "audio": "u9l22d4",
-         "en": "A dozen, please. I need a lot of eggs.",
-         "ar": "اثنتي عشرة من فضلك. أحتاج بيضاً كثيراً.",
+         "en": "Yes, please. I need a lot of eggs.",
+         "ar": "نعم من فضلك. أحتاج بيضاً كثيراً.",
          "voice": "female",
          "speaker": "Noor"
         }
@@ -30022,14 +30447,14 @@
        "questions": [
         {
          "type": "choice",
-         "prompt": "ما معنى dozen؟",
+         "prompt": "ما معنى more؟",
          "options": [
           "بعض",
-          "اثنا عشر",
+          "المزيد",
           "نصف كيلو"
          ],
          "answer": 1,
-         "why": "dozen تعني «اثنا عشر»"
+         "why": "more تعني «المزيد»"
         },
         {
          "type": "choice",
@@ -30081,7 +30506,7 @@
          "options": [
           "piece",
           "a lot of",
-          "dozen"
+          "more"
          ],
          "answer": 1,
          "why": "«كثير من» هي ⁦a lot of⁩"
@@ -30102,7 +30527,7 @@
          "prompt": "كيف تقول «عبوة معدنية من»؟",
          "options": [
           "can of",
-          "dozen",
+          "more",
           "half a kilo"
          ],
          "answer": 0,
@@ -30112,8 +30537,8 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "كم بيضة تحتاجين؟",
-          "اثنتي عشرة من فضلك. أحتاج بيضاً كثيراً.",
+          "هل تحتاجين بيضاً أكثر؟",
+          "نعم من فضلك. أحتاج بيضاً كثيراً.",
           "نعم، وكيس رز."
          ],
          "answer": 2,
@@ -30133,13 +30558,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "هناك كثير من الناس.",
-          "أحتاج اثنتي عشرة بيضة.",
+          "أريد المزيد من الخبز.",
           "أحتاج بعض الخبز."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦I need a dozen eggs.⁩",
+         "why": "سمعت: ⁦I want more bread.⁩",
          "audio": "u9l22x6",
-         "en": "I need a dozen eggs.",
+         "en": "I want more bread.",
          "voice": "male"
         },
         {
@@ -30162,7 +30587,7 @@
          "options": [
           "هي تشتري علبة تمر.",
           "أحتاج بعض الخبز.",
-          "أحتاج اثنتي عشرة بيضة."
+          "أريد المزيد من الخبز."
          ],
          "answer": 0,
          "why": "سمعت: ⁦She is buying a box of dates.⁩",
@@ -30186,14 +30611,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «اثنا عشر»؟",
+         "prompt": "كيف تقول «المزيد»؟",
          "options": [
           "some",
-          "dozen",
+          "more",
           "can of"
          ],
          "answer": 1,
-         "why": "«اثنا عشر» هي ⁦dozen⁩"
+         "why": "«المزيد» هي ⁦more⁩"
         },
         {
          "type": "choice",
@@ -30223,7 +30648,7 @@
          "options": [
           "كثير من",
           "قطعة",
-          "اثنا عشر"
+          "المزيد"
          ],
          "answer": 0,
          "why": "a lot of تعني «كثير من»"
@@ -30232,14 +30657,14 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "اثنتي عشرة من فضلك. أحتاج بيضاً كثيراً.",
+          "نعم من فضلك. أحتاج بيضاً كثيراً.",
           "نعم، وكيس رز.",
           "هل تريدين علبة تمر؟"
          ],
          "answer": 0,
-         "why": "سمعت: ⁦A dozen, please. I need a lot of eggs.⁩",
+         "why": "سمعت: ⁦Yes, please. I need a lot of eggs.⁩",
          "audio": "u9l22d4",
-         "en": "A dozen, please. I need a lot of eggs.",
+         "en": "Yes, please. I need a lot of eggs.",
          "voice": "female"
         }
        ]
@@ -30248,7 +30673,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: bag of، box of، can of، piece، half a kilo، dozen، some، a lot of"
+        "الكلمات: bag of، box of، can of، piece، half a kilo، more، some، a lot of"
        ]
       }
      ]
@@ -30309,14 +30734,14 @@
         },
         {
          "audio": "u9l23w4",
-         "en": "order online",
-         "ar": "يطلب عبر الإنترنت",
+         "en": "internet",
+         "ar": "الإنترنت",
          "voice": "female",
-         "pos": "عبارة",
+         "pos": "اسم",
          "example": {
           "audio": "u9l23x4",
-          "en": "I sometimes order online.",
-          "ar": "أحياناً أطلب عبر الإنترنت.",
+          "en": "I buy books on the internet.",
+          "ar": "أشتري الكتب من الإنترنت.",
           "voice": "female"
          }
         },
@@ -30447,14 +30872,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى order online؟",
+         "prompt": "ما معنى internet؟",
          "options": [
           "صابون",
-          "يطلب عبر الإنترنت",
+          "الإنترنت",
           "يستبدل"
          ],
          "answer": 1,
-         "why": "order online تعني «يطلب عبر الإنترنت»"
+         "why": "internet تعني «الإنترنت»"
         },
         {
          "type": "choice",
@@ -30462,7 +30887,7 @@
          "options": [
           "choose",
           "quality",
-          "order online"
+          "internet"
          ],
          "answer": 1,
          "why": "«جودة» هي ⁦quality⁩"
@@ -30472,7 +30897,7 @@
          "prompt": "كيف تقول «عطر»؟",
          "options": [
           "toy",
-          "order online",
+          "internet",
           "perfume"
          ],
          "answer": 2,
@@ -30484,7 +30909,7 @@
          "options": [
           "choose",
           "quality",
-          "order online"
+          "internet"
          ],
          "answer": 0,
          "why": "«يختار» هي ⁦choose⁩"
@@ -30567,13 +30992,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "هذا العطر غالٍ.",
-          "أحياناً أطلب عبر الإنترنت.",
+          "أشتري الكتب من الإنترنت.",
           "نحتاج صابوناً."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦I sometimes order online.⁩",
+         "why": "سمعت: ⁦I buy books on the internet.⁩",
          "audio": "u9l23x4",
-         "en": "I sometimes order online.",
+         "en": "I buy books on the internet.",
          "voice": "female"
         },
         {
@@ -30581,7 +31006,7 @@
          "prompt": "كيف تقول «صابون»؟",
          "options": [
           "soap",
-          "order online",
+          "internet",
           "toy"
          ],
          "answer": 0,
@@ -30602,7 +31027,7 @@
          "type": "choice",
          "prompt": "ما معنى quality؟",
          "options": [
-          "يطلب عبر الإنترنت",
+          "الإنترنت",
           "جودة",
           "لعبة أطفال"
          ],
@@ -30640,7 +31065,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: want، choose، exchange، order online، perfume، toy، soap، quality"
+        "الكلمات: want، choose، exchange، internet، perfume، toy، soap، quality"
        ]
       }
      ]
@@ -31021,50 +31446,50 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى pharmacy؟",
+         "prompt": "ما معنى mall؟",
          "options": [
-          "زبون",
-          "متجر",
-          "صيدلية"
-         ],
-         "answer": 2,
-         "why": "pharmacy تعني «صيدلية»",
-         "added": true
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى discount؟",
-         "options": [
-          "خصم",
-          "قطعة نقدية",
-          "إيصال"
+          "مجمع تجاري",
+          "مخبز",
+          "متجر"
          ],
          "answer": 0,
-         "why": "discount تعني «خصم»",
+         "why": "mall تعني «مجمع تجاري»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى some؟",
+         "prompt": "ما معنى tax؟",
          "options": [
-          "نصف كيلو",
+          "قطعة نقدية",
+          "المجموع",
+          "ضريبة"
+         ],
+         "answer": 2,
+         "why": "tax تعني «ضريبة»",
+         "added": true
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى can of؟",
+         "options": [
           "قطعة",
-          "بعض"
+          "كثير من",
+          "عبوة معدنية من"
          ],
          "answer": 2,
-         "why": "some تعني «بعض»",
+         "why": "can of تعني «عبوة معدنية من»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى exchange؟",
+         "prompt": "ما معنى perfume؟",
          "options": [
-          "يطلب عبر الإنترنت",
+          "صابون",
           "جودة",
-          "يستبدل"
+          "عطر"
          ],
          "answer": 2,
-         "why": "exchange تعني «يستبدل»",
+         "why": "perfume تعني «عطر»",
          "added": true
         }
        ]
@@ -32174,14 +32599,14 @@
        "items": [
         {
          "audio": "u10l20w1",
-         "en": "embassy",
-         "ar": "سفارة",
+         "en": "building",
+         "ar": "مبنى",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u10l20x1",
-          "en": "The embassy is in Riyadh.",
-          "ar": "السفارة في الرياض.",
+          "en": "This building is very big.",
+          "ar": "هذا المبنى كبير جداً.",
           "voice": "female"
          }
         },
@@ -32320,7 +32745,7 @@
          "type": "choice",
          "prompt": "ما معنى gas station؟",
          "options": [
-          "سفارة",
+          "مبنى",
           "متحف",
           "محطة وقود"
          ],
@@ -32354,7 +32779,7 @@
          "prompt": "ما معنى hotel؟",
          "options": [
           "مركز الشرطة",
-          "سفارة",
+          "مبنى",
           "فندق"
          ],
          "answer": 2,
@@ -32387,7 +32812,7 @@
          "prompt": "كيف تقول «متحف»؟",
          "options": [
           "clinic",
-          "embassy",
+          "building",
           "museum"
          ],
          "answer": 2,
@@ -32395,14 +32820,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «سفارة»؟",
+         "prompt": "كيف تقول «مبنى»؟",
          "options": [
           "clinic",
-          "embassy",
+          "building",
           "university"
          ],
          "answer": 1,
-         "why": "«سفارة» هي ⁦embassy⁩"
+         "why": "«مبنى» هي ⁦building⁩"
         },
         {
          "type": "choice",
@@ -32457,7 +32882,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "العيادة قرب البنك.",
-          "السفارة في الرياض.",
+          "هذا المبنى كبير جداً.",
           "المتحف مغلق اليوم."
          ],
          "answer": 0,
@@ -32507,7 +32932,7 @@
          "prompt": "ما معنى police station؟",
          "options": [
           "عيادة",
-          "سفارة",
+          "مبنى",
           "مركز الشرطة"
          ],
          "answer": 2,
@@ -32544,7 +32969,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: embassy، clinic، post office، museum، hotel، university، gas station، police station"
+        "الكلمات: building، clinic، post office، museum، hotel، university، gas station، police station"
        ]
       }
      ]
@@ -33010,13 +33435,13 @@
         },
         {
          "audio": "u10l22w5",
-         "en": "metro",
+         "en": "subway",
          "ar": "قطار الأنفاق",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u10l22x5",
-          "en": "The metro is near my house.",
+          "en": "The subway is near my house.",
           "ar": "المترو قرب بيتي.",
           "voice": "female"
          }
@@ -33068,7 +33493,7 @@
        "lines": [
         {
          "audio": "u10l22d1",
-         "en": "Do you take the metro?",
+         "en": "Do you take the subway?",
          "ar": "هل تركبين المترو؟",
          "voice": "male",
          "speaker": "Adam"
@@ -33113,14 +33538,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى metro؟",
+         "prompt": "ما معنى subway؟",
          "options": [
           "موقف الحافلة",
           "راكب",
           "قطار الأنفاق"
          ],
          "answer": 2,
-         "why": "metro تعني «قطار الأنفاق»"
+         "why": "subway تعني «قطار الأنفاق»"
         },
         {
          "type": "choice",
@@ -33170,7 +33595,7 @@
          "type": "choice",
          "prompt": "كيف تقول «سفينة»؟",
          "options": [
-          "metro",
+          "subway",
           "plane",
           "ship"
          ],
@@ -33231,9 +33656,9 @@
           "موقف السيارات ممتلئ."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦The metro is near my house.⁩",
+         "why": "سمعت: ⁦The subway is near my house.⁩",
          "audio": "u10l22x5",
-         "en": "The metro is near my house.",
+         "en": "The subway is near my house.",
          "voice": "female"
         },
         {
@@ -33270,7 +33695,7 @@
          "options": [
           "bus stop",
           "passenger",
-          "metro"
+          "subway"
          ],
          "answer": 0,
          "why": "«موقف الحافلة» هي ⁦bus stop⁩"
@@ -33281,10 +33706,10 @@
          "options": [
           "passenger",
           "ship",
-          "metro"
+          "subway"
          ],
          "answer": 2,
-         "why": "«قطار الأنفاق» هي ⁦metro⁩"
+         "why": "«قطار الأنفاق» هي ⁦subway⁩"
         },
         {
          "type": "choice",
@@ -33328,7 +33753,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: plane، ship، bike، truck، metro، bus stop، passenger، parking lot"
+        "الكلمات: plane، ship، bike، truck، subway، bus stop، passenger، parking lot"
        ]
       }
      ]
@@ -33790,7 +34215,7 @@
         },
         {
          "audio": "st10s10",
-         "en": "Then he takes the metro home.",
+         "en": "Then he takes the subway home.",
          "ar": "ثم يركب المترو إلى البيت.",
          "voice": "female"
         }
@@ -33838,7 +34263,7 @@
           "بالحافلة"
          ],
          "answer": 0,
-         "why": "من القصة: ⁦Then he takes the metro home.⁩"
+         "why": "من القصة: ⁦Then he takes the subway home.⁩"
         }
        ],
        "glossary": {
@@ -33872,7 +34297,6 @@
         "light": "خفيف",
         "man": "رجل",
         "me": "لي / أنا",
-        "metro": "قطار الأنفاق",
         "mosque": "المسجد",
         "new": "جديد",
         "next": "التالي",
@@ -33891,6 +34315,7 @@
         "send": "يرسل",
         "stop": "موقف",
         "straight": "على طول",
+        "subway": "قطار الأنفاق",
         "takes": "يركب",
         "the": "الـ",
         "then": "آنذاك",
@@ -34098,50 +34523,50 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى hotel؟",
+         "prompt": "ما معنى gas station؟",
          "options": [
           "محطة وقود",
-          "مركز الشرطة",
-          "فندق"
-         ],
-         "answer": 2,
-         "why": "hotel تعني «فندق»",
-         "added": true
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى across from؟",
-         "options": [
-          "مقابل",
-          "مربع سكني",
-          "إشارة المرور"
+          "متحف",
+          "مكتب البريد"
          ],
          "answer": 0,
-         "why": "across from تعني «مقابل»",
+         "why": "gas station تعني «محطة وقود»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى bus stop؟",
+         "prompt": "ما معنى in front of؟",
+         "options": [
+          "جسر",
+          "أمام",
+          "إشارة المرور"
+         ],
+         "answer": 1,
+         "why": "in front of تعني «أمام»",
+         "added": true
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى passenger؟",
          "options": [
           "سفينة",
-          "موقف الحافلة",
-          "دراجة"
+          "راكب",
+          "قطار الأنفاق"
          ],
          "answer": 1,
-         "why": "bus stop تعني «موقف الحافلة»",
+         "why": "passenger تعني «راكب»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى south؟",
+         "prompt": "ما معنى center؟",
          "options": [
-          "حقيبة سفر",
-          "جنوب",
-          "سائح"
+          "جواز سفر",
+          "وسط",
+          "بوابة"
          ],
          "answer": 1,
-         "why": "south تعني «جنوب»",
+         "why": "center تعني «وسط»",
          "added": true
         }
        ]
@@ -35345,14 +35770,14 @@
         },
         {
          "audio": "u11l20w8",
-         "en": "horse riding",
-         "ar": "ركوب الخيل",
+         "en": "coach",
+         "ar": "مدرب",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u11l20x8",
-          "en": "She enjoys horse riding.",
-          "ar": "تستمتع بركوب الخيل.",
+          "en": "Our coach is very good.",
+          "ar": "مدربنا ممتاز.",
           "voice": "female"
          }
         }
@@ -35411,7 +35836,7 @@
          "type": "choice",
          "prompt": "ما معنى player؟",
          "options": [
-          "ركوب الخيل",
+          "مدرب",
           "كرة",
           "لاعب"
          ],
@@ -35453,14 +35878,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «ركوب الخيل»؟",
+         "prompt": "كيف تقول «مدرب»؟",
          "options": [
-          "horse riding",
+          "coach",
           "match",
           "win"
          ],
          "answer": 0,
-         "why": "«ركوب الخيل» هي ⁦horse riding⁩"
+         "why": "«مدرب» هي ⁦coach⁩"
         },
         {
          "type": "choice",
@@ -35538,7 +35963,7 @@
          "options": [
           "أريد أن يفوز فريقي.",
           "أذهب إلى النادي مرتين أسبوعياً.",
-          "تستمتع بركوب الخيل."
+          "مدربنا ممتاز."
          ],
          "answer": 1,
          "why": "سمعت: ⁦I go to the gym twice a week.⁩",
@@ -35595,14 +36020,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى horse riding؟",
+         "prompt": "ما معنى coach؟",
          "options": [
           "مباراة",
           "كرة الطائرة",
-          "ركوب الخيل"
+          "مدرب"
          ],
          "answer": 2,
-         "why": "horse riding تعني «ركوب الخيل»"
+         "why": "coach تعني «مدرب»"
         },
         {
          "type": "choice",
@@ -35624,14 +36049,14 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: basketball، volleyball، ball، player، match، win، gym، horse riding"
+        "الكلمات: basketball، volleyball، ball، player، match، win، gym، coach"
        ]
       }
      ]
     },
     {
      "id": "a1u11l21",
-     "title": "كلمات: الفنون",
+     "title": "كلمات: الفنون والتسلية",
      "steps": [
       {
        "type": "text",
@@ -35672,79 +36097,79 @@
         },
         {
          "audio": "u11l21w3",
-         "en": "piano",
-         "ar": "بيانو",
+         "en": "photo",
+         "ar": "صورة فوتوغرافية",
          "voice": "male",
          "pos": "اسم",
          "example": {
           "audio": "u11l21x3",
-          "en": "She can play the piano.",
-          "ar": "تستطيع العزف على البيانو.",
+          "en": "This photo is very good.",
+          "ar": "هذه الصورة جيدة جداً.",
           "voice": "male"
          }
         },
         {
          "audio": "u11l21w4",
-         "en": "photo",
-         "ar": "صورة فوتوغرافية",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "u11l21x4",
-          "en": "This photo is very good.",
-          "ar": "هذه الصورة جيدة جداً.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u11l21w5",
          "en": "draw",
          "ar": "يرسم",
          "voice": "female",
          "pos": "فعل",
          "example": {
-          "audio": "u11l21x5",
+          "audio": "u11l21x4",
           "en": "The child likes to draw.",
           "ar": "الطفل يحب الرسم.",
           "voice": "female"
          }
         },
         {
-         "audio": "u11l21w6",
+         "audio": "u11l21w5",
          "en": "dance",
          "ar": "يرقص",
-         "voice": "male",
+         "voice": "female",
          "pos": "فعل",
          "example": {
-          "audio": "u11l21x6",
+          "audio": "u11l21x5",
           "en": "The children dance and sing.",
           "ar": "الأطفال يرقصون ويغنون.",
+          "voice": "female"
+         }
+        },
+        {
+         "audio": "u11l21w6",
+         "en": "story",
+         "ar": "قصة",
+         "voice": "male",
+         "pos": "اسم",
+         "example": {
+          "audio": "u11l21x6",
+          "en": "I read a story at night.",
+          "ar": "أقرأ قصة في الليل.",
           "voice": "male"
          }
         },
         {
          "audio": "u11l21w7",
-         "en": "sew",
-         "ar": "يخيط",
-         "voice": "female",
-         "pos": "فعل",
+         "en": "chess",
+         "ar": "شطرنج",
+         "voice": "male",
+         "pos": "اسم",
          "example": {
           "audio": "u11l21x7",
-          "en": "My grandmother can sew.",
-          "ar": "جدتي تعرف الخياطة.",
-          "voice": "female"
+          "en": "Can you play chess?",
+          "ar": "هل تلعب الشطرنج؟",
+          "voice": "male"
          }
         },
         {
          "audio": "u11l21w8",
-         "en": "poetry",
-         "ar": "الشعر",
+         "en": "video game",
+         "ar": "لعبة إلكترونية",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u11l21x8",
-          "en": "My father likes poetry.",
-          "ar": "أبي يحب الشعر.",
+          "en": "He plays a video game after school.",
+          "ar": "يلعب لعبة إلكترونية بعد المدرسة.",
           "voice": "female"
          }
         }
@@ -35752,7 +36177,7 @@
       },
       {
        "type": "dialogue",
-       "title": "محادثة: الفنون",
+       "title": "محادثة: الفنون والتسلية",
        "lines": [
         {
          "audio": "u11l21d1",
@@ -35770,8 +36195,8 @@
         },
         {
          "audio": "u11l21d3",
-         "en": "Can you play the piano?",
-         "ar": "هل تعزفين البيانو؟",
+         "en": "Can you play chess?",
+         "ar": "هل تلعبين الشطرنج؟",
          "voice": "male",
          "speaker": "Omar"
         },
@@ -35790,64 +36215,64 @@
        "questions": [
         {
          "type": "choice",
-         "prompt": "ما معنى piano؟",
-         "options": [
-          "يرقص",
-          "بيانو",
-          "أغنية"
-         ],
-         "answer": 1,
-         "why": "piano تعني «بيانو»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى poetry؟",
-         "options": [
-          "بيانو",
-          "يخيط",
-          "الشعر"
-         ],
-         "answer": 2,
-         "why": "poetry تعني «الشعر»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى draw؟",
-         "options": [
-          "يرسم",
-          "يخيط",
-          "فن"
-         ],
-         "answer": 0,
-         "why": "draw تعني «يرسم»"
-        },
-        {
-         "type": "choice",
          "prompt": "ما معنى photo؟",
          "options": [
-          "فن",
+          "قصة",
           "صورة فوتوغرافية",
-          "الشعر"
+          "أغنية"
          ],
          "answer": 1,
          "why": "photo تعني «صورة فوتوغرافية»"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «يخيط»؟",
+         "prompt": "ما معنى video game؟",
          "options": [
-          "draw",
-          "photo",
-          "sew"
+          "صورة فوتوغرافية",
+          "شطرنج",
+          "لعبة إلكترونية"
          ],
          "answer": 2,
-         "why": "«يخيط» هي ⁦sew⁩"
+         "why": "video game تعني «لعبة إلكترونية»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى dance؟",
+         "options": [
+          "يرقص",
+          "شطرنج",
+          "فن"
+         ],
+         "answer": 0,
+         "why": "dance تعني «يرقص»"
+        },
+        {
+         "type": "choice",
+         "prompt": "ما معنى draw؟",
+         "options": [
+          "فن",
+          "يرسم",
+          "لعبة إلكترونية"
+         ],
+         "answer": 1,
+         "why": "draw تعني «يرسم»"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «شطرنج»؟",
+         "options": [
+          "dance",
+          "draw",
+          "chess"
+         ],
+         "answer": 2,
+         "why": "«شطرنج» هي ⁦chess⁩"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «أغنية»؟",
          "options": [
-          "piano",
+          "photo",
           "song",
           "art"
          ],
@@ -35856,21 +36281,21 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «يرقص»؟",
+         "prompt": "كيف تقول «قصة»؟",
          "options": [
-          "dance",
+          "story",
           "art",
-          "draw"
+          "dance"
          ],
          "answer": 0,
-         "why": "«يرقص» هي ⁦dance⁩"
+         "why": "«قصة» هي ⁦story⁩"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «فن»؟",
          "options": [
-          "photo",
-          "dance",
+          "draw",
+          "story",
           "art"
          ],
          "answer": 2,
@@ -35880,7 +36305,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل تعزفين البيانو؟",
+          "هل تلعبين الشطرنج؟",
           "هل تحبين الفن؟",
           "لا، لكني أعرف أغني تلك الأغنية."
          ],
@@ -35900,28 +36325,28 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "تستطيع العزف على البيانو.",
-          "أبي يحب الشعر.",
-          "هذه الصورة جيدة جداً."
+          "هذه الصورة جيدة جداً.",
+          "يلعب لعبة إلكترونية بعد المدرسة.",
+          "الطفل يحب الرسم."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦She can play the piano.⁩",
+         "why": "سمعت: ⁦This photo is very good.⁩",
          "audio": "u11l21x3",
-         "en": "She can play the piano.",
+         "en": "This photo is very good.",
          "voice": "male"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "أبي يحب الشعر.",
-          "تستطيع العزف على البيانو.",
-          "الأطفال يرقصون ويغنون."
+          "يلعب لعبة إلكترونية بعد المدرسة.",
+          "هذه الصورة جيدة جداً.",
+          "أقرأ قصة في الليل."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦My father likes poetry.⁩",
+         "why": "سمعت: ⁦He plays a video game after school.⁩",
          "audio": "u11l21x8",
-         "en": "My father likes poetry.",
+         "en": "He plays a video game after school.",
          "voice": "female"
         },
         {
@@ -35929,69 +36354,69 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "أحب الفن.",
-          "الطفل يحب الرسم.",
-          "أبي يحب الشعر."
+          "الأطفال يرقصون ويغنون.",
+          "يلعب لعبة إلكترونية بعد المدرسة."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦The child likes to draw.⁩",
+         "why": "سمعت: ⁦The children dance and sing.⁩",
          "audio": "u11l21x5",
-         "en": "The child likes to draw.",
+         "en": "The children dance and sing.",
          "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هذه الصورة جيدة جداً.",
-          "الأطفال يرقصون ويغنون.",
+          "الطفل يحب الرسم.",
+          "أقرأ قصة في الليل.",
           "أحب الفن."
          ],
          "answer": 0,
-         "why": "سمعت: ⁦This photo is very good.⁩",
+         "why": "سمعت: ⁦The child likes to draw.⁩",
          "audio": "u11l21x4",
-         "en": "This photo is very good.",
+         "en": "The child likes to draw.",
          "voice": "female"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «بيانو»؟",
+         "prompt": "كيف تقول «صورة فوتوغرافية»؟",
          "options": [
-          "piano",
-          "draw",
-          "photo"
+          "photo",
+          "dance",
+          "draw"
          ],
          "answer": 0,
-         "why": "«بيانو» هي ⁦piano⁩"
+         "why": "«صورة فوتوغرافية» هي ⁦photo⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «الشعر»؟",
+         "prompt": "كيف تقول «لعبة إلكترونية»؟",
          "options": [
-          "draw",
-          "poetry",
-          "photo"
+          "dance",
+          "video game",
+          "draw"
          ],
          "answer": 1,
-         "why": "«الشعر» هي ⁦poetry⁩"
+         "why": "«لعبة إلكترونية» هي ⁦video game⁩"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى sew؟",
+         "prompt": "ما معنى chess؟",
          "options": [
-          "بيانو",
+          "صورة فوتوغرافية",
           "فن",
-          "يخيط"
+          "شطرنج"
          ],
          "answer": 2,
-         "why": "sew تعني «يخيط»"
+         "why": "chess تعني «شطرنج»"
         },
         {
          "type": "choice",
          "prompt": "ما معنى song؟",
          "options": [
-          "الشعر",
+          "لعبة إلكترونية",
           "أغنية",
-          "بيانو"
+          "صورة فوتوغرافية"
          ],
          "answer": 1,
          "why": "song تعني «أغنية»"
@@ -36001,13 +36426,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "لا، لكني أعرف أغني تلك الأغنية.",
-          "هل تعزفين البيانو؟",
+          "هل تلعبين الشطرنج؟",
           "نعم، أحب الرسم والرقص."
          ],
          "answer": 1,
-         "why": "سمعت: ⁦Can you play the piano?⁩",
+         "why": "سمعت: ⁦Can you play chess?⁩",
          "audio": "u11l21d3",
-         "en": "Can you play the piano?",
+         "en": "Can you play chess?",
          "voice": "male"
         }
        ]
@@ -36016,14 +36441,14 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: art، song، piano، photo، draw، dance، sew، poetry"
+        "الكلمات: art، song، photo، draw، dance، story، chess، video game"
        ]
       }
      ]
     },
     {
      "id": "a1u11l22",
-     "title": "كلمات: وقت ممتع",
+     "title": "كلمات: التعلم والمشاركة",
      "steps": [
       {
        "type": "text",
@@ -36038,92 +36463,92 @@
        "items": [
         {
          "audio": "u11l22w1",
-         "en": "story",
-         "ar": "قصة",
+         "en": "club",
+         "ar": "نادٍ",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u11l22x1",
-          "en": "I read a story at night.",
-          "ar": "أقرأ قصة في الليل.",
+          "en": "Join our reading club.",
+          "ar": "انضم إلى نادي القراءة.",
           "voice": "female"
          }
         },
         {
          "audio": "u11l22w2",
-         "en": "magazine",
-         "ar": "مجلة",
+         "en": "member",
+         "ar": "عضو",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u11l22x2",
-          "en": "This magazine is about cars.",
-          "ar": "هذه المجلة عن السيارات.",
+          "en": "I am a member of the team.",
+          "ar": "أنا عضو في الفريق.",
           "voice": "female"
          }
         },
         {
          "audio": "u11l22w3",
-         "en": "video game",
-         "ar": "لعبة إلكترونية",
+         "en": "teach",
+         "ar": "يعلّم",
          "voice": "male",
-         "pos": "اسم",
+         "pos": "فعل",
          "example": {
           "audio": "u11l22x3",
-          "en": "He plays a video game after school.",
-          "ar": "يلعب لعبة إلكترونية بعد المدرسة.",
+          "en": "Can you teach me?",
+          "ar": "هل تعلمني؟",
           "voice": "male"
          }
         },
         {
          "audio": "u11l22w4",
-         "en": "chess",
-         "ar": "شطرنج",
-         "voice": "male",
-         "pos": "اسم",
+         "en": "improve",
+         "ar": "يتحسن",
+         "voice": "female",
+         "pos": "فعل",
          "example": {
           "audio": "u11l22x4",
-          "en": "Can you play chess?",
-          "ar": "هل تلعب الشطرنج؟",
-          "voice": "male"
+          "en": "I want to improve my English.",
+          "ar": "أريد تحسين إنجليزيتي.",
+          "voice": "female"
          }
         },
         {
          "audio": "u11l22w5",
-         "en": "garden work",
-         "ar": "العمل في الحديقة",
+         "en": "interesting",
+         "ar": "مثير للاهتمام",
          "voice": "female",
-         "pos": "عبارة",
+         "pos": "صفة",
          "example": {
           "audio": "u11l22x5",
-          "en": "My mother enjoys garden work.",
-          "ar": "أمي تستمتع بالعمل في الحديقة.",
+          "en": "This hobby is interesting.",
+          "ar": "هذه الهواية ممتعة.",
           "voice": "female"
          }
         },
         {
          "audio": "u11l22w6",
-         "en": "picnic",
-         "ar": "نزهة",
+         "en": "prefer",
+         "ar": "يفضّل",
          "voice": "male",
-         "pos": "اسم",
+         "pos": "فعل",
          "example": {
           "audio": "u11l22x6",
-          "en": "We have a picnic on Friday.",
-          "ar": "نخرج في نزهة يوم الجمعة.",
+          "en": "I prefer swimming to running.",
+          "ar": "أفضل السباحة على الجري.",
           "voice": "male"
          }
         },
         {
          "audio": "u11l22w7",
-         "en": "collect",
-         "ar": "يجمع",
+         "en": "picnic",
+         "ar": "نزهة",
          "voice": "female",
-         "pos": "فعل",
+         "pos": "اسم",
          "example": {
           "audio": "u11l22x7",
-          "en": "I collect old coins.",
-          "ar": "أجمع العملات القديمة.",
+          "en": "We have a picnic on Friday.",
+          "ar": "نخرج في نزهة يوم الجمعة.",
           "voice": "female"
          }
         },
@@ -36144,423 +36569,31 @@
       },
       {
        "type": "dialogue",
-       "title": "محادثة: وقت ممتع",
-       "lines": [
-        {
-         "audio": "u11l22d1",
-         "en": "What do you do to relax?",
-         "ar": "ماذا تفعلين لتسترخي؟",
-         "voice": "male",
-         "speaker": "Ali"
-        },
-        {
-         "audio": "u11l22d2",
-         "en": "I read a story or a magazine.",
-         "ar": "أقرأ قصة أو مجلة.",
-         "voice": "female",
-         "speaker": "Mia"
-        },
-        {
-         "audio": "u11l22d3",
-         "en": "Do you play chess?",
-         "ar": "هل تلعبين الشطرنج؟",
-         "voice": "male",
-         "speaker": "Ali"
-        },
-        {
-         "audio": "u11l22d4",
-         "en": "Yes, and we have a picnic on Saturday.",
-         "ar": "نعم، ولدينا نزهة يوم السبت.",
-         "voice": "female",
-         "speaker": "Mia"
-        }
-       ]
-      },
-      {
-       "type": "practice",
-       "title": "تدرّب",
-       "questions": [
-        {
-         "type": "choice",
-         "prompt": "ما معنى magazine؟",
-         "options": [
-          "مجلة",
-          "لعبة إلكترونية",
-          "نزهة"
-         ],
-         "answer": 0,
-         "why": "magazine تعني «مجلة»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى story؟",
-         "options": [
-          "يسترخي",
-          "قصة",
-          "نزهة"
-         ],
-         "answer": 1,
-         "why": "story تعني «قصة»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى chess؟",
-         "options": [
-          "شطرنج",
-          "العمل في الحديقة",
-          "لعبة إلكترونية"
-         ],
-         "answer": 0,
-         "why": "chess تعني «شطرنج»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى garden work؟",
-         "options": [
-          "يسترخي",
-          "شطرنج",
-          "العمل في الحديقة"
-         ],
-         "answer": 2,
-         "why": "garden work تعني «العمل في الحديقة»"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «لعبة إلكترونية»؟",
-         "options": [
-          "picnic",
-          "video game",
-          "relax"
-         ],
-         "answer": 1,
-         "why": "«لعبة إلكترونية» هي ⁦video game⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «يسترخي»؟",
-         "options": [
-          "relax",
-          "collect",
-          "picnic"
-         ],
-         "answer": 0,
-         "why": "«يسترخي» هي ⁦relax⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «يجمع»؟",
-         "options": [
-          "collect",
-          "story",
-          "video game"
-         ],
-         "answer": 0,
-         "why": "«يجمع» هي ⁦collect⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «نزهة»؟",
-         "options": [
-          "story",
-          "picnic",
-          "magazine"
-         ],
-         "answer": 1,
-         "why": "«نزهة» هي ⁦picnic⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "ماذا تفعلين لتسترخي؟",
-          "أقرأ قصة أو مجلة.",
-          "هل تلعبين الشطرنج؟"
-         ],
-         "answer": 1,
-         "why": "سمعت: ⁦I read a story or a magazine.⁩",
-         "audio": "u11l22d2",
-         "en": "I read a story or a magazine.",
-         "voice": "female"
-        }
-       ]
-      },
-      {
-       "type": "quiz",
-       "title": "اختبار قصير",
-       "questions": [
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "أمي تستمتع بالعمل في الحديقة.",
-          "هذه المجلة عن السيارات.",
-          "يلعب لعبة إلكترونية بعد المدرسة."
-         ],
-         "answer": 1,
-         "why": "سمعت: ⁦This magazine is about cars.⁩",
-         "audio": "u11l22x2",
-         "en": "This magazine is about cars.",
-         "voice": "female"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "هل تلعب الشطرنج؟",
-          "أقرأ قصة في الليل.",
-          "يلعب لعبة إلكترونية بعد المدرسة."
-         ],
-         "answer": 1,
-         "why": "سمعت: ⁦I read a story at night.⁩",
-         "audio": "u11l22x1",
-         "en": "I read a story at night.",
-         "voice": "female"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "أسترخي مع كتاب.",
-          "أجمع العملات القديمة.",
-          "هل تلعب الشطرنج؟"
-         ],
-         "answer": 2,
-         "why": "سمعت: ⁦Can you play chess?⁩",
-         "audio": "u11l22x4",
-         "en": "Can you play chess?",
-         "voice": "male"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "أمي تستمتع بالعمل في الحديقة.",
-          "أسترخي مع كتاب.",
-          "يلعب لعبة إلكترونية بعد المدرسة."
-         ],
-         "answer": 0,
-         "why": "سمعت: ⁦My mother enjoys garden work.⁩",
-         "audio": "u11l22x5",
-         "en": "My mother enjoys garden work.",
-         "voice": "female"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «مجلة»؟",
-         "options": [
-          "story",
-          "magazine",
-          "garden work"
-         ],
-         "answer": 1,
-         "why": "«مجلة» هي ⁦magazine⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «قصة»؟",
-         "options": [
-          "video game",
-          "picnic",
-          "story"
-         ],
-         "answer": 2,
-         "why": "«قصة» هي ⁦story⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى video game؟",
-         "options": [
-          "قصة",
-          "مجلة",
-          "لعبة إلكترونية"
-         ],
-         "answer": 2,
-         "why": "video game تعني «لعبة إلكترونية»"
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى relax؟",
-         "options": [
-          "يسترخي",
-          "قصة",
-          "يجمع"
-         ],
-         "answer": 0,
-         "why": "relax تعني «يسترخي»"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
-          "هل تلعبين الشطرنج؟",
-          "أقرأ قصة أو مجلة.",
-          "نعم، ولدينا نزهة يوم السبت."
-         ],
-         "answer": 0,
-         "why": "سمعت: ⁦Do you play chess?⁩",
-         "audio": "u11l22d3",
-         "en": "Do you play chess?",
-         "voice": "male"
-        }
-       ]
-      },
-      {
-       "type": "summary",
-       "title": "ملخص الدرس",
-       "points": [
-        "الكلمات: story، magazine، video game، chess، garden work، picnic، collect، relax"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "a1u11l23",
-     "title": "كلمات: التعلم والمشاركة",
-     "steps": [
-      {
-       "type": "text",
-       "title": "ماذا ستتعلم؟",
-       "points": [
-        "ثماني كلمات جديدة مع مثال لكل كلمة"
-       ]
-      },
-      {
-       "type": "vocab",
-       "title": "كلمات الدرس",
-       "items": [
-        {
-         "audio": "u11l23w1",
-         "en": "club",
-         "ar": "نادٍ",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "u11l23x1",
-          "en": "Join our reading club.",
-          "ar": "انضم إلى نادي القراءة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u11l23w2",
-         "en": "member",
-         "ar": "عضو",
-         "voice": "female",
-         "pos": "اسم",
-         "example": {
-          "audio": "u11l23x2",
-          "en": "I am a member of the team.",
-          "ar": "أنا عضو في الفريق.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u11l23w3",
-         "en": "coach",
-         "ar": "مدرب",
-         "voice": "male",
-         "pos": "اسم",
-         "example": {
-          "audio": "u11l23x3",
-          "en": "Our coach is very good.",
-          "ar": "مدربنا ممتاز.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u11l23w4",
-         "en": "try out",
-         "ar": "يجرّب",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u11l23x4",
-          "en": "I want to try out tennis.",
-          "ar": "أريد تجربة التنس.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u11l23w5",
-         "en": "teach",
-         "ar": "يعلّم",
-         "voice": "male",
-         "pos": "فعل",
-         "example": {
-          "audio": "u11l23x5",
-          "en": "Can you teach me?",
-          "ar": "هل تعلمني؟",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u11l23w6",
-         "en": "improve",
-         "ar": "يتحسن",
-         "voice": "male",
-         "pos": "فعل",
-         "example": {
-          "audio": "u11l23x6",
-          "en": "I want to improve my English.",
-          "ar": "أريد تحسين إنجليزيتي.",
-          "voice": "male"
-         }
-        },
-        {
-         "audio": "u11l23w7",
-         "en": "interesting",
-         "ar": "مثير للاهتمام",
-         "voice": "female",
-         "pos": "صفة",
-         "example": {
-          "audio": "u11l23x7",
-          "en": "This hobby is interesting.",
-          "ar": "هذه الهواية ممتعة.",
-          "voice": "female"
-         }
-        },
-        {
-         "audio": "u11l23w8",
-         "en": "prefer",
-         "ar": "يفضّل",
-         "voice": "female",
-         "pos": "فعل",
-         "example": {
-          "audio": "u11l23x8",
-          "en": "I prefer swimming to running.",
-          "ar": "أفضل السباحة على الجري.",
-          "voice": "female"
-         }
-        }
-       ]
-      },
-      {
-       "type": "dialogue",
        "title": "محادثة: التعلم والمشاركة",
        "lines": [
         {
-         "audio": "u11l23d1",
+         "audio": "u11l22d1",
          "en": "Are you a member of the club?",
          "ar": "هل أنتِ عضوة في النادي؟",
          "voice": "male",
          "speaker": "Tom"
         },
         {
-         "audio": "u11l23d2",
+         "audio": "u11l22d2",
          "en": "Yes, and our coach is great.",
          "ar": "نعم، ومدربنا ممتاز.",
          "voice": "female",
          "speaker": "Emma"
         },
         {
-         "audio": "u11l23d3",
+         "audio": "u11l22d3",
          "en": "Why do you go there?",
          "ar": "لماذا تذهبين إلى هناك؟",
          "voice": "male",
          "speaker": "Tom"
         },
         {
-         "audio": "u11l23d4",
+         "audio": "u11l22d4",
          "en": "I want to improve. It is interesting.",
          "ar": "أريد أن أتحسن. إنه ممتع.",
          "voice": "female",
@@ -36574,24 +36607,24 @@
        "questions": [
         {
          "type": "choice",
-         "prompt": "ما معنى interesting؟",
+         "prompt": "ما معنى member؟",
          "options": [
-          "مثير للاهتمام",
-          "يفضّل",
-          "يتحسن"
+          "عضو",
+          "يعلّم",
+          "يفضّل"
          ],
          "answer": 0,
-         "why": "interesting تعني «مثير للاهتمام»"
+         "why": "member تعني «عضو»"
         },
         {
          "type": "choice",
          "prompt": "ما معنى club؟",
          "options": [
+          "يسترخي",
           "نادٍ",
-          "يعلّم",
-          "مثير للاهتمام"
+          "يفضّل"
          ],
-         "answer": 0,
+         "answer": 1,
          "why": "club تعني «نادٍ»"
         },
         {
@@ -36600,77 +36633,77 @@
          "options": [
           "يتحسن",
           "مثير للاهتمام",
-          "يجرّب"
+          "يعلّم"
          ],
          "answer": 0,
          "why": "improve تعني «يتحسن»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى coach؟",
+         "prompt": "ما معنى interesting؟",
          "options": [
-          "مدرب",
-          "يجرّب",
-          "يعلّم"
-         ],
-         "answer": 0,
-         "why": "coach تعني «مدرب»"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «عضو»؟",
-         "options": [
-          "improve",
-          "member",
-          "prefer"
-         ],
-         "answer": 1,
-         "why": "«عضو» هي ⁦member⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «يجرّب»؟",
-         "options": [
-          "member",
-          "improve",
-          "try out"
+          "يسترخي",
+          "يتحسن",
+          "مثير للاهتمام"
          ],
          "answer": 2,
-         "why": "«يجرّب» هي ⁦try out⁩"
-        },
-        {
-         "type": "choice",
-         "prompt": "كيف تقول «يفضّل»؟",
-         "options": [
-          "prefer",
-          "teach",
-          "club"
-         ],
-         "answer": 0,
-         "why": "«يفضّل» هي ⁦prefer⁩"
+         "why": "interesting تعني «مثير للاهتمام»"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «يعلّم»؟",
          "options": [
-          "interesting",
-          "member",
+          "prefer",
+          "teach",
+          "relax"
+         ],
+         "answer": 1,
+         "why": "«يعلّم» هي ⁦teach⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «يسترخي»؟",
+         "options": [
+          "relax",
+          "picnic",
+          "prefer"
+         ],
+         "answer": 0,
+         "why": "«يسترخي» هي ⁦relax⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «نزهة»؟",
+         "options": [
+          "picnic",
+          "club",
           "teach"
          ],
-         "answer": 2,
-         "why": "«يعلّم» هي ⁦teach⁩"
+         "answer": 0,
+         "why": "«نزهة» هي ⁦picnic⁩"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «يفضّل»؟",
+         "options": [
+          "club",
+          "prefer",
+          "member"
+         ],
+         "answer": 1,
+         "why": "«يفضّل» هي ⁦prefer⁩"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
+          "هل أنتِ عضوة في النادي؟",
           "نعم، ومدربنا ممتاز.",
-          "أريد أن أتحسن. إنه ممتع.",
-          "هل أنتِ عضوة في النادي؟"
+          "لماذا تذهبين إلى هناك؟"
          ],
-         "answer": 0,
+         "answer": 1,
          "why": "سمعت: ⁦Yes, and our coach is great.⁩",
-         "audio": "u11l23d2",
+         "audio": "u11l22d2",
          "en": "Yes, and our coach is great.",
          "voice": "female"
         }
@@ -36685,27 +36718,13 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "هذه الهواية ممتعة.",
-          "مدربنا ممتاز.",
-          "أريد تجربة التنس."
-         ],
-         "answer": 0,
-         "why": "سمعت: ⁦This hobby is interesting.⁩",
-         "audio": "u11l23x7",
-         "en": "This hobby is interesting.",
-         "voice": "female"
-        },
-        {
-         "type": "choice",
-         "prompt": "استمع واختر المعنى.",
-         "options": [
           "أنا عضو في الفريق.",
-          "انضم إلى نادي القراءة.",
-          "أريد تجربة التنس."
+          "هل تعلمني؟"
          ],
          "answer": 1,
-         "why": "سمعت: ⁦Join our reading club.⁩",
-         "audio": "u11l23x1",
-         "en": "Join our reading club.",
+         "why": "سمعت: ⁦I am a member of the team.⁩",
+         "audio": "u11l22x2",
+         "en": "I am a member of the team.",
          "voice": "female"
         },
         {
@@ -36713,46 +36732,60 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "أريد تحسين إنجليزيتي.",
-          "أنا عضو في الفريق.",
-          "هذه الهواية ممتعة."
+          "انضم إلى نادي القراءة.",
+          "هل تعلمني؟"
          ],
-         "answer": 0,
-         "why": "سمعت: ⁦I want to improve my English.⁩",
-         "audio": "u11l23x6",
-         "en": "I want to improve my English.",
-         "voice": "male"
+         "answer": 1,
+         "why": "سمعت: ⁦Join our reading club.⁩",
+         "audio": "u11l22x1",
+         "en": "Join our reading club.",
+         "voice": "female"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "مدربنا ممتاز.",
-          "هذه الهواية ممتعة.",
+          "أسترخي مع كتاب.",
+          "نخرج في نزهة يوم الجمعة.",
           "أريد تحسين إنجليزيتي."
          ],
-         "answer": 0,
-         "why": "سمعت: ⁦Our coach is very good.⁩",
-         "audio": "u11l23x3",
-         "en": "Our coach is very good.",
-         "voice": "male"
+         "answer": 2,
+         "why": "سمعت: ⁦I want to improve my English.⁩",
+         "audio": "u11l22x4",
+         "en": "I want to improve my English.",
+         "voice": "female"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «مثير للاهتمام»؟",
+         "prompt": "استمع واختر المعنى.",
          "options": [
-          "interesting",
-          "coach",
-          "club"
+          "هذه الهواية ممتعة.",
+          "أسترخي مع كتاب.",
+          "هل تعلمني؟"
          ],
          "answer": 0,
-         "why": "«مثير للاهتمام» هي ⁦interesting⁩"
+         "why": "سمعت: ⁦This hobby is interesting.⁩",
+         "audio": "u11l22x5",
+         "en": "This hobby is interesting.",
+         "voice": "female"
+        },
+        {
+         "type": "choice",
+         "prompt": "كيف تقول «عضو»؟",
+         "options": [
+          "club",
+          "member",
+          "interesting"
+         ],
+         "answer": 1,
+         "why": "«عضو» هي ⁦member⁩"
         },
         {
          "type": "choice",
          "prompt": "كيف تقول «نادٍ»؟",
          "options": [
-          "interesting",
-          "member",
+          "teach",
+          "prefer",
           "club"
          ],
          "answer": 2,
@@ -36760,39 +36793,39 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى member؟",
+         "prompt": "ما معنى teach؟",
          "options": [
-          "مدرب",
           "نادٍ",
-          "عضو"
+          "عضو",
+          "يعلّم"
          ],
          "answer": 2,
-         "why": "member تعني «عضو»"
+         "why": "teach تعني «يعلّم»"
         },
         {
          "type": "choice",
-         "prompt": "ما معنى try out؟",
+         "prompt": "ما معنى relax؟",
          "options": [
+          "يسترخي",
           "نادٍ",
-          "يجرّب",
-          "يتحسن"
+          "نزهة"
          ],
-         "answer": 1,
-         "why": "try out تعني «يجرّب»"
+         "answer": 0,
+         "why": "relax تعني «يسترخي»"
         },
         {
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "هل أنتِ عضوة في النادي؟",
           "لماذا تذهبين إلى هناك؟",
+          "نعم، ومدربنا ممتاز.",
           "أريد أن أتحسن. إنه ممتع."
          ],
-         "answer": 2,
-         "why": "سمعت: ⁦I want to improve. It is interesting.⁩",
-         "audio": "u11l23d4",
-         "en": "I want to improve. It is interesting.",
-         "voice": "female"
+         "answer": 0,
+         "why": "سمعت: ⁦Why do you go there?⁩",
+         "audio": "u11l22d3",
+         "en": "Why do you go there?",
+         "voice": "male"
         }
        ]
       },
@@ -36800,7 +36833,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: club، member، coach، try out، teach، improve، interesting، prefer"
+        "الكلمات: club، member، teach، improve، interesting، prefer، picnic، relax"
        ]
       }
      ]
@@ -37178,50 +37211,38 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى horse riding؟",
+         "prompt": "ما معنى gym؟",
          "options": [
-          "كرة السلة",
-          "ركوب الخيل",
-          "لاعب"
+          "كرة الطائرة",
+          "مدرب",
+          "نادٍ رياضي"
          ],
-         "answer": 1,
-         "why": "horse riding تعني «ركوب الخيل»",
+         "answer": 2,
+         "why": "gym تعني «نادٍ رياضي»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى sew؟",
+         "prompt": "ما معنى art؟",
          "options": [
           "أغنية",
-          "الشعر",
-          "يخيط"
+          "قصة",
+          "فن"
          ],
          "answer": 2,
-         "why": "sew تعني «يخيط»",
+         "why": "art تعني «فن»",
          "added": true
         },
         {
          "type": "choice",
-         "prompt": "ما معنى story؟",
+         "prompt": "ما معنى interesting؟",
          "options": [
-          "مجلة",
-          "نزهة",
-          "قصة"
-         ],
-         "answer": 2,
-         "why": "story تعني «قصة»",
-         "added": true
-        },
-        {
-         "type": "choice",
-         "prompt": "ما معنى teach؟",
-         "options": [
-          "يفضّل",
-          "يعلّم",
-          "يجرّب"
+          "يسترخي",
+          "مثير للاهتمام",
+          "يتحسن"
          ],
          "answer": 1,
-         "why": "teach تعني «يعلّم»",
+         "why": "interesting تعني «مثير للاهتمام»",
          "added": true
         }
        ]
@@ -38397,14 +38418,14 @@
         },
         {
          "audio": "u12l20w2",
-         "en": "gift shop",
-         "ar": "محل الهدايا",
+         "en": "surprise",
+         "ar": "مفاجأة",
          "voice": "female",
          "pos": "اسم",
          "example": {
           "audio": "u12l20x2",
-          "en": "The gift shop was closed.",
-          "ar": "كان محل الهدايا مغلقاً.",
+          "en": "The gift was a nice surprise.",
+          "ar": "كانت الهدية مفاجأة جميلة.",
           "voice": "female"
          }
         },
@@ -38542,7 +38563,7 @@
          "prompt": "ما معنى dinner party؟",
          "options": [
           "ذكرى",
-          "محل الهدايا",
+          "مفاجأة",
           "عشاء ضيوف"
          ],
          "answer": 2,
@@ -38563,7 +38584,7 @@
          "type": "choice",
          "prompt": "ما معنى moment؟",
          "options": [
-          "محل الهدايا",
+          "مفاجأة",
           "لحظة",
           "عشاء ضيوف"
          ],
@@ -38576,7 +38597,7 @@
          "options": [
           "dinner party",
           "graduation",
-          "gift shop"
+          "surprise"
          ],
          "answer": 1,
          "why": "«تخرج» هي ⁦graduation⁩"
@@ -38605,14 +38626,14 @@
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «محل الهدايا»؟",
+         "prompt": "كيف تقول «مفاجأة»؟",
          "options": [
           "memory",
-          "gift shop",
+          "surprise",
           "guest"
          ],
          "answer": 1,
-         "why": "«محل الهدايا» هي ⁦gift shop⁩"
+         "why": "«مفاجأة» هي ⁦surprise⁩"
         },
         {
          "type": "choice",
@@ -38694,7 +38715,7 @@
          "type": "choice",
          "prompt": "كيف تقول «ضيف»؟",
          "options": [
-          "gift shop",
+          "surprise",
           "graduation",
           "guest"
          ],
@@ -38727,7 +38748,7 @@
          "type": "choice",
          "prompt": "ما معنى news؟",
          "options": [
-          "محل الهدايا",
+          "مفاجأة",
           "زفاف",
           "أخبار"
          ],
@@ -38754,7 +38775,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: wedding، gift shop، guest، dinner party، graduation، news، memory، moment"
+        "الكلمات: wedding، surprise، guest، dinner party، graduation، news، memory، moment"
        ]
       }
      ]
@@ -38789,14 +38810,14 @@
         },
         {
          "audio": "u12l21w2",
-         "en": "terrible",
-         "ar": "سيئ جداً",
+         "en": "bad",
+         "ar": "سيئ",
          "voice": "female",
          "pos": "صفة",
          "example": {
           "audio": "u12l21x2",
-          "en": "The weather was terrible.",
-          "ar": "كان الجو سيئاً جداً.",
+          "en": "The weather was bad.",
+          "ar": "كان الجو سيئاً.",
           "voice": "female"
          }
         },
@@ -38841,14 +38862,14 @@
         },
         {
          "audio": "u12l21w6",
-         "en": "scared",
-         "ar": "خائف",
+         "en": "different",
+         "ar": "مختلف",
          "voice": "male",
          "pos": "صفة",
          "example": {
           "audio": "u12l21x6",
-          "en": "I was scared of the dog.",
-          "ar": "كنت خائفاً من الكلب.",
+          "en": "The city was different.",
+          "ar": "كانت المدينة مختلفة.",
           "voice": "male"
          }
         },
@@ -38924,7 +38945,7 @@
          "options": [
           "مزدحم",
           "غاضب",
-          "خائف"
+          "مختلف"
          ],
          "answer": 0,
          "why": "crowded تعني «مزدحم»"
@@ -38933,7 +38954,7 @@
          "type": "choice",
          "prompt": "ما معنى amazing؟",
          "options": [
-          "خائف",
+          "مختلف",
           "مذهل",
           "حزين"
          ],
@@ -38946,7 +38967,7 @@
          "options": [
           "متحمس",
           "حزين",
-          "سيئ جداً"
+          "سيئ"
          ],
          "answer": 0,
          "why": "excited تعني «متحمس»"
@@ -38957,7 +38978,7 @@
          "options": [
           "غاضب",
           "متفاجئ",
-          "خائف"
+          "مختلف"
          ],
          "answer": 1,
          "why": "surprised تعني «متفاجئ»"
@@ -38979,32 +39000,32 @@
          "options": [
           "crowded",
           "sad",
-          "scared"
+          "different"
          ],
          "answer": 1,
          "why": "«حزين» هي ⁦sad⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «سيئ جداً»؟",
+         "prompt": "كيف تقول «سيئ»؟",
          "options": [
-          "terrible",
+          "bad",
           "sad",
           "surprised"
          ],
          "answer": 0,
-         "why": "«سيئ جداً» هي ⁦terrible⁩"
+         "why": "«سيئ» هي ⁦bad⁩"
         },
         {
          "type": "choice",
-         "prompt": "كيف تقول «خائف»؟",
+         "prompt": "كيف تقول «مختلف»؟",
          "options": [
-          "scared",
-          "terrible",
+          "different",
+          "bad",
           "surprised"
          ],
          "answer": 0,
-         "why": "«خائف» هي ⁦scared⁩"
+         "why": "«مختلف» هي ⁦different⁩"
         },
         {
          "type": "choice",
@@ -39044,8 +39065,8 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "كنت خائفاً من الكلب.",
-          "كان الجو سيئاً جداً.",
+          "كانت المدينة مختلفة.",
+          "كان الجو سيئاً.",
           "كانت الرحلة مذهلة."
          ],
          "answer": 2,
@@ -39059,7 +39080,7 @@
          "prompt": "استمع واختر المعنى.",
          "options": [
           "كان الأطفال متحمسين.",
-          "كنت خائفاً من الكلب.",
+          "كانت المدينة مختلفة.",
           "كنا متفاجئين."
          ],
          "answer": 0,
@@ -39072,7 +39093,7 @@
          "type": "choice",
          "prompt": "استمع واختر المعنى.",
          "options": [
-          "كان الجو سيئاً جداً.",
+          "كان الجو سيئاً.",
           "كنا متفاجئين.",
           "كان الأطفال متحمسين."
          ],
@@ -39087,7 +39108,7 @@
          "prompt": "كيف تقول «مزدحم»؟",
          "options": [
           "sad",
-          "terrible",
+          "bad",
           "crowded"
          ],
          "answer": 2,
@@ -39097,7 +39118,7 @@
          "type": "choice",
          "prompt": "كيف تقول «مذهل»؟",
          "options": [
-          "scared",
+          "different",
           "amazing",
           "crowded"
          ],
@@ -39108,7 +39129,7 @@
          "type": "choice",
          "prompt": "ما معنى angry؟",
          "options": [
-          "سيئ جداً",
+          "سيئ",
           "غاضب",
           "متفاجئ"
          ],
@@ -39121,7 +39142,7 @@
          "options": [
           "حزين",
           "متفاجئ",
-          "سيئ جداً"
+          "سيئ"
          ],
          "answer": 0,
          "why": "sad تعني «حزين»"
@@ -39146,7 +39167,7 @@
        "type": "summary",
        "title": "ملخص الدرس",
        "points": [
-        "الكلمات: amazing، terrible، excited، angry، sad، scared، surprised، crowded"
+        "الكلمات: amazing، bad، excited، angry، sad، different، surprised، crowded"
        ]
       }
      ]
@@ -40003,6 +40024,12 @@
          "en": "Omar was very happy. He is ready for the next level.",
          "ar": "كان عمر سعيداً جداً. هو جاهز للمستوى التالي.",
          "voice": "female"
+        },
+        {
+         "audio": "st12s11",
+         "en": "Boston is different for him now. It is not a bad city.",
+         "ar": "بوسطن مختلفة عنده الآن. ليست مدينة سيئة.",
+         "voice": "female"
         }
        ],
        "questions": [
@@ -40056,13 +40083,16 @@
         "adam": "آدم",
         "and": "و",
         "are": "تكون",
+        "bad": "سيئ",
         "blue": "أزرق",
         "book": "كتاب",
         "boston": "بوسطن",
         "cake": "كعكة",
         "called": "اتصل",
+        "city": "المدينة",
         "class": "الصف",
         "day": "يوم",
+        "different": "مختلف",
         "difficult": "صعب",
         "emma": "إيما",
         "everything": "كل شيء",
@@ -40074,10 +40104,12 @@
         "happy": "سعيد",
         "has": "عنده",
         "he": "هو",
+        "him": "ـه",
         "his": "ـه",
         "home": "بيت",
         "in": "في",
         "is": "يكون",
+        "it": "هي",
         "job": "وظيفة",
         "last": "الأخير",
         "level": "المستوى",
@@ -40088,6 +40120,7 @@
         "new": "جديد",
         "next": "التالي",
         "night": "الليل",
+        "not": "لست",
         "now": "الآن",
         "of": "من",
         "omar": "عمر",
@@ -40310,14 +40343,14 @@
         },
         {
          "type": "choice",
-         "prompt": "ما معنى gift shop؟",
+         "prompt": "ما معنى surprise؟",
          "options": [
           "أخبار",
           "ضيف",
-          "محل الهدايا"
+          "مفاجأة"
          ],
          "answer": 2,
-         "why": "gift shop تعني «محل الهدايا»",
+         "why": "surprise تعني «مفاجأة»",
          "added": true
         },
         {
@@ -41024,13 +41057,13 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "always",
      "never",
+     "always",
      "again"
     ],
     "answer": 0,
-    "why": "always تعني دائماً.",
-    "show": "He is never late. He is ___ on time."
+    "why": "never تعني أبداً.",
+    "show": "She wakes up at six every day. She ___ sleeps late."
    },
    {
     "unit": 6,
@@ -41062,12 +41095,12 @@
    },
    {
     "unit": 6,
-    "lesson": "a1u6l23",
+    "lesson": "a1u6l22",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "once",
-     "daily",
+     "again",
      "twice"
     ],
     "answer": 2,
@@ -41076,15 +41109,29 @@
    },
    {
     "unit": 6,
+    "lesson": "a1u6l23",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "fifty",
+     "five",
+     "fifteen"
+    ],
+    "answer": 2,
+    "why": "بعد أربعة عشر يأتي خمسة عشر.",
+    "show": "Thirteen, fourteen, ___."
+   },
+   {
+    "unit": 6,
     "lesson": "a1u6l22",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "schedule",
-     "calendar",
-     "holiday"
+     "holiday",
+     "meeting"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "holiday تعني إجازة.",
     "show": "There is no school today. It is a ___."
    },
@@ -41108,11 +41155,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "hats",
+     "shoes",
      "glasses",
-     "shoes"
+     "hats"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "shoes تعني حذاء.",
     "show": "I wear ___ on my feet."
    },
@@ -41122,11 +41169,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "glasses",
      "pants",
-     "socks"
+     "socks",
+     "glasses"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "glasses تعني نظارة.",
     "show": "I can't see well without my ___."
    },
@@ -41150,11 +41197,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "coat",
      "skirt",
-     "belt",
-     "coat"
+     "belt"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "coat تعني معطف.",
     "show": "It is very cold. Wear your ___."
    },
@@ -41164,11 +41211,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "pink",
      "green",
-     "purple",
-     "pink"
+     "purple"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "العشب أخضر.",
     "show": "Grass is ___."
    },
@@ -41178,9 +41225,9 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "ears",
+     "arms",
      "eyes",
-     "arms"
+     "ears"
     ],
     "answer": 1,
     "why": "نرى بالعين.",
@@ -41188,13 +41235,27 @@
    },
    {
     "unit": 7,
+    "lesson": "a1u7l24",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "shoulder",
+     "neck",
+     "mouth"
+    ],
+    "answer": 2,
+    "why": "نأكل بالفم.",
+    "show": "I eat with my ___."
+   },
+   {
+    "unit": 7,
     "lesson": "a1u7l22",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "hair",
+     "hands",
      "ears",
-     "hands"
+     "hair"
     ],
     "answer": 1,
     "why": "نسمع بالأذن.",
@@ -41221,10 +41282,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "beach",
-     "park",
-     "umbrella"
+     "umbrella",
+     "park"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "umbrella تعني مظلة.",
     "show": "Take an ___. It is raining."
    },
@@ -41248,11 +41309,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "winter",
      "snow",
-     "summer",
-     "winter"
+     "summer"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "summer تعني الصيف.",
     "show": "The hottest season is ___."
    },
@@ -41262,11 +41323,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "moon",
      "sea",
-     "desert",
-     "moon"
+     "desert"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "القمر يظهر في الليل.",
     "show": "We see the ___ at night."
    },
@@ -41276,8 +41337,8 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "sheep",
      "cow",
+     "sheep",
      "bird"
     ],
     "answer": 2,
@@ -41304,11 +41365,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "season",
      "degree",
-     "storm",
-     "season"
+     "storm"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "الربيع فصل.",
     "show": "Spring is a ___."
    },
@@ -41318,11 +41379,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "wet",
      "high",
-     "dry"
+     "dry",
+     "wet"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "wet تعني مبلل.",
     "show": "It is raining. My clothes are ___."
    },
@@ -41347,10 +41408,10 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "money",
-     "bottle",
-     "kilo"
+     "kilo",
+     "bottle"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "bottle تعني قارورة.",
     "show": "A ___ of water, please."
    },
@@ -41360,11 +41421,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "change",
+     "closed",
      "open",
-     "closed"
+     "change"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "closed تعني مغلق.",
     "show": "The shop is ___ on Friday morning, so we can't go in."
    },
@@ -41374,11 +41435,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "bookstore",
+     "pharmacy",
      "bakery",
-     "pharmacy"
+     "bookstore"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "الدواء من الصيدلية.",
     "show": "We buy medicine at the ___."
    },
@@ -41403,8 +41464,8 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "wallet",
-     "receipt",
-     "total"
+     "total",
+     "receipt"
     ],
     "answer": 0,
     "why": "wallet تعني محفظة.",
@@ -41416,13 +41477,13 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "dozen",
-     "piece",
-     "kilo"
+     "many",
+     "a",
+     "more"
     ],
-    "answer": 0,
-    "why": "dozen تعني اثنا عشر.",
-    "show": "Twelve eggs are a ___."
+    "answer": 2,
+    "why": "more تعني المزيد.",
+    "show": "I am still hungry. I want ___ rice."
    },
    {
     "unit": 9,
@@ -41430,11 +41491,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "perfume",
      "soap",
-     "toy",
-     "perfume"
+     "toy"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "soap تعني صابون.",
     "show": "We wash our hands with ___."
    },
@@ -41445,8 +41506,8 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "hospital",
-     "bank",
-     "library"
+     "library",
+     "bank"
     ],
     "answer": 0,
     "why": "hospital تعني المستشفى.",
@@ -41458,11 +41519,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "corner",
      "straight",
-     "station"
+     "station",
+     "corner"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "straight تعني إلى الأمام مباشرة.",
     "show": "Don't turn. Go ___ on."
    },
@@ -41486,11 +41547,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "museum",
      "clinic",
-     "hotel",
-     "museum"
+     "hotel"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "المرضى يذهبون إلى العيادة.",
     "show": "Sick people go to the ___."
    },
@@ -41502,7 +41563,7 @@
     "options": [
      "ship",
      "truck",
-     "metro"
+     "subway"
     ],
     "answer": 0,
     "why": "السفينة في البحر.",
@@ -41529,8 +41590,8 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "traffic light",
-     "bridge",
-     "block"
+     "block",
+     "bridge"
     ],
     "answer": 0,
     "why": "إشارة المرور.",
@@ -41542,11 +41603,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "flight",
      "gate",
-     "south",
-     "flight"
+     "south"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "south تعني جنوب.",
     "show": "Jazan is in the ___ of Saudi Arabia."
    },
@@ -41556,9 +41617,9 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "team",
+     "camera",
      "guitar",
-     "camera"
+     "team"
     ],
     "answer": 1,
     "why": "guitar تعني الجيتار.",
@@ -41570,9 +41631,9 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "game",
+     "movie",
      "team",
-     "movie"
+     "game"
     ],
     "answer": 1,
     "why": "team تعني فريق.",
@@ -41584,11 +41645,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "run",
      "practice",
+     "run",
      "paint"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "practice تعني يتدرب.",
     "show": "To speak English well, you must ___ every day."
    },
@@ -41612,25 +41673,25 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "piano",
-     "poetry",
-     "song"
+     "dance",
+     "draw",
+     "teach"
     ],
     "answer": 0,
-    "why": "piano تعني بيانو.",
-    "show": "He plays the ___ with his hands."
+    "why": "dance تعني يرقص.",
+    "show": "They ___ to the music at the wedding."
    },
    {
     "unit": 11,
-    "lesson": "a1u11l23",
+    "lesson": "a1u11l20",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
+     "member",
      "club",
-     "coach",
-     "member"
+     "coach"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "coach تعني مدرب.",
     "show": "The ___ trains our team."
    },
@@ -41641,7 +41702,7 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "picnic",
-     "magazine",
+     "song",
      "story"
     ],
     "answer": 0,
@@ -41650,12 +41711,12 @@
    },
    {
     "unit": 11,
-    "lesson": "a1u11l23",
+    "lesson": "a1u11l22",
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "teach",
      "join",
+     "teach",
      "improve"
     ],
     "answer": 2,
@@ -41668,11 +41729,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "tomorrow",
+     "yesterday",
      "ago",
-     "yesterday"
+     "tomorrow"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "yesterday تعني أمس.",
     "show": "Today is Monday, so ___ was Sunday."
    },
@@ -41682,11 +41743,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "sick",
      "easy",
+     "sick",
      "boring"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "easy تعني سهل.",
     "show": "The test was not difficult. It was ___."
    },
@@ -41711,8 +41772,8 @@
     "prompt": "اختر الكلمة المناسبة",
     "options": [
      "wedding",
-     "memory",
-     "news"
+     "news",
+     "memory"
     ],
     "answer": 0,
     "why": "wedding تعني زفاف.",
@@ -41724,13 +41785,27 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "sad",
+     "amazing",
      "excited",
-     "amazing"
+     "sad"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "sad تعني حزين.",
     "show": "He lost his phone, so he was ___."
+   },
+   {
+    "unit": 12,
+    "lesson": "a1u12l21",
+    "type": "choice",
+    "prompt": "اختر الكلمة المناسبة",
+    "options": [
+     "excited",
+     "angry",
+     "bad"
+    ],
+    "answer": 2,
+    "why": "bad تعني سيئ.",
+    "show": "The movie was not good. It was ___."
    },
    {
     "unit": 12,
@@ -41738,11 +41813,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "bought",
+     "came",
      "brought",
-     "came"
+     "bought"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "ماضي buy هو bought.",
     "show": "The past of buy is ___."
    },
@@ -41752,11 +41827,11 @@
     "type": "choice",
     "prompt": "اختر الكلمة المناسبة",
     "options": [
-     "made",
+     "took",
      "got",
-     "took"
+     "made"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "ماضي take هو took.",
     "show": "The past of take is ___."
    },
@@ -42104,11 +42179,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "in",
      "on",
-     "at",
-     "in"
+     "at"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "مع الساعة نستخدم at.",
     "show": "The class starts ___ nine o'clock."
    },
@@ -42118,11 +42193,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "in",
      "at",
-     "on"
+     "on",
+     "in"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "مع اليوم نستخدم on.",
     "show": "We visit my grandmother ___ Friday."
    },
@@ -42132,11 +42207,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "usual",
      "usually",
+     "usual",
      "am usually"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "الظرف يأتي قبل الفعل العادي.",
     "show": "I ___ drink tea in the morning."
    },
@@ -42147,10 +42222,10 @@
     "prompt": "أكمل الجملة",
     "options": [
      "dress blue",
-     "blue",
-     "blues"
+     "blues",
+     "blue"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "الصفة قبل الاسم ولا تُجمع.",
     "show": "She has a ___ dress."
    },
@@ -42161,10 +42236,10 @@
     "prompt": "أكمل الجملة",
     "options": [
      "stands",
-     "is standing",
-     "are standing"
+     "are standing",
+     "is standing"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "الفاعل جمع والحدث الآن: are + ing.",
     "show": "Look! The boys ___ near the door."
    },
@@ -42174,11 +42249,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "wait",
+     "waiting",
      "waits",
-     "waiting"
+     "wait"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "في المستمر يأتي الفعل بـ ing.",
     "show": "Are you ___ for the bus?"
    },
@@ -42188,11 +42263,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "It",
+     "There",
      "He",
-     "There"
+     "It"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "نصف الطقس بـ It is.",
     "show": "___ is very windy today."
    },
@@ -42216,8 +42291,8 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "on",
      "at",
+     "on",
      "in"
     ],
     "answer": 2,
@@ -42230,11 +42305,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "many",
+     "much",
      "old",
-     "much"
+     "many"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال عن السعر: How much.",
     "show": "How ___ is this bag?"
    },
@@ -42244,11 +42319,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "much",
      "many",
-     "long"
+     "long",
+     "much"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "الأشياء المعدودة: How many.",
     "show": "How ___ tomatoes do you want?"
    },
@@ -42258,11 +42333,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "will",
      "do",
-     "am"
+     "am",
+     "will"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "عند قرار الشراء: I'll take it.",
     "show": "It is nice. I ___ take it."
    },
@@ -42272,11 +42347,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "between",
      "behind of",
+     "between",
      "next"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "between … and تعني «بين».",
     "show": "The bank is ___ the hospital and the library."
    },
@@ -42300,11 +42375,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "on",
      "with",
-     "by",
-     "on"
+     "by"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "وسيلة المواصلات بـ by.",
     "show": "I go to work ___ train."
    },
@@ -42314,11 +42389,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "drawing",
      "draws",
+     "drawing",
      "draw"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "بعد enjoy يأتي الفعل بـ ing.",
     "show": "My sister enjoys ___."
    },
@@ -42328,11 +42403,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
+     "Let's",
      "We are",
-     "Let",
-     "Let's"
+     "Let"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "Let's للاقتراح.",
     "show": "___ play tennis this evening!"
    },
@@ -42343,10 +42418,10 @@
     "prompt": "أكمل الجملة",
     "options": [
      "on",
-     "at",
-     "in"
+     "in",
+     "at"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "good at تعني «ماهر في».",
     "show": "He is very good ___ singing."
    },
@@ -42356,8 +42431,8 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "are",
      "was",
+     "are",
      "were"
     ],
     "answer": 2,
@@ -42370,11 +42445,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "wasn't",
      "didn't",
-     "weren't"
+     "weren't",
+     "wasn't"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "مع المفرد: wasn't.",
     "show": "The party ___ boring at all."
    },
@@ -42384,11 +42459,11 @@
     "type": "choice",
     "prompt": "أكمل الجملة",
     "options": [
-     "visit",
+     "visited",
      "visiting",
-     "visited"
+     "visit"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "ago تدل على الماضي.",
     "show": "We ___ our uncle two days ago."
    }
@@ -42864,8 +42939,8 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الساعة الرابعة إلا ربعاً.",
      "الساعة السابعة والنصف.",
+     "الساعة الرابعة إلا ربعاً.",
      "الساعة السابعة والربع."
     ],
     "answer": 2,
@@ -42880,10 +42955,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "أنا دائماً مشغول في نهاية الأسبوع.",
-     "لا أكون مشغولاً أبداً.",
-     "أكون مشغولاً أحياناً في نهاية الأسبوع."
+     "أكون مشغولاً أحياناً في نهاية الأسبوع.",
+     "لا أكون مشغولاً أبداً."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: ⁦I am sometimes busy at the weekend.⁩ ومعناها: أكون مشغولاً أحياناً في نهاية الأسبوع.",
     "audio": "e6l2",
     "en": "I am sometimes busy at the weekend.",
@@ -42895,10 +42970,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "رأيتك أمس.",
-     "أراك غداً مرة أخرى.",
-     "أراك الأسبوع القادم."
+     "أراك الأسبوع القادم.",
+     "أراك غداً مرة أخرى."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦See you again tomorrow.⁩ ومعناها: أراك غداً مرة أخرى.",
     "audio": "e6l3",
     "en": "See you again tomorrow.",
@@ -42909,11 +42984,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "عندي حصة يوم الأربعاء.",
      "عندي موعد يوم الثلاثاء.",
-     "عندي موعد يوم الأربعاء."
+     "عندي موعد يوم الأربعاء.",
+     "عندي حصة يوم الأربعاء."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: ⁦I have an appointment on Wednesday.⁩ ومعناها: عندي موعد يوم الأربعاء.",
     "audio": "e6l4",
     "en": "I have an appointment on Wednesday.",
@@ -42924,11 +42999,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "نلتقي مرة في الشهر.",
      "نلتقي مرتين في الأسبوع.",
-     "نلتقي مرتين في الشهر.",
-     "نلتقي مرة في الشهر."
+     "نلتقي مرتين في الشهر."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦We meet twice a month.⁩ ومعناها: نلتقي مرتين في الشهر.",
     "audio": "e6l5",
     "en": "We meet twice a month.",
@@ -42954,11 +43029,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "هذا البنطال قصير جداً.",
      "هذا البنطال طويل جداً.",
-     "هذه الجوارب قصيرة.",
-     "هذا البنطال قصير جداً."
+     "هذه الجوارب قصيرة."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: ⁦These pants are too short.⁩ ومعناها: هذا البنطال قصير جداً.",
     "audio": "e7l2",
     "en": "These pants are too short.",
@@ -42984,11 +43059,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "كنزتي صفراء ورمادية.",
+     "كنزتي خضراء وبنية.",
      "تنورتي صفراء ورمادية.",
-     "كنزتي خضراء وبنية."
+     "كنزتي صفراء ورمادية."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: ⁦My sweater is yellow and gray.⁩ ومعناها: كنزتي صفراء ورمادية.",
     "audio": "e7l4",
     "en": "My sweater is yellow and gray.",
@@ -43000,10 +43075,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "البس حزامك.",
-     "البس حذاءك الطويل.",
-     "اخلع حذاءك الطويل."
+     "اخلع حذاءك الطويل.",
+     "البس حذاءك الطويل."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦Put on your boots.⁩ ومعناها: البس حذاءك الطويل.",
     "audio": "e7l5",
     "en": "Put on your boots.",
@@ -43014,11 +43089,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "نستطيع السباحة في الشاطئ.",
      "لا نستطيع السباحة في الشاطئ.",
+     "نستطيع السباحة في الشاطئ.",
      "نستطيع اللعب في الحديقة."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: ⁦We can swim at the beach.⁩ ومعناها: نستطيع السباحة في الشاطئ.",
     "audio": "e8l1",
     "en": "We can swim at the beach.",
@@ -43044,11 +43119,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "يوجد مطر كثير في الخارج.",
      "يوجد ثلج كثير في الخارج.",
-     "لا يوجد ثلج هذا العام."
+     "لا يوجد ثلج هذا العام.",
+     "يوجد مطر كثير في الخارج."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: ⁦There is a lot of snow outside.⁩ ومعناها: يوجد ثلج كثير في الخارج.",
     "audio": "e8l3",
     "en": "There is a lot of snow outside.",
@@ -43060,10 +43135,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "الجمل يستطيع القفز عالياً.",
-     "الحصان يستطيع القفز عالياً جداً.",
-     "الحصان يستطيع الجري بسرعة."
+     "الحصان يستطيع الجري بسرعة.",
+     "الحصان يستطيع القفز عالياً جداً."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦The horse can jump very high.⁩ ومعناها: الحصان يستطيع القفز عالياً جداً.",
     "audio": "e8l4",
     "en": "The horse can jump very high.",
@@ -43074,11 +43149,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "في الجو غبار كثير اليوم.",
      "في الطريق ثلج كثير اليوم.",
+     "في الجو غبار كثير اليوم.",
      "في الجو ضباب كثير اليوم."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: ⁦There is a lot of dust today.⁩ ومعناها: في الجو غبار كثير اليوم.",
     "audio": "e8l5",
     "en": "There is a lot of dust today.",
@@ -43090,10 +43165,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "الساعة رخيصة جداً.",
-     "الساعة غالية جداً.",
-     "الحقيبة غالية جداً."
+     "الحقيبة غالية جداً.",
+     "الساعة غالية جداً."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦The watch is too expensive.⁩ ومعناها: الساعة غالية جداً.",
     "audio": "e9l1",
     "en": "The watch is too expensive.",
@@ -43104,8 +43179,8 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "معي مال كثير.",
      "لا أريد أي شيء.",
+     "معي مال كثير.",
      "ليس معي أي مال."
     ],
     "answer": 2,
@@ -43119,11 +43194,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "يشترون الطماطم هنا.",
      "لا يبيعون البطاطس هنا.",
-     "يبيعون بطاطس طازجة هنا."
+     "يبيعون بطاطس طازجة هنا.",
+     "يشترون الطماطم هنا."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: ⁦They sell fresh potatoes here.⁩ ومعناها: يبيعون بطاطس طازجة هنا.",
     "audio": "e9l3",
     "en": "They sell fresh potatoes here.",
@@ -43134,11 +43209,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "في السوبرماركت تخفيضات كبيرة.",
      "في المخبز تخفيضات كبيرة.",
-     "السوبرماركت مغلق اليوم.",
-     "في السوبرماركت تخفيضات كبيرة."
+     "السوبرماركت مغلق اليوم."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سمعت: ⁦The supermarket has a big sale.⁩ ومعناها: في السوبرماركت تخفيضات كبيرة.",
     "audio": "e9l4",
     "en": "The supermarket has a big sale.",
@@ -43149,9 +43224,9 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "أريد استبدال هذه اللعبة.",
+     "أريد شراء هذا العطر.",
      "أريد استبدال هذا العطر.",
-     "أريد شراء هذا العطر."
+     "أريد استبدال هذه اللعبة."
     ],
     "answer": 1,
     "why": "سمعت: ⁦I want to exchange this perfume.⁩ ومعناها: أريد استبدال هذا العطر.",
@@ -43180,10 +43255,10 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "انعطف يميناً وستراه.",
-     "انعطف يساراً وستراه.",
-     "امش مباشرة وستراه."
+     "امش مباشرة وستراه.",
+     "انعطف يساراً وستراه."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦Turn left and you will see it.⁩ ومعناها: انعطف يساراً وستراه.",
     "audio": "e10l2",
     "en": "Turn left and you will see it.",
@@ -43194,11 +43269,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "الحافلة بطيئة لكن القطار سريع.",
      "القطار بعيد والحافلة قريبة.",
-     "الحافلة سريعة والقطار بطيء."
+     "الحافلة سريعة والقطار بطيء.",
+     "الحافلة بطيئة لكن القطار سريع."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سمعت: ⁦The bus is slow but the train is fast.⁩ ومعناها: الحافلة بطيئة لكن القطار سريع.",
     "audio": "e10l3",
     "en": "The bus is slow but the train is fast.",
@@ -43209,14 +43284,14 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "السفارة بجانب الجامعة.",
-     "المتحف مقابل الجامعة.",
-     "السفارة مقابل الجامعة."
+     "المبنى بجانب الجامعة.",
+     "المبنى مقابل الجامعة.",
+     "المتحف مقابل الجامعة."
     ],
-    "answer": 2,
-    "why": "سمعت: ⁦The embassy is across from the university.⁩ ومعناها: السفارة مقابل الجامعة.",
+    "answer": 1,
+    "why": "سمعت: ⁦The building is across from the university.⁩ ومعناها: المبنى مقابل الجامعة.",
     "audio": "e10l4",
-    "en": "The embassy is across from the university.",
+    "en": "The building is across from the university.",
     "voice": "female"
    },
    {
@@ -43224,11 +43299,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "حقيبة سفري في الطائرة.",
      "جوازي في الشاحنة.",
-     "حقيبة سفري في الشاحنة."
+     "حقيبة سفري في الشاحنة.",
+     "حقيبة سفري في الطائرة."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "سمعت: ⁦My suitcase is in the truck.⁩ ومعناها: حقيبة سفري في الشاحنة.",
     "audio": "e10l5",
     "en": "My suitcase is in the truck.",
@@ -43269,11 +43344,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "ترسم لوحات جميلة في بيتها.",
      "تشاهد أفلاماً جميلة.",
-     "تلتقط صوراً جميلة بكاميرتها.",
-     "ترسم لوحات جميلة في بيتها."
+     "تلتقط صوراً جميلة بكاميرتها."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سمعت: ⁦She takes beautiful photos with her camera.⁩ ومعناها: تلتقط صوراً جميلة بكاميرتها.",
     "audio": "e11l3",
     "en": "She takes beautiful photos with her camera.",
@@ -43284,8 +43359,8 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "فاز مدربنا بالمباراة.",
      "خسر فريقنا المباراة.",
+     "فاز مدربنا بالمباراة.",
      "فاز فريقنا بالمباراة."
     ],
     "answer": 2,
@@ -43299,14 +43374,14 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "تقرأ قصة لتنام.",
      "ترسم صورة لتسترخي.",
-     "تقرأ مجلة لتسترخي."
+     "تقرأ قصة لتسترخي.",
+     "تقرأ قصة لتنام."
     ],
-    "answer": 2,
-    "why": "سمعت: ⁦She reads a magazine to relax.⁩ ومعناها: تقرأ مجلة لتسترخي.",
+    "answer": 1,
+    "why": "سمعت: ⁦She reads a story to relax.⁩ ومعناها: تقرأ قصة لتسترخي.",
     "audio": "e11l5",
-    "en": "She reads a magazine to relax.",
+    "en": "She reads a story to relax.",
     "voice": "female"
    },
    {
@@ -43314,11 +43389,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "سأشاهد فيلماً الأسبوع القادم.",
      "شاهدت فيلماً جيداً الأسبوع الماضي.",
+     "سأشاهد فيلماً الأسبوع القادم.",
      "قرأت كتاباً جيداً أمس."
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "سمعت: ⁦I saw a good movie last week.⁩ ومعناها: شاهدت فيلماً جيداً الأسبوع الماضي.",
     "audio": "e12l1",
     "en": "I saw a good movie last week.",
@@ -43330,8 +43405,8 @@
     "prompt": "استمع واختر المعنى.",
     "options": [
      "اتصلت بصديقتها قبل ساعة.",
-     "تتصل بصديقتها كل ساعة.",
-     "زارت صديقتها قبل يوم."
+     "زارت صديقتها قبل يوم.",
+     "تتصل بصديقتها كل ساعة."
     ],
     "answer": 0,
     "why": "سمعت: ⁦She called her friend an hour ago.⁩ ومعناها: اتصلت بصديقتها قبل ساعة.",
@@ -43344,11 +43419,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
+     "هم متعبون من العمل.",
      "كنا متعبين جداً بعد المباراة.",
-     "كنا سعداء جداً قبل المباراة.",
-     "هم متعبون من العمل."
+     "كنا سعداء جداً قبل المباراة."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: ⁦We were very tired after the game.⁩ ومعناها: كنا متعبين جداً بعد المباراة.",
     "audio": "e12l3",
     "en": "We were very tired after the game.",
@@ -43359,14 +43434,14 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "كنا خائفين أثناء العاصفة.",
-     "كنا متفاجئين من العاصفة.",
-     "كانوا خائفين أثناء العاصفة."
+     "هذه المدينة مثل مدينتي.",
+     "هذه المدينة مختلفة عن مدينتي.",
+     "هذه المدينة بعيدة عن مدينتي."
     ],
-    "answer": 0,
-    "why": "سمعت: ⁦We were scared during the storm.⁩ ومعناها: كنا خائفين أثناء العاصفة.",
+    "answer": 1,
+    "why": "سمعت: ⁦This city is different from my city.⁩ ومعناها: هذه المدينة مختلفة عن مدينتي.",
     "audio": "e12l4",
-    "en": "We were scared during the storm.",
+    "en": "This city is different from my city.",
     "voice": "female"
    },
    {
@@ -43374,11 +43449,11 @@
     "type": "choice",
     "prompt": "استمع واختر المعنى.",
     "options": [
-     "قابلت خالتها قبل يومين.",
      "قابلت خالتها قبل أسبوعين.",
+     "قابلت خالتها قبل يومين.",
      "زارت خالتها أمس."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سمعت: ⁦She met her aunt two days ago.⁩ ومعناها: قابلت خالتها قبل يومين.",
     "audio": "e12l5",
     "en": "She met her aunt two days ago.",
@@ -43665,8 +43740,8 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "At half past twelve.",
-     "On Monday.",
-     "At the weekend."
+     "At the weekend.",
+     "On Monday."
     ],
     "answer": 0,
     "why": "What time تسأل عن الساعة.",
@@ -43677,11 +43752,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, I am free.",
      "It is noon.",
-     "Yes, I do."
+     "Yes, I do.",
+     "No, I am free."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "سؤال Are you يُجاب بـ I am.",
     "show": "Are you busy today?"
    },
@@ -43703,11 +43778,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "I wear it yesterday.",
      "Yes, I am.",
-     "I am wearing a white shirt.",
-     "I wear it yesterday."
+     "I am wearing a white shirt."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "السؤال عما تلبسه الآن.",
     "show": "What are you wearing today?"
    },
@@ -43716,11 +43791,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, it is fine.",
      "It is a jacket black.",
+     "No, it is fine.",
      "Yes, I do."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "سؤال Is it يُجاب بـ it is أو it is fine.",
     "show": "Is the jacket too long?"
    },
@@ -43742,8 +43817,8 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, I can.",
      "I like summer.",
+     "Yes, I can.",
      "It is warm and sunny."
     ],
     "answer": 2,
@@ -43755,11 +43830,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "No, she isn't.",
+     "No, she can't.",
      "No, she doesn't.",
-     "No, she can't."
+     "No, she isn't."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "سؤال Can يُجاب بـ can أو can't.",
     "show": "Can your sister drive?"
    },
@@ -43768,11 +43843,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, it is rain.",
      "I can a park.",
-     "No, it is too cold."
+     "No, it is too cold.",
+     "Yes, it is rain."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "الرد يذكر سبباً من الطقس.",
     "show": "Do you want to play outside?"
    },
@@ -43781,11 +43856,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "It is fifty dollars.",
      "Sorry, only cash.",
-     "Yes, I buy.",
-     "It is fifty dollars."
+     "Yes, I buy."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "السؤال عن طريقة الدفع.",
     "show": "Can I pay with a card here?"
    },
@@ -43794,11 +43869,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "It is cheap.",
      "Two, many.",
-     "One kilo, please."
+     "One kilo, please.",
+     "It is cheap."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "السؤال عن الكمية.",
     "show": "How much sugar do you need?"
    },
@@ -43808,10 +43883,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "How much is it?",
-     "Thank you.",
-     "No, I don't have any."
+     "No, I don't have any.",
+     "Thank you."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "عند استلام الباقي نشكر.",
     "show": "Here is your change, sir."
    },
@@ -43820,11 +43895,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "No, it is very near.",
      "By taxi.",
-     "Yes, I am.",
-     "No, it is very near."
+     "Yes, I am."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال عن البعد.",
     "show": "Excuse me, is the mosque far?"
    },
@@ -43833,11 +43908,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "It is a station.",
+     "Take a taxi.",
      "Yes, you can't.",
-     "Take a taxi."
+     "It is a station."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "السؤال عن طريقة الوصول.",
     "show": "How can I get to the station?"
    },
@@ -43846,11 +43921,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
+     "It is a fast train.",
      "At the window over there.",
-     "Yes, I have.",
-     "It is a fast train."
+     "Yes, I have."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Where تسأل عن المكان.",
     "show": "Where can I get a train ticket?"
    },
@@ -43859,11 +43934,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Sorry, I am busy.",
      "It is a movie good.",
+     "Sorry, I am busy.",
      "Yes, I watched."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "اعتذار مهذب عن دعوة.",
     "show": "Do you want to watch a movie?"
    },
@@ -43873,10 +43948,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "It is five o'clock.",
-     "I am free.",
-     "I enjoy painting."
+     "I enjoy painting.",
+     "I am free."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "السؤال عن الهواية.",
     "show": "What do you like doing on weekends?"
    },
@@ -43886,10 +43961,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "No, I am not.",
-     "Yes, but not very well.",
-     "Yes, I like guitar is."
+     "Yes, I like guitar is.",
+     "Yes, but not very well."
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "سؤال Can يُجاب بـ can.",
     "show": "Can you play the guitar?"
    },
@@ -43899,10 +43974,10 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "No, I wasn't go.",
-     "Yes, I am.",
-     "No, I was sick."
+     "No, I was sick.",
+     "Yes, I am."
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "السؤال في الماضي وجوابه I was.",
     "show": "Were you at school yesterday?"
    },
@@ -43911,11 +43986,11 @@
     "type": "choice",
     "prompt": "اختر الرد المناسب",
     "options": [
-     "Yes, I was.",
+     "I was born in Makkah.",
      "I am born at home.",
-     "I was born in Makkah."
+     "Yes, I was."
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "نقول I was born للولادة.",
     "show": "Where were you born?"
    },
@@ -43925,8 +44000,8 @@
     "prompt": "اختر الرد المناسب",
     "options": [
      "I had rice and fish.",
-     "Yes, I did.",
-     "I eat rice now."
+     "I eat rice now.",
+     "Yes, I did."
     ],
     "answer": 0,
     "why": "السؤال في الماضي، وماضي have هو had.",
@@ -44662,15 +44737,16 @@
     "unit": 6,
     "passage": [
      "On Friday Omar usually sleeps late.",
-     "His calendar says, “Class trip, ten o'clock.”",
+     "His phone says, “Class trip, ten o'clock.”",
      "Omar looks at the clock. It is half past nine.",
      "“Oh no, I am late!”",
      "He washes quickly and runs to the bus.",
      "He is at the school at ten, but the door is closed.",
      "Emma calls him. “Omar, the trip is tomorrow, on Saturday.”",
-     "Omar laughs. The date on his calendar is not right.",
+     "Omar laughs. The date on his phone is not right.",
      "Now he has a free day.",
-     "He visits Jack's cafe and drinks coffee slowly."
+     "He visits Jack's cafe and drinks coffee slowly.",
+     "Tomorrow seventeen people go on the trip, and Omar is one of them."
     ],
     "questions": [
      {
@@ -44731,7 +44807,8 @@
      "“Yes, I am. My hands are very cold!”",
      "Emma has her brother's old jacket in her bag.",
      "Omar is putting it on. It is big and loose.",
-     "“It is big, but it is warm,” he says. “Thank you.”"
+     "“It is big, but it is warm,” he says. “Thank you.”",
+     "“Now my back and my neck are warm,” he says."
     ],
     "questions": [
      {
@@ -44914,7 +44991,7 @@
      "“Cross the road. It is next to the bank, across from the mosque.”",
      "Omar walks two blocks and finds it.",
      "The gift is on its way to Jeddah.",
-     "Then he takes the metro home."
+     "Then he takes the subway home."
     ],
     "questions": [
      {
@@ -44959,7 +45036,7 @@
        "بالحافلة"
       ],
       "answer": 0,
-      "why": "من القصة: ⁦Then he takes the metro home.⁩"
+      "why": "من القصة: ⁦Then he takes the subway home.⁩"
      }
     ]
    },
@@ -45036,7 +45113,8 @@
      "Now he has friends, a job and a home.",
      "Last night his mother called. She loved the blue scarf.",
      "“We are proud of you,” she said.",
-     "Omar was very happy. He is ready for the next level."
+     "Omar was very happy. He is ready for the next level.",
+     "Boston is different for him now. It is not a bad city."
     ],
     "questions": [
      {
@@ -48090,8 +48168,8 @@
     },
     {
      "audio": "ls6_4",
-     "en": "Yes, the first Saturday in October. It is on my calendar.",
-     "ar": "نعم، أول سبت في أكتوبر. هي في تقويمي.",
+     "en": "Yes, the first Saturday in October. It is on my phone.",
+     "ar": "نعم، أول سبت في أكتوبر. هي في جوالي.",
      "voice": "female",
      "speaker": "Lina"
     },
@@ -48118,8 +48196,8 @@
     },
     {
      "audio": "ls6_8",
-     "en": "Good. Please be on time!",
-     "ar": "جيد. كن في الموعد من فضلك!",
+     "en": "Good. Please do not be late!",
+     "ar": "جيد. لا تتأخر من فضلك!",
      "voice": "female",
      "speaker": "Lina"
     }
@@ -48145,7 +48223,7 @@
       "August"
      ],
      "answer": 0,
-     "why": "سمعت: ⁦Yes, the first Saturday in October. It is on my calendar.⁩"
+     "why": "سمعت: ⁦Yes, the first Saturday in October. It is on my phone.⁩"
     },
     {
      "type": "choice",
@@ -48550,7 +48628,7 @@
     },
     {
      "audio": "ls10_8",
-     "en": "Take the metro. The station is across from the pharmacy.",
+     "en": "Take the subway. The station is across from the pharmacy.",
      "ar": "اركب المترو. المحطة مقابل الصيدلية.",
      "voice": "female",
      "speaker": "Noor"
@@ -48595,11 +48673,11 @@
      "prompt": "كيف يذهب إلى المتحف؟",
      "options": [
       "On foot",
-      "By metro",
+      "By subway",
       "By taxi"
      ],
      "answer": 1,
-     "why": "سمعت: ⁦Take the metro. The station is across from the pharmacy.⁩"
+     "why": "سمعت: ⁦Take the subway. The station is across from the pharmacy.⁩"
     }
    ]
   },

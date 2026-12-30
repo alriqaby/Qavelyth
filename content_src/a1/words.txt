@@ -110,7 +110,7 @@ upstairs|في الطابق العلوي|ظرف|My bedroom is upstairs.|غرفة 
 = 4|كلمات: أفعال يومية
 brush|ينظف بالفرشاة|فعل|I brush my teeth.|أنظف أسناني.
 shower|يستحم|فعل|I shower in the morning.|أستحم في الصباح.
-iron|يكوي|فعل|I iron my shirt.|أكوي قميصي.
+forget|ينسى|فعل|Don't forget your keys.|لا تنس مفاتيحك.
 pray|يصلي|فعل|We pray at the mosque.|نصلي في المسجد.
 start|يبدأ|فعل|I start work at eight.|أبدأ العمل في الثامنة.
 leave|يغادر|فعل|He leaves home early.|يغادر البيت مبكراً.
@@ -185,7 +185,7 @@ July|يوليو|اسم|We travel in July.|نسافر في يوليو.
 August|أغسطس|اسم|It is hot in August.|الجو حار في أغسطس.
 October|أكتوبر|اسم|School is busy in October.|المدرسة مزدحمة في أكتوبر.
 November|نوفمبر|اسم|My birthday is in November.|عيد ميلادي في نوفمبر.
-midterm|منتصف الفصل الدراسي|اسم|The midterm is in October.|اختبار المنتصف في أكتوبر.
+vacation|عطلة طويلة|اسم|Our vacation is in July.|عطلتنا في يوليو.
 Wednesday|الأربعاء|اسم|I have a class on Wednesday.|عندي حصة يوم الأربعاء.
 year|سنة|اسم|A year is twelve months.|السنة اثنا عشر شهراً.
 = 6|كلمات: الترتيب
@@ -201,20 +201,20 @@ once|مرة واحدة|ظرف|I visit them once a week.|أزورهم مرة في
 date of birth|تاريخ الميلاد|اسم|What is your date of birth?|ما تاريخ ميلادك؟
 appointment|موعد|اسم|I have an appointment at ten.|عندي موعد في العاشرة.
 schedule|جدول|اسم|My schedule is busy.|جدولي مزدحم.
-calendar|تقويم|اسم|The date is on the calendar.|التاريخ على التقويم.
 holiday|إجازة|اسم|Friday is a holiday.|الجمعة إجازة.
-vacation|عطلة طويلة|اسم|Our vacation is in July.|عطلتنا في يوليو.
 soon|قريباً|ظرف|The bus is coming soon.|الحافلة قادمة قريباً.
-early bird|المبكر في الاستيقاظ|عبارة|My father is an early bird.|أبي يصحو مبكراً دائماً.
-= 6|كلمات: كم مرة
 twice|مرتين|ظرف|I exercise twice a week.|أتمرن مرتين في الأسبوع.
-daily|يومياً|ظرف|She reads daily.|تقرأ يومياً.
-weekly|أسبوعياً|ظرف|We meet weekly.|نجتمع أسبوعياً.
-monthly|شهرياً|ظرف|I pay the bill monthly.|أدفع الفاتورة شهرياً.
 during|خلال|حرف جر|I don't sleep during the day.|لا أنام خلال النهار.
 until|حتى|حرف جر|I work until five.|أعمل حتى الخامسة.
-all day|طوال اليوم|عبارة|I am busy all day.|أنا مشغول طوال اليوم.
-on time|في الموعد|عبارة|He is always on time.|هو دائماً في الموعد.
+= 6|كلمات: الأعداد
+fourteen|أربعة عشر|عدد|My cousin is fourteen.|ابن عمي عمره أربع عشرة.
+fifteen|خمسة عشر|عدد|The bus comes in fifteen minutes.|تأتي الحافلة بعد خمس عشرة دقيقة.
+sixteen|ستة عشر|عدد|She is sixteen years old.|عمرها ست عشرة سنة.
+seventeen|سبعة عشر|عدد|There are seventeen students in my class.|في صفي سبعة عشر طالباً.
+eighteen|ثمانية عشر|عدد|The bus number is eighteen.|رقم الحافلة ثمانية عشر.
+nineteen|تسعة عشر|عدد|This shirt is nineteen dollars.|هذا القميص بتسعة عشر دولاراً.
+eighty|ثمانون|عدد|My grandmother is eighty.|جدتي عمرها ثمانون.
+ninety|تسعون|عدد|That bag is ninety dollars.|تلك الحقيبة بتسعين دولاراً.
 = 7|كلمات: ملابس
 skirt|تنورة|اسم|Her skirt is new.|تنورتها جديدة.
 coat|معطف|اسم|He is wearing a coat.|هو يلبس معطفاً.
@@ -222,7 +222,7 @@ sweater|كنزة|اسم|This sweater is warm.|هذه الكنزة دافئة.
 boots|حذاء طويل|اسم|I am wearing boots.|أنا ألبس حذاء طويلاً.
 belt|حزام|اسم|His belt is black.|حزامه أسود.
 scarf|وشاح|اسم|She is wearing a scarf.|هي تلبس وشاحاً.
-watch band|سوار الساعة|اسم|My watch band is old.|سوار ساعتي قديم.
+jeans|بنطال جينز|اسم|He is wearing blue jeans.|هو يلبس بنطال جينز أزرق.
 uniform|زي موحد|اسم|The students are wearing a uniform.|الطلاب يلبسون زياً موحداً.
 = 7|كلمات: الألوان
 red|أحمر|صفة|She is wearing a red dress.|هي تلبس فستاناً أحمر.
@@ -245,12 +245,21 @@ arm|ذراع|اسم|The coat is on his arm.|المعطف على ذراعه.
 = 7|كلمات: المقاس واللبس
 tight|ضيق|صفة|These pants are too tight.|هذا البنطال ضيق جداً.
 loose|واسع|صفة|This shirt is loose.|هذا القميص واسع.
-medium|وسط|صفة|I need a medium size.|أحتاج مقاساً وسطاً.
+dirty|متسخ|صفة|My shirt is dirty.|قميصي متسخ.
 large|كبير المقاس|صفة|Is this a large shirt?|هل هذا قميص كبير؟
 fit|يناسب المقاس|فعل|These shoes fit me.|هذا الحذاء على مقاسي.
 put on|يلبس|فعل|He is putting on his jacket.|هو يلبس سترته.
 take off|يخلع|فعل|Please take off your shoes.|اخلع حذاءك من فضلك.
 pocket|جيب|اسم|The key is in my pocket.|المفتاح في جيبي.
+= 7|كلمات: المزيد من الجسم
+nose|أنف|اسم|The baby has a small nose.|للرضيع أنف صغير.
+mouth|فم|اسم|Open your mouth, please.|افتح فمك من فضلك.
+tooth|سن|اسم|This tooth is very white.|هذا السن أبيض جداً.
+neck|رقبة|اسم|The camel has a long neck.|للجمل رقبة طويلة.
+shoulder|كتف|اسم|The bag is on my shoulder.|الحقيبة على كتفي.
+back|ظهر|اسم|My back is fine.|ظهري بخير.
+finger|إصبع|اسم|He has a long finger.|إصبعه طويل.
+stomach|بطن|اسم|My stomach is full.|بطني ممتلئ.
 = 8|كلمات: الطبيعة
 sun|شمس|اسم|The sun is hot today.|الشمس حارة اليوم.
 moon|قمر|اسم|The moon is beautiful.|القمر جميل.
@@ -311,20 +320,20 @@ box of|علبة من|عبارة|She is buying a box of dates.|هي تشتري ع
 can of|عبوة معدنية من|عبارة|A can of juice, please.|عبوة عصير من فضلك.
 piece|قطعة|اسم|I want a piece of cake.|أريد قطعة كعك.
 half a kilo|نصف كيلو|عبارة|Half a kilo of meat, please.|نصف كيلو لحم من فضلك.
-dozen|اثنا عشر|عدد|I need a dozen eggs.|أحتاج اثنتي عشرة بيضة.
+more|المزيد|أداة|I want more bread.|أريد المزيد من الخبز.
 some|بعض|أداة|I need some bread.|أحتاج بعض الخبز.
 a lot of|كثير من|عبارة|There are a lot of people.|هناك كثير من الناس.
 = 9|كلمات: ماذا أريد؟
 want|يريد|فعل|I want this one.|أريد هذا.
 choose|يختار|فعل|You can choose a color.|يمكنك اختيار لون.
 exchange|يستبدل|فعل|Can I exchange it?|هل أستطيع استبداله؟
-order online|يطلب عبر الإنترنت|عبارة|I sometimes order online.|أحياناً أطلب عبر الإنترنت.
+internet|الإنترنت|اسم|I buy books on the internet.|أشتري الكتب من الإنترنت.
 perfume|عطر|اسم|This perfume is expensive.|هذا العطر غالٍ.
 toy|لعبة أطفال|اسم|The child wants a toy.|الطفل يريد لعبة.
 soap|صابون|اسم|We need soap.|نحتاج صابوناً.
 quality|جودة|اسم|The quality is good.|الجودة جيدة.
 = 10|كلمات: أماكن
-embassy|سفارة|اسم|The embassy is in Riyadh.|السفارة في الرياض.
+building|مبنى|اسم|This building is very big.|هذا المبنى كبير جداً.
 clinic|عيادة|اسم|The clinic is near the bank.|العيادة قرب البنك.
 post office|مكتب البريد|اسم|Where is the post office?|أين مكتب البريد؟
 museum|متحف|اسم|The museum is closed today.|المتحف مغلق اليوم.
@@ -346,7 +355,7 @@ plane|طائرة|اسم|The plane is very fast.|الطائرة سريعة جدا
 ship|سفينة|اسم|That ship is slow.|تلك السفينة بطيئة.
 bike|دراجة|اسم|I go to the park by bike.|أذهب إلى الحديقة بالدراجة.
 truck|شاحنة|اسم|The truck is on the road.|الشاحنة على الطريق.
-metro|قطار الأنفاق|اسم|The metro is near my house.|المترو قرب بيتي.
+subway|قطار الأنفاق|اسم|The subway is near my house.|المترو قرب بيتي.
 bus stop|موقف الحافلة|اسم|The bus stop is over there.|موقف الحافلة هناك.
 passenger|راكب|اسم|The passenger has a ticket.|الراكب معه تذكرة.
 parking lot|موقف سيارات|اسم|The parking lot is full.|موقف السيارات ممتلئ.
@@ -367,37 +376,28 @@ player|لاعب|اسم|He is a good player.|هو لاعب جيد.
 match|مباراة|اسم|The match starts at eight.|المباراة تبدأ في الثامنة.
 win|يفوز|فعل|I want my team to win.|أريد أن يفوز فريقي.
 gym|نادٍ رياضي|اسم|I go to the gym twice a week.|أذهب إلى النادي مرتين أسبوعياً.
-horse riding|ركوب الخيل|اسم|She enjoys horse riding.|تستمتع بركوب الخيل.
-= 11|كلمات: الفنون
+coach|مدرب|اسم|Our coach is very good.|مدربنا ممتاز.
+= 11|كلمات: الفنون والتسلية
 art|فن|اسم|I love art.|أحب الفن.
 song|أغنية|اسم|This song is beautiful.|هذه الأغنية جميلة.
-piano|بيانو|اسم|She can play the piano.|تستطيع العزف على البيانو.
 photo|صورة فوتوغرافية|اسم|This photo is very good.|هذه الصورة جيدة جداً.
 draw|يرسم|فعل|The child likes to draw.|الطفل يحب الرسم.
 dance|يرقص|فعل|The children dance and sing.|الأطفال يرقصون ويغنون.
-sew|يخيط|فعل|My grandmother can sew.|جدتي تعرف الخياطة.
-poetry|الشعر|اسم|My father likes poetry.|أبي يحب الشعر.
-= 11|كلمات: وقت ممتع
 story|قصة|اسم|I read a story at night.|أقرأ قصة في الليل.
-magazine|مجلة|اسم|This magazine is about cars.|هذه المجلة عن السيارات.
-video game|لعبة إلكترونية|اسم|He plays a video game after school.|يلعب لعبة إلكترونية بعد المدرسة.
 chess|شطرنج|اسم|Can you play chess?|هل تلعب الشطرنج؟
-garden work|العمل في الحديقة|عبارة|My mother enjoys garden work.|أمي تستمتع بالعمل في الحديقة.
-picnic|نزهة|اسم|We have a picnic on Friday.|نخرج في نزهة يوم الجمعة.
-collect|يجمع|فعل|I collect old coins.|أجمع العملات القديمة.
-relax|يسترخي|فعل|I relax with a book.|أسترخي مع كتاب.
+video game|لعبة إلكترونية|اسم|He plays a video game after school.|يلعب لعبة إلكترونية بعد المدرسة.
 = 11|كلمات: التعلم والمشاركة
 club|نادٍ|اسم|Join our reading club.|انضم إلى نادي القراءة.
 member|عضو|اسم|I am a member of the team.|أنا عضو في الفريق.
-coach|مدرب|اسم|Our coach is very good.|مدربنا ممتاز.
-try out|يجرّب|فعل|I want to try out tennis.|أريد تجربة التنس.
 teach|يعلّم|فعل|Can you teach me?|هل تعلمني؟
 improve|يتحسن|فعل|I want to improve my English.|أريد تحسين إنجليزيتي.
 interesting|مثير للاهتمام|صفة|This hobby is interesting.|هذه الهواية ممتعة.
 prefer|يفضّل|فعل|I prefer swimming to running.|أفضل السباحة على الجري.
+picnic|نزهة|اسم|We have a picnic on Friday.|نخرج في نزهة يوم الجمعة.
+relax|يسترخي|فعل|I relax with a book.|أسترخي مع كتاب.
 = 12|كلمات: أحداث
 wedding|زفاف|اسم|The wedding was last week.|كان الزفاف الأسبوع الماضي.
-gift shop|محل الهدايا|اسم|The gift shop was closed.|كان محل الهدايا مغلقاً.
+surprise|مفاجأة|اسم|The gift was a nice surprise.|كانت الهدية مفاجأة جميلة.
 guest|ضيف|اسم|We had a guest yesterday.|جاءنا ضيف أمس.
 dinner party|عشاء ضيوف|عبارة|The dinner party was fun.|كان عشاء الضيوف ممتعاً.
 graduation|تخرج|اسم|Her graduation was in June.|كان تخرجها في يونيو.
@@ -406,11 +406,11 @@ memory|ذكرى|اسم|That was a nice memory.|كانت ذكرى جميلة.
 moment|لحظة|اسم|I was happy at that moment.|كنت سعيداً في تلك اللحظة.
 = 12|كلمات: كيف كان؟
 amazing|مذهل|صفة|The trip was amazing.|كانت الرحلة مذهلة.
-terrible|سيئ جداً|صفة|The weather was terrible.|كان الجو سيئاً جداً.
+bad|سيئ|صفة|The weather was bad.|كان الجو سيئاً.
 excited|متحمس|صفة|The children were excited.|كان الأطفال متحمسين.
 angry|غاضب|صفة|He was not angry.|لم يكن غاضباً.
 sad|حزين|صفة|She was sad yesterday.|كانت حزينة أمس.
-scared|خائف|صفة|I was scared of the dog.|كنت خائفاً من الكلب.
+different|مختلف|صفة|The city was different.|كانت المدينة مختلفة.
 surprised|متفاجئ|صفة|We were surprised.|كنا متفاجئين.
 crowded|مزدحم|صفة|The market was crowded.|كان السوق مزدحماً.
 = 12|كلمات: أفعال في الماضي

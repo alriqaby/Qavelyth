@@ -84,7 +84,7 @@ s What is he doing?|ماذا يفعل؟
 hl Is Are not doing buying wearing
 d Sara|f|Can I try this dress on?|ممكن أجرّب هذا الفستان؟
 d Clerk|m|Of course. What size are you?|بالتأكيد. ما مقاسك؟
-d Sara|f|Medium. Oh, it is too long.|متوسط. أوه، إنه طويل.
+d Sara|f|Large. Oh, it is too long.|كبير. أوه، إنه طويل.
 d Clerk|m|Try this one. It is shorter.|جرّبي هذا. إنه أقصر.
 c What ___ you doing?|is;are;do|1|مع you نقول are.
 c He is ___ sleeping.|no;not;don't|1|النفي بـ not.

@@ -103,8 +103,8 @@ No, thanks. Just a napkin. I am full.|لا شكراً. منديل فقط. أنا
 = Omar|Sara
 Do you travel in July?|هل تسافرين في يوليو؟
 No, we travel in August.|لا، نسافر في أغسطس.
-Is the midterm in October?|هل اختبار المنتصف في أكتوبر؟
-No, it is in November, on a Wednesday.|لا، في نوفمبر، يوم أربعاء.
+Is your vacation in October?|هل عطلتك في أكتوبر؟
+No, it starts in November, on a Wednesday.|لا، تبدأ في نوفمبر، يوم أربعاء.
 = Ali|Lina
 Is this your first class?|هل هذه أول حصة لك؟
 No, it is my second class.|لا، هي حصتي الثانية.
@@ -113,13 +113,13 @@ I rest. I visit my aunt once a week.|أرتاح. وأزور خالتي مرة ف
 = Tom|Mia
 Is your schedule busy?|هل جدولك مزدحم؟
 Yes, I have an appointment today.|نعم، عندي موعد اليوم.
-When is your vacation?|متى عطلتك؟
-It is soon. It is on my calendar.|قريباً. هي على تقويمي.
+Is there a holiday soon?|هل هناك إجازة قريباً؟
+Yes, but I work until Thursday.|نعم، لكني أعمل حتى الخميس.
 = Ben|Emma
-Do you exercise daily?|هل تتمرنين يومياً؟
-No, twice a week.|لا، مرتين في الأسبوع.
-Do you work until five?|هل تعملين حتى الخامسة؟
-Yes, and I am always on time.|نعم، وأنا دائماً في الموعد.
+How old is your brother?|كم عمر أخيك؟
+He is seventeen, and my sister is fourteen.|عمره سبع عشرة، وأختي عمرها أربع عشرة.
+Is that bag ninety dollars?|هل تلك الحقيبة بتسعين دولاراً؟
+No, it is nineteen dollars.|لا، بتسعة عشر دولاراً.
 = Adam|Noor
 Is your coat new?|هل معطفك جديد؟
 No, but my scarf is new.|لا، لكن وشاحي جديد.
@@ -138,8 +138,13 @@ My hand is fine, but my arm is not.|يدي بخير لكن ذراعي لا.
 = Omar|Mia
 Does this jacket fit you?|هل هذه السترة على مقاسك؟
 No, it is too loose.|لا، واسعة جداً.
-Do you need a medium size?|هل تحتاجين مقاساً وسطاً؟
+Is this one dirty?|هل هذه متسخة؟
 Yes. I am taking off this large one.|نعم. سأخلع هذه الكبيرة.
+= Ben|Mia
+Is your back OK?|هل ظهرك بخير؟
+My back is fine, but my neck is not.|ظهري بخير لكن رقبتي لا.
+And your shoulder?|وكتفك؟
+My shoulder is OK. It is my tooth!|كتفي بخير. المشكلة في سني!
 = Ali|Emma
 Can you see the moon?|هل ترين القمر؟
 Yes, and I can see a star in the sky.|نعم، وأرى نجمة في السماء.
@@ -173,8 +178,8 @@ Yes, please. What is the total?|نعم من فضلك. كم المجموع؟
 = Omar|Noor
 Do you want a box of dates?|هل تريدين علبة تمر؟
 Yes, and a bag of rice.|نعم، وكيس رز.
-How many eggs do you need?|كم بيضة تحتاجين؟
-A dozen, please. I need a lot of eggs.|اثنتي عشرة من فضلك. أحتاج بيضاً كثيراً.
+Do you need more eggs?|هل تحتاجين بيضاً أكثر؟
+Yes, please. I need a lot of eggs.|نعم من فضلك. أحتاج بيضاً كثيراً.
 = Ali|Sara
 Which perfume do you want?|أي عطر تريدين؟
 I want to choose a toy first.|أريد اختيار لعبة أولاً.
@@ -191,7 +196,7 @@ Cross the road at the traffic light.|اعبر الطريق عند الإشارة
 Is it in front of the bridge?|هل هو أمام الجسر؟
 No, it is across from the park.|لا، مقابل الحديقة.
 = Adam|Emma
-Do you take the metro?|هل تركبين المترو؟
+Do you take the subway?|هل تركبين المترو؟
 No, I go by bike.|لا، أذهب بالدراجة.
 Where is the bus stop?|أين موقف الحافلة؟
 It is next to the parking lot.|بجانب موقف السيارات.
@@ -208,13 +213,8 @@ Yes! The match is on Friday.|نعم! المباراة يوم الجمعة.
 = Omar|Lina
 Do you like art?|هل تحبين الفن؟
 Yes, I like to draw and to dance.|نعم، أحب الرسم والرقص.
-Can you play the piano?|هل تعزفين البيانو؟
+Can you play chess?|هل تلعبين الشطرنج؟
 No, but I can sing that song.|لا، لكني أعرف أغني تلك الأغنية.
-= Ali|Mia
-What do you do to relax?|ماذا تفعلين لتسترخي؟
-I read a story or a magazine.|أقرأ قصة أو مجلة.
-Do you play chess?|هل تلعبين الشطرنج؟
-Yes, and we have a picnic on Saturday.|نعم، ولدينا نزهة يوم السبت.
 = Tom|Emma
 Are you a member of the club?|هل أنتِ عضوة في النادي؟
 Yes, and our coach is great.|نعم، ومدربنا ممتاز.
