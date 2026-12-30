@@ -293,7 +293,9 @@ class AppTest {
         app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
         app.onNodeWithTag("line_0_0").performScrollTo().performTextInput("My name is Sam.")
         app.onNodeWithTag("line_0_1").performScrollTo().performTextInput("I am form Jeddah.")
+        app.onNodeWithTag("line_0_2").performScrollTo().performTextInput("I am a studnet.")
         app.onNodeWithTag("check_0").performScrollTo().performClick()
+        app.waitUntil(20_000) { app.onAllNodesWithTag("hint_0_2_0").fetchSemanticsNodes().isNotEmpty() }
         app.waitUntil(20_000) { app.onAllNodesWithTag("right_0_0").fetchSemanticsNodes().isNotEmpty() }
         app.onNodeWithTag("model_0_1").performScrollTo()
         Thread.sleep(1000) // let the keyboard finish closing

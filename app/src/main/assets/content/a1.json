@@ -44148,21 +44148,72 @@
   ],
   "writingTask": {
    "type": "writing",
-   "title": "الكتابة الحرة",
-   "ar": "اكتب خمس جمل على الأقل: عرّف بنفسك، وعائلتك، ويومك، وما تحب.",
-   "starters": [
-    "My name is …",
-    "I have …",
-    "Every day I …",
-    "I like …"
-   ],
-   "minSentences": 5,
-   "model": "My name is Omar. I am from Jeddah. I have one sister. Every day I study English. I like football.",
-   "checks": [
-    "عرّفت بنفسي",
-    "ذكرت عائلتي أو يومي",
-    "استخدمت أفعالاً مناسبة",
-    "راجعت الحروف الكبيرة والنقاط"
+   "title": "ترجم",
+   "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+   "texts": [
+    {
+     "title": "عني",
+     "rows": [
+      {
+       "ar": "اسمي سام، وأنا من جدة.",
+       "model": "My name is Sam, and I am from Jeddah.",
+       "accept": [
+        "My name is Sam, and I am from Jeddah.",
+        "I am Sam, and I am from Jeddah."
+       ]
+      },
+      {
+       "ar": "عندي أخ واحد وأختان.",
+       "model": "I have one brother and two sisters.",
+       "accept": [
+        "I have one brother and two sisters.",
+        "I have a brother and two sisters."
+       ]
+      },
+      {
+       "ar": "أصحو الساعة السابعة كل يوم.",
+       "model": "I wake up at seven every day.",
+       "accept": [
+        "I wake up at seven every day.",
+        "I wake up at seven o'clock every day.",
+        "I get up at seven every day.",
+        "I get up at seven o'clock every day.",
+        "Every day I wake up at seven.",
+        "Every day I wake up at seven o'clock.",
+        "Every day I get up at seven.",
+        "Every day I get up at seven o'clock."
+       ]
+      },
+      {
+       "ar": "أحب كرة القدم لكني لا أحب السباحة.",
+       "model": "I like football, but I do not like swimming.",
+       "accept": [
+        "I like football, but I do not like swimming.",
+        "I like soccer, but I do not like swimming.",
+        "I love football, but I do not like swimming.",
+        "I love soccer, but I do not like swimming."
+       ]
+      },
+      {
+       "ar": "الجو حار ومشمس اليوم.",
+       "model": "It is hot and sunny today.",
+       "accept": [
+        "It is hot and sunny today.",
+        "Today it is hot and sunny.",
+        "The weather is hot and sunny today.",
+        "Today the weather is hot and sunny."
+       ]
+      },
+      {
+       "ar": "أمس ذهبت إلى السوق مع أمي.",
+       "model": "Yesterday I went to the market with my mother.",
+       "accept": [
+        "Yesterday I went to the market with my mother.",
+        "I went to the market with my mother yesterday."
+       ]
+      }
+     ]
+    }
    ]
   },
   "speaking": [

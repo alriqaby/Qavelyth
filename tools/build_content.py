@@ -235,8 +235,8 @@ def translations():
     for line in (SRC / "translations.txt").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
-        if line.startswith("@unit"):
-            unit = int(line.split()[1])
+        if line.startswith("@"):
+            unit = "exam" if line.startswith("@exam") else int(line.split()[1])
             units[unit] = []
         elif line.startswith("="):
             units[unit].append({"title": line[1:].strip(), "rows": []})
@@ -244,8 +244,8 @@ def translations():
             arabic, english = (part.strip() for part in line.split("|", 1))
             accept = wordings(english)
             units[unit][-1]["rows"].append({"ar": arabic, "model": accept[0], "accept": accept})
-    assert all(len(texts) == 2 and all(4 <= len(t["rows"]) <= 6 for t in texts) for texts in units.values()), \
-        "each unit needs two texts of 4 to 6 lines"
+    assert all(len(texts) == (1 if key == "exam" else 2) and all(4 <= len(t["rows"]) <= 6 for t in texts)
+               for key, texts in units.items()), "two texts for each unit and one for the exam, 4 to 6 lines each"
     return units
 
 
@@ -604,12 +604,8 @@ def main():
     write_stories(units, glossary)
     bank = exam_bank(units)
     exam.update(bank)
-    exam["writingTask"] = {
-        "type": "writing", "title": "الكتابة الحرة",
-        "ar": "اكتب خمس جمل على الأقل: عرّف بنفسك، وعائلتك، ويومك، وما تحب.",
-        "starters": ["My name is …", "I have …", "Every day I …", "I like …"], "minSentences": 5,
-        "model": "My name is Omar. I am from Jeddah. I have one sister. Every day I study English. I like football.",
-        "checks": ["عرّفت بنفسي", "ذكرت عائلتي أو يومي", "استخدمت أفعالاً مناسبة", "راجعت الحروف الكبيرة والنقاط"]}
+    exam["writingTask"] = {"type": "writing", "title": "ترجم",
+                           "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».", "texts": translations()["exam"]}
     speaking = ["Hello! My name is Omar. Nice to meet you.", "I usually wake up at six.",
                 "Excuse me, how much is this jacket?"]
     exam["speaking"] = [clip(f"exam_sp{i}", en, "") for i, en in enumerate(speaking, 1)]

@@ -156,3 +156,12 @@
 الرحلة كانت رائعة. | The trip was amazing. / The trip was great. / The trip was wonderful.
 لم أشاهد التلفاز. | I did not watch TV.
 الزفاف كان الأسبوع الماضي. | The wedding was last week.
+
+@exam
+= عني
+اسمي سام، وأنا من جدة. | My name is Sam, and I am from Jeddah. / I am Sam, and I am from Jeddah.
+عندي أخ واحد وأختان. | I have {one|a} brother and two sisters.
+أصحو الساعة السابعة كل يوم. | I {wake|get} up at seven{| o'clock} every day. / Every day I {wake|get} up at seven{| o'clock}.
+أحب كرة القدم لكني لا أحب السباحة. | I {like|love} {football|soccer}, but I do not like swimming.
+الجو حار ومشمس اليوم. | It is hot and sunny today. / Today it is hot and sunny. / The weather is hot and sunny today. / Today the weather is hot and sunny.
+أمس ذهبت إلى السوق مع أمي. | Yesterday I went to the market with my mother. / I went to the market with my mother yesterday.

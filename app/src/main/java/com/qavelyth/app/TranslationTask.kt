@@ -22,6 +22,8 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextDirection
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import org.json.JSONObject
 
 /**
@@ -82,6 +84,12 @@ private fun TranslationRow(key: String, tag: String, row: JSONObject, round: Int
         else checkTranslation(typed, row.getJSONArray("accept").strings())
     }
     val resolved = revealed || verdict is Verdict.Right
+    // The offline spelling and grammar check explains what the comparison can only point at.
+    var hints by remember { mutableStateOf(emptyList<String>()) }
+    LaunchedEffect(verdict) {
+        hints = if (verdict == null || verdict is Verdict.Right) emptyList()
+        else withContext(Dispatchers.Default) { Speller.get(context).check(typed).map { it.message } }
+    }
     // Once settled a line stays settled while the learner keeps polishing it.
     LaunchedEffect(resolved) { if (resolved) report(key) }
 
@@ -113,6 +121,9 @@ private fun TranslationRow(key: String, tag: String, row: JSONObject, round: Int
             is Verdict.Close -> verdict.problems.forEach { Text(it, color = Bad) }
             Verdict.Different -> Text("جوابك مختلف عن النموذج. حاول مرة ثانية أو أظهر النموذج وقارن.", color = Bad)
             null -> {}
+        }
+        hints.forEachIndexed { i, hint ->
+            Text(hint, Modifier.testTag("hint_${tag}_$i"), color = colors.onSurfaceVariant)
         }
         if (round > 0 && verdict !is Verdict.Right) {
             if (revealed) {

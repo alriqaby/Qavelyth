@@ -70,7 +70,8 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
         answers = ""
         finished = false
         store.edit().putInt("bank", bank).putLong("seed", seed).putString("answers", "").putBoolean("finished", false).apply()
-        context.getSharedPreferences("writing", Context.MODE_PRIVATE).edit().remove("a1_exam").apply()
+        val writing = context.getSharedPreferences("writing", Context.MODE_PRIVATE)
+        writing.edit().apply { writing.all.keys.filter { it.startsWith("a1_exam") }.forEach(::remove) }.apply()
     }
 
     when {
@@ -130,32 +131,31 @@ private fun Intro(level: Level, back: () -> Unit, start: () -> Unit) = Page(
     Panel {
         Text("يشمل كل وحدات A1: المفردات، والقواعد، والقراءة، والاستماع، والتواصل، وترتيب الجمل.")
         Text("النجاح: ${ExamRules.OVERALL_MIN}% في المجموع، و${ExamRules.SKILL_MIN}% على الأقل في كل مهارة.")
-        Text("بعدها كتابة حرة وتحدث، تقيّمهما بنفسك ولا يدخلان في الدرجة.")
+        Text("بعدها ترجمة يصححها التطبيق، وتحدث تقيّمه بنفسك. لا يدخلان في الدرجة.")
         Text("إجابتك محفوظة، وتقدر تخرج وتكمل لاحقاً. ولا تخسر أي تقدم إذا لم تنجح.")
     }
 }
 
-/** Free writing and speaking. Both are required but self-assessed. */
+/** Translation and speaking. Both are required and neither is scored; speaking is self-assessed. */
 @Composable
 private fun Production(level: Level, audio: AudioPlayer, back: () -> Unit, done: () -> Unit) {
-    val context = LocalContext.current
-    val writing = remember { context.getSharedPreferences("writing", Context.MODE_PRIVATE) }
+    var translated by remember { mutableStateOf(false) }
     var spoke by rememberSaveable { mutableStateOf(false) }
     var missing by rememberSaveable { mutableStateOf(false) }
     Page(
-        title = "الكتابة والتحدث",
+        title = "الترجمة والتحدث",
         back = back,
         bottom = {
             Button(
                 onClick = {
-                    if (spoke && !writing.getString("a1_exam", "").isNullOrBlank()) done() else missing = true
+                    if (spoke && translated) done() else missing = true
                 },
                 Modifier.fillMaxWidth().height(52.dp),
             ) { Text("اعرض النتيجة") }
         },
     ) {
-        if (missing) Text("اكتب جملك وأكمل مهمة التحدث أولاً.", color = Bad)
-        WritingTask("a1_exam", level.exam.getJSONObject("writingTask"))
+        if (missing) Text("ترجم كل سطر (أو أظهر نموذجه) وأكمل مهمة التحدث أولاً.", color = Bad)
+        TranslationTask("a1_exam", level.exam.getJSONObject("writingTask")) { translated = it }
         Heading("التحدث")
         Text("استمع لكل جملة ثم قلها بصوت عالٍ وقارن.")
         level.exam.getJSONArray("speaking").map { it }.forEach { SentenceCard(it, false, audio) }
