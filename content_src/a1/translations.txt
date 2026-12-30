@@ -1,0 +1,158 @@
+# Translation writing: two short texts for each unit. "Arabic | English".
+# The first English form is the model. {a|b} marks another right wording; " / " separates whole sentences.
+# Contractions, Mom/Dad and digits are accepted by the app and need not be listed.
+
+@unit 1
+= هذا أنا
+اسمي سام. | My name is Sam. / I am Sam.
+أنا من جدة. | I am from Jeddah.
+أنا طالب. | I am a student.
+تشرفت بلقائك. | Nice to meet you. / It is nice to meet you.
+= صديقي
+هذا صديقي. | This is my friend.
+اسمه عمر. | His name is Omar.
+هو من الرياض. | He is from Riyadh.
+هو ليس طالباً. | He is not a student.
+هو مهندس. | He is an engineer.
+
+@unit 2
+= عائلتي
+عندي عائلة صغيرة. | I have a small family. / We have a small family.
+أبي مهندس. | My father is an engineer.
+أمي معلمة. | My mother is a teacher.
+عندي أخ واحد وأخت واحدة. | I have one brother and one sister. / I have a brother and a sister.
+= أخي
+اسم أخي آدم. | My brother's name is Adam. / The name of my brother is Adam.
+عمره عشر سنوات. | He is ten years old. / He is ten.
+أختي عمرها خمس سنوات. | My sister is five years old. / My sister is five.
+جدي كبير في السن. | My grandfather is old.
+نحن من السعودية. | We are from Saudi Arabia.
+
+@unit 3
+= غرفتي
+غرفتي صغيرة ونظيفة. | My room is small and clean. / My bedroom is small and clean.
+يوجد سرير وكرسي. | There is a bed and a chair. / There is a bed and there is a chair.
+حقيبتي تحت السرير. | My bag is under the bed.
+هاتفي على الطاولة. | My phone is on the table. / My telephone is on the table.
+= بيتنا
+هذا بيتنا. | This is our house. / This is our home.
+توجد ثلاث غرف نوم. | There are three bedrooms.
+المطبخ كبير. | The kitchen is big.
+السيارة في الكراج. | The car is in the garage.
+هل الحليب في الثلاجة؟ | Is the milk in the fridge?
+
+@unit 4
+= صباحي
+أصحو الساعة السادسة. | I wake up at six{| o'clock}.
+أتناول الفطور مع عائلتي. | I eat breakfast with my family. / I have breakfast with my family.
+أذهب إلى المدرسة بالحافلة. | I go to school by bus. / I go to the school by bus. / I take the bus to school.
+أدرس كل يوم. | I study every day.
+= أبي
+أبي يعمل في مكتب. | My father works in an office. / My father works at an office.
+يذهب إلى العمل بالسيارة. | He goes to work by car.
+أمي تطبخ العشاء. | My mother cooks dinner. / My mother makes dinner.
+لا أشاهد التلفاز في الليل. | I do not watch TV at night. / I do not watch TV in the night.
+هو ينام متأخراً. | He goes to bed late. / He sleeps late.
+
+@unit 5
+= طعامي
+أنا جائع جداً. | I am very hungry.
+أحب الدجاج والأرز. | I like chicken and rice. / I love chicken and rice.
+لا أحب السمك. | I do not like fish.
+أختي تحب الموز. | My sister likes bananas. / My sister loves bananas.
+= في المطعم
+هل يمكنني الحصول على ماء، من فضلك؟ | Can I have {some |}water, please?
+أريد الشوربة، من فضلك. | I would like {the |some |}soup, please. / I want {the |some |}soup, please.
+هذه السلطة لذيذة. | This salad is delicious.
+الشاي حلو جداً. | The tea is very sweet. / The tea is too sweet.
+أنا عطشان لكني لست جائعاً. | I am thirsty, but I am not hungry.
+
+@unit 6
+= الوقت
+الساعة السادسة والنصف. | It is half past six. / It is six thirty.
+موعدي يوم الاثنين. | My appointment is on Monday.
+الحافلة القادمة الساعة التاسعة. | The next bus is at nine{| o'clock}.
+اليوم هو الثلاثاء. | Today is Tuesday. / It is Tuesday today.
+= أسبوعي
+أنا دائماً أصحو مبكراً. | I always wake up early. / I always get up early.
+أحياناً ألعب مع أصدقائي. | Sometimes I play with my friends. / I sometimes play with my friends.
+لا أشاهد التلفاز أبداً في الصباح. | I never watch TV in the morning.
+نزور جدتي يوم الجمعة. | We visit my grandmother on Friday. / We visit my grandmother on Fridays.
+إجازتنا في شهر يوليو. | Our vacation is in July. / Our holiday is in July.
+
+@unit 7
+= ملابسي
+أنا ألبس قميصاً أبيض. | I am wearing a white shirt.
+حذائي أسود. | My shoes are black.
+أحتاج بنطلوناً جديداً. | I need new pants. / I need a new pair of pants.
+هذه السترة كبيرة جداً. | This jacket is too big. / This jacket is very big.
+= ماذا يفعلون؟
+ما لون قميصك؟ | What color is your shirt?
+هي تلبس فستاناً أزرق. | She is wearing a blue dress.
+هو يجلس على كرسي. | He is sitting on a chair.
+هم يقفون عند الباب. | They are standing at the door. / They are standing by the door.
+
+@unit 8
+= الطقس
+الجو مشمس اليوم. | It is sunny today. / The weather is sunny today. / Today is sunny. / Today it is sunny.
+الجو حار في الصيف. | It is hot in summer. / It is hot in the summer.
+الجو بارد في الخارج. | It is cold outside.
+الشتاء فصلي المفضل. | Winter is my favorite season. / My favorite season is winter.
+= أستطيع
+أستطيع أن أسبح. | I can swim.
+لا أستطيع أن أقود سيارة. | I can not drive a car. / I can not drive.
+أخي يستطيع أن يطبخ. | My brother can cook.
+هل تستطيع ركوب الدراجة؟ | Can you ride a bike?
+نحن نخيم في الصحراء. | We camp in the desert. / We are camping in the desert.
+
+@unit 9
+= في المحل
+بكم هذا؟ | How much is this? / How much is it? / How much does this cost? / How much does it cost?
+إنه رخيص. | It is cheap. / It is inexpensive.
+أريد زجاجتين من الماء. | I want two bottles of water. / I need two bottles of water. / I would like two bottles of water.
+هل يمكنني الدفع بالبطاقة؟ | Can I pay by card? / Can I pay with a card?
+= التسوق
+أتسوق في السوبرماركت. | I shop at the supermarket. / I shop at a supermarket. / I shop in the supermarket.
+ليس معي نقود كثيرة. | I do not have much money. / I do not have a lot of money.
+أحتاج كيلو من الأرز. | I need a kilo of rice. / I need one kilo of rice.
+هذه هدية لأمي. | This is a gift for my mother. / This is a present for my mother.
+محل الكتب مغلق. | The bookstore is closed.
+
+@unit 10
+= أين المكان؟
+هل يوجد مستشفى قريب من هنا؟ | Is there a hospital near here? / Is there a hospital nearby?
+المسجد بجانب المدرسة. | The mosque is next to the school.
+المطعم أمام الحديقة. | The restaurant is in front of the park. / The restaurant is across from the park.
+المحطة ليست بعيدة. | The station is not far.
+= الطريق
+امش مباشرة إلى الأمام. | Go straight ahead. / Go straight. / Walk straight ahead. / Walk straight.
+انعطف يساراً عند البنك. | Turn left at the bank.
+أذهب إلى العمل مشياً. | I go to work on foot. / I walk to work.
+أين موقف الحافلات؟ | Where is the bus stop?
+أحتاج تذكرة إلى الرياض. | I need a ticket to Riyadh.
+
+@unit 11
+= هواياتي
+أحب القراءة. | I like reading. / I like to read. / I love reading. / I love to read.
+ألعب كرة القدم يوم الجمعة. | I play football on Friday. / I play football on Fridays. / I play soccer on Friday. / I play soccer on Fridays.
+أنا جيد في الرسم. | I am good at drawing. / I am good at painting.
+أريد أن أتعلم السباحة. | I want to learn to swim. / I want to learn swimming. / I want to learn how to swim.
+= مع الأصدقاء
+هل تريد أن تنضم إلينا؟ | Do you want to join us?
+نحن نتدرب كل يوم. | We practice every day.
+أختي تغني جيداً. | My sister sings well.
+لا أستطيع أن ألعب الشطرنج. | I can not play chess.
+أنا أستمع إلى الموسيقى في وقت فراغي. | I listen to music in my free time.
+
+@unit 12
+= أمس
+كنت في البيت أمس. | I was at home yesterday. / Yesterday I was at home. / I was home yesterday. / Yesterday I was home.
+كنت متعباً جداً. | I was very tired.
+قابلت صديقي. | I met my friend.
+أمي صنعت كعكة. | My mother made a cake. / My mother baked a cake.
+= الأسبوع الماضي
+ماذا فعلت في عطلة نهاية الأسبوع؟ | What did you do on the weekend? / What did you do on weekend? / What did you do at the weekend? / What did you do last weekend?
+ذهبنا إلى الشاطئ. | We went to the beach.
+الرحلة كانت رائعة. | The trip was amazing. / The trip was great. / The trip was wonderful.
+لم أشاهد التلفاز. | I did not watch TV.
+الزفاف كان الأسبوع الماضي. | The wedding was last week.

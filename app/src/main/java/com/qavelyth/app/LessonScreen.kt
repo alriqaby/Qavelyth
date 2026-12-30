@@ -90,7 +90,7 @@ fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: Aud
             index == lesson.steps.lastIndex && (progress.bestScore ?: 0) < ExamRules.SKILL_MIN ->
                 "ارجع إلى اختبار الدرس وانجح فيه أولاً."
             (type == "practice" || type == "story") && answered < questions.size -> "أجب عن كل الأسئلة للمتابعة."
-            type == "writing" && !written -> "اكتب ${step.getInt("minSentences")} جمل على الأقل للمتابعة."
+            type == "writing" && !written -> "ترجم كل سطر للمتابعة، أو أظهر نموذجه."
             else -> null
         }
         Page(
@@ -179,7 +179,7 @@ fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: Aud
                 }
             }
             if (type == "story") Story(step, translate, audio)
-            if (type == "writing") WritingTask(lesson.id, step) { written = it }
+            if (type == "writing") TranslationTask(lesson.id, step) { written = it }
             questions.forEach { q ->
                 Question(q, audio) { ok, given ->
                     course.answered(q, lesson.id, categoryOf(q, type), ok, given)

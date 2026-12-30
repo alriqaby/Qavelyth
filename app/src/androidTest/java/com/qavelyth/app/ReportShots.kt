@@ -5,7 +5,6 @@ import android.os.Build
 import android.os.ParcelFileDescriptor
 import android.util.Log
 import androidx.compose.ui.test.hasClickAction
-import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isEnabled
@@ -81,9 +80,9 @@ class ReportShots {
             save("a1u1l5", Progress(step = 1))
             openLesson(1, "a1u1l5")
             shot("writing")
-            app.onNode(hasSetTextAction()).performScrollTo().performTextInput("My name is Omar. I am from Jeddah. i am a student")
-            app.onNodeWithText("افحص كتابتي").performScrollTo().performClick()
-            shell("input keyevent 111")
+            app.onNodeWithTag("line_0_0").performScrollTo().performTextInput("my name is Sam")
+            app.onNodeWithTag("line_0_1").performScrollTo().performTextInput("I am form Jeddah.")
+            app.onNodeWithTag("check_0").performScrollTo().performClick()
             pages("writing_checked", 3)
             home()
         }

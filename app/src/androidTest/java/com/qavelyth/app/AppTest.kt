@@ -2,7 +2,6 @@ package com.qavelyth.app
 
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.performTextInput
-import androidx.compose.ui.test.hasSetTextAction
 import android.content.Context
 import android.graphics.Bitmap
 import android.media.MediaPlayer
@@ -282,7 +281,7 @@ class AppTest {
         assertTrue(level.units.size == 12 && level.units.all { it.lessons.size >= 4 })
     }
 
-    @Test fun writingIsSpellCheckedAndAFixCanBeTapped() {
+    @Test fun translationLinesAreCheckedOneByOne() {
         completeLessons(loadA1(context).units[0].lessons.size - 1)
         val store = ProgressStore(context)
         store.save("a1u1l5", Progress(step = 1))
@@ -292,14 +291,13 @@ class AppTest {
         app.onNodeWithTag("level_A1").performScrollTo().performClick()
         app.onNodeWithTag("unit_1").performClick()
         app.onNodeWithTag("lesson_a1u1l5").performScrollTo().performClick()
-        app.onNode(hasSetTextAction()).performScrollTo().performTextInput("I am a studnet.")
-        app.onNodeWithText("افحص كتابتي").performScrollTo().performClick()
-        app.waitUntil(20_000) { app.onAllNodesWithTag("spell_notes").fetchSemanticsNodes().isNotEmpty() }
-        app.onNodeWithText("student").performScrollTo()
+        app.onNodeWithTag("line_0_0").performScrollTo().performTextInput("My name is Sam.")
+        app.onNodeWithTag("line_0_1").performScrollTo().performTextInput("I am form Jeddah.")
+        app.onNodeWithTag("check_0").performScrollTo().performClick()
+        app.waitUntil(20_000) { app.onAllNodesWithTag("right_0_0").fetchSemanticsNodes().isNotEmpty() }
+        app.onNodeWithTag("model_0_1").performScrollTo()
         Thread.sleep(1000) // let the keyboard finish closing
-        shot("13_spelling")
-        app.onNodeWithText("student").performClick()
-        app.waitUntil(20_000) { app.onAllNodesWithTag("spell_ok").fetchSemanticsNodes().isNotEmpty() }
+        shot("13_translation")
     }
 
     /** The same screens in night mode, plus the story and writing pages. */

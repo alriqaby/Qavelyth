@@ -4252,20 +4252,84 @@
       },
       {
        "type": "writing",
-       "title": "اكتب: عرّف بنفسك",
-       "ar": "اكتب ثلاث جمل قصيرة على الأقل عن نفسك بالإنجليزية: اسمك، ومن أين أنت، وهل أنت طالب.",
-       "starters": [
-        "My name is …",
-        "I am from …",
-        "I am a …"
-       ],
-       "minSentences": 3,
-       "model": "Hello! My name is Omar. I am from Jeddah. I am a student.",
-       "checks": [
-        "ذكرت اسمي ومدينتي",
-        "استخدمت am بعد I",
-        "بدأت كل جملة بحرف كبير",
-        "أنهيت كل جملة بنقطة"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "هذا أنا",
+         "rows": [
+          {
+           "ar": "اسمي سام.",
+           "model": "My name is Sam.",
+           "accept": [
+            "My name is Sam.",
+            "I am Sam."
+           ]
+          },
+          {
+           "ar": "أنا من جدة.",
+           "model": "I am from Jeddah.",
+           "accept": [
+            "I am from Jeddah."
+           ]
+          },
+          {
+           "ar": "أنا طالب.",
+           "model": "I am a student.",
+           "accept": [
+            "I am a student."
+           ]
+          },
+          {
+           "ar": "تشرفت بلقائك.",
+           "model": "Nice to meet you.",
+           "accept": [
+            "Nice to meet you.",
+            "It is nice to meet you."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "صديقي",
+         "rows": [
+          {
+           "ar": "هذا صديقي.",
+           "model": "This is my friend.",
+           "accept": [
+            "This is my friend."
+           ]
+          },
+          {
+           "ar": "اسمه عمر.",
+           "model": "His name is Omar.",
+           "accept": [
+            "His name is Omar."
+           ]
+          },
+          {
+           "ar": "هو من الرياض.",
+           "model": "He is from Riyadh.",
+           "accept": [
+            "He is from Riyadh."
+           ]
+          },
+          {
+           "ar": "هو ليس طالباً.",
+           "model": "He is not a student.",
+           "accept": [
+            "He is not a student."
+           ]
+          },
+          {
+           "ar": "هو مهندس.",
+           "model": "He is an engineer.",
+           "accept": [
+            "He is an engineer."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -8305,19 +8369,87 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب ثلاث جمل على الأقل عن عائلتك: من فيها، وكم أعمارهم.",
-       "starters": [
-        "I have …",
-        "My mother is …",
-        "My brother is … years old."
-       ],
-       "minSentences": 3,
-       "model": "I have a small family. I have one sister. She is ten years old.",
-       "checks": [
-        "ذكرت فرداً من عائلتي",
-        "استخدمت have أو has",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "عائلتي",
+         "rows": [
+          {
+           "ar": "عندي عائلة صغيرة.",
+           "model": "I have a small family.",
+           "accept": [
+            "I have a small family.",
+            "We have a small family."
+           ]
+          },
+          {
+           "ar": "أبي مهندس.",
+           "model": "My father is an engineer.",
+           "accept": [
+            "My father is an engineer."
+           ]
+          },
+          {
+           "ar": "أمي معلمة.",
+           "model": "My mother is a teacher.",
+           "accept": [
+            "My mother is a teacher."
+           ]
+          },
+          {
+           "ar": "عندي أخ واحد وأخت واحدة.",
+           "model": "I have one brother and one sister.",
+           "accept": [
+            "I have one brother and one sister.",
+            "I have a brother and a sister."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "أخي",
+         "rows": [
+          {
+           "ar": "اسم أخي آدم.",
+           "model": "My brother's name is Adam.",
+           "accept": [
+            "My brother's name is Adam.",
+            "The name of my brother is Adam."
+           ]
+          },
+          {
+           "ar": "عمره عشر سنوات.",
+           "model": "He is ten years old.",
+           "accept": [
+            "He is ten years old.",
+            "He is ten."
+           ]
+          },
+          {
+           "ar": "أختي عمرها خمس سنوات.",
+           "model": "My sister is five years old.",
+           "accept": [
+            "My sister is five years old.",
+            "My sister is five."
+           ]
+          },
+          {
+           "ar": "جدي كبير في السن.",
+           "model": "My grandfather is old.",
+           "accept": [
+            "My grandfather is old."
+           ]
+          },
+          {
+           "ar": "نحن من السعودية.",
+           "model": "We are from Saudi Arabia.",
+           "accept": [
+            "We are from Saudi Arabia."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -8481,7 +8613,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -11365,19 +11497,86 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "صف غرفتك بثلاث جمل على الأقل: ماذا يوجد فيها وأين.",
-       "starters": [
-        "There is …",
-        "There are …",
-        "My … is on …"
-       ],
-       "minSentences": 3,
-       "model": "There is a bed in my room. There are two windows. My lamp is on the table.",
-       "checks": [
-        "استخدمت there is أو there are",
-        "استخدمت in أو on أو under",
-        "أنهيت كل جملة بنقطة"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "غرفتي",
+         "rows": [
+          {
+           "ar": "غرفتي صغيرة ونظيفة.",
+           "model": "My room is small and clean.",
+           "accept": [
+            "My room is small and clean.",
+            "My bedroom is small and clean."
+           ]
+          },
+          {
+           "ar": "يوجد سرير وكرسي.",
+           "model": "There is a bed and a chair.",
+           "accept": [
+            "There is a bed and a chair.",
+            "There is a bed and there is a chair."
+           ]
+          },
+          {
+           "ar": "حقيبتي تحت السرير.",
+           "model": "My bag is under the bed.",
+           "accept": [
+            "My bag is under the bed."
+           ]
+          },
+          {
+           "ar": "هاتفي على الطاولة.",
+           "model": "My phone is on the table.",
+           "accept": [
+            "My phone is on the table.",
+            "My telephone is on the table."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "بيتنا",
+         "rows": [
+          {
+           "ar": "هذا بيتنا.",
+           "model": "This is our house.",
+           "accept": [
+            "This is our house.",
+            "This is our home."
+           ]
+          },
+          {
+           "ar": "توجد ثلاث غرف نوم.",
+           "model": "There are three bedrooms.",
+           "accept": [
+            "There are three bedrooms."
+           ]
+          },
+          {
+           "ar": "المطبخ كبير.",
+           "model": "The kitchen is big.",
+           "accept": [
+            "The kitchen is big."
+           ]
+          },
+          {
+           "ar": "السيارة في الكراج.",
+           "model": "The car is in the garage.",
+           "accept": [
+            "The car is in the garage."
+           ]
+          },
+          {
+           "ar": "هل الحليب في الثلاجة؟",
+           "model": "Is the milk in the fridge?",
+           "accept": [
+            "Is the milk in the fridge?"
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -11541,7 +11740,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -14397,19 +14596,90 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب عن يومك بثلاث جمل على الأقل.",
-       "starters": [
-        "I wake up …",
-        "I eat …",
-        "I don't …"
-       ],
-       "minSentences": 3,
-       "model": "I wake up at seven. I drink tea and go to work. I don't sleep late.",
-       "checks": [
-        "استخدمت أفعال المضارع البسيط",
-        "لم أضع am قبل الفعل",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "صباحي",
+         "rows": [
+          {
+           "ar": "أصحو الساعة السادسة.",
+           "model": "I wake up at six.",
+           "accept": [
+            "I wake up at six.",
+            "I wake up at six o'clock."
+           ]
+          },
+          {
+           "ar": "أتناول الفطور مع عائلتي.",
+           "model": "I eat breakfast with my family.",
+           "accept": [
+            "I eat breakfast with my family.",
+            "I have breakfast with my family."
+           ]
+          },
+          {
+           "ar": "أذهب إلى المدرسة بالحافلة.",
+           "model": "I go to school by bus.",
+           "accept": [
+            "I go to school by bus.",
+            "I go to the school by bus.",
+            "I take the bus to school."
+           ]
+          },
+          {
+           "ar": "أدرس كل يوم.",
+           "model": "I study every day.",
+           "accept": [
+            "I study every day."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "أبي",
+         "rows": [
+          {
+           "ar": "أبي يعمل في مكتب.",
+           "model": "My father works in an office.",
+           "accept": [
+            "My father works in an office.",
+            "My father works at an office."
+           ]
+          },
+          {
+           "ar": "يذهب إلى العمل بالسيارة.",
+           "model": "He goes to work by car.",
+           "accept": [
+            "He goes to work by car."
+           ]
+          },
+          {
+           "ar": "أمي تطبخ العشاء.",
+           "model": "My mother cooks dinner.",
+           "accept": [
+            "My mother cooks dinner.",
+            "My mother makes dinner."
+           ]
+          },
+          {
+           "ar": "لا أشاهد التلفاز في الليل.",
+           "model": "I do not watch TV at night.",
+           "accept": [
+            "I do not watch TV at night.",
+            "I do not watch TV in the night."
+           ]
+          },
+          {
+           "ar": "هو ينام متأخراً.",
+           "model": "He goes to bed late.",
+           "accept": [
+            "He goes to bed late.",
+            "He sleeps late."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -14573,7 +14843,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -18157,19 +18427,91 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب ثلاث جمل عن الطعام الذي تحبه والذي لا تحبه.",
-       "starters": [
-        "I like …",
-        "I don't like …",
-        "I would like …"
-       ],
-       "minSentences": 3,
-       "model": "I like rice and chicken. I don't like fish. I would like some juice.",
-       "checks": [
-        "استخدمت like",
-        "ذكرت شيئاً لا أحبه",
-        "أنهيت كل جملة بنقطة"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "طعامي",
+         "rows": [
+          {
+           "ar": "أنا جائع جداً.",
+           "model": "I am very hungry.",
+           "accept": [
+            "I am very hungry."
+           ]
+          },
+          {
+           "ar": "أحب الدجاج والأرز.",
+           "model": "I like chicken and rice.",
+           "accept": [
+            "I like chicken and rice.",
+            "I love chicken and rice."
+           ]
+          },
+          {
+           "ar": "لا أحب السمك.",
+           "model": "I do not like fish.",
+           "accept": [
+            "I do not like fish."
+           ]
+          },
+          {
+           "ar": "أختي تحب الموز.",
+           "model": "My sister likes bananas.",
+           "accept": [
+            "My sister likes bananas.",
+            "My sister loves bananas."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "في المطعم",
+         "rows": [
+          {
+           "ar": "هل يمكنني الحصول على ماء، من فضلك؟",
+           "model": "Can I have some water, please?",
+           "accept": [
+            "Can I have some water, please?",
+            "Can I have water, please?"
+           ]
+          },
+          {
+           "ar": "أريد الشوربة، من فضلك.",
+           "model": "I would like the soup, please.",
+           "accept": [
+            "I would like the soup, please.",
+            "I would like some soup, please.",
+            "I would like soup, please.",
+            "I want the soup, please.",
+            "I want some soup, please.",
+            "I want soup, please."
+           ]
+          },
+          {
+           "ar": "هذه السلطة لذيذة.",
+           "model": "This salad is delicious.",
+           "accept": [
+            "This salad is delicious."
+           ]
+          },
+          {
+           "ar": "الشاي حلو جداً.",
+           "model": "The tea is very sweet.",
+           "accept": [
+            "The tea is very sweet.",
+            "The tea is too sweet."
+           ]
+          },
+          {
+           "ar": "أنا عطشان لكني لست جائعاً.",
+           "model": "I am thirsty, but I am not hungry.",
+           "accept": [
+            "I am thirsty, but I am not hungry."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -18333,7 +18675,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -21204,19 +21546,89 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب ثلاث جمل عن أسبوعك: أيام ومواعيد.",
-       "starters": [
-        "On Sunday I …",
-        "I usually …",
-        "At … I …"
-       ],
-       "minSentences": 3,
-       "model": "On Sunday I work. I usually wake up at six. I never sleep late.",
-       "checks": [
-        "استخدمت on أو at",
-        "استخدمت ظرف تكرار",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "الوقت",
+         "rows": [
+          {
+           "ar": "الساعة السادسة والنصف.",
+           "model": "It is half past six.",
+           "accept": [
+            "It is half past six.",
+            "It is six thirty."
+           ]
+          },
+          {
+           "ar": "موعدي يوم الاثنين.",
+           "model": "My appointment is on Monday.",
+           "accept": [
+            "My appointment is on Monday."
+           ]
+          },
+          {
+           "ar": "الحافلة القادمة الساعة التاسعة.",
+           "model": "The next bus is at nine.",
+           "accept": [
+            "The next bus is at nine.",
+            "The next bus is at nine o'clock."
+           ]
+          },
+          {
+           "ar": "اليوم هو الثلاثاء.",
+           "model": "Today is Tuesday.",
+           "accept": [
+            "Today is Tuesday.",
+            "It is Tuesday today."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "أسبوعي",
+         "rows": [
+          {
+           "ar": "أنا دائماً أصحو مبكراً.",
+           "model": "I always wake up early.",
+           "accept": [
+            "I always wake up early.",
+            "I always get up early."
+           ]
+          },
+          {
+           "ar": "أحياناً ألعب مع أصدقائي.",
+           "model": "Sometimes I play with my friends.",
+           "accept": [
+            "Sometimes I play with my friends.",
+            "I sometimes play with my friends."
+           ]
+          },
+          {
+           "ar": "لا أشاهد التلفاز أبداً في الصباح.",
+           "model": "I never watch TV in the morning.",
+           "accept": [
+            "I never watch TV in the morning."
+           ]
+          },
+          {
+           "ar": "نزور جدتي يوم الجمعة.",
+           "model": "We visit my grandmother on Friday.",
+           "accept": [
+            "We visit my grandmother on Friday.",
+            "We visit my grandmother on Fridays."
+           ]
+          },
+          {
+           "ar": "إجازتنا في شهر يوليو.",
+           "model": "Our vacation is in July.",
+           "accept": [
+            "Our vacation is in July.",
+            "Our holiday is in July."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -21380,7 +21792,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -24248,19 +24660,78 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "صف ما تلبسه الآن بثلاث جمل على الأقل.",
-       "starters": [
-        "I am wearing …",
-        "My … is …",
-        "I am not wearing …"
-       ],
-       "minSentences": 3,
-       "model": "I am wearing a blue shirt. My pants are black. I am not wearing a hat.",
-       "checks": [
-        "استخدمت am wearing",
-        "ذكرت لوناً قبل الاسم",
-        "أنهيت كل جملة بنقطة"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "ملابسي",
+         "rows": [
+          {
+           "ar": "أنا ألبس قميصاً أبيض.",
+           "model": "I am wearing a white shirt.",
+           "accept": [
+            "I am wearing a white shirt."
+           ]
+          },
+          {
+           "ar": "حذائي أسود.",
+           "model": "My shoes are black.",
+           "accept": [
+            "My shoes are black."
+           ]
+          },
+          {
+           "ar": "أحتاج بنطلوناً جديداً.",
+           "model": "I need new pants.",
+           "accept": [
+            "I need new pants.",
+            "I need a new pair of pants."
+           ]
+          },
+          {
+           "ar": "هذه السترة كبيرة جداً.",
+           "model": "This jacket is too big.",
+           "accept": [
+            "This jacket is too big.",
+            "This jacket is very big."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "ماذا يفعلون؟",
+         "rows": [
+          {
+           "ar": "ما لون قميصك؟",
+           "model": "What color is your shirt?",
+           "accept": [
+            "What color is your shirt?"
+           ]
+          },
+          {
+           "ar": "هي تلبس فستاناً أزرق.",
+           "model": "She is wearing a blue dress.",
+           "accept": [
+            "She is wearing a blue dress."
+           ]
+          },
+          {
+           "ar": "هو يجلس على كرسي.",
+           "model": "He is sitting on a chair.",
+           "accept": [
+            "He is sitting on a chair."
+           ]
+          },
+          {
+           "ar": "هم يقفون عند الباب.",
+           "model": "They are standing at the door.",
+           "accept": [
+            "They are standing at the door.",
+            "They are standing by the door."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -24424,7 +24895,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -27280,19 +27751,89 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب عن الطقس في مدينتك وما تستطيع فعله.",
-       "starters": [
-        "It is … in …",
-        "In summer …",
-        "I can …"
-       ],
-       "minSentences": 3,
-       "model": "It is very hot in Riyadh in summer. I can swim. I can't play outside at noon.",
-       "checks": [
-        "استخدمت It is",
-        "استخدمت can أو can't",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "الطقس",
+         "rows": [
+          {
+           "ar": "الجو مشمس اليوم.",
+           "model": "It is sunny today.",
+           "accept": [
+            "It is sunny today.",
+            "The weather is sunny today.",
+            "Today is sunny.",
+            "Today it is sunny."
+           ]
+          },
+          {
+           "ar": "الجو حار في الصيف.",
+           "model": "It is hot in summer.",
+           "accept": [
+            "It is hot in summer.",
+            "It is hot in the summer."
+           ]
+          },
+          {
+           "ar": "الجو بارد في الخارج.",
+           "model": "It is cold outside.",
+           "accept": [
+            "It is cold outside."
+           ]
+          },
+          {
+           "ar": "الشتاء فصلي المفضل.",
+           "model": "Winter is my favorite season.",
+           "accept": [
+            "Winter is my favorite season.",
+            "My favorite season is winter."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "أستطيع",
+         "rows": [
+          {
+           "ar": "أستطيع أن أسبح.",
+           "model": "I can swim.",
+           "accept": [
+            "I can swim."
+           ]
+          },
+          {
+           "ar": "لا أستطيع أن أقود سيارة.",
+           "model": "I can not drive a car.",
+           "accept": [
+            "I can not drive a car.",
+            "I can not drive."
+           ]
+          },
+          {
+           "ar": "أخي يستطيع أن يطبخ.",
+           "model": "My brother can cook.",
+           "accept": [
+            "My brother can cook."
+           ]
+          },
+          {
+           "ar": "هل تستطيع ركوب الدراجة؟",
+           "model": "Can you ride a bike?",
+           "accept": [
+            "Can you ride a bike?"
+           ]
+          },
+          {
+           "ar": "نحن نخيم في الصحراء.",
+           "model": "We camp in the desert.",
+           "accept": [
+            "We camp in the desert.",
+            "We are camping in the desert."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -27459,7 +28000,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -30283,19 +30824,94 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب حواراً قصيراً أو ثلاث جمل عن شيء تريد شراءه.",
-       "starters": [
-        "I want to buy …",
-        "How much …?",
-        "I'll take …"
-       ],
-       "minSentences": 3,
-       "model": "I want to buy a new phone. It is not cheap. I don't have much money.",
-       "checks": [
-        "استخدمت How much أو I want to buy",
-        "ذكرت سعراً أو وصفاً",
-        "أنهيت كل جملة بعلامة ترقيم"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "في المحل",
+         "rows": [
+          {
+           "ar": "بكم هذا؟",
+           "model": "How much is this?",
+           "accept": [
+            "How much is this?",
+            "How much is it?",
+            "How much does this cost?",
+            "How much does it cost?"
+           ]
+          },
+          {
+           "ar": "إنه رخيص.",
+           "model": "It is cheap.",
+           "accept": [
+            "It is cheap.",
+            "It is inexpensive."
+           ]
+          },
+          {
+           "ar": "أريد زجاجتين من الماء.",
+           "model": "I want two bottles of water.",
+           "accept": [
+            "I want two bottles of water.",
+            "I need two bottles of water.",
+            "I would like two bottles of water."
+           ]
+          },
+          {
+           "ar": "هل يمكنني الدفع بالبطاقة؟",
+           "model": "Can I pay by card?",
+           "accept": [
+            "Can I pay by card?",
+            "Can I pay with a card?"
+           ]
+          }
+         ]
+        },
+        {
+         "title": "التسوق",
+         "rows": [
+          {
+           "ar": "أتسوق في السوبرماركت.",
+           "model": "I shop at the supermarket.",
+           "accept": [
+            "I shop at the supermarket.",
+            "I shop at a supermarket.",
+            "I shop in the supermarket."
+           ]
+          },
+          {
+           "ar": "ليس معي نقود كثيرة.",
+           "model": "I do not have much money.",
+           "accept": [
+            "I do not have much money.",
+            "I do not have a lot of money."
+           ]
+          },
+          {
+           "ar": "أحتاج كيلو من الأرز.",
+           "model": "I need a kilo of rice.",
+           "accept": [
+            "I need a kilo of rice.",
+            "I need one kilo of rice."
+           ]
+          },
+          {
+           "ar": "هذه هدية لأمي.",
+           "model": "This is a gift for my mother.",
+           "accept": [
+            "This is a gift for my mother.",
+            "This is a present for my mother."
+           ]
+          },
+          {
+           "ar": "محل الكتب مغلق.",
+           "model": "The bookstore is closed.",
+           "accept": [
+            "The bookstore is closed."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -30459,7 +31075,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -33291,19 +33907,88 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "صف الطريق من بيتك إلى مكان قريب بثلاث جمل.",
-       "starters": [
-        "Go …",
-        "Turn …",
-        "The … is next to …"
-       ],
-       "minSentences": 3,
-       "model": "Go straight from my house. Turn right at the corner. The mosque is next to the park.",
-       "checks": [
-        "استخدمت فعل أمر",
-        "استخدمت كلمة مكان مثل next to",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "أين المكان؟",
+         "rows": [
+          {
+           "ar": "هل يوجد مستشفى قريب من هنا؟",
+           "model": "Is there a hospital near here?",
+           "accept": [
+            "Is there a hospital near here?",
+            "Is there a hospital nearby?"
+           ]
+          },
+          {
+           "ar": "المسجد بجانب المدرسة.",
+           "model": "The mosque is next to the school.",
+           "accept": [
+            "The mosque is next to the school."
+           ]
+          },
+          {
+           "ar": "المطعم أمام الحديقة.",
+           "model": "The restaurant is in front of the park.",
+           "accept": [
+            "The restaurant is in front of the park.",
+            "The restaurant is across from the park."
+           ]
+          },
+          {
+           "ar": "المحطة ليست بعيدة.",
+           "model": "The station is not far.",
+           "accept": [
+            "The station is not far."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "الطريق",
+         "rows": [
+          {
+           "ar": "امش مباشرة إلى الأمام.",
+           "model": "Go straight ahead.",
+           "accept": [
+            "Go straight ahead.",
+            "Go straight.",
+            "Walk straight ahead.",
+            "Walk straight."
+           ]
+          },
+          {
+           "ar": "انعطف يساراً عند البنك.",
+           "model": "Turn left at the bank.",
+           "accept": [
+            "Turn left at the bank."
+           ]
+          },
+          {
+           "ar": "أذهب إلى العمل مشياً.",
+           "model": "I go to work on foot.",
+           "accept": [
+            "I go to work on foot.",
+            "I walk to work."
+           ]
+          },
+          {
+           "ar": "أين موقف الحافلات؟",
+           "model": "Where is the bus stop?",
+           "accept": [
+            "Where is the bus stop?"
+           ]
+          },
+          {
+           "ar": "أحتاج تذكرة إلى الرياض.",
+           "model": "I need a ticket to Riyadh.",
+           "accept": [
+            "I need a ticket to Riyadh."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -33467,7 +34152,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -36299,19 +36984,91 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "اكتب عن هواياتك بثلاث جمل على الأقل.",
-       "starters": [
-        "I like …ing",
-        "I am good at …",
-        "I want to learn …"
-       ],
-       "minSentences": 3,
-       "model": "I like reading and swimming. I am good at cooking. I want to learn tennis.",
-       "checks": [
-        "استخدمت like مع ing",
-        "استخدمت good at أو want to",
-        "أنهيت كل جملة بنقطة"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "هواياتي",
+         "rows": [
+          {
+           "ar": "أحب القراءة.",
+           "model": "I like reading.",
+           "accept": [
+            "I like reading.",
+            "I like to read.",
+            "I love reading.",
+            "I love to read."
+           ]
+          },
+          {
+           "ar": "ألعب كرة القدم يوم الجمعة.",
+           "model": "I play football on Friday.",
+           "accept": [
+            "I play football on Friday.",
+            "I play football on Fridays.",
+            "I play soccer on Friday.",
+            "I play soccer on Fridays."
+           ]
+          },
+          {
+           "ar": "أنا جيد في الرسم.",
+           "model": "I am good at drawing.",
+           "accept": [
+            "I am good at drawing.",
+            "I am good at painting."
+           ]
+          },
+          {
+           "ar": "أريد أن أتعلم السباحة.",
+           "model": "I want to learn to swim.",
+           "accept": [
+            "I want to learn to swim.",
+            "I want to learn swimming.",
+            "I want to learn how to swim."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "مع الأصدقاء",
+         "rows": [
+          {
+           "ar": "هل تريد أن تنضم إلينا؟",
+           "model": "Do you want to join us?",
+           "accept": [
+            "Do you want to join us?"
+           ]
+          },
+          {
+           "ar": "نحن نتدرب كل يوم.",
+           "model": "We practice every day.",
+           "accept": [
+            "We practice every day."
+           ]
+          },
+          {
+           "ar": "أختي تغني جيداً.",
+           "model": "My sister sings well.",
+           "accept": [
+            "My sister sings well."
+           ]
+          },
+          {
+           "ar": "لا أستطيع أن ألعب الشطرنج.",
+           "model": "I can not play chess.",
+           "accept": [
+            "I can not play chess."
+           ]
+          },
+          {
+           "ar": "أنا أستمع إلى الموسيقى في وقت فراغي.",
+           "model": "I listen to music in my free time.",
+           "accept": [
+            "I listen to music in my free time."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -36475,7 +37232,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]
@@ -39356,19 +40113,91 @@
       },
       {
        "type": "writing",
-       "title": "اكتب",
-       "ar": "احكِ عن يومك أمس بثلاث جمل على الأقل.",
-       "starters": [
-        "Yesterday I was …",
-        "I went …",
-        "I didn't …"
-       ],
-       "minSentences": 3,
-       "model": "Yesterday I was busy. I went to work. I didn't watch TV.",
-       "checks": [
-        "استخدمت was أو were",
-        "استخدمت فعلاً في الماضي",
-        "بدأت كل جملة بحرف كبير"
+       "title": "ترجم",
+       "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».",
+       "texts": [
+        {
+         "title": "أمس",
+         "rows": [
+          {
+           "ar": "كنت في البيت أمس.",
+           "model": "I was at home yesterday.",
+           "accept": [
+            "I was at home yesterday.",
+            "Yesterday I was at home.",
+            "I was home yesterday.",
+            "Yesterday I was home."
+           ]
+          },
+          {
+           "ar": "كنت متعباً جداً.",
+           "model": "I was very tired.",
+           "accept": [
+            "I was very tired."
+           ]
+          },
+          {
+           "ar": "قابلت صديقي.",
+           "model": "I met my friend.",
+           "accept": [
+            "I met my friend."
+           ]
+          },
+          {
+           "ar": "أمي صنعت كعكة.",
+           "model": "My mother made a cake.",
+           "accept": [
+            "My mother made a cake.",
+            "My mother baked a cake."
+           ]
+          }
+         ]
+        },
+        {
+         "title": "الأسبوع الماضي",
+         "rows": [
+          {
+           "ar": "ماذا فعلت في عطلة نهاية الأسبوع؟",
+           "model": "What did you do on the weekend?",
+           "accept": [
+            "What did you do on the weekend?",
+            "What did you do on weekend?",
+            "What did you do at the weekend?",
+            "What did you do last weekend?"
+           ]
+          },
+          {
+           "ar": "ذهبنا إلى الشاطئ.",
+           "model": "We went to the beach.",
+           "accept": [
+            "We went to the beach."
+           ]
+          },
+          {
+           "ar": "الرحلة كانت رائعة.",
+           "model": "The trip was amazing.",
+           "accept": [
+            "The trip was amazing.",
+            "The trip was great.",
+            "The trip was wonderful."
+           ]
+          },
+          {
+           "ar": "لم أشاهد التلفاز.",
+           "model": "I did not watch TV.",
+           "accept": [
+            "I did not watch TV."
+           ]
+          },
+          {
+           "ar": "الزفاف كان الأسبوع الماضي.",
+           "model": "The wedding was last week.",
+           "accept": [
+            "The wedding was last week."
+           ]
+          }
+         ]
+        }
        ]
       },
       {
@@ -39535,7 +40364,7 @@
        "points": [
         "أنهيت دروس الوحدة",
         "قرأت جزءاً من قصة عمر",
-        "تدربت على الكتابة"
+        "ترجمت نصين إلى الإنجليزية"
        ]
       }
      ]

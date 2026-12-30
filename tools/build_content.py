@@ -217,13 +217,53 @@ def lesson(rng, unit, number, block):
                     "extra": d_meaning}
 
 
+def wordings(pattern):
+    """Every sentence a pattern stands for: {a|b} is a choice, " / " separates whole sentences."""
+    out = []
+    for whole in pattern.split(" / "):
+        forms = [""]
+        for part in re.split(r"(\{[^}]*\})", whole.strip()):
+            choices = part[1:-1].split("|") if part.startswith("{") else [part]
+            forms = [f + c for f in forms for c in choices]
+        out += [re.sub(r" +", " ", f).replace(" ,", ",").strip() for f in forms]
+    return list(dict.fromkeys(out))
+
+
+def translations():
+    """content_src/a1/translations.txt as {unit: [text, …]}."""
+    units, unit = {}, None
+    for line in (SRC / "translations.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        if line.startswith("@unit"):
+            unit = int(line.split()[1])
+            units[unit] = []
+        elif line.startswith("="):
+            units[unit].append({"title": line[1:].strip(), "rows": []})
+        else:
+            arabic, english = (part.strip() for part in line.split("|", 1))
+            accept = wordings(english)
+            units[unit][-1]["rows"].append({"ar": arabic, "model": accept[0], "accept": accept})
+    assert all(len(texts) == 2 and all(4 <= len(t["rows"]) <= 6 for t in texts) for texts in units.values()), \
+        "each unit needs two texts of 4 to 6 lines"
+    return units
+
+
+def translation_writing(units):
+    """Every unit's writing step is translation from Arabic, unit 1 included."""
+    texts = translations()
+    for unit in units:
+        for les in unit["lessons"]:
+            les["steps"] = [{"type": "writing", "title": "ترجم",
+                             "ar": "ترجم كل سطر إلى الإنجليزية، ثم اضغط «تحقق».", "texts": texts[unit["id"]]}
+                            if step["type"] == "writing" else step for step in les["steps"]]
+
+
 def review(rng, unit, block, banks, glossary):
     for item in next(rest for k, rest in block["rows"] if k == "gl").split("; "):
         word, _, meaning = item.partition("=")
         glossary[word.strip().lower()] = meaning.strip()
-    (w_prompt, starters, model, checks), = rows(block, "write")
-    writing = {"type": "writing", "title": "اكتب", "ar": w_prompt, "starters": starters.split(";"),
-               "minSentences": 3, "model": model, "checks": checks.split(";")}
+    writing = {"type": "writing"}  # filled by translation_writing
     test = []
     for bank in banks:  # two questions from each lesson of the unit, not the ones just asked
         test += [bank["extra"], rng.choice(bank["grammar"])]
@@ -236,7 +276,7 @@ def review(rng, unit, block, banks, glossary):
         writing,
         {"type": "quiz", "title": "اختبار الوحدة", "questions": test},
         {"type": "summary", "title": "ملخص الوحدة", "points": [
-            "أنهيت دروس الوحدة", "قرأت جزءاً من قصة عمر", "تدربت على الكتابة"]},
+            "أنهيت دروس الوحدة", "قرأت جزءاً من قصة عمر", "ترجمت نصين إلى الإنجليزية"]},
     ]}
     return result
 
@@ -579,6 +619,7 @@ def main():
     word_lessons(units)
     extend_unit_tests(units)
     exam["reading"] = [{"unit": u["id"], **story_of_unit_one(u)} for u in units]
+    translation_writing(units)
     data["units"], data["exam"] = units, exam
     data["topics"] = grammar_topics(units)
     place_rules_first(units, data["topics"])
