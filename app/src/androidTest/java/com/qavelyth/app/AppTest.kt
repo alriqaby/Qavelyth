@@ -19,6 +19,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.json.JSONArray
 import org.json.JSONObject
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.BeforeClass
@@ -196,14 +197,30 @@ class AppTest {
         clearProgress()
         completeLessons(1)
         app.activityRule.scenario.recreate()
+        val units = loadA1(context).units
+        val words = learnedWords(units, setOf(units[0].lessons[0].id))
+        val (id, word) = words.entries.first().toPair()
         app.onNodeWithTag("review").performScrollTo().performClick()
-        app.onNodeWithTag("review_show").performClick()
+        // A new word: pick its meaning.
+        app.onNodeWithText(word.getString("ar")).performScrollTo().performClick()
         shot("9_review")
-        app.onNodeWithTag("grade_GOOD").performClick()
-        val store = ProgressStore(context)
-        val card = store.cards().values.single()
-        store.close()
+        app.onNodeWithTag("review_next").performClick()
+        var store = ProgressStore(context)
+        val card = store.cards().getValue(id)
         assertTrue(card.due == today() + 1 && card.reps == 1)
+        // The next time it is due, the learner writes it.
+        store.saveCard(id, card.copy(due = today()))
+        store.close()
+        back()
+        app.onNodeWithTag("review").performScrollTo().performClick()
+        app.onNodeWithTag("review_input").performScrollTo().performTextInput(word.getString("en"))
+        app.onNodeWithTag("review_check").performClick()
+        Thread.sleep(1000) // let the keyboard finish closing
+        shot("9_review_write")
+        app.onNodeWithTag("review_next").performClick()
+        store = ProgressStore(context)
+        assertEquals(2, store.cards().getValue(id).reps)
+        store.close()
     }
 
     @Test fun aRuleIsCompleteOnlyAfterItsAssessment() {
