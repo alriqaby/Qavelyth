@@ -59,7 +59,7 @@ fun ReviewScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, ba
     val id = queue.firstOrNull()
     val word = id?.let { words[it] }
 
-    if (word == null) {
+    if (id == null || word == null) {
         Page(title = "المراجعة اليومية", back = back) {
             Panel {
                 Text(
