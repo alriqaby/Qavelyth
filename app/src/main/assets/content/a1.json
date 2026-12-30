@@ -44213,6 +44213,119 @@
        ]
       }
      ]
+    },
+    {
+     "title": "يومي",
+     "rows": [
+      {
+       "ar": "أنا أعمل في مستشفى.",
+       "model": "I work at a hospital.",
+       "accept": [
+        "I work at a hospital.",
+        "I work in a hospital."
+       ]
+      },
+      {
+       "ar": "أذهب إلى العمل بالسيارة.",
+       "model": "I go to work by car.",
+       "accept": [
+        "I go to work by car.",
+        "I drive to work."
+       ]
+      },
+      {
+       "ar": "أتناول الغداء الساعة الواحدة.",
+       "model": "I eat lunch at one.",
+       "accept": [
+        "I eat lunch at one.",
+        "I eat lunch at one o'clock.",
+        "I have lunch at one.",
+        "I have lunch at one o'clock."
+       ]
+      },
+      {
+       "ar": "في المساء أقرأ أو أشاهد التلفاز.",
+       "model": "In the evening I read or watch TV.",
+       "accept": [
+        "In the evening I read or watch TV.",
+        "In the evening, I read or I watch TV.",
+        "I read or watch TV in the evening."
+       ]
+      },
+      {
+       "ar": "لا أشرب القهوة في الليل.",
+       "model": "I do not drink coffee at night.",
+       "accept": [
+        "I do not drink coffee at night.",
+        "At night I do not drink coffee."
+       ]
+      },
+      {
+       "ar": "أزور عائلتي يوم الجمعة.",
+       "model": "I visit my family on Friday.",
+       "accept": [
+        "I visit my family on Friday.",
+        "I visit my family on Fridays.",
+        "On Friday I visit my family.",
+        "On Fridays I visit my family."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "رحلتي",
+     "rows": [
+      {
+       "ar": "ذهبنا إلى الرياض الأسبوع الماضي.",
+       "model": "We went to Riyadh last week.",
+       "accept": [
+        "We went to Riyadh last week.",
+        "Last week we went to Riyadh."
+       ]
+      },
+      {
+       "ar": "الفندق كان قريباً من الحديقة.",
+       "model": "The hotel was near the park.",
+       "accept": [
+        "The hotel was near the park.",
+        "The hotel was close to the park."
+       ]
+      },
+      {
+       "ar": "الجو كان بارداً في الليل.",
+       "model": "It was cold at night.",
+       "accept": [
+        "It was cold at night.",
+        "The weather was cold at night.",
+        "At night it was cold."
+       ]
+      },
+      {
+       "ar": "أكلنا في مطعم جيد.",
+       "model": "We ate at a good restaurant.",
+       "accept": [
+        "We ate at a good restaurant.",
+        "We ate in a good restaurant."
+       ]
+      },
+      {
+       "ar": "اشتريت هدية لأختي.",
+       "model": "I bought a gift for my sister.",
+       "accept": [
+        "I bought a gift for my sister.",
+        "I bought a present for my sister.",
+        "I bought my sister a gift.",
+        "I bought my sister a present."
+       ]
+      },
+      {
+       "ar": "نريد أن نذهب مرة أخرى.",
+       "model": "We want to go again.",
+       "accept": [
+        "We want to go again."
+       ]
+      }
+     ]
     }
    ]
   },

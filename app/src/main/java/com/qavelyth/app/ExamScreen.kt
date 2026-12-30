@@ -35,14 +35,29 @@ private val skillNames = mapOf(
     Skill.LISTENING to "الاستماع", Skill.COMMUNICATION to "التواصل اليومي", Skill.CONTROLLED_WRITING to "ترتيب الجمل",
 )
 
-/** One exam form. The same seed always gives the same questions, so an attempt can be resumed. */
+/** Forms whose questions never overlap; attempts take them in turn. */
+const val EXAM_FORMS = 3
+
+fun formOf(seed: Long): Int = seed.mod(EXAM_FORMS)
+
+/** A new seed for the form after [previous]'s. The seed holds both the form and the draw inside it. */
+fun nextSeed(previous: Long, now: Long): Long =
+    now / EXAM_FORMS * EXAM_FORMS + if (previous == 0L) 0 else (formOf(previous) + 1) % EXAM_FORMS
+
+/** One exam. The same seed always gives the same questions, so an attempt can be resumed. */
 fun examForm(bank: JSONObject, seed: Long): List<ExamItem> {
     val random = Random(seed)
+    val form = formOf(seed)
     fun perUnit(key: String, skill: Skill) = bank.getJSONArray(key).map { it }
         .groupBy { it.getInt("unit") }.toSortedMap()
-        .map { (unit, questions) -> ExamItem(skill, unit, questions.random(random)) }
+        .mapNotNull { (unit, questions) ->
+            // Each question of a unit belongs to one form only.
+            val mine = questions.filterIndexed { i, _ -> (i + unit) % EXAM_FORMS == form }
+            if (mine.isEmpty()) null else ExamItem(skill, unit, mine.random(random))
+        }
 
-    val reading = bank.getJSONArray("reading").map { it }.shuffled(random).take(2).flatMap { story ->
+    val reading = bank.getJSONArray("reading").map { it }
+        .filterIndexed { i, _ -> i % EXAM_FORMS == form }.shuffled(random).take(2).flatMap { story ->
         val passage = story.getJSONArray("passage").strings()
         story.getJSONArray("questions").map { ExamItem(Skill.READING, story.getInt("unit"), it, passage) }
     }
@@ -66,7 +81,7 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
     val items = remember(seed) { if (seed == 0L) emptyList() else examForm(level.exam, seed) }
 
     fun start() {
-        seed = System.currentTimeMillis()
+        seed = nextSeed(store.getLong("seed", 0L), System.currentTimeMillis())
         answers = ""
         finished = false
         store.edit().putInt("bank", bank).putLong("seed", seed).putString("answers", "").putBoolean("finished", false).apply()
@@ -103,6 +118,7 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
                         ) { Text("التالي") }
                     },
                 ) {
+                    Text("النموذج ${formOf(seed) + 1} من $EXAM_FORMS", style = MaterialTheme.typography.labelMedium)
                     Text(
                         "السؤال ${index + 1} من ${items.size}",
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -114,7 +130,7 @@ fun ExamScreen(level: Level, audio: AudioPlayer, back: () -> Unit) {
                 }
             }
         }
-        !finished -> Production(level, audio, back) {
+        !finished -> Production(level, formOf(seed), audio, back) {
             finished = true
             store.edit().putBoolean("finished", true).apply()
         }
@@ -132,13 +148,14 @@ private fun Intro(level: Level, back: () -> Unit, start: () -> Unit) = Page(
         Text("يشمل كل وحدات A1: المفردات، والقواعد، والقراءة، والاستماع، والتواصل، وترتيب الجمل.")
         Text("النجاح: ${ExamRules.OVERALL_MIN}% في المجموع، و${ExamRules.SKILL_MIN}% على الأقل في كل مهارة.")
         Text("بعدها ترجمة يصححها التطبيق، وتحدث تقيّمه بنفسك. لا يدخلان في الدرجة.")
+        Text("للاختبار ثلاثة نماذج تتبدل مع كل محاولة، ولا يتكرر سؤال بينها.")
         Text("إجابتك محفوظة، وتقدر تخرج وتكمل لاحقاً. ولا تخسر أي تقدم إذا لم تنجح.")
     }
 }
 
 /** Translation and speaking. Both are required and neither is scored; speaking is self-assessed. */
 @Composable
-private fun Production(level: Level, audio: AudioPlayer, back: () -> Unit, done: () -> Unit) {
+private fun Production(level: Level, form: Int, audio: AudioPlayer, back: () -> Unit, done: () -> Unit) {
     var translated by remember { mutableStateOf(false) }
     var spoke by rememberSaveable { mutableStateOf(false) }
     var missing by rememberSaveable { mutableStateOf(false) }
@@ -155,7 +172,12 @@ private fun Production(level: Level, audio: AudioPlayer, back: () -> Unit, done:
         },
     ) {
         if (missing) Text("ترجم كل سطر (أو أظهر نموذجه) وأكمل مهمة التحدث أولاً.", color = Bad)
-        TranslationTask("a1_exam", level.exam.getJSONObject("writingTask")) { translated = it }
+        // Each form has its own translation text.
+        val task = remember {
+            val all = level.exam.getJSONObject("writingTask")
+            JSONObject(all.toString()).put("texts", org.json.JSONArray().put(all.getJSONArray("texts").getJSONObject(form)))
+        }
+        TranslationTask("a1_exam", task) { translated = it }
         Heading("التحدث")
         Text("استمع لكل جملة ثم قلها بصوت عالٍ وقارن.")
         level.exam.getJSONArray("speaking").map { it }.forEach { SentenceCard(it, false, audio) }

@@ -18,6 +18,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -80,6 +81,7 @@ fun ReviewScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, ba
         var outcome by remember { mutableStateOf<Outcome?>(null) }
         var nearly by remember { mutableStateOf(false) }
         val focus = LocalFocusManager.current
+        val context = LocalContext.current
         val english = word.getString("en")
         val arabic = word.getString("ar")
         val example = word.getJSONObject("example")
@@ -92,6 +94,7 @@ fun ReviewScreen(units: List<CourseUnit>, course: Course, audio: AudioPlayer, ba
             // A missed word comes round again before the session ends.
             queue = queue.drop(1) + if (right) emptyList() else listOf(id)
             seen++
+            if (queue.isEmpty()) recordStudy(context)
         }
 
         fun check() {

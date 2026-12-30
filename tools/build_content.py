@@ -244,8 +244,8 @@ def translations():
             arabic, english = (part.strip() for part in line.split("|", 1))
             accept = wordings(english)
             units[unit][-1]["rows"].append({"ar": arabic, "model": accept[0], "accept": accept})
-    assert all(len(texts) == (1 if key == "exam" else 2) and all(4 <= len(t["rows"]) <= 6 for t in texts)
-               for key, texts in units.items()), "two texts for each unit and one for the exam, 4 to 6 lines each"
+    assert all(len(texts) == (3 if key == "exam" else 2) and all(4 <= len(t["rows"]) <= 6 for t in texts)
+               for key, texts in units.items()), "two texts for each unit and three for the exam, 4 to 6 lines each"
     return units
 
 

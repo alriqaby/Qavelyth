@@ -113,6 +113,18 @@ class AppTest {
         app.onNodeWithText("السؤال 2 من ${form.size}").assertExists()
     }
 
+    @Test fun theThreeExamFormsShareNoQuestion() {
+        val bank = loadA1(context).exam
+        val forms = (0 until EXAM_FORMS).map { examForm(bank, 3000L + it) }
+        forms.forEach { form ->
+            Skill.entries.forEach { skill -> assertTrue("no $skill questions", form.any { it.skill == skill }) }
+            assertEquals(6, form.count { it.skill == Skill.CONTROLLED_WRITING })
+        }
+        val all = forms.flatten().map { it.question.toString() }
+        assertEquals(all.size, all.toSet().size)
+        assertEquals(3, bank.getJSONObject("writingTask").getJSONArray("texts").length())
+    }
+
     @Test fun lockedLessonsCannotBeOpenedOrWritten() {
         clearProgress()
         app.onNodeWithTag("level_A1").performScrollTo().performClick()
@@ -210,7 +222,10 @@ class AppTest {
         assertTrue(card.due == today() + 1 && card.reps == 1)
         // The next time it is due, the learner writes it.
         store.saveCard(id, card.copy(due = today()))
+        // Every other word waits, so that answering this one finishes the session.
+        words.keys.filter { it != id }.forEach { store.saveCard(it, card.copy(due = today() + 9)) }
         store.close()
+        context.getSharedPreferences("streak", android.content.Context.MODE_PRIVATE).edit().clear().commit()
         back()
         app.onNodeWithTag("review").performScrollTo().performClick()
         app.onNodeWithTag("review_input").performScrollTo().performTextInput(word.getString("en"))
@@ -221,6 +236,10 @@ class AppTest {
         store = ProgressStore(context)
         assertEquals(2, store.cards().getValue(id).reps)
         store.close()
+        assertEquals(1, loadStreak(context).current(today()))
+        back()
+        app.onNodeWithTag("streak").performScrollTo()
+        shot("9_streak")
     }
 
     @Test fun aRuleIsCompleteOnlyAfterItsAssessment() {

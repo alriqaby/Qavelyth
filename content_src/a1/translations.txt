@@ -165,3 +165,17 @@
 أحب كرة القدم لكني لا أحب السباحة. | I {like|love} {football|soccer}, but I do not like swimming.
 الجو حار ومشمس اليوم. | It is hot and sunny today. / Today it is hot and sunny. / The weather is hot and sunny today. / Today the weather is hot and sunny.
 أمس ذهبت إلى السوق مع أمي. | Yesterday I went to the market with my mother. / I went to the market with my mother yesterday.
+= يومي
+أنا أعمل في مستشفى. | I work at a hospital. / I work in a hospital.
+أذهب إلى العمل بالسيارة. | I go to work by car. / I drive to work.
+أتناول الغداء الساعة الواحدة. | I {eat|have} lunch at one{| o'clock}.
+في المساء أقرأ أو أشاهد التلفاز. | In the evening I read or watch TV. / In the evening, I read or I watch TV. / I read or watch TV in the evening.
+لا أشرب القهوة في الليل. | I do not drink coffee at night. / At night I do not drink coffee.
+أزور عائلتي يوم الجمعة. | I visit my family on {Friday|Fridays}. / On {Friday|Fridays} I visit my family.
+= رحلتي
+ذهبنا إلى الرياض الأسبوع الماضي. | We went to Riyadh last week. / Last week we went to Riyadh.
+الفندق كان قريباً من الحديقة. | The hotel was near the park. / The hotel was close to the park.
+الجو كان بارداً في الليل. | It was cold at night. / The weather was cold at night. / At night it was cold.
+أكلنا في مطعم جيد. | We ate {at|in} a good restaurant.
+اشتريت هدية لأختي. | I bought a {gift|present} for my sister. / I bought my sister a {gift|present}.
+نريد أن نذهب مرة أخرى. | We want to go again.

@@ -27,6 +27,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -53,6 +54,7 @@ private fun Steps(current: Int, total: Int) {
 
 @Composable
 fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: AudioPlayer, showTranslation: Boolean, finish: () -> Unit) {
+    val context = LocalContext.current
     var progress by remember { mutableStateOf(course.get(lesson.id)) }
     // Steps already passed stay free to move through; only new ones have to be earned.
     var furthest by rememberSaveable { mutableStateOf(progress.step) }
@@ -125,6 +127,7 @@ fun LessonScreen(lesson: Lesson, topics: List<Topic>, course: Course, audio: Aud
                             Button(
                                 onClick = {
                                     save(progress.copy(step = 0, completed = true))
+                                    recordStudy(context)
                                     finish()
                                 },
                                 main.testTag("finish"),

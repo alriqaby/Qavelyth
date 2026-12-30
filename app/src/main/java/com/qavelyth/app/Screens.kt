@@ -117,6 +117,8 @@ fun HomeScreen(
         }
     }
 
+    StreakCard()
+
     val words = remember { learnedWords(units, completed) }
     val queue = remember { reviewQueue(words, course.cards(), today()) }
     Panel(Modifier.testTag("review"), onClick = if (queue.isEmpty()) null else review) {

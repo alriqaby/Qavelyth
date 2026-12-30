@@ -36,6 +36,14 @@ class ReportShots {
         reset()
         save("a1u1l1", Progress(completed = true, bestScore = 80))
         save("a1u1l2", Progress(step = 2))
+        // Three days studied, today's not yet.
+        (3L downTo 1L).forEach { ago ->
+            val day = today() - ago
+            val next = loadStreak(context).record(day)
+            context.getSharedPreferences("streak", android.content.Context.MODE_PRIVATE).edit()
+                .putInt("count", next.count).putLong("last", next.last).putInt("best", next.best)
+                .putString("days", next.days.joinToString(",")).commit()
+        }
         section("home") {
             shot("home")
             tag("level_A1")
@@ -204,6 +212,7 @@ class ReportShots {
         store.writableDatabase.delete("cards", null, null)
         store.close()
         examStore(context).edit().clear().commit()
+        context.getSharedPreferences("streak", android.content.Context.MODE_PRIVATE).edit().clear().commit()
         context.getSharedPreferences("writing", android.content.Context.MODE_PRIVATE).edit().clear().commit()
     }
 
